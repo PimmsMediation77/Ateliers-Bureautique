@@ -82,4 +82,8 @@ fi
 
 git push --follow-tags
 
+# Les app/ locaux (non versionnes) ont ete generes avant le bump : on les regenere
+# pour qu'ils affichent les nouveaux numeros de version (la CI fait de meme de son cote).
+npm run apps:sync
+
 echo "[release:all] Publication monorepo terminee."
