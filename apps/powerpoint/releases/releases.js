@@ -1,7 +1,76 @@
 window.RELEASES_DATA = {
-  "version": "0.1.72",
-  "updatedAt": "2026-11-05T08:30:57.355Z",
+  "version": "0.1.73",
+  "updatedAt": "2026-11-27T11:31:00.172Z",
   "releases": [
+    {
+      "version": "0.1.73",
+      "tag": "powerpoint-v0.1.73",
+      "date": "2026-11-27",
+      "releaseType": "patch",
+      "impact": {
+        "level": "low",
+        "rationale": "Corrections ciblees, documentation ou maintenance."
+      },
+      "summary": "Version corrective orientee stabilite.",
+      "elements": [
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "1.17.2",
+          "breaking": false,
+          "hash": "1ccd37f"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "1.24.2",
+          "breaking": false,
+          "hash": "7e40169"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "",
+          "description": "prepare monorepo release",
+          "breaking": false,
+          "hash": "ac91b0b"
+        },
+        {
+          "type": "fix",
+          "typeLabel": "Correction",
+          "scope": "core",
+          "description": "ouvrir le choix du dossier quand l'accès enregistré échoue",
+          "breaking": false,
+          "hash": "91dc8c1"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "1.49.0",
+          "breaking": false,
+          "hash": "14bf739"
+        }
+      ],
+      "counts": {
+        "feat": 0,
+        "fix": 1,
+        "perf": 0,
+        "refactor": 0,
+        "docs": 0,
+        "test": 0,
+        "chore": 4,
+        "build": 0,
+        "ci": 0,
+        "style": 0,
+        "revert": 0,
+        "other": 0,
+        "breaking": 0,
+        "total": 5
+      }
+    },
     {
       "version": "0.1.72",
       "tag": "powerpoint-v0.1.72",

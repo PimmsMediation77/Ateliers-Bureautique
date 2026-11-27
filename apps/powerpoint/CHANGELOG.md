@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [0.1.73](///compare/powerpoint-v0.1.72...powerpoint-v0.1.73) (2026-11-27)
+
+
+### Bug Fixes
+
+* **core:** ouvrir le choix du dossier quand l'accès enregistré échoue 91dc8c1
+
 ### [0.1.72](///compare/powerpoint-v0.1.71...powerpoint-v0.1.72) (2026-11-05)
 
 
