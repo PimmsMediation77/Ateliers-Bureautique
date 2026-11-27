@@ -269,7 +269,22 @@ function bootstrapConfiguredAtelierApp(config = getAtelierAppConfig()) {
   const controller = new ControllerClass(model, view, storage);
 
   controller.init();
+  markAtelierReady();
   return { model, view, storage, controller };
+}
+
+// Atelier demarre : le bandeau de secours Clic-formation (index.html) ne passera pas en alerte.
+function markAtelierReady() {
+  if (typeof document === "undefined" || !document.documentElement) return;
+  document.documentElement.setAttribute("data-atelier-ready", "1");
+  const clicFallback = document.getElementById("clic-fallback");
+  if (clicFallback && clicFallback.classList.contains("is-alert")) {
+    // Demarrage lent mais abouti : le bandeau redevient discret.
+    clicFallback.classList.remove("is-alert");
+    clicFallback.removeAttribute("role");
+    const lead = document.getElementById("clic-fallback-lead");
+    if (lead) lead.textContent = "L'atelier est lent ou ne s'affiche pas ?";
+  }
 }
 
 window.getAtelierAppConfig = getAtelierAppConfig;

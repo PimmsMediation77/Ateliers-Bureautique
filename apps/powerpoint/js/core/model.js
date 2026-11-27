@@ -232,6 +232,10 @@ class AtelierModel {
         title: cleanText(ex.title || `Exercice ${ex.num || ""}`),
         level: toInt(ex.level, 0),
         description: cleanDescriptionText(ex.description || ""),
+        // Page source Clic-formation : lien de secours si l'atelier est lent ou bloque.
+        pageUrl: /^https:\/\/www\.clic-formation\.net\//.test(String(ex.pageUrl || "").trim())
+          ? String(ex.pageUrl).trim()
+          : "",
         workFileUrl: ex.workFileUrl || ex.docxUrl || null,
         docxUrl: ex.docxUrl || ex.workFileUrl || null,
         downloadUrl: ex.downloadUrl || null,

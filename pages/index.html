@@ -234,6 +234,36 @@
       border-top: 5px solid var(--powerpoint);
     }
 
+    .clic-fallback {
+      margin-top: 28px;
+      padding: 16px 20px;
+      border: 1px solid #e3c98f;
+      border-left: 6px solid #c8901c;
+      border-radius: 8px;
+      background: #fff8e6;
+      line-height: 1.5;
+    }
+
+    .clic-fallback p {
+      margin: 0 0 8px;
+    }
+
+    .clic-fallback ul {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 24px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .clic-fallback a {
+      color: #1d4f8f;
+      font-weight: 700;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
     @media (max-width: 680px) {
       main {
         padding-top: 32px;
@@ -330,6 +360,15 @@
         </div>
       </a>
     </nav>
+
+    <aside class="clic-fallback" aria-label="Solution de secours : site Clic-formation">
+      <p><strong>Un atelier est lent ou ne s'ouvre pas ?</strong> Faites les mêmes exercices directement sur le site Clic-formation :</p>
+      <ul>
+        <li><a href="https://www.clic-formation.net/word.html" target="_blank" rel="noopener">Exercices Word ↗</a></li>
+        <li><a href="https://www.clic-formation.net/tableur.html" target="_blank" rel="noopener">Exercices Excel ↗</a></li>
+        <li><a href="https://www.clic-formation.net/quels-logiciels.html" target="_blank" rel="noopener">Exercices PowerPoint ↗</a></li>
+      </ul>
+    </aside>
   </main>
 </body>
 </html>

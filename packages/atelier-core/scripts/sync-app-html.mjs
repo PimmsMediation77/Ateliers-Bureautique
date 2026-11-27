@@ -57,6 +57,86 @@ function replaceMarkedBlock(source, block, content, indexPath) {
   return `${before}\n${content}\n  ${after}`;
 }
 
+// Sommaire des exercices sur Clic-formation, par atelier : lien de secours si l'atelier est lent ou bloque.
+export const CLIC_FORMATION_HOME_URLS = {
+  Word: "https://www.clic-formation.net/word.html",
+  Excel: "https://www.clic-formation.net/tableur.html",
+  PowerPoint: "https://www.clic-formation.net/quels-logiciels.html",
+};
+
+const CLIC_FORMATION_FALLBACK_URL = "https://www.clic-formation.net/";
+
+// Bandeau toujours visible, en HTML + CSS en ligne : il s'affiche avant (et sans) le JavaScript de l'atelier.
+// Si l'atelier n'a pas demarre apres 10 s, ou si un script echoue, le bandeau passe en alerte.
+// Le runtime (view.js) remplace le lien par la page de l'exercice ouvert.
+function renderClicFallback({ appName }) {
+  const homeUrl = CLIC_FORMATION_HOME_URLS[appName] || CLIC_FORMATION_FALLBACK_URL;
+  const homeLabel = `Exercices ${appName} sur clic-formation.net`;
+  return `  <style>
+    .clic-fallback {
+      max-width: 980px;
+      margin: 0 auto 12px;
+      padding: 0 16px;
+    }
+
+    .clic-fallback-inner {
+      margin: 0;
+      padding: 8px 14px;
+      border: 1px solid #e3c98f;
+      border-left: 5px solid #c8901c;
+      border-radius: 10px;
+      background: #fff8e6;
+      color: #3d3320;
+      font-size: 0.92rem;
+      line-height: 1.45;
+    }
+
+    .clic-fallback a {
+      color: #1d4f8f;
+      font-weight: 800;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      white-space: nowrap;
+    }
+
+    .clic-fallback.is-alert .clic-fallback-inner {
+      padding: 14px 18px;
+      border-color: #c0392b;
+      border-left-width: 8px;
+      background: #fdecea;
+      color: #5c1d16;
+      font-size: 1.05rem;
+    }
+  </style>
+  <aside id="clic-fallback" class="clic-fallback" aria-label="Solution de secours : site Clic-formation">
+    <p class="clic-fallback-inner">
+      <strong id="clic-fallback-lead">L'atelier est lent ou ne s'affiche pas ?</strong>
+      Faites l'exercice directement sur le site Clic-formation :
+      <a id="clic-fallback-link" href="${homeUrl}" data-home-href="${homeUrl}" data-home-label="${homeLabel}" target="_blank" rel="noopener">${homeLabel}&nbsp;&#8599;</a>
+    </p>
+  </aside>
+
+  <script>
+    (function () {
+      var banner = document.getElementById("clic-fallback");
+      if (!banner) return;
+      function showAlert() {
+        if (document.documentElement.getAttribute("data-atelier-ready") === "1") return;
+        banner.classList.add("is-alert");
+        banner.setAttribute("role", "alert");
+        var lead = document.getElementById("clic-fallback-lead");
+        if (lead) lead.textContent = "L'atelier ne répond pas ou met trop de temps à se charger.";
+      }
+      window.addEventListener("error", function (event) {
+        var target = event && event.target;
+        // Erreur JS ou script introuvable (une image ou une police manquante ne compte pas).
+        if (!target || target === window || target.tagName === "SCRIPT") showAlert();
+      }, true);
+      window.setTimeout(showAlert, 10000);
+    })();
+  </script>`;
+}
+
 function renderHeaderNav({ appName, version }) {
   return `  <header class="app-header">
     <div class="app-header-top">
@@ -93,7 +173,9 @@ function renderHeaderNav({ appName, version }) {
       const homeLink = document.querySelector(".header-home-link[data-local-href]");
       if (homeLink) homeLink.setAttribute("href", homeLink.getAttribute("data-local-href"));
     }
-  </script>`;
+  </script>
+
+${renderClicFallback({ appName })}`;
 }
 
 function renderOverviewPages() {

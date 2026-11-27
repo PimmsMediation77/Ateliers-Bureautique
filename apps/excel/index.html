@@ -73,6 +73,70 @@
       if (homeLink) homeLink.setAttribute("href", homeLink.getAttribute("data-local-href"));
     }
   </script>
+
+  <style>
+    .clic-fallback {
+      max-width: 980px;
+      margin: 0 auto 12px;
+      padding: 0 16px;
+    }
+
+    .clic-fallback-inner {
+      margin: 0;
+      padding: 8px 14px;
+      border: 1px solid #e3c98f;
+      border-left: 5px solid #c8901c;
+      border-radius: 10px;
+      background: #fff8e6;
+      color: #3d3320;
+      font-size: 0.92rem;
+      line-height: 1.45;
+    }
+
+    .clic-fallback a {
+      color: #1d4f8f;
+      font-weight: 800;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      white-space: nowrap;
+    }
+
+    .clic-fallback.is-alert .clic-fallback-inner {
+      padding: 14px 18px;
+      border-color: #c0392b;
+      border-left-width: 8px;
+      background: #fdecea;
+      color: #5c1d16;
+      font-size: 1.05rem;
+    }
+  </style>
+  <aside id="clic-fallback" class="clic-fallback" aria-label="Solution de secours : site Clic-formation">
+    <p class="clic-fallback-inner">
+      <strong id="clic-fallback-lead">L'atelier est lent ou ne s'affiche pas ?</strong>
+      Faites l'exercice directement sur le site Clic-formation :
+      <a id="clic-fallback-link" href="https://www.clic-formation.net/tableur.html" data-home-href="https://www.clic-formation.net/tableur.html" data-home-label="Exercices Excel sur clic-formation.net" target="_blank" rel="noopener">Exercices Excel sur clic-formation.net&nbsp;&#8599;</a>
+    </p>
+  </aside>
+
+  <script>
+    (function () {
+      var banner = document.getElementById("clic-fallback");
+      if (!banner) return;
+      function showAlert() {
+        if (document.documentElement.getAttribute("data-atelier-ready") === "1") return;
+        banner.classList.add("is-alert");
+        banner.setAttribute("role", "alert");
+        var lead = document.getElementById("clic-fallback-lead");
+        if (lead) lead.textContent = "L'atelier ne répond pas ou met trop de temps à se charger.";
+      }
+      window.addEventListener("error", function (event) {
+        var target = event && event.target;
+        // Erreur JS ou script introuvable (une image ou une police manquante ne compte pas).
+        if (!target || target === window || target.tagName === "SCRIPT") showAlert();
+      }, true);
+      window.setTimeout(showAlert, 10000);
+    })();
+  </script>
   <!-- ATELIER_SHARED_HEADER_NAV:END -->
 
   <main class="container">
