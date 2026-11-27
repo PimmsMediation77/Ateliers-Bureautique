@@ -1,4 +1,24 @@
 (() => {
+// Certains Chrome (plein écran, fenêtre sans barre d'adresse…) n'affichent jamais la demande
+// d'autorisation : la promesse reste alors en attente pour toujours. On abandonne après ce délai.
+const PERMISSION_TIMEOUT_MS = 15000;
+const PERMISSION_HIDDEN_MESSAGE = "Le navigateur n'affiche pas la demande d'autorisation. "
+  + "Ouvrez l'atelier dans une fenêtre normale (avec la barre d'adresse) ou utilisez Edge.";
+
+function withPermissionTimeout(promise) {
+  let timer = null;
+  return Promise.race([
+    Promise.resolve(promise).finally(() => clearTimeout(timer)),
+    new Promise((_resolve, reject) => {
+      timer = setTimeout(() => {
+        const error = new Error("Le navigateur n'a pas répondu à la demande d'autorisation.");
+        error.name = "PermissionTimeoutError";
+        reject(error);
+      }, PERMISSION_TIMEOUT_MS);
+    }),
+  ]);
+}
+
 function createAtelierUserSetupRuntime(config = {}) {
   const storage = config.storage;
   const modalRefs = config.modalRefs || {};
@@ -295,6 +315,9 @@ function createAtelierUserSetupRuntime(config = {}) {
           userList.appendChild(newCard);
         };
 
+        // Affiché une seule fois, à l'ouverture, quand la reprise automatique a expiré.
+        let pendingNotice = defaults.notice === "permission-hidden" ? PERMISSION_HIDDEN_MESSAGE : "";
+
         const showChooser = () => {
           rootHandle = null;
           setTitle("Qui êtes-vous ?");
@@ -303,6 +326,11 @@ function createAtelierUserSetupRuntime(config = {}) {
           if (backBtn) backBtn.style.display = "none";
           setValidateVisibility(false);
           setCardsDisabled(false);
+          if (pendingNotice) {
+            status.textContent = pendingNotice;
+            pendingNotice = "";
+            return;
+          }
           status.textContent = [
             "Cliquez sur votre prénom pour continuer.",
             "⚠ Si le navigateur demande l'accès à votre dossier, cliquez sur « Autoriser à chaque visite ».",
@@ -336,10 +364,10 @@ function createAtelierUserSetupRuntime(config = {}) {
           try {
             let selectedHandle = folder.handle;
             let initials = deriveInitials(selectedHandle, "");
-            let ok = await storage.ensureWritePermission(selectedHandle);
+            let ok = await withPermissionTimeout(storage.ensureWritePermission(selectedHandle));
             if (ok) {
               selectedHandle = await storage.resolveUserRootHandle(selectedHandle, initials);
-              ok = await storage.ensureWritePermission(selectedHandle);
+              ok = await withPermissionTimeout(storage.ensureWritePermission(selectedHandle));
             }
             if (!ok) {
               status.textContent = `Accès refusé au dossier de ${label}. Cliquez à nouveau, puis sur « Autoriser à chaque visite ».`;
@@ -373,8 +401,10 @@ function createAtelierUserSetupRuntime(config = {}) {
               firstName,
               storageMode: getFolderStorageMode(folder),
             });
-          } catch {
-            status.textContent = `Impossible d'ouvrir le dossier de ${label}. Vérifiez qu'il est toujours accessible.`;
+          } catch (error) {
+            status.textContent = error && error.name === "PermissionTimeoutError"
+              ? PERMISSION_HIDDEN_MESSAGE
+              : `Impossible d'ouvrir le dossier de ${label}. Vérifiez qu'il est toujours accessible.`;
           } finally {
             isOpeningFolder = false;
             setCardsDisabled(false);
@@ -425,7 +455,10 @@ function createAtelierUserSetupRuntime(config = {}) {
 
         pickBtn.onclick = async () => {
           const restoreMode = rootHandle ? "change-folder" : "pick-folder";
-          setPickButtonMode("hidden");
+          // Le bouton reste visible : si le navigateur n'affiche pas sa demande d'autorisation,
+          // un nouveau clic doit rester possible (sinon la fenêtre n'a plus aucune issue).
+          setPickButtonMode(restoreMode);
+          status.textContent = "Sélectionnez votre dossier dans la fenêtre qui s'ouvre…";
           try {
             const handle = await storage.pickUserDirectory();
             if (!handle) {
@@ -434,7 +467,7 @@ function createAtelierUserSetupRuntime(config = {}) {
               return;
             }
 
-            const canWrite = await storage.ensureWritePermission(handle);
+            const canWrite = await withPermissionTimeout(storage.ensureWritePermission(handle));
             if (!canWrite) {
               setPickButtonMode(restoreMode);
               status.textContent = "Accès refusé à ce dossier.";
@@ -448,7 +481,7 @@ function createAtelierUserSetupRuntime(config = {}) {
               resolvedHandle = handle;
             }
             if (resolvedHandle !== handle) {
-              const ok = await storage.ensureWritePermission(resolvedHandle);
+              const ok = await withPermissionTimeout(storage.ensureWritePermission(resolvedHandle));
               if (!ok) {
                 setPickButtonMode(restoreMode);
                 status.textContent = "Accès refusé à ce dossier.";
@@ -484,6 +517,9 @@ function createAtelierUserSetupRuntime(config = {}) {
             setPickButtonMode(restoreMode);
             if (!error || error.name === "AbortError") {
               status.textContent = "Sélection annulée.";
+            } else if (error.name === "PermissionTimeoutError" || error.name === "NotAllowedError") {
+              // NotAllowedError : une sélection précédente attend toujours une réponse invisible.
+              status.textContent = PERMISSION_HIDDEN_MESSAGE;
             } else {
               status.textContent = "Impossible d'ouvrir ce dossier.";
             }
@@ -579,6 +615,10 @@ function createAtelierUserSetupRuntime(config = {}) {
 
         if (!savedFolders.length) {
           showForm({ title: "Bienvenue !" });
+          if (pendingNotice) {
+            status.textContent = pendingNotice;
+            pendingNotice = "";
+          }
           return;
         }
 

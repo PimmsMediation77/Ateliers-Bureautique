@@ -1,4 +1,22 @@
 (() => {
+// Certains Chrome (plein écran, fenêtre sans barre d'adresse…) n'affichent jamais la demande
+// d'autorisation : la promesse reste alors en attente pour toujours. On abandonne après ce délai.
+const PERMISSION_TIMEOUT_MS = 15000;
+
+function withPermissionTimeout(promise) {
+  let timer = null;
+  return Promise.race([
+    Promise.resolve(promise).finally(() => clearTimeout(timer)),
+    new Promise((_resolve, reject) => {
+      timer = setTimeout(() => {
+        const error = new Error("Le navigateur n'a pas répondu à la demande d'autorisation.");
+        error.name = "PermissionTimeoutError";
+        reject(error);
+      }, PERMISSION_TIMEOUT_MS);
+    }),
+  ]);
+}
+
 function createAtelierController(config = {}) {
   const settings = {
     progressFileName: config.progressFileName || "progression-atelier.json",
@@ -18,6 +36,8 @@ function createAtelierController(config = {}) {
     this.isReady = false;
     this.userSession = null;
     this.pendingPermissionSession = null;
+    // Message à afficher à la prochaine ouverture de « Qui êtes-vous ? » ("permission-hidden").
+    this.setupNotice = "";
     this.saveQueue = Promise.resolve();
     this.exerciseWorkFileToken = 0;
     this.deploymentConfig = null;
@@ -452,11 +472,16 @@ function createAtelierController(config = {}) {
 
     const pending = this.pendingPermissionSession;
     let selectedHandle = pending.rootHandle;
-    let ok = await this.storage.requestDirectoryPermission(selectedHandle, "readwrite");
-
-    if (ok) {
-      selectedHandle = await this.storage.resolveUserRootHandle(selectedHandle, pending.initials || "");
-      ok = await this.storage.requestDirectoryPermission(selectedHandle, "readwrite");
+    let ok = false;
+    try {
+      ok = await withPermissionTimeout(this.storage.requestDirectoryPermission(selectedHandle, "readwrite"));
+      if (ok) {
+        selectedHandle = await this.storage.resolveUserRootHandle(selectedHandle, pending.initials || "");
+        ok = await withPermissionTimeout(this.storage.requestDirectoryPermission(selectedHandle, "readwrite"));
+      }
+    } catch (error) {
+      ok = false;
+      if (error && error.name === "PermissionTimeoutError") this.setupNotice = "permission-hidden";
     }
 
     // Accès refusé ou dossier introuvable (supprimé, renommé, autre poste) : sans repli,
@@ -1354,7 +1379,9 @@ function createAtelierController(config = {}) {
   }
 
   #promptUserSetup(initialRootHandle, defaults = {}) {
-    return this.userSetupRuntime.show(initialRootHandle, defaults);
+    const notice = this.setupNotice || "";
+    this.setupNotice = "";
+    return this.userSetupRuntime.show(initialRootHandle, { ...defaults, notice });
 
   }
 }
