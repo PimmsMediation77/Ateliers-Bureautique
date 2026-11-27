@@ -1,7 +1,76 @@
 window.RELEASES_DATA = {
-  "version": "1.50.0",
-  "updatedAt": "2026-11-27T11:31:08.424Z",
+  "version": "1.51.0",
+  "updatedAt": "2026-11-27T12:12:24.815Z",
   "releases": [
+    {
+      "version": "1.51.0",
+      "tag": "bureautique-v1.51.0",
+      "date": "2026-11-27",
+      "releaseType": "minor",
+      "impact": {
+        "level": "low",
+        "rationale": "Corrections ciblees, documentation ou maintenance."
+      },
+      "summary": "Version mineure avec nouvelles fonctionnalites et ameliorations.",
+      "elements": [
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "0.1.74",
+          "breaking": false,
+          "hash": "f04c93c"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "1.17.3",
+          "breaking": false,
+          "hash": "8daa0ec"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "1.24.3",
+          "breaking": false,
+          "hash": "2439537"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "",
+          "description": "prepare monorepo release",
+          "breaking": false,
+          "hash": "e564586"
+        },
+        {
+          "type": "fix",
+          "typeLabel": "Correction",
+          "scope": "core",
+          "description": "ne plus rester bloqué quand le navigateur n'affiche pas la demande d'accès",
+          "breaking": false,
+          "hash": "1ddf57a"
+        }
+      ],
+      "counts": {
+        "feat": 0,
+        "fix": 1,
+        "perf": 0,
+        "refactor": 0,
+        "docs": 0,
+        "test": 0,
+        "chore": 4,
+        "build": 0,
+        "ci": 0,
+        "style": 0,
+        "revert": 0,
+        "other": 0,
+        "breaking": 0,
+        "total": 5
+      }
+    },
     {
       "version": "1.50.0",
       "tag": "bureautique-v1.50.0",
