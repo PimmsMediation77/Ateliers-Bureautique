@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [1.25.1](///compare/word-v1.25.0...word-v1.25.1) (2026-11-27)
+
+
+### Bug Fixes
+
+* **core:** message dédié quand l'atelier est ouvert depuis un fichier a5c7fcd
+* **release:** regenerer app/ apres le bump de version 5cecc91
+
 ## [1.25.0](///compare/word-v1.24.3...word-v1.25.0) (2026-11-27)
 
 
