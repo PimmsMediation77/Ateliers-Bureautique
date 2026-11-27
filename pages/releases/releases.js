@@ -1,7 +1,84 @@
 window.RELEASES_DATA = {
-  "version": "1.53.0",
-  "updatedAt": "2026-11-27T14:30:33.928Z",
+  "version": "1.54.0",
+  "updatedAt": "2026-11-27T15:02:04.696Z",
   "releases": [
+    {
+      "version": "1.54.0",
+      "tag": "bureautique-v1.54.0",
+      "date": "2026-11-27",
+      "releaseType": "minor",
+      "impact": {
+        "level": "medium",
+        "rationale": "Nouvelles fonctionnalites ou changements techniques structurants."
+      },
+      "summary": "Version mineure avec nouvelles fonctionnalites et ameliorations.",
+      "elements": [
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "0.1.77",
+          "breaking": false,
+          "hash": "36f5a8e"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "1.19.0",
+          "breaking": false,
+          "hash": "b4b9a8d"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "1.26.0",
+          "breaking": false,
+          "hash": "1b7f62a"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "",
+          "description": "prepare monorepo release",
+          "breaking": false,
+          "hash": "662f702"
+        },
+        {
+          "type": "feat",
+          "typeLabel": "Fonctionnalite",
+          "scope": "core",
+          "description": "reprend le dernier exercice depuis n'importe quel poste",
+          "breaking": false,
+          "hash": "1a4ed76"
+        },
+        {
+          "type": "feat",
+          "typeLabel": "Fonctionnalite",
+          "scope": "core",
+          "description": "ajoute un bandeau de secours vers Clic-formation",
+          "breaking": false,
+          "hash": "aed865d"
+        }
+      ],
+      "counts": {
+        "feat": 2,
+        "fix": 0,
+        "perf": 0,
+        "refactor": 0,
+        "docs": 0,
+        "test": 0,
+        "chore": 4,
+        "build": 0,
+        "ci": 0,
+        "style": 0,
+        "revert": 0,
+        "other": 0,
+        "breaking": 0,
+        "total": 6
+      }
+    },
     {
       "version": "1.53.0",
       "tag": "bureautique-v1.53.0",
