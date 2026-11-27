@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [1.19.0](///compare/excel-v1.18.1...excel-v1.19.0) (2026-11-27)
+
+
+### Features
+
+* **core:** ajoute un bandeau de secours vers Clic-formation aed865d
+* **core:** reprend le dernier exercice depuis n'importe quel poste 1a4ed76
+
 ### [1.18.1](///compare/excel-v1.18.0...excel-v1.18.1) (2026-11-27)
 
 
