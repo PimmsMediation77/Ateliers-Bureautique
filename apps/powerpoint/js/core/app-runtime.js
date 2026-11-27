@@ -48,6 +48,11 @@ function getAtelierDeploymentDefaults(appConfig = getAtelierAppConfig()) {
       centralUserDirectory: false,
       remoteProgressSync: false,
     },
+    // Reprise du dernier exercice depuis n'importe quel poste (script Google, voir cloud-resume/README.md).
+    cloudResume: {
+      endpoint: "",
+      timeoutMs: 5000,
+    },
   };
 }
 

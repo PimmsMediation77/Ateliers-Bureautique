@@ -506,12 +506,14 @@ export async function registerControllerSessionContractTests({
         return true;
       },
     };
+    if (typeof options.fetch === "function") windowObject.fetch = options.fetch;
 
     const context = vm.createContext({
       window: windowObject,
       document,
       console,
       HTMLElement: FakeElement,
+      URL,
       setTimeout,
       clearTimeout,
     });
@@ -1057,5 +1059,95 @@ export async function registerControllerSessionContractTests({
     await flushAsyncWork();
 
     assert.deepEqual(harness.model.markedDone, [{ id: "ex-001", done: true }]);
+  });
+
+  // --- Reprise depuis n'importe quel poste (cloudResume) ---
+
+  const CLOUD_ENDPOINT = "https://script.example.test/exec";
+
+  function createCloudFetch(remoteEntry) {
+    const calls = [];
+    const fetchImpl = async (url, init = {}) => {
+      const target = String(url);
+      calls.push({ url: target, method: init.method || "GET", body: init.body || "" });
+      if (target === "deployment-config.json") {
+        return { ok: true, status: 200, json: async () => ({ cloudResume: { endpoint: CLOUD_ENDPOINT } }) };
+      }
+      if (target.startsWith(CLOUD_ENDPOINT) && (init.method || "GET") === "GET") {
+        return { ok: true, status: 200, json: async () => ({ ok: true, entry: remoteEntry }) };
+      }
+      return { ok: true, status: 200, json: async () => ({ ok: true }) };
+    };
+    return { calls, fetchImpl };
+  }
+
+  function createCloudHarness(cloud, options = {}) {
+    const aliceHandle = createHandle("alice-folder", "Alice");
+    const harness = createHarness({
+      hash: options.hash || "#home",
+      fetch: cloud.fetchImpl,
+      savedRootHandle: aliceHandle,
+      savedInitials: "AL",
+      savedFirstName: "Alice",
+      savedWorkFolders: [{
+        id: "alice-folder",
+        name: "Alice",
+        handle: aliceHandle,
+        lastUsedAt: "2026-06-24T09:00:00.000Z",
+      }],
+      profiles: new Map([["alice-folder", { initials: "AL", firstName: "Alice" }]]),
+      progressByInitials: new Map([["AL", { done: [], updatedAt: "2026-06-24T09:00:00.000Z" }]]),
+    });
+    let lastId = null;
+    const exercise = harness.model.getExerciseById("ex-001");
+    harness.model.getLastExercise = () => (lastId ? exercise : null);
+    harness.model.markExerciseOpened = (id) => {
+      if (lastId === id) return false;
+      lastId = id;
+      return true;
+    };
+    return harness;
+  }
+
+  test("controller applies the last exercise found on another computer", async () => {
+    const cloud = createCloudFetch({ exerciseId: "ex-001", updatedAt: "2026-06-25T10:00:00.000Z" });
+    const harness = createCloudHarness(cloud);
+
+    harness.controller.init();
+    await flushAsyncWork(60);
+
+    const lookup = cloud.calls.find((call) => call.url.startsWith(CLOUD_ENDPOINT) && call.method === "GET");
+    assert.ok(lookup, "le dernier exercice distant doit être demandé");
+    const lookupUrl = new URL(lookup.url);
+    assert.equal(lookupUrl.searchParams.get("dossier"), "Alice");
+    assert.equal(harness.model.getLastExercise()?.id, "ex-001");
+    assert.match(harness.view.progressStatus, /autre poste/);
+    // L'exercice récupéré ne doit pas être renvoyé au script.
+    assert.equal(cloud.calls.filter((call) => call.method === "POST").length, 0);
+  });
+
+  test("controller ignores a remote exercise older than the local progress", async () => {
+    const cloud = createCloudFetch({ exerciseId: "ex-001", updatedAt: "2026-06-20T10:00:00.000Z" });
+    const harness = createCloudHarness(cloud);
+
+    harness.controller.init();
+    await flushAsyncWork(60);
+
+    assert.equal(harness.model.getLastExercise(), null);
+  });
+
+  test("controller sends the last opened exercise to the cloud endpoint", async () => {
+    const cloud = createCloudFetch(null);
+    const harness = createCloudHarness(cloud, { hash: "#exercise/ex-001" });
+
+    harness.controller.init();
+    await flushAsyncWork(60);
+
+    const posts = cloud.calls.filter((call) => call.method === "POST");
+    assert.equal(posts.length, 1);
+    const payload = JSON.parse(posts[0].body);
+    assert.equal(payload.folderName, "Alice");
+    assert.equal(payload.exerciseId, "ex-001");
+    assert.equal(payload.done, false);
   });
 }

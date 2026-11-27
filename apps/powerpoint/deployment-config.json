@@ -22,5 +22,9 @@
     "trainerAdmin": false,
     "centralUserDirectory": false,
     "remoteProgressSync": false
+  },
+  "cloudResume": {
+    "endpoint": "",
+    "timeoutMs": 5000
   }
 }
