@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [1.17.3](///compare/excel-v1.17.2...excel-v1.17.3) (2026-11-27)
+
+
+### Bug Fixes
+
+* **core:** ne plus rester bloqué quand le navigateur n'affiche pas la demande d'accès 1ddf57a
+
 ### [1.17.2](///compare/excel-v1.17.1...excel-v1.17.2) (2026-11-27)
 
 
