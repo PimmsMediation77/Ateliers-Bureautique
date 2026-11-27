@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [1.18.0](///compare/excel-v1.17.3...excel-v1.18.0) (2026-11-27)
+
+
+### Features
+
+* **core:** accueil dédié quand personne n'est identifié cf2f6e4
+
 ### [1.17.3](///compare/excel-v1.17.2...excel-v1.17.3) (2026-11-27)
 
 
