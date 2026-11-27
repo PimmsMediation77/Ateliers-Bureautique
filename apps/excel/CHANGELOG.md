@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [1.17.2](///compare/excel-v1.17.1...excel-v1.17.2) (2026-11-27)
+
+
+### Bug Fixes
+
+* **core:** ouvrir le choix du dossier quand l'accès enregistré échoue 91dc8c1
+
 ### [1.17.1](///compare/excel-v1.17.0...excel-v1.17.1) (2026-11-05)
 
 
