@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [1.25.0](///compare/word-v1.24.3...word-v1.25.0) (2026-11-27)
+
+
+### Features
+
+* **core:** accueil dédié quand personne n'est identifié cf2f6e4
+
 ### [1.24.3](///compare/word-v1.24.2...word-v1.24.3) (2026-11-27)
 
 
