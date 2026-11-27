@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [1.18.1](///compare/excel-v1.18.0...excel-v1.18.1) (2026-11-27)
+
+
+### Bug Fixes
+
+* **core:** message dédié quand l'atelier est ouvert depuis un fichier a5c7fcd
+* **release:** regenerer app/ apres le bump de version 5cecc91
+
 ## [1.18.0](///compare/excel-v1.17.3...excel-v1.18.0) (2026-11-27)
 
 
