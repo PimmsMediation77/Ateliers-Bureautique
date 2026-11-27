@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [1.26.0](///compare/word-v1.25.1...word-v1.26.0) (2026-11-27)
+
+
+### Features
+
+* **core:** ajoute un bandeau de secours vers Clic-formation aed865d
+* **core:** reprend le dernier exercice depuis n'importe quel poste 1a4ed76
+
 ### [1.25.1](///compare/word-v1.25.0...word-v1.25.1) (2026-11-27)
 
 
