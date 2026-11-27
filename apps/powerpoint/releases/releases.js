@@ -1,7 +1,84 @@
 window.RELEASES_DATA = {
-  "version": "0.1.76",
-  "updatedAt": "2026-11-27T14:30:22.436Z",
+  "version": "0.1.77",
+  "updatedAt": "2026-11-27T15:01:55.941Z",
   "releases": [
+    {
+      "version": "0.1.77",
+      "tag": "powerpoint-v0.1.77",
+      "date": "2026-11-27",
+      "releaseType": "patch",
+      "impact": {
+        "level": "medium",
+        "rationale": "Nouvelles fonctionnalites ou changements techniques structurants."
+      },
+      "summary": "Version de maintenance.",
+      "elements": [
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "1.19.0",
+          "breaking": false,
+          "hash": "b4b9a8d"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "1.26.0",
+          "breaking": false,
+          "hash": "1b7f62a"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "",
+          "description": "prepare monorepo release",
+          "breaking": false,
+          "hash": "662f702"
+        },
+        {
+          "type": "feat",
+          "typeLabel": "Fonctionnalite",
+          "scope": "core",
+          "description": "reprend le dernier exercice depuis n'importe quel poste",
+          "breaking": false,
+          "hash": "1a4ed76"
+        },
+        {
+          "type": "feat",
+          "typeLabel": "Fonctionnalite",
+          "scope": "core",
+          "description": "ajoute un bandeau de secours vers Clic-formation",
+          "breaking": false,
+          "hash": "aed865d"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "1.53.0",
+          "breaking": false,
+          "hash": "25f2239"
+        }
+      ],
+      "counts": {
+        "feat": 2,
+        "fix": 0,
+        "perf": 0,
+        "refactor": 0,
+        "docs": 0,
+        "test": 0,
+        "chore": 4,
+        "build": 0,
+        "ci": 0,
+        "style": 0,
+        "revert": 0,
+        "other": 0,
+        "breaking": 0,
+        "total": 6
+      }
+    },
     {
       "version": "0.1.76",
       "tag": "powerpoint-v0.1.76",
