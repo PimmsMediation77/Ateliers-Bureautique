@@ -57,6 +57,7 @@ function createAtelierController(config = {}) {
       persistenceRuntime: this.persistenceRuntime,
       view: this.view,
       model: this.model,
+      getGuestState: () => this.#getHomeGuestState(),
     });
     this.themesRuntime = window.createAtelierThemesRuntime({
       persistenceRuntime: this.persistenceRuntime,
@@ -267,7 +268,7 @@ function createAtelierController(config = {}) {
       }
       this.view.setHeaderUser("", "");
       this.view.setProgressStatus("Ce navigateur ne permet pas la sauvegarde automatique locale (utiliser Edge/Chrome récents).");
-      this.view.showPage("home");
+      this.#renderHomePage();
       return;
     }
 
@@ -285,7 +286,7 @@ function createAtelierController(config = {}) {
       }
       this.view.setHeaderUser("", "");
       this.view.setProgressStatus("Aucun utilisateur configuré.");
-      this.view.showPage("home");
+      this.#renderHomePage();
       return;
     }
     if (session.permissionRequired) {
@@ -421,6 +422,17 @@ function createAtelierController(config = {}) {
 
   #renderHomePage() {
     this.homeRuntime.render();
+  }
+
+  // État de l'accueil tant que la session n'est pas prête (null = accueil normal).
+  #getHomeGuestState() {
+    if (this.isReady) return null;
+    if (!this.storage || !this.storage.isSupported()) return { mode: "unsupported" };
+    const pending = this.pendingPermissionSession;
+    const snapshot = this.persistenceRuntime.getPersistedUserSnapshot();
+    const firstName = (pending && pending.firstName) || (snapshot && snapshot.firstName) || "";
+    if (pending || firstName || (snapshot && snapshot.initials)) return { mode: "reauth", firstName };
+    return { mode: "none" };
   }
   #renderThemesOverview() {
     this.themesRuntime.renderOverview();
@@ -1381,6 +1393,8 @@ function createAtelierController(config = {}) {
   #promptUserSetup(initialRootHandle, defaults = {}) {
     const notice = this.setupNotice || "";
     this.setupNotice = "";
+    // Derrière la fenêtre, l'accueil « invité » plutôt qu'un « Chargement… » figé.
+    if (!this.isReady) this.#renderHomePage();
     return this.userSetupRuntime.show(initialRootHandle, { ...defaults, notice });
 
   }

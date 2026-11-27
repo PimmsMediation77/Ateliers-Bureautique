@@ -37,15 +37,54 @@ function buildThemeTrail(model, resumeExercise, state) {
   };
 }
 
+// Accueil tant que personne n'est identifié : pas de faux « Chargement… » ni de progression vide.
+const GUEST_STATES = {
+  none: {
+    kicker: "Bienvenue !",
+    headline: () => "Pour commencer, indiquez qui vous êtes.",
+    startLabel: "Je m'identifie",
+    startIcon: "👤",
+  },
+  reauth: {
+    kicker: "Reprendre mon atelier",
+    headline: (firstName) => (firstName
+      ? `Bonjour ${firstName} ! Cliquez pour retrouver votre progression.`
+      : "Bonjour ! Cliquez pour retrouver votre progression."),
+    startLabel: "Reprendre mon atelier",
+    startIcon: "▶",
+    otherLabel: "Ce n'est pas moi",
+  },
+  unsupported: {
+    kicker: "Navigateur non compatible",
+    headline: () => "Ce navigateur ne permet pas d'enregistrer votre progression. Utilisez Edge ou Chrome.",
+    startLabel: "",
+    startIcon: "",
+  },
+};
+
 function createAtelierHomeRuntime(config = {}) {
   const persistenceRuntime = config.persistenceRuntime;
   const view = config.view;
   const model = config.model;
+  const getGuestState = typeof config.getGuestState === "function" ? config.getGuestState : () => null;
 
   return {
     render() {
       persistenceRuntime.persistUiState({ page: "home" });
       view.showPage("home");
+      const guest = getGuestState();
+      if (guest && GUEST_STATES[guest.mode] && typeof view.renderHomeGuest === "function") {
+        const def = GUEST_STATES[guest.mode];
+        view.renderHomeGuest({
+          mode: guest.mode,
+          kicker: def.kicker,
+          headline: def.headline(guest.firstName || ""),
+          startLabel: def.startLabel,
+          startIcon: def.startIcon,
+          otherLabel: def.otherLabel || "",
+        });
+        return;
+      }
       const summary = model.getSummary();
       const lastExercise = model.getLastExercise();
       const resumeExercise = model.getResumeExercise();

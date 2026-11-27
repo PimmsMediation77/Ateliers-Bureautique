@@ -334,6 +334,12 @@ body {
   display: none;
 }
 
+/* Accueil « invité » : [hidden] seul est écrasé par .btn. */
+#home-start-btn[hidden],
+#home-other-link[hidden] {
+  display: none;
+}
+
 .home-trail-head {
   margin: 0;
   display: flex;

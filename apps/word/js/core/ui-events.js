@@ -66,6 +66,12 @@ function createAtelierUiEventsRuntime(config = {}) {
         const link = target.closest('a[href^="#"]');
         if (!link) return;
         event.preventDefault();
+        // Accueil « invité » : « Ce n'est pas moi » ouvre directement le choix de l'utilisateur.
+        if (link.getAttribute("data-guest-action") === "switch-user") {
+          const session = await resolveUserSession(true, { allowPermissionPrompt: true });
+          if (session) await activateSession(session, { render: true, targetHash: "#home" });
+          return;
+        }
         const ready = await ensureReady();
         if (ready) setHash(link.getAttribute("href"));
       });

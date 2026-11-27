@@ -267,7 +267,39 @@ class AtelierView {
     this.setActiveNav(navPage);
   }
 
+  // Accueil sans utilisateur prêt : une seule carte, un seul bouton, pas de carte progrès.
+  renderHomeGuest(vm) {
+    this.#setHomeProgressCardHidden(true);
+    this.homeTrailWrap.hidden = true;
+    this.homeTrail.innerHTML = "";
+    this.homeKicker.textContent = vm.kicker || "";
+    this.homeExerciseLabel.textContent = "";
+    this.homeExerciseLabel.hidden = true;
+    this.homeExerciseHeadline.textContent = frenchTypography(vm.headline || "");
+    this.homeStartBtn.hidden = !vm.startLabel;
+    this.homeStartBtn.textContent = vm.startLabel || "";
+    if (vm.startIcon) this.homeStartBtn.setAttribute("data-icon", vm.startIcon);
+    this.homeOtherLink.hidden = !vm.otherLabel;
+    this.homeOtherLink.textContent = vm.otherLabel || "";
+    this.homeOtherLink.setAttribute("href", "#home");
+    this.homeOtherLink.setAttribute("data-guest-action", vm.otherLabel ? "switch-user" : "");
+  }
+
+  #setHomeProgressCardHidden(hidden) {
+    const card = this.homeProgressLine ? this.homeProgressLine.closest(".home-progress-card") : null;
+    // Style en ligne : `.progress-overview-card.home-progress-card` impose son display à [hidden].
+    if (card) card.style.display = hidden ? "none" : "";
+  }
+
   renderHome(vm) {
+    // Remet l'accueil normal si l'état « invité » avait été affiché auparavant.
+    this.#setHomeProgressCardHidden(false);
+    this.homeStartBtn.hidden = false;
+    this.homeStartBtn.setAttribute("data-icon", "▶");
+    this.homeOtherLink.textContent = "Choisir un autre exercice →";
+    this.homeOtherLink.setAttribute("href", "#themes");
+    this.homeOtherLink.removeAttribute("data-guest-action");
+
     this.homeKicker.textContent = vm.kicker || "";
     this.homeExerciseLabel.textContent = vm.exerciseLabel || "";
     this.homeExerciseLabel.hidden = !vm.exerciseLabel;
