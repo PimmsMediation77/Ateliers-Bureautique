@@ -427,7 +427,12 @@ function createAtelierController(config = {}) {
   // État de l'accueil tant que la session n'est pas prête (null = accueil normal).
   #getHomeGuestState() {
     if (this.isReady) return null;
-    if (!this.storage || !this.storage.isSupported()) return { mode: "unsupported" };
+    if (!this.storage || !this.storage.isSupported()) {
+      const reason = this.storage && typeof this.storage.getUnsupportedReason === "function"
+        ? this.storage.getUnsupportedReason()
+        : null;
+      return { mode: reason === "file-protocol" ? "file" : "unsupported" };
+    }
     const pending = this.pendingPermissionSession;
     const snapshot = this.persistenceRuntime.getPersistedUserSnapshot();
     const firstName = (pending && pending.firstName) || (snapshot && snapshot.firstName) || "";

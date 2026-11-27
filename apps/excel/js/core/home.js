@@ -54,6 +54,13 @@ const GUEST_STATES = {
     startIcon: "▶",
     otherLabel: "Ce n'est pas moi",
   },
+  // Ouvert en file:// : l'accès aux dossiers est impossible, quel que soit le navigateur.
+  file: {
+    kicker: "Atelier ouvert depuis un fichier",
+    headline: () => "Ainsi, votre progression ne peut pas être enregistrée. Ouvrez l'atelier depuis son adresse en ligne.",
+    startLabel: "",
+    startIcon: "",
+  },
   unsupported: {
     kicker: "Navigateur non compatible",
     headline: () => "Ce navigateur ne permet pas d'enregistrer votre progression. Utilisez Edge ou Chrome.",
