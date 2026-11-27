@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [1.24.3](///compare/word-v1.24.2...word-v1.24.3) (2026-11-27)
+
+
+### Bug Fixes
+
+* **core:** ne plus rester bloqué quand le navigateur n'affiche pas la demande d'accès 1ddf57a
+
 ### [1.24.2](///compare/word-v1.24.1...word-v1.24.2) (2026-11-27)
 
 
