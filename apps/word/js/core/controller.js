@@ -447,14 +447,7 @@ function createAtelierController(config = {}) {
   async #resumePendingSessionFromUserGesture() {
     if (!this.pendingPermissionSession) return false;
     if (!this.pendingPermissionSession.rootHandle) {
-      this.pendingPermissionSession = null;
-      const session = await this.#resolveUserSession(true, { allowPermissionPrompt: true });
-      if (!session) {
-        this.view.setProgressStatus("Configuration utilisateur annulee.");
-        return false;
-      }
-      await this.#activateSession(session, { render: true });
-      return true;
+      return this.#fallBackToUserSetup("");
     }
 
     const pending = this.pendingPermissionSession;
@@ -466,18 +459,31 @@ function createAtelierController(config = {}) {
       ok = await this.storage.requestDirectoryPermission(selectedHandle, "readwrite");
     }
 
+    // Accès refusé ou dossier introuvable (supprimé, renommé, autre poste) : sans repli,
+    // chaque clic redemandait le même accès en échouant sans rien afficher.
     if (!ok) {
-      this.view.setProgressStatus("Accès au dossier refusé. Cliquez à nouveau sur « Commencer » pour réessayer.");
-      return false;
+      return this.#fallBackToUserSetup("Accès au dossier impossible. Choisissez à nouveau votre dossier.");
     }
 
     await this.storage.setSavedRootHandle(selectedHandle);
     const session = await this.#resolveUserSession(false, { allowPermissionPrompt: false });
     if (!session || session.permissionRequired) {
-      this.view.setProgressStatus("Impossible de restaurer la session. Rechoisissez un dossier utilisateur.");
-      return false;
+      return this.#fallBackToUserSetup("Impossible de restaurer la session. Rechoisissez un dossier utilisateur.");
     }
 
+    await this.#activateSession(session, { render: true });
+    return true;
+  }
+
+  // Ouvre le choix de l'utilisateur / du dossier quand la reprise automatique échoue.
+  async #fallBackToUserSetup(reason) {
+    this.pendingPermissionSession = null;
+    if (reason) this.view.setProgressStatus(reason);
+    const session = await this.#resolveUserSession(true, { allowPermissionPrompt: true });
+    if (!session) {
+      this.view.setProgressStatus("Configuration utilisateur annulée.");
+      return false;
+    }
     await this.#activateSession(session, { render: true });
     return true;
   }
