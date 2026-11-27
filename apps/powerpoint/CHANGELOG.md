@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [0.1.75](///compare/powerpoint-v0.1.74...powerpoint-v0.1.75) (2026-11-27)
+
+
+### Features
+
+* **core:** accueil dédié quand personne n'est identifié cf2f6e4
+
 ### [0.1.74](///compare/powerpoint-v0.1.73...powerpoint-v0.1.74) (2026-11-27)
 
 
