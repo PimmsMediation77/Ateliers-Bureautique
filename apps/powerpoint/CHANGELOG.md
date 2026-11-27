@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [0.1.76](///compare/powerpoint-v0.1.75...powerpoint-v0.1.76) (2026-11-27)
+
+
+### Bug Fixes
+
+* **core:** message dédié quand l'atelier est ouvert depuis un fichier a5c7fcd
+* **release:** regenerer app/ apres le bump de version 5cecc91
+
 ### [0.1.75](///compare/powerpoint-v0.1.74...powerpoint-v0.1.75) (2026-11-27)
 
 

@@ -1,7 +1,84 @@
 {
-  "version": "0.1.75",
-  "updatedAt": "2026-11-27T14:13:03.291Z",
+  "version": "0.1.76",
+  "updatedAt": "2026-11-27T14:30:22.436Z",
   "releases": [
+    {
+      "version": "0.1.76",
+      "tag": "powerpoint-v0.1.76",
+      "date": "2026-11-27",
+      "releaseType": "patch",
+      "impact": {
+        "level": "low",
+        "rationale": "Corrections ciblees, documentation ou maintenance."
+      },
+      "summary": "Version corrective orientee stabilite.",
+      "elements": [
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "1.18.1",
+          "breaking": false,
+          "hash": "cb54c74"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "1.25.1",
+          "breaking": false,
+          "hash": "b829751"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "",
+          "description": "prepare monorepo release",
+          "breaking": false,
+          "hash": "298a9b4"
+        },
+        {
+          "type": "fix",
+          "typeLabel": "Correction",
+          "scope": "release",
+          "description": "regenerer app/ apres le bump de version",
+          "breaking": false,
+          "hash": "5cecc91"
+        },
+        {
+          "type": "fix",
+          "typeLabel": "Correction",
+          "scope": "core",
+          "description": "message dédié quand l'atelier est ouvert depuis un fichier",
+          "breaking": false,
+          "hash": "a5c7fcd"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "1.52.0",
+          "breaking": false,
+          "hash": "43de465"
+        }
+      ],
+      "counts": {
+        "feat": 0,
+        "fix": 2,
+        "perf": 0,
+        "refactor": 0,
+        "docs": 0,
+        "test": 0,
+        "chore": 4,
+        "build": 0,
+        "ci": 0,
+        "style": 0,
+        "revert": 0,
+        "other": 0,
+        "breaking": 0,
+        "total": 6
+      }
+    },
     {
       "version": "0.1.75",
       "tag": "powerpoint-v0.1.75",
