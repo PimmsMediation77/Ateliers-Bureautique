@@ -33,7 +33,7 @@ Dernier audit structurel : **2026-11-27** → [AUDIT_STRUCTUREL_2026-11-27.md](A
    - ~~5 assets non référencés~~ — tranchés et supprimés le 2026-11-30 après relecture des énoncés : Word Saisir du texte ex. 1 (`.docx` absent de la source, lien d'énoncé correct), Insérer une forme ex. 8, Smart Art ex. 1 et PowerPoint Animations et quiz ex. 2 (fichier inutile à l'énoncé), Insérer une image ex. 5 (image résultat corrompue, une seule image disponible) ; `npm run assets:unused` : 0 fichier non référencé
    - publier les releases par lots (4 versions globales le 27/11, 30 commits de release sur 45) : règle de pratique, rien à coder
    - documentation en français : accents rétablis le 2026-11-30 dans toutes les docs rédigées en ASCII ; règle : écrire la doc avec ses accents
-4. **Plus tard** : découper `view.js` (1 930 lignes) et `controller.js` (1 590 lignes au 2026-11-30)
+4. **En cours** : découper `controller.js` (1 590 → 1 037 lignes le 2026-11-30 : `alternate-progress.js`, `identity-check.js`, `exercise-feedback.js`, `reminder-modal.js`) puis `view.js` (1 930 lignes) — suivi dans le backlog #9
 5. ~~**Vocabulaire `docxUrl`**~~ — fait le 2026-11-30 : champ renommé `workFileUrl` dans les données, scripts et tests ; alias retirés du core (backlog #6)
 
 ## Chantiers de l'audit 2026-11-04 (clos)

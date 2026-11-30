@@ -11,8 +11,8 @@ Autres backlogs, volontairement séparés :
 
 ### 9 - Extraire les modules métier du contrôleur partagé (P2, en cours)
 
-- Fait : `home.js`, `progress.js`, `session.js`, `profile.js`, `user-setup.js`, `workfile.js`, `cloud-resume.js`...
-- Reste : `controller.js` fait 1 590 lignes et `view.js` 1 930 au 2026-11-30 (voir audit du 2026-11-27, §4).
+- Fait : `home.js`, `progress.js`, `session.js`, `profile.js`, `user-setup.js`, `workfile.js`, `cloud-resume.js`... ; le 2026-11-30 : `alternate-progress.js`, `identity-check.js`, `exercise-feedback.js`, rappels regroupés dans `reminder-modal.js` (contrôleur 1 590 → 1 037 lignes, tests unitaires ajoutés pour chaque module)
+- Reste : `view.js` (1 930 lignes : page exercice, visionneuse d'images, fenêtre d'aide, courbe et rapport de progression) ; dans `controller.js`, le démarrage et la résolution de session (autorisation du dossier) restent volontairement groupés.
 - Critère de fin : chaque sous-domaine (utilisateur, reprise/navigation, progression, fichier de travail) dans son module, comportement inchangé.
 
 ## Clos
