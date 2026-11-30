@@ -200,6 +200,14 @@ function createAtelierController(config = {}) {
       cancelBtn: document.getElementById("exercise-feedback-cancel-btn"),
       continueBtn: document.getElementById("exercise-feedback-continue-btn"),
     };
+    this.exerciseFeedbackRuntime = window.createAtelierExerciseFeedbackRuntime({
+      model: this.model,
+      modalRefs: this.exerciseFeedbackModal,
+      windowRef: window,
+      getSaveFolderLabel: () => this.#getSaveReminderFolderLabel(),
+      getSaveFileName: (exerciseId) => this.#getSaveReminderFileName(exerciseId),
+      renderSaveSteps: (folderLabel, fileName) => this.#renderBeginnerSaveSteps(folderLabel, fileName),
+    });
     this.progressConflictModal = {
       root: document.getElementById("progress-conflict-modal"),
       title: document.getElementById("progress-conflict-title"),
@@ -849,7 +857,7 @@ function createAtelierController(config = {}) {
             await this.storage.saveUsabilityReportMarkdown(
               this.userSession.rootHandle,
               this.userSession.initials,
-              this.#buildUsabilityReportMarkdown(reportPayload),
+              this.exerciseFeedbackRuntime.buildUsabilityReportMarkdown(reportPayload),
             );
           }
         }
@@ -859,70 +867,9 @@ function createAtelierController(config = {}) {
       });
   }
 
-  #buildUsabilityReportMarkdown(reportPayload) {
-    const payload = reportPayload && typeof reportPayload === "object" ? reportPayload : {};
-    const user = payload.user || {};
-    const report = payload.report || {};
-    const lines = [
-      "# Rapport d'usabilite",
-      "",
-      `Genere le : ${String(payload.generatedAt || "")}`,
-      `Utilisateur : ${String(user.firstName || "")} (${String(user.initials || "")})`.trim(),
-    ];
-
-    if (user.folderName) {
-      lines.push(`Dossier : ${String(user.folderName)}`);
-    }
-
-    lines.push(
-      "",
-      "## Synthese",
-      "",
-      `- Feedbacks : ${Number(report.totalFeedback || 0)}`,
-      `- Difficulte moyenne : ${report.difficultyAverage ?? "-"}/3`,
-      `- Clarte moyenne : ${report.clarityAverage ?? "-"}/3`,
-      `- Autonomie moyenne : ${report.autonomyAverage ?? "-"}/3`,
-    );
-
-    if (report.lastFeedback) {
-      lines.push(
-        "",
-        "## Dernier retour",
-        "",
-        `- Exercice : ${String(report.lastFeedback.exerciseLabel || "")}`,
-        `- Date : ${String(report.lastFeedback.submittedAt || "")}`,
-        `- Difficulte : ${String(report.lastFeedback.difficultyLabel || "")}`,
-        `- Clarte : ${String(report.lastFeedback.clarityLabel || "")}`,
-        `- Autonomie : ${String(report.lastFeedback.autonomyLabel || "")}`,
-      );
-      if (report.lastFeedback.comment) {
-        lines.push(`- Commentaire : ${String(report.lastFeedback.comment)}`);
-      }
-    }
-
-    lines.push("", "## Exercices a surveiller", "");
-    if (Array.isArray(report.flaggedExercises) && report.flaggedExercises.length) {
-      for (const row of report.flaggedExercises) {
-        lines.push(`### ${String(row.exerciseLabel || "")}`);
-        lines.push(`- Signaux : ${Array.isArray(row.flags) ? row.flags.join(", ") : ""}`);
-        lines.push(`- Difficulte : ${String(row.difficultyLabel || "")}`);
-        lines.push(`- Clarte : ${String(row.clarityLabel || "")}`);
-        lines.push(`- Autonomie : ${String(row.autonomyLabel || "")}`);
-        if (row.comment) {
-          lines.push(`- Commentaire : ${String(row.comment)}`);
-        }
-        lines.push("");
-      }
-    } else {
-      lines.push("Aucun point de vigilance remonte pour le moment.", "");
-    }
-
-    return `${lines.join("\n").trim()}\n`;
-  }
-
   async #completeExerciseWithFeedback(exerciseId, trigger) {
     if (!exerciseId || this.model.getIsDone(exerciseId)) return false;
-    const feedback = await this.#showExerciseFeedbackModal(exerciseId, trigger);
+    const feedback = await this.exerciseFeedbackRuntime.showModal(exerciseId, trigger);
     if (!feedback) return false;
 
     this.model.setExerciseFeedback(exerciseId, feedback);
@@ -933,99 +880,6 @@ function createAtelierController(config = {}) {
       this.view.showCompletionToast({ ...this.model.getSummary(), exerciseNum: exercise ? exercise.num : "" });
     }
     return true;
-  }
-
-  #showExerciseFeedbackModal(exerciseId, trigger) {
-    return new Promise((resolve) => {
-      const refs = this.exerciseFeedbackModal;
-      const exercise = this.model.getExerciseById(exerciseId);
-      const existing = this.model.getExerciseFeedback(exerciseId);
-      if (!refs.root || !refs.form || !refs.difficulty || !refs.clarity || !refs.autonomy || !refs.continueBtn) {
-        resolve({
-          difficulty: existing && existing.difficulty ? existing.difficulty : "adapted",
-          clarity: existing && existing.clarity ? existing.clarity : "medium",
-          autonomy: existing && existing.autonomy ? existing.autonomy : "partial",
-          comment: existing && existing.comment ? existing.comment : "",
-        });
-        return;
-      }
-
-      const titleEl = refs.root.querySelector("#exercise-feedback-title");
-      const saveMessageEl = refs.root.querySelector("#exercise-feedback-save-message");
-      const saveStepsEl = refs.root.querySelector("#exercise-feedback-save-steps");
-      if (titleEl) titleEl.textContent = "Avant de terminer";
-      const folderLabel = this.#getSaveReminderFolderLabel();
-      const expectedFileName = this.#getSaveReminderFileName(exerciseId);
-      if (saveMessageEl) {
-        saveMessageEl.textContent = "";
-      }
-      if (saveStepsEl) {
-        saveStepsEl.innerHTML = this.#renderBeginnerSaveSteps(folderLabel, expectedFileName);
-      }
-      const userFolderEl = refs.root.querySelector("#exercise-feedback-user-folder");
-      const fileNameEl = refs.root.querySelector("#exercise-feedback-file-name");
-      if (userFolderEl) userFolderEl.textContent = folderLabel;
-      if (fileNameEl) fileNameEl.textContent = expectedFileName;
-
-      this.#setFeedbackToggleValue(refs.difficulty, existing && existing.difficulty ? existing.difficulty : "");
-      this.#setFeedbackToggleValue(refs.clarity, existing && existing.clarity ? existing.clarity : "");
-      this.#setFeedbackToggleValue(refs.autonomy, existing && existing.autonomy ? existing.autonomy : "");
-      if (refs.comment) refs.comment.value = existing && existing.comment ? existing.comment : "";
-      if (refs.status) refs.status.textContent = "";
-
-      const close = (result) => {
-        refs.root.style.display = "none";
-        refs.root.setAttribute("aria-hidden", "true");
-        if (refs.cancelBtn) refs.cancelBtn.onclick = null;
-        refs.continueBtn.onclick = null;
-        window.removeEventListener("keydown", onKeydown);
-        resolve(result);
-      };
-
-      const submit = () => {
-        const payload = {
-          difficulty: this.#getFeedbackToggleValue(refs.difficulty),
-          clarity: this.#getFeedbackToggleValue(refs.clarity),
-          autonomy: this.#getFeedbackToggleValue(refs.autonomy),
-          comment: refs.comment ? refs.comment.value : "",
-        };
-        if (!payload.difficulty || !payload.clarity || !payload.autonomy) {
-          if (refs.status) refs.status.textContent = "Selectionnez une reponse pour chaque question.";
-          return;
-        }
-        close(payload);
-      };
-
-      const onKeydown = (event) => {
-        if (event.key === "Escape") {
-          event.preventDefault();
-          close(null);
-        }
-      };
-
-      if (refs.cancelBtn) refs.cancelBtn.onclick = () => close(null);
-      refs.continueBtn.onclick = submit;
-      refs.form.onsubmit = (event) => {
-        event.preventDefault();
-        submit();
-      };
-      window.addEventListener("keydown", onKeydown);
-      refs.root.style.display = "flex";
-      refs.root.setAttribute("aria-hidden", "false");
-      const firstDifficultyOption = Array.from(refs.difficulty || []).find((input) => input instanceof HTMLElement);
-      if (firstDifficultyOption) firstDifficultyOption.focus();
-    });
-  }
-
-  #getFeedbackToggleValue(inputs) {
-    const checked = Array.from(inputs || []).find((input) => input.checked);
-    return checked ? checked.value : "";
-  }
-
-  #setFeedbackToggleValue(inputs, value) {
-    for (const input of Array.from(inputs || [])) {
-      input.checked = Boolean(value) && input.value === value;
-    }
   }
 
   #getCurrentExerciseIdFromView() {

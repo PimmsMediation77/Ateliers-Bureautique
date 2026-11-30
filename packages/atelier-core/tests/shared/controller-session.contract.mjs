@@ -19,6 +19,7 @@ const SHARED_CORE_FILES = [
   "identity-check.js",
   "cloud-resume.js",
   "alternate-progress.js",
+  "exercise-feedback.js",
   "profile.js",
   "controller.js",
 ];
