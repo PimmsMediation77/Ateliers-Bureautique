@@ -76,9 +76,27 @@ function createAtelierUiEventsRuntime(config = {}) {
         if (ready) setHash(link.getAttribute("href"));
       });
 
+      // Reprise : la demande d'accès du navigateur peut mettre plusieurs secondes (voire ne
+      // jamais s'afficher). Sans retour visuel, l'apprenant recliquait ou pensait l'atelier bloqué.
+      let homeStartBusy = false;
       document.getElementById("home-start-btn").addEventListener("click", async () => {
         if (!isReady()) {
-          const ready = await ensureReady();
+          if (homeStartBusy) return;
+          homeStartBusy = true;
+          const setBusy = typeof view.setHomeBusy === "function" ? view.setHomeBusy.bind(view) : () => {};
+          const setHint = typeof view.setHomeHint === "function" ? view.setHomeHint.bind(view) : () => {};
+          setBusy(true, "⏳ Ouverture de votre dossier… Si une fenêtre demande l'accès, cliquez sur « Autoriser à chaque visite ».");
+          const slowTimer = setTimeout(() => {
+            setHint("⏳ Toujours en cours… Vous ne voyez aucune fenêtre ? Regardez en haut de l'écran, près de l'adresse du site. Sinon, patientez quelques secondes : le choix de votre prénom va s'afficher.");
+          }, 5000);
+          let ready = false;
+          try {
+            ready = await ensureReady();
+          } finally {
+            clearTimeout(slowTimer);
+            homeStartBusy = false;
+            setBusy(false);
+          }
           if (!ready) return;
         }
         const summary = model.getSummary();

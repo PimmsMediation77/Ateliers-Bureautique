@@ -299,6 +299,35 @@ class AtelierView {
     this.homeOtherLink.setAttribute("data-guest-action", vm.otherLabel ? "switch-user" : "");
   }
 
+  // Attente visible pendant l'ouverture du dossier (demande d'autorisation du navigateur).
+  setHomeBusy(busy, hint = "") {
+    if (!this.homeStartBtn) return;
+    this.homeStartBtn.disabled = Boolean(busy);
+    if (busy) {
+      this.homeStartBtn.setAttribute("aria-busy", "true");
+    } else {
+      this.homeStartBtn.removeAttribute("aria-busy");
+    }
+    this.setHomeHint(busy ? hint : "");
+  }
+
+  setHomeHint(text) {
+    const actions = this.homeStartBtn ? this.homeStartBtn.closest(".home-actions") : null;
+    if (!actions || typeof document === "undefined") return;
+    let hint = document.getElementById("home-wait-hint");
+    if (!hint) {
+      if (!text) return;
+      hint = document.createElement("p");
+      hint.id = "home-wait-hint";
+      hint.className = "home-wait-hint";
+      hint.setAttribute("role", "status");
+      hint.setAttribute("aria-live", "polite");
+      actions.insertAdjacentElement("afterend", hint);
+    }
+    hint.textContent = frenchTypography(text || "");
+    hint.hidden = !text;
+  }
+
   #setHomeProgressCardHidden(hidden) {
     const card = this.homeProgressLine ? this.homeProgressLine.closest(".home-progress-card") : null;
     // Style en ligne : `.progress-overview-card.home-progress-card` impose son display à [hidden].

@@ -2,21 +2,30 @@
 // Certains Chrome (plein écran, fenêtre sans barre d'adresse…) n'affichent jamais la demande
 // d'autorisation : la promesse reste alors en attente pour toujours. On abandonne après ce délai.
 const PERMISSION_TIMEOUT_MS = 15000;
+// Lecture du prénom d'un dossier pour la liste « Qui êtes-vous ? » : ne doit jamais bloquer.
+const PROFILE_READ_TIMEOUT_MS = 2000;
+// Sélecteur de dossier : au-delà, on propose de recharger la page (fenêtre restée invisible).
+const PICKER_SLOW_HINT_MS = 8000;
 const PERMISSION_HIDDEN_MESSAGE = "Le navigateur n'affiche pas la demande d'autorisation. "
-  + "Ouvrez l'atelier dans une fenêtre normale (avec la barre d'adresse) ou utilisez Edge.";
+  + "Appuyez sur la touche F5 pour recharger la page, puis cliquez à nouveau. "
+  + "Si cela recommence, ouvrez l'atelier dans une fenêtre normale (avec la barre d'adresse) ou utilisez Edge.";
 
-function withPermissionTimeout(promise) {
+function withTimeout(promise, delayMs, errorName = "TimeoutError") {
   let timer = null;
   return Promise.race([
     Promise.resolve(promise).finally(() => clearTimeout(timer)),
     new Promise((_resolve, reject) => {
       timer = setTimeout(() => {
-        const error = new Error("Le navigateur n'a pas répondu à la demande d'autorisation.");
-        error.name = "PermissionTimeoutError";
+        const error = new Error("Le navigateur n'a pas répondu à temps.");
+        error.name = errorName;
         reject(error);
-      }, PERMISSION_TIMEOUT_MS);
+      }, delayMs);
     }),
   ]);
+}
+
+function withPermissionTimeout(promise) {
+  return withTimeout(promise, PERMISSION_TIMEOUT_MS, "PermissionTimeoutError");
 }
 
 function createAtelierUserSetupRuntime(config = {}) {
@@ -458,9 +467,19 @@ function createAtelierUserSetupRuntime(config = {}) {
           // Le bouton reste visible : si le navigateur n'affiche pas sa demande d'autorisation,
           // un nouveau clic doit rester possible (sinon la fenêtre n'a plus aucune issue).
           setPickButtonMode(restoreMode);
-          status.textContent = "Sélectionnez votre dossier dans la fenêtre qui s'ouvre…";
+          const waitingText = "Sélectionnez votre dossier dans la fenêtre qui s'ouvre…";
+          status.textContent = waitingText;
+          // Pas de délai d'abandon ici (choisir un dossier peut être long), mais une issue visible
+          // si la fenêtre de sélection n'apparaît jamais.
+          const slowTimer = setTimeout(() => {
+            if (status.textContent !== waitingText) return;
+            status.textContent = [
+              waitingText,
+              "La fenêtre ne s'est pas ouverte ? Appuyez sur la touche F5 pour recharger la page, puis réessayez.",
+            ].join("\n");
+          }, PICKER_SLOW_HINT_MS);
           try {
-            const handle = await storage.pickUserDirectory();
+            const handle = await Promise.resolve(storage.pickUserDirectory()).finally(() => clearTimeout(slowTimer));
             if (!handle) {
               setPickButtonMode(restoreMode);
               status.textContent = "Sélection annulée.";
@@ -627,12 +646,29 @@ function createAtelierUserSetupRuntime(config = {}) {
         setTitle("Qui êtes-vous ?");
         status.textContent = "Chargement des utilisateurs…";
 
+        // Lire un dossier dont l'accès n'est pas (encore) accordé peut rester en attente sans fin,
+        // surtout si une demande d'autorisation invisible est toujours ouverte : la liste restait
+        // alors sur « Chargement des utilisateurs… ». On ne lit que les dossiers déjà autorisés,
+        // avec un délai maximal ; sinon la carte affiche simplement le nom du dossier.
+        const canReadWithoutPrompt = async (handle) => {
+          if (typeof storage.queryDirectoryPermission !== "function") return true;
+          try {
+            return await withTimeout(storage.queryDirectoryPermission(handle, "read"), PROFILE_READ_TIMEOUT_MS);
+          } catch {
+            return false;
+          }
+        };
+
         (async () => {
           for (const folder of savedFolders) {
             if ((!folder.firstName || !folder.initials) && folder.handle && storage.loadUserProfile) {
               try {
+                if (!(await canReadWithoutPrompt(folder.handle))) continue;
                 const folderInitials = deriveInitials(folder.handle, "");
-                const profile = await storage.loadUserProfile(folder.handle, folderInitials, false);
+                const profile = await withTimeout(
+                  storage.loadUserProfile(folder.handle, folderInitials, false),
+                  PROFILE_READ_TIMEOUT_MS,
+                );
                 if (profile && profile.firstName && !folder.firstName) {
                   folder.firstName = storage.normalizeFirstName
                     ? storage.normalizeFirstName(profile.firstName)
