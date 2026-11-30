@@ -88,6 +88,7 @@ Socle partage (`packages/atelier-core/`) :
 - [Architecture](packages/atelier-core/ARCHITECTURE.md) — liste aussi les fiches `docs/FEATURE_*`
 - [Contrat DOM](packages/atelier-core/browser/DOM_CONTRACT.md)
 - [Version connectee](packages/atelier-core/docs/ARCHITECTURE_VERSION_CONNECTEE.md)
+- [Reprise depuis n'importe quel poste](packages/atelier-core/cloud-resume/README.md) — script Google, securite et donnees personnelles
 
 Par atelier (`apps/<atelier>/docs/`) :
 

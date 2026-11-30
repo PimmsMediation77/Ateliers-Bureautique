@@ -29,6 +29,7 @@
 - [Espace formateur (mode connecte)](./docs/FEATURE_ESPACE_FORMATEUR.md)
 - [Fiches d'aide « Détails » sur les étapes](./docs/FEATURE_FICHES_AIDE.md)
 - [Visionneuse d'images, étape en cours et zone par étape (prévue)](./docs/FEATURE_VISIONNEUSE_IMAGES.md)
+- [Reprise du dernier exercice depuis n'importe quel poste](./cloud-resume/README.md) — script Google (`cloud-resume/Code.gs`) et module `browser/cloud-resume.js`
 
 La note `ARCHITECTURE_VERSION_CONNECTEE.md` documente aussi l'etat reel de la V1 actuellement deployee :
 

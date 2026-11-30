@@ -14,6 +14,8 @@
 const MAX_TEXT_LENGTH = 160;
 const KEY_PREFIX = "last:";
 const RETENTION_DAYS = 365;
+// Seuls les ateliers connus peuvent écrire (limite les écritures parasites).
+const ALLOWED_APPS = ["word", "excel", "powerpoint"];
 
 function normalizeKeyPart_(value) {
   return String(value || "")
@@ -27,7 +29,7 @@ function normalizeKeyPart_(value) {
 function buildKey_(app, folderName) {
   const appKey = normalizeKeyPart_(app);
   const folderKey = normalizeKeyPart_(folderName);
-  if (!appKey || !folderKey) return "";
+  if (ALLOWED_APPS.indexOf(appKey) === -1 || !folderKey) return "";
   return KEY_PREFIX + appKey + ":" + folderKey;
 }
 
@@ -84,11 +86,38 @@ function doPost(e) {
   const lock = LockService.getScriptLock();
   lock.waitLock(10000);
   try {
-    PropertiesService.getScriptProperties().setProperty(key, JSON.stringify(entry));
+    const props = PropertiesService.getScriptProperties();
+    try {
+      props.setProperty(key, JSON.stringify(entry));
+    } catch (err) {
+      // Stockage plein (~500 Ko au total) : on purge les entrées anciennes et on réessaie une fois.
+      purgerAnciennesEntrees();
+      try {
+        props.setProperty(key, JSON.stringify(entry));
+      } catch (retryErr) {
+        return jsonResponse_({ ok: false, error: "stockage-plein" });
+      }
+    }
   } finally {
     lock.releaseLock();
   }
   return jsonResponse_({ ok: true });
+}
+
+/**
+ * À lancer UNE fois à la main depuis l'éditeur Apps Script :
+ * programme `purgerAnciennesEntrees` le 1er de chaque mois (sans doublon).
+ */
+function installerPurgeMensuelle() {
+  const existing = ScriptApp.getProjectTriggers().filter(function (trigger) {
+    return trigger.getHandlerFunction() === "purgerAnciennesEntrees";
+  });
+  if (existing.length) {
+    Logger.log("Déclencheur déjà présent.");
+    return;
+  }
+  ScriptApp.newTrigger("purgerAnciennesEntrees").timeBased().onMonthDay(1).atHour(3).create();
+  Logger.log("Déclencheur mensuel créé.");
 }
 
 /**

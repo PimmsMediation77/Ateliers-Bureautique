@@ -12,6 +12,7 @@ export const BROWSER_RUNTIME_MODULES = [
   "reminder-modal",
   "user-setup",
   "progress",
+  "cloud-resume",
   "profile",
   "view",
   "controller",
@@ -58,6 +59,7 @@ export const SHARED_RUNTIME_SCRIPT_ORDER = [
   "js/core/reminder-modal.js",
   "js/core/user-setup.js",
   "js/core/progress.js",
+  "js/core/cloud-resume.js",
   "js/core/profile.js",
   "js/core/controller.js",
 ];

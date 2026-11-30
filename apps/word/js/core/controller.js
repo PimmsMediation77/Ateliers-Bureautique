@@ -42,8 +42,6 @@ function createAtelierController(config = {}) {
     this.exerciseWorkFileToken = 0;
     this.deploymentConfig = null;
     this.serverStatus = null;
-    // Dernier état « dossier|exercice|terminé » connu du script distant (évite les envois en double).
-    this.cloudResumeSignature = "";
     this.routeStorageKey = `atelier:last-hash:${settings.progressFileName}`;
     this.uiStateStorageKey = `atelier:last-ui-state:${settings.progressFileName}`;
     this.userSnapshotStorageKey = `atelier:last-user:${settings.progressFileName}`;
@@ -209,6 +207,11 @@ function createAtelierController(config = {}) {
       persistenceRuntime: this.persistenceRuntime,
       view: this.view,
       model: this.model,
+    });
+    this.cloudResumeRuntime = window.createAtelierCloudResumeRuntime({
+      model: this.model,
+      appName: settings.officeAppName,
+      getDeploymentConfig: () => this.deploymentConfig,
     });
     this.profileRuntime = window.createAtelierProfileRuntime({
       documentRef: document,
@@ -676,100 +679,19 @@ function createAtelierController(config = {}) {
     this.sessionRuntime.syncSessionIdentity(session);
 
     // L'état chargé sert de référence : seuls les changements ultérieurs sont envoyés.
-    this.cloudResumeSignature = this.#buildCloudResumeSignature(session);
+    this.cloudResumeRuntime.markSynced(session);
     // En arrière-plan : ne retarde pas l'affichage si le réseau est lent ou absent.
     this.#pullCloudResume(session, this.#extractProgressUpdatedAt(loaded)).catch(() => {});
   }
 
-  // --- Reprise depuis n'importe quel poste (script Google, voir cloud-resume/README.md) ---
-
-  #getCloudResumeConfig() {
-    const cfg = this.deploymentConfig && this.deploymentConfig.cloudResume;
-    const endpoint = cfg && typeof cfg.endpoint === "string" ? cfg.endpoint.trim() : "";
-    if (!/^https:\/\//i.test(endpoint) || typeof window.fetch !== "function") return null;
-    const timeoutMs = Number(cfg.timeoutMs) > 0 ? Number(cfg.timeoutMs) : 5000;
-    return { endpoint, timeoutMs };
-  }
-
-  #getCloudResumeFolderName(session) {
-    return session && session.rootHandle && session.rootHandle.name
-      ? String(session.rootHandle.name).trim()
-      : "";
-  }
-
-  #buildCloudResumeSignature(session) {
-    const folderName = this.#getCloudResumeFolderName(session);
-    const exercise = this.model.getLastExercise();
-    if (!folderName || !exercise) return "";
-    return `${folderName}|${exercise.id}|${this.model.getIsDone(exercise.id) ? 1 : 0}`;
-  }
-
-  #pushCloudResume() {
-    const config = this.#getCloudResumeConfig();
-    const session = this.userSession;
-    if (!config || !session) return;
-    const signature = this.#buildCloudResumeSignature(session);
-    if (!signature || signature === this.cloudResumeSignature) return;
-    this.cloudResumeSignature = signature;
-
-    const exercise = this.model.getLastExercise();
-    const payload = {
-      app: settings.officeAppName,
-      folderName: this.#getCloudResumeFolderName(session),
-      exerciseId: exercise.id,
-      exerciseNum: String(exercise.num ?? ""),
-      exerciseTitle: String(exercise.title || ""),
-      done: this.model.getIsDone(exercise.id),
-    };
-    // text/plain + no-cors : requête simple, sans pré-vérification CORS (non gérée par Apps Script).
-    window.fetch(config.endpoint, {
-      method: "POST",
-      mode: "no-cors",
-      headers: { "Content-Type": "text/plain;charset=utf-8" },
-      body: JSON.stringify(payload),
-      keepalive: true,
-    }).catch(() => {
-      if (this.cloudResumeSignature === signature) this.cloudResumeSignature = "";
-    });
-  }
-
+  // Reprise depuis n'importe quel poste : applique l'exercice trouvé par cloud-resume.js.
   async #pullCloudResume(session, localUpdatedAt) {
-    const config = this.#getCloudResumeConfig();
-    const folderName = this.#getCloudResumeFolderName(session);
-    if (!config || !folderName) return;
-
-    const url = new URL(config.endpoint);
-    url.searchParams.set("app", settings.officeAppName);
-    url.searchParams.set("dossier", folderName);
-
-    const abort = typeof AbortController === "function" ? new AbortController() : null;
-    const timer = abort ? setTimeout(() => abort.abort(), config.timeoutMs) : null;
-    let data = null;
-    try {
-      const response = await window.fetch(url.toString(), {
-        method: "GET",
-        cache: "no-store",
-        signal: abort ? abort.signal : undefined,
-      });
-      if (!response.ok) return;
-      data = await response.json();
-    } finally {
-      if (timer) clearTimeout(timer);
-    }
-
-    const entry = data && data.entry;
-    if (!entry || typeof entry.exerciseId !== "string") return;
+    const exercise = await this.cloudResumeRuntime.fetchRemoteExercise(session, localUpdatedAt);
     // L'utilisateur a pu changer de dossier pendant la requête.
-    if (this.userSession !== session) return;
-    const exercise = this.model.getExerciseById(entry.exerciseId);
-    if (!exercise) return;
-    const remoteUpdatedAt = typeof entry.updatedAt === "string" ? entry.updatedAt : "";
-    if (localUpdatedAt && remoteUpdatedAt && remoteUpdatedAt <= localUpdatedAt) return;
-    const current = this.model.getLastExercise();
-    if (current && current.id === exercise.id) return;
+    if (!exercise || this.userSession !== session) return;
 
     this.model.markExerciseOpened(exercise.id);
-    this.cloudResumeSignature = this.#buildCloudResumeSignature(session);
+    this.cloudResumeRuntime.markSynced(session);
     this.#saveProgress();
     this.view.setProgressStatus(
       `Dernier exercice retrouvé (autre poste) : Exercice ${exercise.num} - ${exercise.title}.`,
@@ -997,7 +919,7 @@ function createAtelierController(config = {}) {
           this.userSession.initials,
           progressObject,
         );
-        this.#pushCloudResume();
+        this.cloudResumeRuntime.push(this.userSession);
         if (usabilityReport && typeof this.storage.saveUsabilityReport === "function") {
           const reportPayload = {
             generatedAt: new Date().toISOString(),

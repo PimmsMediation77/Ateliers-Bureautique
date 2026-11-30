@@ -9,8 +9,11 @@ Solution de transition en attendant le serveur réseau : un petit script Google
 - À l'ouverture d'un dossier sur un autre poste, l'atelier interroge le script :
   si l'exercice distant est plus récent, le bouton **« Reprendre mon atelier »**
   de l'accueil y mène directement.
-- Aucune donnée personnelle hormis le nom du dossier. Pas de feuille Google :
-  les données sont dans les propriétés du script.
+- Aucune donnée personnelle hormis le nom du dossier (voir « Données
+  personnelles » ci-dessous). Pas de feuille Google : les données sont dans les
+  propriétés du script.
+- Code côté atelier : `packages/atelier-core/browser/cloud-resume.js`
+  (appelé par `controller.js`).
 
 Tant que `cloudResume.endpoint` est vide dans `deployment-config.json`,
 la fonction est désactivée et l'atelier se comporte comme avant.
@@ -40,12 +43,43 @@ L'URL reste la même (ne pas créer un nouveau déploiement, sinon l'URL change)
 ## Nettoyage
 
 La fonction `purgerAnciennesEntrees` supprime les entrées de plus d'un an.
-On peut l'exécuter à la main ou ajouter un déclencheur mensuel
-(**Déclencheurs** → **Ajouter un déclencheur** → déclencheur temporel).
+
+À faire **une fois** après l'installation : dans l'éditeur Apps Script, choisir
+la fonction `installerPurgeMensuelle` puis **Exécuter**. Elle programme la purge
+le 1er de chaque mois (relancer ne crée pas de doublon ; vérifiable dans
+**Déclencheurs**).
+
+Le stockage du script est limité (~500 Ko au total, soit ~1 500 entrées).
+S'il est plein, le script purge les entrées anciennes puis réessaie ; en dernier
+recours il répond `stockage-plein` et l'atelier continue sans reprise distante.
+
+## Sécurité
+
+- L'URL est publique : elle figure dans `deployment-config.json`, publié sur
+  GitHub Pages. Quiconque la connaît peut lire ou écrire le « dernier exercice »
+  d'un nom de dossier. Le pire cas : quelqu'un se voit proposer un mauvais
+  exercice à reprendre ; aucune progression locale n'est perdue.
+- Pas de jeton : il serait lui aussi lisible dans la page publiée, donc
+  n'apporterait rien. Une vraie protection demande une authentification,
+  prévue avec le serveur réseau (`docs/ARCHITECTURE_VERSION_CONNECTEE.md`).
+- Le script n'accepte que les ateliers `Word`, `Excel` et `PowerPoint`
+  et tronque les textes reçus (160 caractères).
+
+## Données personnelles (RGPD)
+
+- Donnée transmise : le **nom du dossier** (souvent un prénom), l'atelier et le
+  dernier exercice (numéro, titre, terminé ou non). Rien d'autre.
+- Lieu de stockage : propriétés du script Google, sur le compte de la structure.
+- Durée de conservation : 1 an après la dernière activité (purge mensuelle).
+- Informer les usagers : par exemple à l'oral en atelier, ou par une mention
+  dans le parcours (« Votre dernier exercice est mémorisé pour le reprendre sur
+  un autre poste »). Pour supprimer une entrée à la demande : éditeur Apps Script
+  → **Paramètres du projet** → **Propriétés du script** → supprimer la ligne
+  `last:<atelier>:<dossier>`.
 
 ## Limites
 
-- L'URL est publique : quelqu'un qui la connaît pourrait lire ou écrire un
-  « dernier exercice ». Aucune donnée sensible n'y figure.
 - Il faut nommer son dossier de la même façon sur chaque poste.
+- Deux personnes dont le dossier porte le même nom (ex. « Fatima ») partagent
+  la même reprise : conseiller prénom + initiale du nom.
 - Seul le dernier exercice est partagé, pas la liste des exercices terminés.

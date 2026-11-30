@@ -9,7 +9,7 @@ Depuis : 45 commits, dont 30 de release (24 `chore(release)`, 6 `chore: prepare 
 |---|---------|---------|---------------------------|
 | 1 | CHANGELOG racine cumulatif (483 Ko) et liens de comparaison cassés | Haute | Nouveau constat |
 | 2 | Rythme de release très élevé (4 versions globales le 27/11, 351 tags) | Moyenne | Nouveau constat |
-| 3 | Reprise distante (`cloud-resume`) en cours, sans authentification | Moyenne | Nouveau (travail non commité) |
+| 3 | Reprise distante (`cloud-resume`) sans authentification | Moyenne | Nouveau (commité et activé après l'audit) |
 | 4 | Fichiers du runtime volumineux (`view.js`, `controller.js`) | Moyenne | S'aggrave avec chaque feature |
 | 5 | Copies et artefacts générés encore versionnés | Basse | Inchangé (question de suivi ouverte) |
 | 6 | Documentation : index incomplets, sections obsolètes, 3 backlogs | Basse | Partiellement résolu le 04/11 |
@@ -25,7 +25,7 @@ Réponse à la question de suivi de l'audit précédent :
 - `validate:app-sync` : OK pour les 3 ateliers.
 - Validation d'encodage : OK.
 - Taille : `.git` 75 Mo (115 Mo au 04/11, après `git gc`) ; `data/` : Word 34 Mo, Excel 37 Mo, PowerPoint 9,5 Mo.
-- Travail non commité : reprise distante (`packages/atelier-core/cloud-resume/`, +548 lignes sur 12 fichiers).
+- Travail alors non commité : reprise distante (`packages/atelier-core/cloud-resume/`, +548 lignes sur 12 fichiers), commitée ensuite (`1a4ed76`), URL du script ajoutée aux `deployment-config.json`.
 
 ## 1. CHANGELOG racine cumulatif
 
@@ -45,11 +45,13 @@ Correction :
 - 4 versions globales le seul 27/11 (1.50.0 → 1.53.0), chacune accompagnée de 3 tags d'atelier ; 351 tags au total.
 - Recommandation : regrouper les corrections et publier par lots ; l'historique et les CHANGELOG redeviennent lisibles.
 
-## 3. Reprise distante (`cloud-resume`, non commité)
+## 3. Reprise distante (`cloud-resume`)
 
 Principe : un script Google Apps Script mémorise le dernier exercice de chaque dossier utilisateur ; désactivé tant que `cloudResume.endpoint` est vide.
 
-Points de vigilance avant publication :
+Au moment de l'audit, ce travail n'était pas commité. Il l'a été juste après (`1a4ed76`), et l'URL du script a été renseignée dans les 3 `deployment-config.json` : la fonction est donc active en production.
+
+Points de vigilance :
 
 - **Pas d'authentification** : le déploiement « Tout le monde » permet à quiconque possède l'URL de lire ou d'écraser l'entrée de n'importe quel dossier. Au minimum, un jeton partagé dans la requête.
 - **URL publique** : elle sera écrite dans `deployment-config.json`, publié sur GitHub Pages.

@@ -12,11 +12,12 @@ Dernier audit structurel : **2026-11-27** → [AUDIT_STRUCTUREL_2026-11-27.md](A
    - `ARCHITECTURE.md` : ajouter `FEATURE_ACCUEIL_PROGRES` et `FEATURE_ADMIN_CATALOGUE` a l'index, retirer « (prevue) » de la visionneuse
    - `README.md` : sections « Flux recommande », « Organisation cible », liste des commandes et contrats partages a mettre a jour (PowerPoint, `do sync`, `pages:preview`, `release:all`, `assets:*`, `runtime:validate`)
    - supprimer `assets/` (racine, `.gitkeep` seuls) et le gabarit vide `TODO.md` (ou le remplir)
-2. **Reprise distante (`cloud-resume`)**, avant commit :
-   - sortir la logique de `controller.js` dans un module dedie
-   - acces Apps Script ouvert a « Tout le monde » sans authentification : ajouter un jeton ou accepter le risque explicitement
-   - mention RGPD (nom de dossier stocke chez Google), purge programmee par declencheur (quota ~500 Ko)
-   - indexer le dossier dans `README.md` / `ARCHITECTURE.md`
+2. ~~**Reprise distante (`cloud-resume`)**~~ — fait le 2026-11-30 (la fonction avait ete commitee et activee entre-temps) :
+   - logique sortie de `controller.js` dans `browser/cloud-resume.js` (declare dans `runtime-contract.mjs`)
+   - acces ouvert sans jeton, documente : un jeton serait lisible dans la page publiee ; vraie protection reportee au serveur reseau
+   - `Code.gs` : liste blanche `word` / `excel` / `powerpoint`, purge puis nouvel essai si le stockage est plein, `installerPurgeMensuelle` pour programmer la purge
+   - section RGPD (donnees, lieu, duree, suppression a la demande) dans `cloud-resume/README.md`, indexe dans `README.md` et `ARCHITECTURE.md`
+   - reste a faire cote Google : redeployer le script (nouvelle version) et executer `installerPurgeMensuelle` une fois ; mention aux usagers a decider
 3. **Moyen terme** :
    - generer `apps/*/js/core/`, `apps/*/css/core/` et `apps/*/data/exercises.js` en CI au lieu de les versionner
    - trier les 3 backlogs (`docs/BACKLOG.md` non revu depuis le 2026-06-24, backlog et issues Word `modernisation-2024/`)
