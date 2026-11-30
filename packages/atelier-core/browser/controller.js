@@ -132,7 +132,7 @@ function createAtelierController(config = {}) {
       submitExerciseCompletion: (exerciseId, trigger) => this.#completeExerciseWithFeedback(exerciseId, trigger),
       renderFromHash: () => this.#renderFromHash(),
       renderExercise: (exerciseId) => this.#renderExercisePage(exerciseId),
-      showSaveReminder: (trigger, exerciseId) => this.#showSaveReminderModal(trigger, exerciseId),
+      showSaveReminder: (trigger, exerciseId) => this.reminderModalRuntime.showSaveReminder(trigger, exerciseId),
       pickWorkFile: () => this.#pickWorkFileForCurrentExercise(),
       openWorkFile: () => this.#openWorkFileForCurrentExercise(),
       handleDownloadClick: (event, linkEl) => this.#handleExerciseDownloadClick(event, linkEl),
@@ -206,7 +206,7 @@ function createAtelierController(config = {}) {
       windowRef: window,
       getSaveFolderLabel: () => this.#getSaveReminderFolderLabel(),
       getSaveFileName: (exerciseId) => this.#getSaveReminderFileName(exerciseId),
-      renderSaveSteps: (folderLabel, fileName) => this.#renderBeginnerSaveSteps(folderLabel, fileName),
+      renderSaveSteps: (folderLabel, fileName) => this.reminderModalRuntime.renderBeginnerSaveSteps(folderLabel, fileName),
     });
     this.progressConflictModal = {
       root: document.getElementById("progress-conflict-modal"),
@@ -229,6 +229,9 @@ function createAtelierController(config = {}) {
     this.reminderModalRuntime = window.createAtelierReminderModalRuntime({
       modalRefs: this.saveReminderModal,
       windowRef: window,
+      officeAppName: settings.officeAppName,
+      getFolderLabel: () => this.#getSaveReminderFolderLabel(),
+      getSaveFileName: (exerciseId) => this.#getSaveReminderFileName(exerciseId),
     });
     this.userSetupRuntime = window.createAtelierUserSetupRuntime({
       storage: this.storage,
@@ -963,13 +966,9 @@ function createAtelierController(config = {}) {
     }
 
     await this.storage.touchSavedExerciseDownload(profileKey, exerciseId);
-    const canContinue = await this.#showWorkFilePickerReminderModal();
+    const canContinue = await this.reminderModalRuntime.showWorkFilePickerReminder();
     if (!canContinue) return;
     await this.#pickWorkFileForCurrentExercise();
-  }
-
-  #getCanonicalExerciseDownloadFileName(exerciseId, downloadUrl) {
-    return this.workFileRuntime.getCanonicalExerciseDownloadFileName(exerciseId, downloadUrl);
   }
 
   #getDownloadFileNameFromLink(linkEl) {
@@ -984,7 +983,7 @@ function createAtelierController(config = {}) {
     if (!href) return;
 
     const fileName = this.#getDownloadFileNameFromLink(linkEl);
-    const canContinue = await this.#showDownloadReminderModal(fileName);
+    const canContinue = await this.reminderModalRuntime.showDownloadReminder(fileName);
     if (!canContinue) return;
 
     await this.#trackExerciseDownloadFromLink(linkEl);
@@ -1007,15 +1006,6 @@ function createAtelierController(config = {}) {
     anchor.remove();
   }
 
-  #escapeHtml(value) {
-    return String(value || "")
-      .replace(/&/g, "&amp;")
-      .replace(/</g, "&lt;")
-      .replace(/>/g, "&gt;")
-      .replace(/"/g, "&quot;")
-      .replace(/'/g, "&#039;");
-  }
-
   async #trackExerciseDownloadFromLink(linkEl) {
     if (!this.isReady) return;
     await this.workFileRuntime.trackExerciseDownloadFromLink(linkEl);
@@ -1025,164 +1015,8 @@ function createAtelierController(config = {}) {
     return this.workFileRuntime.getSaveReminderFolderLabel();
   }
 
-  #getDefaultSaveReminderFileName() {
-    return this.workFileRuntime.getDefaultSaveReminderFileName();
-  }
-
-  #getNumberedSaveReminderFileName(exerciseNumber) {
-    return this.workFileRuntime.getNumberedSaveReminderFileName(exerciseNumber);
-  }
-
-  #getDefaultOfficeDocumentName() {
-    const appName = String(settings.officeAppName || "").toLowerCase();
-    if (appName.includes("excel")) return "Classeur1";
-    if (appName.includes("powerpoint")) return "Présentation1";
-    return "Document1";
-  }
-
-  #renderBeginnerSaveSteps(folderLabel, fileName) {
-    const app = settings.officeAppName;
-    const closeIcon = `<span class="word-close-icon" aria-hidden="true" title="Fermer">×</span>`;
-    return `
-            <li>Regardez le nom affiché tout en haut de la fenêtre de ${app}.</li>
-            <li><strong>Si vous voyez déjà le nom de votre fichier</strong>, cliquez sur <span aria-hidden="true">&#128190;</span> <strong>Enregistrer</strong> (en haut à gauche).</li>
-            <li><strong>Si vous voyez « ${this.#getDefaultOfficeDocumentName()} »</strong> : votre travail n'est pas encore enregistré.
-              <ul class="save-reminder-substeps">
-                <li>Cliquez sur <strong>Fichier</strong>, puis sur <strong>Enregistrer sous</strong>.</li>
-                <li>Cliquez sur <strong>Parcourir</strong>, puis sur <strong>Documents</strong>.</li>
-                <li>Ouvrez votre dossier <code>${this.#escapeHtml(folderLabel)}</code> (double-clic).</li>
-                <li>Dans <strong>Nom du fichier</strong>, écrivez <code>${this.#escapeHtml(fileName)}</code>.</li>
-                <li>Cliquez sur <strong>Enregistrer</strong>.</li>
-              </ul>
-            </li>
-            <li>Si un message indique que le fichier existe déjà, cliquez sur <strong>Oui</strong> pour le remplacer.</li>
-            <li>Pour finir, fermez ${app} en cliquant sur ${closeIcon} (en haut à droite).</li>
-          `;
-  }
-
   #getSaveReminderFileName(exerciseId) {
     return this.workFileRuntime.getSaveReminderFileName(exerciseId);
-  }
-
-  #setSaveReminderContent({
-    title,
-    message,
-    steps,
-    continueLabel = "Continuer",
-    numberedSteps = true,
-  }) {
-    this.reminderModalRuntime.setContent({
-      title,
-      message,
-      steps,
-      continueLabel,
-      numberedSteps,
-    });
-  }
-
-  async #showDownloadReminderModal(downloadFileName) {
-    return new Promise((resolve) => {
-      const modal = this.saveReminderModal.root;
-      const userFolder = this.saveReminderModal.userFolder;
-      const fileName = this.saveReminderModal.fileName;
-      const cancelBtn = this.saveReminderModal.cancelBtn;
-      const continueBtn = this.saveReminderModal.continueBtn;
-
-      if (!modal || !userFolder || !fileName || !continueBtn) {
-        resolve(true);
-        return;
-      }
-
-      const folderLabel = this.#getSaveReminderFolderLabel();
-      const cleanFileName = downloadFileName || "fichier";
-      userFolder.textContent = folderLabel;
-      fileName.textContent = cleanFileName;
-      this.#setSaveReminderContent({
-        title: "Avant de t\u00e9l\u00e9charger",
-        message: `Pensez \u00e0 enregistrer le fichier dans votre dossier ${folderLabel}.`,
-        steps: `
-          <li>Le t\u00e9l\u00e9chargement va d\u00e9marrer apr\u00e8s ce message.</li>
-          <li>Dans la fen\u00eatre d'enregistrement, choisissez votre dossier utilisateur : <code id="save-reminder-user-folder"></code>.</li>
-          <li>Conservez ou retrouvez le fichier <code id="save-reminder-file-name"></code>.</li>
-          <li>Ouvrez ensuite le fichier dans ${settings.officeAppName}.</li>
-        `,
-        continueLabel: "T\u00e9l\u00e9charger",
-      });
-
-      const nextUserFolder = modal.querySelector("#save-reminder-user-folder");
-      const nextFileName = modal.querySelector("#save-reminder-file-name");
-      if (nextUserFolder) nextUserFolder.textContent = folderLabel;
-      if (nextFileName) nextFileName.textContent = cleanFileName;
-
-      this.reminderModalRuntime.show().then(resolve);
-    });
-  }
-
-  #showWorkFilePickerReminderModal() {
-    return new Promise((resolve) => {
-      const modal = this.saveReminderModal.root;
-      const fileName = this.saveReminderModal.fileName;
-      const cancelBtn = this.saveReminderModal.cancelBtn;
-      const continueBtn = this.saveReminderModal.continueBtn;
-
-      if (!modal || !fileName || !continueBtn) {
-        resolve(true);
-        return;
-      }
-
-      fileName.textContent = "T\u00e9l\u00e9chargements";
-      this.#setSaveReminderContent({
-        title: "Avant de choisir le fichier",
-        message: "Pensez \u00e0 v\u00e9rifier dans le dossier \"T\u00e9l\u00e9chargements\" si vous ne voyez pas votre fichier ici.",
-        steps: `
-          <li>Le s\u00e9lecteur de fichier va s'ouvrir apr\u00e8s ce message.</li>
-          <li>Si le fichier n'appara\u00eet pas dans votre dossier utilisateur, regardez aussi dans <code id="save-reminder-file-name"></code>.</li>
-        `,
-        continueLabel: "Choisir le fichier",
-      });
-
-      const nextFileName = modal.querySelector("#save-reminder-file-name");
-      if (nextFileName) nextFileName.textContent = "T\u00e9l\u00e9chargements";
-
-      this.reminderModalRuntime.show().then(resolve);
-    });
-  }
-
-  #showSaveReminderModal(trigger, exerciseId) {
-    return new Promise((resolve) => {
-      const modal = this.saveReminderModal.root;
-      const message = this.saveReminderModal.message;
-      const userFolder = this.saveReminderModal.userFolder;
-      const fileName = this.saveReminderModal.fileName;
-      const cancelBtn = this.saveReminderModal.cancelBtn;
-      const continueBtn = this.saveReminderModal.continueBtn;
-
-      if (!modal || !message || !userFolder || !fileName || !continueBtn) {
-        resolve(true);
-        return;
-      }
-
-      const folderLabel = this.#getSaveReminderFolderLabel();
-      const expectedFileName = this.#getSaveReminderFileName(exerciseId);
-      userFolder.textContent = folderLabel;
-      fileName.textContent = expectedFileName;
-      const isDoneTrigger = trigger === "done";
-      const reminderSteps = this.#renderBeginnerSaveSteps(folderLabel, expectedFileName);
-      this.#setSaveReminderContent({
-        title: "Vous avez termin\u00e9 ?",
-        message: isDoneTrigger
-          ? "Pensez \u00e0 enregistrer votre travail dans votre dossier avant de marquer l'exercice comme fait."
-          : "Pensez \u00e0 enregistrer votre travail dans votre dossier avant de passer \u00e0 l'exercice suivant.",
-        steps: reminderSteps,
-        numberedSteps: true,
-      });
-      const nextUserFolder = modal.querySelector("#save-reminder-user-folder");
-      const nextFileName = modal.querySelector("#save-reminder-file-name");
-      if (nextUserFolder) nextUserFolder.textContent = folderLabel;
-      if (nextFileName) nextFileName.textContent = expectedFileName;
-
-      this.reminderModalRuntime.show().then(resolve);
-    });
   }
 
   #promptUserSetup(initialRootHandle, defaults = {}) {
