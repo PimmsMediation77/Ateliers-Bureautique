@@ -13,7 +13,8 @@ Dernier audit structurel : **2026-11-27** → [AUDIT_STRUCTUREL_2026-11-27.md](A
    - `ARCHITECTURE.md` : index complet des fiches (accueil/progres, admin catalogue, statuts « specification ») ; `README.md` : applications, tableau des commandes, flux commun aux 3 ateliers, evolutions envisagees
    - `assets/` racine supprime ; `docs/ASSETS_TELECHARGEMENTS.md` decrit l'arborescence reelle (`apps/<app>/data/assets/<app>/<section>-<ordre>-<slug>/`)
    - `TODO.md` garde (gabarit de travail a remplir)
-   - trouve en cours de route : `release-global.mjs` creait des tags legers, ignores par `git push --follow-tags` ; 27 tags globaux (`bureautique-v1.29.0` a `1.55.0`) n'etaient pas sur GitHub. Le script cree desormais des tags annotes ; les 27 anciens tags restent a pousser une fois (`git push origin 'refs/tags/bureautique-v*'`)
+   - trouve en cours de route : `release-global.mjs` creait des tags legers, ignores par `git push --follow-tags` ; 27 tags globaux (`bureautique-v1.29.0` a `1.55.0`) n'etaient pas sur GitHub. Le script cree desormais des tags annotes ; les 27 anciens tags ont ete pousses le 2026-11-30 (57 tags globaux sur GitHub)
+   - ancien depot `karma-yrb/ateliers-Bureautique` (copie publique d'avant septembre, site Pages encore en ligne en v1.0.0) : a archiver et desactiver Pages depuis le compte `karma-yrb` (le compte `PimmsMediation77` n'a que la lecture)
 2. ~~**Reprise distante (`cloud-resume`)**~~ — fait le 2026-11-30 (la fonction avait ete commitee et activee entre-temps) :
    - logique sortie de `controller.js` dans `browser/cloud-resume.js` (declare dans `runtime-contract.mjs`)
    - acces ouvert sans jeton, documente : un jeton serait lisible dans la page publiee ; vraie protection reportee au serveur reseau
@@ -21,10 +22,16 @@ Dernier audit structurel : **2026-11-27** → [AUDIT_STRUCTUREL_2026-11-27.md](A
    - section RGPD (donnees, lieu, duree, suppression a la demande) dans `cloud-resume/README.md`, indexe dans `README.md` et `ARCHITECTURE.md`
    - reste a faire cote Google : redeployer le script (nouvelle version) et executer `installerPurgeMensuelle` une fois ; mention aux usagers a decider
 3. **Moyen terme** :
-   - generer `apps/*/js/core/`, `apps/*/css/core/` et `apps/*/data/exercises.js` en CI au lieu de les versionner
-   - trier les 3 backlogs (`docs/BACKLOG.md` non revu depuis le 2026-06-24, backlog et issues Word `modernisation-2024/`)
-   - publier les releases par lots (4 versions globales le 27/11, 30 commits de release sur 45)
-   - verifier les fichiers `apps/word/data/ex-00*.png|jpg` (cites seulement par un test de contrat), relancer `npm run assets:unused`
+   - ~~generer `apps/*/js/core/`, `apps/*/css/core/` et `apps/*/data/exercises.js` au lieu de les versionner~~ — fait le 2026-11-30 :
+     - ignores par Git (66 fichiers retires de l'index) ; `scripts/generate.mjs` par atelier (build des donnees + copie du runtime), appele par `npm test` et `sync:app` ; `npm run apps:generate` a la racine
+     - `runtime:validate` et `validate-browser-runtime-sync.mjs` supprimes : les copies sont regenerees a chaque test
+     - CI inchangee : les tests generent les fichiers, puis `apps:sync` ; verifie en rejouant la sequence de `deploy.yml` sans aucun fichier genere (tests verts, `index.html` inchange, `validate:app-sync` OK)
+     - apres un clone : `npm run apps:generate` avant d'ouvrir un `index.html`
+   - ~~trier les backlogs~~ — fait le 2026-11-30 : `docs/BACKLOG.md` reecrit en tableau de suivi (8 issues closes avec preuve, 3 ouvertes : vocabulaire `docxUrl`, decoupage du controleur, fiche « ajouter un atelier ») ; les backlogs Word `modernisation-2024/` (contenu pedagogique) restent separes et sont references
+   - trouve en cours de route : l'etape de lancement auto-ajoutee disait « Classeur vierge » pour PowerPoint (`exercise.js`) ; corrige en « Nouvelle presentation »
+   - ~~fichiers `apps/word/data/ex-00*.png|jpg`~~ — supprimes le 2026-11-30 (5 images d'exemple de juin, referencees par aucune donnee ; les tests n'en dependent pas)
+   - `npm run assets:unused` relance le 2026-11-30 : 5 assets non references a trancher selon l'enonce (`AGENTS.md`) — Word `avance-21-smart-art/word-ex-001.docx`, `bases-03-saisir-du-texte/word-ex-001.docx`, `bases-08-inserer-une-forme/word-ex-008.docx`, `bases-12-inserer-une-image/word-ex-005-image-resultat.jpg` ; PowerPoint `bases-03-animations-et-quiz/powerpoint-ex-002.pptx`
+   - publier les releases par lots (4 versions globales le 27/11, 30 commits de release sur 45) : regle de pratique, rien a coder
 4. **Plus tard** : decouper `view.js` (1 889 lignes) et `controller.js` (1 518 lignes)
 
 ## Chantiers de l'audit 2026-11-04 (clos)
@@ -65,7 +72,7 @@ Les assets passent avant la sortie de `app/` parce que chaque fichier supprime d
 Question de suivi pour le prochain audit :
 
 - "Le CHANGELOG racine ne contient-il plus qu'une section par version, et `apps/*/js/core/`, `apps/*/css/core/` et `exercises.js` sont-ils generes en CI ?"
-- (question du 2026-11-04, reponse le 2026-11-27 : ecarts CSS tranches ; `js/core/` et `css/core/` toujours versionnes)
+- (question du 2026-11-04, reponse le 2026-11-27 : ecarts CSS tranches ; `js/core/` et `css/core/` toujours versionnes ; generes depuis le 2026-11-30)
 
 ## Etat acquis (verifie le 2026-11-04, reconfirme le 2026-11-27)
 
@@ -81,10 +88,6 @@ Question de suivi pour le prochain audit :
 - `apps/*/data/assets/`
   - raison : contenu pedagogique distribue
   - cout : volume important du depot, aggrave par les doublons (voir chantier 2)
-
-- `apps/*/js/core/`
-  - raison : copie du runtime `packages/atelier-core/browser/`, controlee par `runtime:validate`
-  - pourrait a son tour devenir genere (non versionne), comme `app/`
 
 - `apps/*/releases/` et `pages/releases/`
   - raison : historique de release expose a l'utilisateur

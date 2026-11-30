@@ -1,12 +1,12 @@
 # Assets non references et doublons
 
-Genere le : 2026-11-04T10:15:58.169Z
+Genere le : 2026-11-30T09:53:57.963Z
 
 | app | fichiers | references | non references | references manquantes | groupes de doublons |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | word | 474 | 470 | 4 | 0 | 10 |
 | excel | 842 | 842 | 0 | 0 | 21 |
-| powerpoint | 46 | 45 | 1 | 0 | 0 |
+| powerpoint | 45 | 44 | 1 | 0 | 0 |
 
 ## word : non references
 

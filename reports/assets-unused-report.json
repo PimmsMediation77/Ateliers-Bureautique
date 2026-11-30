@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-04T10:15:58.169Z",
+  "generatedAt": "2026-11-30T09:53:57.963Z",
   "apps": {
     "word": {
       "files": 474,
@@ -170,8 +170,8 @@
       ]
     },
     "powerpoint": {
-      "files": 46,
-      "references": 45,
+      "files": 45,
+      "references": 44,
       "unused": [
         "data/assets/powerpoint/bases-03-animations-et-quiz/powerpoint-ex-002.pptx"
       ],
