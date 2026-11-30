@@ -1,7 +1,164 @@
 window.RELEASES_DATA = {
-  "version": "1.20.0",
-  "updatedAt": "2026-11-30T08:16:54.269Z",
+  "version": "1.20.1",
+  "updatedAt": "2026-11-30T13:09:20.159Z",
   "releases": [
+    {
+      "version": "1.20.1",
+      "tag": "excel-v1.20.1",
+      "date": "2026-11-30",
+      "releaseType": "patch",
+      "impact": {
+        "level": "medium",
+        "rationale": "Nouvelles fonctionnalites ou changements techniques structurants."
+      },
+      "summary": "Version corrective orientee stabilite.",
+      "elements": [
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "1.27.1",
+          "breaking": false,
+          "hash": "f39d1e7"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "",
+          "description": "prepare monorepo release",
+          "breaking": false,
+          "hash": "a6c516d"
+        },
+        {
+          "type": "style",
+          "typeLabel": "Style",
+          "scope": "core",
+          "description": "réduit la taille du bandeau de secours Clic-formation",
+          "breaking": false,
+          "hash": "f3f449c"
+        },
+        {
+          "type": "docs",
+          "typeLabel": "Documentation",
+          "scope": "",
+          "description": "ajoute la fiche « Ajouter un atelier »",
+          "breaking": false,
+          "hash": "f2975b0"
+        },
+        {
+          "type": "fix",
+          "typeLabel": "Correction",
+          "scope": "core",
+          "description": "reprise entre postes, exercice terminé ailleurs et onglet resté ouvert",
+          "breaking": false,
+          "hash": "4466aca"
+        },
+        {
+          "type": "fix",
+          "typeLabel": "Correction",
+          "scope": "core",
+          "description": "débloque la reprise quand le navigateur ne répond plus pour le dossier enregistré",
+          "breaking": false,
+          "hash": "981a673"
+        },
+        {
+          "type": "fix",
+          "typeLabel": "Correction",
+          "scope": "core",
+          "description": "attente visible et issues de secours à la reprise de l'atelier",
+          "breaking": false,
+          "hash": "39f42a9"
+        },
+        {
+          "type": "docs",
+          "typeLabel": "Documentation",
+          "scope": "powerpoint",
+          "description": "supprime l'audit copié d'Excel et corrige le template",
+          "breaking": false,
+          "hash": "d37e245"
+        },
+        {
+          "type": "docs",
+          "typeLabel": "Documentation",
+          "scope": "",
+          "description": "rétablit les accents dans la documentation en français",
+          "breaking": false,
+          "hash": "e59899c"
+        },
+        {
+          "type": "docs",
+          "typeLabel": "Documentation",
+          "scope": "audit",
+          "description": "trie le backlog et nettoie les assets orphelins",
+          "breaking": false,
+          "hash": "d53374c"
+        },
+        {
+          "type": "refactor",
+          "typeLabel": "Refactoring",
+          "scope": "build",
+          "description": "genere js/core, css/core et exercises.js au lieu de les versionner",
+          "breaking": false,
+          "hash": "6d956f3"
+        },
+        {
+          "type": "fix",
+          "typeLabel": "Correction",
+          "scope": "core",
+          "description": "libelle PowerPoint de l'etape de lancement",
+          "breaking": false,
+          "hash": "c9d7e78"
+        },
+        {
+          "type": "fix",
+          "typeLabel": "Correction",
+          "scope": "release",
+          "description": "corrige le CHANGELOG global et les tags bureautique-v",
+          "breaking": false,
+          "hash": "551f4f0"
+        },
+        {
+          "type": "refactor",
+          "typeLabel": "Refactoring",
+          "scope": "core",
+          "description": "isole la reprise distante dans cloud-resume.js",
+          "breaking": false,
+          "hash": "fd03a93"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "1.55.0",
+          "breaking": false,
+          "hash": "d592d11"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "0.1.78",
+          "breaking": false,
+          "hash": "ea45a15"
+        }
+      ],
+      "counts": {
+        "feat": 0,
+        "fix": 5,
+        "perf": 0,
+        "refactor": 2,
+        "docs": 4,
+        "test": 0,
+        "chore": 4,
+        "build": 0,
+        "ci": 0,
+        "style": 1,
+        "revert": 0,
+        "other": 0,
+        "breaking": 0,
+        "total": 16
+      }
+    },
     {
       "version": "1.20.0",
       "tag": "excel-v1.20.0",
