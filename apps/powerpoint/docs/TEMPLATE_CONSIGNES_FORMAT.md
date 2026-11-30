@@ -1,3 +1,3 @@
 # Template consignes - Atelier PowerPoint
 
-À adapter après analyse des exercices Tableur.
+À adapter après analyse des exercices PowerPoint.

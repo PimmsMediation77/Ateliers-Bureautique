@@ -91,7 +91,7 @@ Socle partagé (`packages/atelier-core/`) :
 Par atelier (`apps/<atelier>/docs/`) :
 
 - `README.md` (installation, maintenance), `TEMPLATE_CONSIGNES_FORMAT.md`
-- Excel et PowerPoint : `AUDIT_GLOBAL.md`, `REVISION_COHERENCE_EXERCICES.md`
+- Excel : `AUDIT_GLOBAL.md` ; Excel et PowerPoint : `REVISION_COHERENCE_EXERCICES.md`
 - Word : dossier [modernisation-2024/](apps/word/docs/modernisation-2024/) (audit de compatibilité, synthèse, backlog, issues, plan de suivi, récapitulatif)
 
 Travail en cours : [TODO.md](TODO.md) (pas de la documentation durable).
