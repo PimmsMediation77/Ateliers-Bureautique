@@ -24,7 +24,7 @@
     "remoteProgressSync": false
   },
   "cloudResume": {
-    "endpoint": "",
+    "endpoint": "https://script.google.com/macros/s/AKfycbxRG704SFbmOZzX0BqKKrqktMr8VZLCEZD4Yo6lQpwRIPQe-wZbdgN0vjcBFl6TgSqFLA/exec",
     "timeoutMs": 5000
   }
 }
