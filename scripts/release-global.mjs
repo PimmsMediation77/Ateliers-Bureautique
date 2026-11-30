@@ -76,7 +76,8 @@ function main() {
     cwd: ROOT_DIR,
     stdio: "inherit",
   });
-  execFileSync("git", ["tag", `${TAG_PREFIX}${version}`], {
+  // Tag annoté : `git push --follow-tags` (release-all.sh) ne pousse que les tags annotés.
+  execFileSync("git", ["tag", "-a", `${TAG_PREFIX}${version}`, "-m", `chore(release): ${version}`], {
     cwd: ROOT_DIR,
     stdio: "inherit",
   });

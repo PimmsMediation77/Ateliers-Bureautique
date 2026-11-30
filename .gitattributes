@@ -1,0 +1,18 @@
+# Fins de ligne LF dans le depot et sur disque (evite les faux ecarts CRLF entre postes).
+* text=auto eol=lf
+
+# Fichiers binaires (assets pedagogiques, images, rapports tableur).
+*.docx binary
+*.xlsx binary
+*.pptx binary
+*.doc binary
+*.xls binary
+*.ppt binary
+*.pdf binary
+*.zip binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary

@@ -4,9 +4,7 @@ Monorepo des ateliers bureautiques.
 
 ## Applications
 
-- `apps/word` : atelier Word actuel, versionne independamment.
-- `apps/excel` : atelier Excel aligne maintenant son flux de donnees sur Word.
-- `apps/powerpoint` : atelier PowerPoint base sur le meme socle partage.
+- `apps/word`, `apps/excel`, `apps/powerpoint` : les trois ateliers, chacun versionne independamment, tous construits sur le socle `packages/atelier-core`.
 - `pages/` : accueil commun et version produit globale affichee a l'utilisateur.
 
 ## URLs publiees
@@ -19,26 +17,25 @@ Monorepo des ateliers bureautiques.
 
 ## Commandes
 
-Depuis la racine :
+Depuis la racine (`<app>` = `word`, `excel` ou `powerpoint`) :
 
-- `npm run core:test`
-- `npm run do:commit -- "fix(scope): description" [fichier...]`
-- `npm run release`
-- `npm run release:first`
-- `npm run word:test`
-- `npm run word:build:data`
-- `npm run word:sync:app`
-- `npm run word:release`
-- `npm run word:release:all`
-- `npm run excel:test`
-- `npm run excel:build:data`
-- `npm run excel:sync:app`
-- `npm run powerpoint:test`
-- `npm run powerpoint:build:data`
-- `npm run powerpoint:sync:app`
+| Besoin | Commande |
+|--------|----------|
+| Tests du socle | `npm run core:test` |
+| Tests d'un atelier (runtime + encodage + tests) | `npm run <app>:test` |
+| Copies du runtime alignees sur le core | `npm run runtime:validate` |
+| Regenerer `exercises.js` depuis le JSON structure | `npm run <app>:build:data` |
+| Regenerer `app/` d'un atelier / des trois | `npm run <app>:sync:app` / `npm run apps:sync` |
+| Tout regenerer et valider (donnees + `app/`) | `npm run "do sync"` |
+| Verifier `app/` | `npm run <app>:validate:app-sync` |
+| Apercu local du site | `npm run pages:preview` |
+| Commit cible | `npm run do:commit -- "fix(scope): description" [fichier...]` |
+| Release des ateliers modifies puis release globale | `npm run release:all` (alias `npm run "do rel"`) |
+| Assets : liens, non references, inventaires | `npm run assets:check-links`, `assets:verify-links`, `assets:unused`, `assets:inventory`... |
 
-Depuis `apps/word` ou `apps/excel`, les commandes locales restent disponibles (`npm test`, `npm run build:data`, etc.).
-Depuis `apps/powerpoint`, les memes commandes locales sont aussi disponibles.
+`do:commit` et `release:all` utilisent une syntaxe `cmd.exe` : sous Git Bash, appeler directement `bash scripts/do-commit.sh` / `bash scripts/release-all.sh`.
+
+Depuis `apps/<app>`, les commandes locales restent disponibles (`npm test`, `npm run build:data`, etc.).
 
 ## Apercu local du site
 
@@ -62,7 +59,8 @@ Le socle commun vit maintenant dans `packages/atelier-core` :
 
 - `browser/` : runtime navigateur partage, synchronise vers `apps/*/js/core/` ; `browser/styles/` : CSS commun, synchronise vers `apps/*/css/core/`
 - `scripts/` : sync, validation, release et helpers de build communs
-- `tests/shared/` : contrats de test reutilises par Word et Excel
+- `tests/shared/` : contrats de test reutilises par les trois ateliers
+- `cloud-resume/` : script Google de reprise depuis n'importe quel poste (hors runtime navigateur)
 - `runtime-contract.mjs` : ordre de chargement des scripts partages
 
 Chaque app garde seulement ce qui lui est propre :
@@ -128,6 +126,7 @@ Fichiers utilises :
 - Une version produit globale est portee par la racine du monorepo et affichee sur `pages/index.html`.
 - Les versions `word-v...`, `excel-v...` et `powerpoint-v...` restent des versions techniques par module.
 - `npm run release:all` publie les modules necessaires puis termine par la release globale `bureautique-v...`.
+- Chaque perimetre a son `.versionrc.json` (racine : `bureautique-v`, ateliers : `word-v`, `excel-v`, `powerpoint-v`) : sans lui, standard-version ne retrouve pas le dernier tag et recopie tout l'historique dans le CHANGELOG.
 
 La note d'architecture detaillee est dans `packages/atelier-core/ARCHITECTURE.md`.
 
@@ -142,27 +141,17 @@ Etat actuel de la V1 connectee :
 
 ## Flux recommande
 
-1. Modifier la logique partagee dans `packages/atelier-core`
-2. Relancer `npm run word:sync:app` ou `npm run excel:sync:app`
-3. Verifier avec `npm run core:test`, puis `npm run word:test` et/ou `npm run excel:test`
+Code partage :
 
-Pour Word, le flux de donnees a ete simplifie :
+1. Modifier la logique dans `packages/atelier-core` (nouveau module navigateur : le declarer dans `runtime-contract.mjs`)
+2. Relancer `npm run apps:sync` (recopie runtime, CSS commun et balises `<script>` dans les 3 ateliers)
+3. Verifier avec `npm run core:test` puis `npm run <app>:test` pour les 3 ateliers
 
-- la source editable est `apps/word/data/exercises.structured.json`
-- `npm run word:build:data` regenere `apps/word/data/exercises.js`
-- les anciens scripts Word de scraping, revision et audit ont ete retires
+Donnees d'exercices (meme flux pour les 3 ateliers) :
 
-Pour Excel, le flux standard suit maintenant la meme logique :
-
-- la source editable est `apps/excel/data/exercises.structured.json`
-- `npm run excel:build:data` regenere `apps/excel/data/exercises.js`
-- `npm run excel:sync:app` copie les donnees et fichiers distribues vers `apps/excel/app`
-
-Pour PowerPoint, le flux est similaire a Excel :
-
-- la source editable est `apps/powerpoint/data/exercises.structured.json`
-- `npm run powerpoint:build:data` regenere `apps/powerpoint/data/exercises.js`
-- `npm run powerpoint:sync:app` copie les donnees et fichiers distribues vers `apps/powerpoint/app`
+- la source editable est `apps/<app>/data/exercises.structured.json`
+- `npm run <app>:build:data` regenere `apps/<app>/data/exercises.js`
+- `npm run <app>:sync:app` copie les donnees et fichiers distribues vers `apps/<app>/app`
 
 ## Scripts par app
 
@@ -178,8 +167,7 @@ Etat par atelier :
 - `apps/excel/scripts/` : flux courant, publication et scripts de maintenance (`scrape`, `revise`, `audit`)
 - `apps/powerpoint/scripts/` : flux courant, publication et scripts de maintenance (`scrape`, `revise`, `audit`)
 
-## Organisation cible
+## Evolutions envisagees
 
-- `apps/*` : applications finales (`word`, `excel`, puis `powerpoint`, etc.).
-- `packages/atelier-core` : scripts communs (`build-data`, `sync-app`, validation encodage) et runtime navigateur partagé (`model`, `storage`, `view`, `controller`) par les ateliers.
-- `packages/*` : autres codes communs à extraire progressivement.
+- Generer aussi `apps/*/js/core/`, `apps/*/css/core/` et `apps/*/data/exercises.js` en CI, comme `app/` (voir [docs/AUDIT_RESTANT.md](docs/AUDIT_RESTANT.md)).
+- `packages/*` : autres codes communs a extraire au besoin.

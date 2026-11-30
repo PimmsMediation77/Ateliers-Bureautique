@@ -20,25 +20,26 @@ Regles :
 - Prefixe app obligatoire : `word`, `excel`, `powerpoint`
 - Numero d'exercice toujours sur 3 chiffres : `ex-001`
 - Pas de sous-dossier par type (`workfiles`, `images`, etc.)
-- Le dossier de module porte le slug du module : `m03-saisir-du-texte`
+- Le dossier de module est numerote : `<section>-<ordre sur 2 chiffres>-<slug>`, par exemple `bases-03-saisir-du-texte` (convention definie dans `scripts/lib/module-folder.mjs`)
 - Le fichier principal ne porte pas le suffixe `annexe-*`
 - Tous les fichiers supplementaires d'un meme exercice utilisent `annexe-1`, `annexe-2`, etc.
 
 ## Arborescence cible
 
+Les assets vivent dans chaque atelier, sous `apps/<app>/data/assets/<app>/` :
+
 ```text
-assets/
-  word/
-    m03-saisir-du-texte/
-      word-ex-003.docx
-      word-ex-003-annexe-1.zip
-  excel/
-    m05-formules/
-      excel-ex-005.xlsx
-      excel-ex-005-annexe-1.png
-  powerpoint/
-    bases-diaporamas/
-      powerpoint-ex-001.pptx
+apps/word/data/assets/word/
+  bases-03-saisir-du-texte/
+    word-ex-003.docx
+    word-ex-003-annexe-1.zip
+apps/excel/data/assets/excel/
+  avance-02-format-de-cellule/
+    excel-ex-001.xlsx
+    excel-ex-001-annexe-1.png
+apps/powerpoint/data/assets/powerpoint/
+  bases-01-diaporamas/
+    powerpoint-ex-001.pptx
 ```
 
 ## Inventaire

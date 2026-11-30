@@ -2,7 +2,7 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
-### [0.1.78](///compare/powerpoint-v0.1.77...powerpoint-v0.1.78) (2026-11-30)
+### [0.1.78](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/powerpoint-v0.1.77...powerpoint-v0.1.78) (2026-11-30)
 
 
 ### Features
@@ -14,7 +14,7 @@ All notable changes to this project will be documented in this file. See [standa
 
 * **audit:** audit structurel du 2026-11-27 80b7282
 
-### [0.1.77](///compare/powerpoint-v0.1.76...powerpoint-v0.1.77) (2026-11-27)
+### [0.1.77](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/powerpoint-v0.1.76...powerpoint-v0.1.77) (2026-11-27)
 
 
 ### Features
@@ -22,7 +22,7 @@ All notable changes to this project will be documented in this file. See [standa
 * **core:** ajoute un bandeau de secours vers Clic-formation aed865d
 * **core:** reprend le dernier exercice depuis n'importe quel poste 1a4ed76
 
-### [0.1.76](///compare/powerpoint-v0.1.75...powerpoint-v0.1.76) (2026-11-27)
+### [0.1.76](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/powerpoint-v0.1.75...powerpoint-v0.1.76) (2026-11-27)
 
 
 ### Bug Fixes
@@ -30,28 +30,28 @@ All notable changes to this project will be documented in this file. See [standa
 * **core:** message dédié quand l'atelier est ouvert depuis un fichier a5c7fcd
 * **release:** regenerer app/ apres le bump de version 5cecc91
 
-### [0.1.75](///compare/powerpoint-v0.1.74...powerpoint-v0.1.75) (2026-11-27)
+### [0.1.75](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/powerpoint-v0.1.74...powerpoint-v0.1.75) (2026-11-27)
 
 
 ### Features
 
 * **core:** accueil dédié quand personne n'est identifié cf2f6e4
 
-### [0.1.74](///compare/powerpoint-v0.1.73...powerpoint-v0.1.74) (2026-11-27)
+### [0.1.74](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/powerpoint-v0.1.73...powerpoint-v0.1.74) (2026-11-27)
 
 
 ### Bug Fixes
 
 * **core:** ne plus rester bloqué quand le navigateur n'affiche pas la demande d'accès 1ddf57a
 
-### [0.1.73](///compare/powerpoint-v0.1.72...powerpoint-v0.1.73) (2026-11-27)
+### [0.1.73](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/powerpoint-v0.1.72...powerpoint-v0.1.73) (2026-11-27)
 
 
 ### Bug Fixes
 
 * **core:** ouvrir le choix du dossier quand l'accès enregistré échoue 91dc8c1
 
-### [0.1.72](///compare/powerpoint-v0.1.71...powerpoint-v0.1.72) (2026-11-05)
+### [0.1.72](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/powerpoint-v0.1.71...powerpoint-v0.1.72) (2026-11-05)
 
 
 ### Bug Fixes
@@ -61,7 +61,7 @@ All notable changes to this project will be documented in this file. See [standa
 * **core:** conseil « Autoriser à chaque visite » sur l'écran Qui êtes-vous 56db246
 * **core:** sync:app garde le suffixe ?v= des scripts partages 2357211
 
-### [0.1.71](///compare/powerpoint-v0.1.70...powerpoint-v0.1.71) (2026-11-04)
+### [0.1.71](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/powerpoint-v0.1.70...powerpoint-v0.1.71) (2026-11-04)
 
 
 ### Features
@@ -95,21 +95,21 @@ All notable changes to this project will be documented in this file. See [standa
 * **audit:** ecarts CSS Word tranches 4a7a8b8
 * **repo:** reorganiser la documentation et ajouter un index 4200e0e
 
-### [0.1.70](///compare/powerpoint-v0.1.69...powerpoint-v0.1.70) (2026-11-04)
+### [0.1.70](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/powerpoint-v0.1.69...powerpoint-v0.1.70) (2026-11-04)
 
 
 ### Documentation
 
 * revue des exercices et mise à jour de la todo 0c6d751
 
-### [0.1.69](///compare/powerpoint-v0.1.68...powerpoint-v0.1.69) (2026-11-03)
+### [0.1.69](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/powerpoint-v0.1.68...powerpoint-v0.1.69) (2026-11-03)
 
 
 ### Bug Fixes
 
 * **ui:** une seule dominante de couleur par module sur la page exercice 4048cfe, closes #C43E1
 
-### [0.1.68](///compare/powerpoint-v0.1.67...powerpoint-v0.1.68) (2026-11-03)
+### [0.1.68](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/powerpoint-v0.1.67...powerpoint-v0.1.68) (2026-11-03)
 
 
 ### Features
@@ -124,28 +124,28 @@ All notable changes to this project will be documented in this file. See [standa
 * **core:** ouvrir les liens internes même quand l'accès au dossier est à réautoriser 0e6d289
 * **ui:** appliquer les couleurs du module Excel et PowerPoint sur la page exercice a7ec98f
 
-### [0.1.67](///compare/powerpoint-v0.1.66...powerpoint-v0.1.67) (2026-11-03)
+### [0.1.67](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/powerpoint-v0.1.66...powerpoint-v0.1.67) (2026-11-03)
 
 
 ### Features
 
 * **core:** refondre l'accueil module avec une carte unique et un fil « vous êtes ici » 77b0cb6
 
-### [0.1.66](///compare/powerpoint-v0.1.65...powerpoint-v0.1.66) (2026-11-03)
+### [0.1.66](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/powerpoint-v0.1.65...powerpoint-v0.1.66) (2026-11-03)
 
 
 ### Features
 
 * **core:** simplifier le changement d'utilisateur avec un choix par carte 8f0fe71
 
-### [0.1.65](///compare/powerpoint-v0.1.64...powerpoint-v0.1.65) (2026-11-02)
+### [0.1.65](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/powerpoint-v0.1.64...powerpoint-v0.1.65) (2026-11-02)
 
 
 ### Bug Fixes
 
 * **word:** corriger les fichiers et les étapes des exercices ex-048 et ex-065 b067d2e
 
-### [0.1.64](///compare/powerpoint-v0.1.63...powerpoint-v0.1.64) (2026-10-26)
+### [0.1.64](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/powerpoint-v0.1.63...powerpoint-v0.1.64) (2026-10-26)
 
 
 ### Bug Fixes
@@ -327,7 +327,7 @@ All notable changes to this project will be documented in this file. See [standa
 
 * **core:** specifier la feature admin catalogue e84d466
 
-### [0.1.63](///compare/powerpoint-v0.1.62...powerpoint-v0.1.63) (2026-10-23)
+### [0.1.63](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/powerpoint-v0.1.62...powerpoint-v0.1.63) (2026-10-23)
 
 
 ### Features
@@ -347,7 +347,7 @@ All notable changes to this project will be documented in this file. See [standa
 * **excel:** retirer les fichiers inadaptés et détailler les étapes des exercices de mise en forme 172b1db
 * **excel:** retirer les fichiers inadaptés et réécrire les étapes des exercices de sélection 0871cd6
 
-### [0.1.62](///compare/powerpoint-v0.1.61...powerpoint-v0.1.62) (2026-10-23)
+### [0.1.62](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/powerpoint-v0.1.61...powerpoint-v0.1.62) (2026-10-23)
 
 
 ### Bug Fixes
@@ -358,14 +358,14 @@ All notable changes to this project will be documented in this file. See [standa
 * **word:** séparer consignes et critères de réussite de l'exercice raccourci clavier bd046a6
 * **word:** séparer consignes et critères de réussite des exercices aligner du texte et paragraphes 160ef84
 
-### [0.1.61](///compare/powerpoint-v0.1.60...powerpoint-v0.1.61) (2026-10-15)
+### [0.1.61](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/powerpoint-v0.1.60...powerpoint-v0.1.61) (2026-10-15)
 
 
 ### Bug Fixes
 
 * **feedback:** consignes d'enregistrement pas à pas pour débutants e374797
 
-### [0.1.60](///compare/powerpoint-v0.1.59...powerpoint-v0.1.60) (2026-10-15)
+### [0.1.60](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/powerpoint-v0.1.59...powerpoint-v0.1.60) (2026-10-15)
 
 
 ### Features
@@ -377,35 +377,35 @@ All notable changes to this project will be documented in this file. See [standa
 
 * **feedback:** accents, cas du fichier existant et options côte à côte avec icônes 88d24f1
 
-### [0.1.59](///compare/powerpoint-v0.1.58...powerpoint-v0.1.59) (2026-10-15)
+### [0.1.59](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/powerpoint-v0.1.58...powerpoint-v0.1.59) (2026-10-15)
 
 
 ### Bug Fixes
 
 * **word:** détaille les étapes de l'exercice Gérer les documents 1 0f48363
 
-### [0.1.58](///compare/powerpoint-v0.1.57...powerpoint-v0.1.58) (2026-10-09)
+### [0.1.58](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/powerpoint-v0.1.57...powerpoint-v0.1.58) (2026-10-09)
 
 
 ### Bug Fixes
 
 * **powerpoint:** démarrer ex-001 sur PPT vierge sans fichier de travail 74f729d
 
-### [0.1.57](///compare/powerpoint-v0.1.56...powerpoint-v0.1.57) (2026-10-09)
+### [0.1.57](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/powerpoint-v0.1.56...powerpoint-v0.1.57) (2026-10-09)
 
 
 ### Bug Fixes
 
 * **powerpoint:** aligner assets et consignes sur les sources clic-formation 53003aa
 
-### [0.1.56](///compare/powerpoint-v0.1.55...powerpoint-v0.1.56) (2026-10-08)
+### [0.1.56](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/powerpoint-v0.1.55...powerpoint-v0.1.56) (2026-10-08)
 
 
 ### Bug Fixes
 
 * **viewer:** ameliorer bouton Dezoomer et retablir le pan a la main 155b4c8
 
-### [0.1.55](///compare/powerpoint-v0.1.54...powerpoint-v0.1.55) (2026-10-08)
+### [0.1.55](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/powerpoint-v0.1.54...powerpoint-v0.1.55) (2026-10-08)
 
 
 ### Bug Fixes
@@ -413,21 +413,21 @@ All notable changes to this project will be documented in this file. See [standa
 * **exercises:** apply coherence revision for Excel and PowerPoint ece0a7b
 * **exercises:** restore missing expected visuals and add integrity tests d910948
 
-### [0.1.54](///compare/powerpoint-v0.1.53...powerpoint-v0.1.54) (2026-10-08)
+### [0.1.54](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/powerpoint-v0.1.53...powerpoint-v0.1.54) (2026-10-08)
 
 
 ### Bug Fixes
 
 * **exercises:** restore missing download assets for ex-043 ex-098 ex-115 and excel-ex-169 840f366
 
-### [0.1.53](///compare/powerpoint-v0.1.52...powerpoint-v0.1.53) (2026-10-08)
+### [0.1.53](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/powerpoint-v0.1.52...powerpoint-v0.1.53) (2026-10-08)
 
 
 ### Bug Fixes
 
 * **exercises:** interpret enonces without forcing downloads 175b928
 
-### [0.1.52](///compare/powerpoint-v0.1.51...powerpoint-v0.1.52) (2026-10-08)
+### [0.1.52](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/powerpoint-v0.1.51...powerpoint-v0.1.52) (2026-10-08)
 
 
 ### Bug Fixes
@@ -509,7 +509,7 @@ All notable changes to this project will be documented in this file. See [standa
 * **repo:** define repo conventions and remaining audit ([8b2347a](https://github.com/karma-yrb/ateliers-Bureautique/commit/8b2347a3d2eb7d60c4b2eb442bfe6303a9b5c4f0))
 * **sync:** document depot synchronization ([8432505](https://github.com/karma-yrb/ateliers-Bureautique/commit/843250546440162ec9acc26dcee9ff1d10d4c3fa))
 
-### [0.1.43](///compare/powerpoint-v0.1.42...powerpoint-v0.1.43) (2026-07-15)
+### [0.1.43](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/powerpoint-v0.1.42...powerpoint-v0.1.43) (2026-07-15)
 
 
 ### Features

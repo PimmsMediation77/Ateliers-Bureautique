@@ -2,7 +2,7 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
-## [1.27.0](///compare/word-v1.26.0...word-v1.27.0) (2026-11-30)
+## [1.27.0](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/word-v1.26.0...word-v1.27.0) (2026-11-30)
 
 
 ### Features
@@ -14,7 +14,7 @@ All notable changes to this project will be documented in this file. See [standa
 
 * **audit:** audit structurel du 2026-11-27 80b7282
 
-## [1.26.0](///compare/word-v1.25.1...word-v1.26.0) (2026-11-27)
+## [1.26.0](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/word-v1.25.1...word-v1.26.0) (2026-11-27)
 
 
 ### Features
@@ -22,7 +22,7 @@ All notable changes to this project will be documented in this file. See [standa
 * **core:** ajoute un bandeau de secours vers Clic-formation aed865d
 * **core:** reprend le dernier exercice depuis n'importe quel poste 1a4ed76
 
-### [1.25.1](///compare/word-v1.25.0...word-v1.25.1) (2026-11-27)
+### [1.25.1](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/word-v1.25.0...word-v1.25.1) (2026-11-27)
 
 
 ### Bug Fixes
@@ -30,28 +30,28 @@ All notable changes to this project will be documented in this file. See [standa
 * **core:** message dédié quand l'atelier est ouvert depuis un fichier a5c7fcd
 * **release:** regenerer app/ apres le bump de version 5cecc91
 
-## [1.25.0](///compare/word-v1.24.3...word-v1.25.0) (2026-11-27)
+## [1.25.0](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/word-v1.24.3...word-v1.25.0) (2026-11-27)
 
 
 ### Features
 
 * **core:** accueil dédié quand personne n'est identifié cf2f6e4
 
-### [1.24.3](///compare/word-v1.24.2...word-v1.24.3) (2026-11-27)
+### [1.24.3](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/word-v1.24.2...word-v1.24.3) (2026-11-27)
 
 
 ### Bug Fixes
 
 * **core:** ne plus rester bloqué quand le navigateur n'affiche pas la demande d'accès 1ddf57a
 
-### [1.24.2](///compare/word-v1.24.1...word-v1.24.2) (2026-11-27)
+### [1.24.2](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/word-v1.24.1...word-v1.24.2) (2026-11-27)
 
 
 ### Bug Fixes
 
 * **core:** ouvrir le choix du dossier quand l'accès enregistré échoue 91dc8c1
 
-### [1.24.1](///compare/word-v1.24.0...word-v1.24.1) (2026-11-05)
+### [1.24.1](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/word-v1.24.0...word-v1.24.1) (2026-11-05)
 
 
 ### Bug Fixes
@@ -61,7 +61,7 @@ All notable changes to this project will be documented in this file. See [standa
 * **core:** conseil « Autoriser à chaque visite » sur l'écran Qui êtes-vous 56db246
 * **core:** sync:app garde le suffixe ?v= des scripts partages 2357211
 
-## [1.24.0](///compare/word-v1.23.2...word-v1.24.0) (2026-11-04)
+## [1.24.0](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/word-v1.23.2...word-v1.24.0) (2026-11-04)
 
 
 ### Features
@@ -95,21 +95,21 @@ All notable changes to this project will be documented in this file. See [standa
 * **audit:** ecarts CSS Word tranches 4a7a8b8
 * **repo:** reorganiser la documentation et ajouter un index 4200e0e
 
-### [1.23.2](///compare/word-v1.23.1...word-v1.23.2) (2026-11-04)
+### [1.23.2](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/word-v1.23.1...word-v1.23.2) (2026-11-04)
 
 
 ### Documentation
 
 * revue des exercices et mise à jour de la todo 0c6d751
 
-### [1.23.1](///compare/word-v1.23.0...word-v1.23.1) (2026-11-03)
+### [1.23.1](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/word-v1.23.0...word-v1.23.1) (2026-11-03)
 
 
 ### Bug Fixes
 
 * **ui:** une seule dominante de couleur par module sur la page exercice 4048cfe, closes #C43E1
 
-## [1.23.0](///compare/word-v1.22.0...word-v1.23.0) (2026-11-03)
+## [1.23.0](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/word-v1.22.0...word-v1.23.0) (2026-11-03)
 
 
 ### Features
@@ -124,28 +124,28 @@ All notable changes to this project will be documented in this file. See [standa
 * **core:** ouvrir les liens internes même quand l'accès au dossier est à réautoriser 0e6d289
 * **ui:** appliquer les couleurs du module Excel et PowerPoint sur la page exercice a7ec98f
 
-## [1.22.0](///compare/word-v1.21.0...word-v1.22.0) (2026-11-03)
+## [1.22.0](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/word-v1.21.0...word-v1.22.0) (2026-11-03)
 
 
 ### Features
 
 * **core:** refondre l'accueil module avec une carte unique et un fil « vous êtes ici » 77b0cb6
 
-## [1.21.0](///compare/word-v1.20.2...word-v1.21.0) (2026-11-03)
+## [1.21.0](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/word-v1.20.2...word-v1.21.0) (2026-11-03)
 
 
 ### Features
 
 * **core:** simplifier le changement d'utilisateur avec un choix par carte 8f0fe71
 
-### [1.20.2](///compare/word-v1.20.1...word-v1.20.2) (2026-11-02)
+### [1.20.2](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/word-v1.20.1...word-v1.20.2) (2026-11-02)
 
 
 ### Bug Fixes
 
 * **word:** corriger les fichiers et les étapes des exercices ex-048 et ex-065 b067d2e
 
-### [1.20.1](///compare/word-v1.20.0...word-v1.20.1) (2026-10-26)
+### [1.20.1](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/word-v1.20.0...word-v1.20.1) (2026-10-26)
 
 
 ### Bug Fixes
@@ -327,7 +327,7 @@ All notable changes to this project will be documented in this file. See [standa
 
 * **core:** specifier la feature admin catalogue e84d466
 
-## [1.20.0](///compare/word-v1.19.2...word-v1.20.0) (2026-10-23)
+## [1.20.0](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/word-v1.19.2...word-v1.20.0) (2026-10-23)
 
 
 ### Features
@@ -347,7 +347,7 @@ All notable changes to this project will be documented in this file. See [standa
 * **excel:** retirer les fichiers inadaptés et détailler les étapes des exercices de mise en forme 172b1db
 * **excel:** retirer les fichiers inadaptés et réécrire les étapes des exercices de sélection 0871cd6
 
-### [1.19.2](///compare/word-v1.19.1...word-v1.19.2) (2026-10-23)
+### [1.19.2](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/word-v1.19.1...word-v1.19.2) (2026-10-23)
 
 
 ### Bug Fixes
@@ -358,14 +358,14 @@ All notable changes to this project will be documented in this file. See [standa
 * **word:** séparer consignes et critères de réussite de l'exercice raccourci clavier bd046a6
 * **word:** séparer consignes et critères de réussite des exercices aligner du texte et paragraphes 160ef84
 
-### [1.19.1](///compare/word-v1.19.0...word-v1.19.1) (2026-10-15)
+### [1.19.1](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/word-v1.19.0...word-v1.19.1) (2026-10-15)
 
 
 ### Bug Fixes
 
 * **feedback:** consignes d'enregistrement pas à pas pour débutants e374797
 
-## [1.19.0](///compare/word-v1.18.8...word-v1.19.0) (2026-10-15)
+## [1.19.0](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/word-v1.18.8...word-v1.19.0) (2026-10-15)
 
 
 ### Features
@@ -377,35 +377,35 @@ All notable changes to this project will be documented in this file. See [standa
 
 * **feedback:** accents, cas du fichier existant et options côte à côte avec icônes 88d24f1
 
-### [1.18.8](///compare/word-v1.18.7...word-v1.18.8) (2026-10-15)
+### [1.18.8](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/word-v1.18.7...word-v1.18.8) (2026-10-15)
 
 
 ### Bug Fixes
 
 * **word:** détaille les étapes de l'exercice Gérer les documents 1 0f48363
 
-### [1.18.7](///compare/word-v1.18.6...word-v1.18.7) (2026-10-09)
+### [1.18.7](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/word-v1.18.6...word-v1.18.7) (2026-10-09)
 
 
 ### Bug Fixes
 
 * **powerpoint:** démarrer ex-001 sur PPT vierge sans fichier de travail 74f729d
 
-### [1.18.6](///compare/word-v1.18.5...word-v1.18.6) (2026-10-09)
+### [1.18.6](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/word-v1.18.5...word-v1.18.6) (2026-10-09)
 
 
 ### Bug Fixes
 
 * **powerpoint:** aligner assets et consignes sur les sources clic-formation 53003aa
 
-### [1.18.5](///compare/word-v1.18.4...word-v1.18.5) (2026-10-08)
+### [1.18.5](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/word-v1.18.4...word-v1.18.5) (2026-10-08)
 
 
 ### Bug Fixes
 
 * **viewer:** ameliorer bouton Dezoomer et retablir le pan a la main 155b4c8
 
-### [1.18.4](///compare/word-v1.18.3...word-v1.18.4) (2026-10-08)
+### [1.18.4](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/word-v1.18.3...word-v1.18.4) (2026-10-08)
 
 
 ### Bug Fixes
@@ -413,21 +413,21 @@ All notable changes to this project will be documented in this file. See [standa
 * **exercises:** apply coherence revision for Excel and PowerPoint ece0a7b
 * **exercises:** restore missing expected visuals and add integrity tests d910948
 
-### [1.18.3](///compare/word-v1.18.2...word-v1.18.3) (2026-10-08)
+### [1.18.3](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/word-v1.18.2...word-v1.18.3) (2026-10-08)
 
 
 ### Bug Fixes
 
 * **exercises:** restore missing download assets for ex-043 ex-098 ex-115 and excel-ex-169 840f366
 
-### [1.18.2](///compare/word-v1.18.1...word-v1.18.2) (2026-10-08)
+### [1.18.2](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/word-v1.18.1...word-v1.18.2) (2026-10-08)
 
 
 ### Bug Fixes
 
 * **exercises:** interpret enonces without forcing downloads 175b928
 
-### [1.18.1](///compare/word-v1.18.0...word-v1.18.1) (2026-10-08)
+### [1.18.1](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/word-v1.18.0...word-v1.18.1) (2026-10-08)
 
 
 ### Bug Fixes
@@ -511,7 +511,7 @@ All notable changes to this project will be documented in this file. See [standa
 * **repo:** define repo conventions and remaining audit ([8b2347a](https://github.com/karma-yrb/ateliers-Bureautique/commit/8b2347a3d2eb7d60c4b2eb442bfe6303a9b5c4f0))
 * **sync:** document depot synchronization ([8432505](https://github.com/karma-yrb/ateliers-Bureautique/commit/843250546440162ec9acc26dcee9ff1d10d4c3fa))
 
-## [1.14.0](///compare/word-v1.13.0...word-v1.14.0) (2026-07-15)
+## [1.14.0](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/word-v1.13.0...word-v1.14.0) (2026-07-15)
 
 
 ### Features
@@ -1065,7 +1065,7 @@ All notable changes to this project will be documented in this file. See [standa
 
 * **release:** avoid prebump stdout version override ([27bf455](https://github.com/karma-yrb/PIMMS-ateliers-Word/commit/27bf455a80d92dbcf381b4b22492811093e3f398))
 
-## [1.1.0](///compare/v1.0.0...v1.1.0) (2026-04-30)
+## [1.1.0](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/v1.0.0...v1.1.0) (2026-04-30)
 
 
 ### Features

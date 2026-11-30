@@ -5,13 +5,15 @@ Dernier audit structurel : **2026-11-27** → [AUDIT_STRUCTUREL_2026-11-27.md](A
 
 ## Chantiers ouverts (audit 2026-11-27), par ordre de priorite
 
-1. **Rapide** (~1 h) :
-   - `.versionrc.json` racine avec `tagPrefix: "bureautique-v"` : le CHANGELOG racine (483 Ko) recopie tout l'historique depuis `v0.1.27` a chaque version ; puis nettoyage du CHANGELOG
-   - champ `repository` dans les `package.json` (liens `///compare/...` casses dans tous les CHANGELOG)
-   - `.gitattributes` (`* text=auto eol=lf`, `binary` pour les assets)
-   - `ARCHITECTURE.md` : ajouter `FEATURE_ACCUEIL_PROGRES` et `FEATURE_ADMIN_CATALOGUE` a l'index, retirer « (prevue) » de la visionneuse
-   - `README.md` : sections « Flux recommande », « Organisation cible », liste des commandes et contrats partages a mettre a jour (PowerPoint, `do sync`, `pages:preview`, `release:all`, `assets:*`, `runtime:validate`)
-   - supprimer `assets/` (racine, `.gitkeep` seuls) et le gabarit vide `TODO.md` (ou le remplir)
+1. ~~**Rapide**~~ — fait le 2026-11-30 :
+   - `.versionrc.json` racine (`tagPrefix: "bureautique-v"`) ; simulation `standard-version --dry-run` : seule la nouvelle entree apparait
+   - CHANGELOG racine nettoye : 483 Ko → 48 Ko, une section par version, 415 entrees distinctes conservees (4 498 doublons retires), liens `bureautique-vPREV...bureautique-vX`
+   - champ `repository` dans les 4 `package.json` ; liens `///compare/...` des CHANGELOG d'ateliers corriges (anciens liens `karma-yrb/...` laisses tels quels)
+   - `.gitattributes` (`* text=auto eol=lf`, `binary` pour assets Office, images, zip, pdf) : aucun fichier versionne a renormaliser
+   - `ARCHITECTURE.md` : index complet des fiches (accueil/progres, admin catalogue, statuts « specification ») ; `README.md` : applications, tableau des commandes, flux commun aux 3 ateliers, evolutions envisagees
+   - `assets/` racine supprime ; `docs/ASSETS_TELECHARGEMENTS.md` decrit l'arborescence reelle (`apps/<app>/data/assets/<app>/<section>-<ordre>-<slug>/`)
+   - `TODO.md` garde (gabarit de travail a remplir)
+   - trouve en cours de route : `release-global.mjs` creait des tags legers, ignores par `git push --follow-tags` ; 27 tags globaux (`bureautique-v1.29.0` a `1.55.0`) n'etaient pas sur GitHub. Le script cree desormais des tags annotes ; les 27 anciens tags restent a pousser une fois (`git push origin 'refs/tags/bureautique-v*'`)
 2. ~~**Reprise distante (`cloud-resume`)**~~ — fait le 2026-11-30 (la fonction avait ete commitee et activee entre-temps) :
    - logique sortie de `controller.js` dans `browser/cloud-resume.js` (declare dans `runtime-contract.mjs`)
    - acces ouvert sans jeton, documente : un jeton serait lisible dans la page publiee ; vraie protection reportee au serveur reseau

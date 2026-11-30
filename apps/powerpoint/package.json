@@ -3,6 +3,10 @@
   "version": "0.1.78",
   "private": true,
   "description": "Atelier PowerPoint - application pedagogique en HTML/CSS/JS vanilla.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/PimmsMediation77/Ateliers-Bureautique.git"
+  },
   "type": "module",
   "scripts": {
     "build:data": "node scripts/build-data-js.mjs",
