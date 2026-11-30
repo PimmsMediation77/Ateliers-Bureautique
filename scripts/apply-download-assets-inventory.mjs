@@ -78,10 +78,10 @@ function updateAppData(appConfig, inventoryMap) {
   let changed = 0;
 
   for (const exercise of data.exercises || []) {
-    const docxKey = `${appConfig.app}::${exercise.id}::docxUrl::0`;
+    const docxKey = `${appConfig.app}::${exercise.id}::workFileUrl::0`;
     const docxEntry = inventoryMap.get(docxKey);
-    if (docxEntry && exercise.docxUrl !== docxEntry.assetUrl) {
-      exercise.docxUrl = docxEntry.assetUrl;
+    if (docxEntry && exercise.workFileUrl !== docxEntry.assetUrl) {
+      exercise.workFileUrl = docxEntry.assetUrl;
       changed += 1;
     }
 

@@ -127,7 +127,7 @@ Chaque exercice porte `level` (1 à 4) et `levelLabel` (texte). Constat :
 Les champs image ne sont pas tous du même type. Sur Word :
 
 - `imageEnonce` : `string` (205), `null` (5), absent (1), `array` (1) ;
-- `docxUrl` : `string` (162) ou `null` (50) ;
+- `workFileUrl` : `string` (162) ou `null` (50) ;
 - `downloadUrl` : absent, `null` ou `string`.
 
 Excel ajoute `exerciseTabs`, `etapes`, `extraImages`, `exerciseTextPreamble`. Le modèle navigateur tolère ces variations ; l'admin doit les préserver sans les normaliser silencieusement.
@@ -295,7 +295,7 @@ Un référentiel unique remplace la saisie libre de `levelLabel` :
 | Dérivé du niveau | `levelLabel` | non, dérivé du référentiel |
 | Contenu (schéma) | `description`, `preamble`, `instructions[]`, `criteria[]` | oui |
 | Contenu Excel | `exerciseTabs[]`, `etapes`, `exerciseTextPreamble` | oui (éditeur dédié) |
-| Assets | `docxUrl`, `downloadUrl`, `downloadLabel`, `extraDownloadUrls[]`, `imageEnonce`, `imageResultat`, `imageEnonceCaption`, `imageResultatCaption`, `extraImages[]` | via gestion d'assets |
+| Assets | `workFileUrl`, `downloadUrl`, `downloadLabel`, `extraDownloadUrls[]`, `imageEnonce`, `imageResultat`, `imageEnonceCaption`, `imageResultatCaption`, `extraImages[]` | via gestion d'assets |
 | Historique scraping | `pageUrl`, `scrape`, `originalInstructions`, `originalConsignes`, `consignes`, `paragraphMode` | lecture seule |
 
 Les champs inconnus de l'admin sont conservés tels quels à l'écriture.
@@ -373,7 +373,7 @@ Règle : un id d'exercice supprimé n'est **jamais** réattribué. Mécanisme re
 
 ### Règles d'énoncé (reprises d'AGENTS.md)
 
-- Pas de `docxUrl` / `downloadUrl` obligatoire : un exercice « création depuis zéro » n'a pas d'asset de travail.
+- Pas de `workFileUrl` / `downloadUrl` obligatoire : un exercice « création depuis zéro » n'a pas d'asset de travail.
 - Si les consignes contiennent des formulations de téléchargement obligatoire (« ouvrez le fichier téléchargé », « décompressez », ...), un asset de travail est exigé.
 - Si l'asset est optionnel (« vous pouvez télécharger ... »), l'admin laisse l'asset vide et le signale.
 - Les heuristiques sont celles du contrat `exercise-integrity` ; elles sont déplacées dans `catalog/` pour être partagées.

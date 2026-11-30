@@ -475,7 +475,7 @@ async function buildCatalogFromIndex() {
           title: cleanTitle,
           level: parseLevelFromCatalogLink(tag),
           pageUrl: normalizeUrl(href),
-          docxUrl: null,
+          workFileUrl: null,
           downloadUrl: null,
           downloadLabel: "",
           imageEnonce: null,
@@ -612,7 +612,7 @@ async function scrapeOne(exercise) {
   })();
 
   const level = parseLevelFromHtml(html);
-  const docxUrl = findDocxUrl(articleHtml) || findDocxUrl(html);
+  const workFileUrl = findDocxUrl(articleHtml) || findDocxUrl(html);
   const { prevUrl, nextUrl } = findPrevNext(html);
 
   return {
@@ -622,7 +622,7 @@ async function scrapeOne(exercise) {
     titleFromPage: extractTitle(html),
     level,
     levelLabel: level ? LEVEL_MAP[level] : null,
-    docxUrl,
+    workFileUrl,
     preamble: imageAwareContent.preamble || "",
     instructions,
     description,
@@ -718,7 +718,7 @@ async function main() {
       title: ex.title || scraped.titleFromPage || ex.title,
       level: ex.level || scraped.level || 0,
       levelLabel: ex.levelLabel || scraped.levelLabel || null,
-      docxUrl: scraped.docxUrl || ex.docxUrl || null,
+      workFileUrl: scraped.workFileUrl || ex.workFileUrl || null,
       preamble: scraped.preamble || ex.preamble || "",
       imageEnonce: scraped.imageEnonce || ex.imageEnonce || null,
       imageResultat: scraped.imageResultat || ex.imageResultat || null,
@@ -739,7 +739,7 @@ async function main() {
   const okCount = scrapeResults.filter((item) => item.ok).length;
   const failCount = scrapeResults.length - okCount;
   const withSteps = enrichedExercises.filter((ex) => ex.instructions && ex.instructions.length > 0).length;
-  const withDocx = enrichedExercises.filter((ex) => ex.docxUrl).length;
+  const withDocx = enrichedExercises.filter((ex) => ex.workFileUrl).length;
   const withEnonce = enrichedExercises.filter((ex) => ex.imageEnonce).length;
   const withResult = enrichedExercises.filter((ex) => ex.imageResultat).length;
 

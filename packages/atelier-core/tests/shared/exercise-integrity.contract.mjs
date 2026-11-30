@@ -24,7 +24,7 @@ function isLocalAssetPath(url) {
 
 function collectDownloadUrls(exercise) {
   const urls = [];
-  for (const key of ["docxUrl", "workFileUrl", "downloadUrl"]) {
+  for (const key of ["workFileUrl", "downloadUrl"]) {
     urls.push(...toList(exercise[key]));
   }
   for (const item of exercise.extraDownloadUrls || []) {
@@ -240,7 +240,7 @@ export async function registerExerciseIntegrityContractTests({
       if (requiresDownloadAsset(text)) {
         assert.ok(
           downloadUrls.length > 0,
-          "les consignes exigent un telechargement mais aucun docxUrl/downloadUrl n'est renseigne",
+          "les consignes exigent un telechargement mais aucun workFileUrl/downloadUrl n'est renseigne",
         );
       }
       if (downloadUrls.length === 0 && inventsDownloadWithoutAsset(text)) {

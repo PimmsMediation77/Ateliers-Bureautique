@@ -163,9 +163,7 @@ class AtelierView {
     this.exerciseStepsPreamble = document.getElementById("exercise-steps-preamble");
     this.exerciseStepsTabs = document.getElementById("exercise-steps-tabs");
     this.exerciseCriteria = document.getElementById("exercise-criteria");
-    this.exerciseWorkFileBtn = document.getElementById("exercise-workfile-btn")
-      || document.getElementById("exercise-docx-btn");
-    this.exerciseDocxBtn = this.exerciseWorkFileBtn;
+    this.exerciseWorkFileBtn = document.getElementById("exercise-workfile-btn");
     this.exerciseDownloadBtn = document.getElementById("exercise-download-btn");
     this.exerciseFilesActions = this.exerciseWorkFileBtn ? this.exerciseWorkFileBtn.parentElement : null;
     this.exercisePickWorkFileBtn = document.getElementById("exercise-pick-workfile-btn");
@@ -563,7 +561,7 @@ class AtelierView {
       }
     }
 
-    const workFileUrl = vm.exercise.workFileUrl || vm.exercise.docxUrl || "";
+    const workFileUrl = vm.exercise.workFileUrl || "";
     if (this.exerciseWorkFileBtn && workFileUrl) {
       this.exerciseWorkFileBtn.href = workFileUrl;
       this.exerciseWorkFileBtn.download = this.#getExerciseDownloadFileName(vm.exercise, workFileUrl, {

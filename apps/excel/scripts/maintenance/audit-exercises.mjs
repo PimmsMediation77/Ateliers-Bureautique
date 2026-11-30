@@ -50,7 +50,7 @@ for (const exercise of exercises) {
   const instructions = Array.isArray(exercise.instructions) ? exercise.instructions : [];
   const isShort = instructions.length < 2;
   const hasLongStep = instructions.some((step) => String(step).length > 220);
-  const noWorkFile = !exercise.docxUrl && !exercise.downloadUrl;
+  const noWorkFile = !exercise.workFileUrl && !exercise.downloadUrl;
   const noResultImage = !exercise.imageResultat;
 
   if (isShort) {

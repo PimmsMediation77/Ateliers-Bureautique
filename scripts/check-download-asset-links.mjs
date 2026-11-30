@@ -52,7 +52,7 @@ function collectDownloadLinks(exercise) {
     items.push({ slot, itemIndex: index, url: value });
   };
 
-  push("docxUrl", exercise.docxUrl, 0);
+  push("workFileUrl", exercise.workFileUrl, 0);
   push("downloadUrl", exercise.downloadUrl, 0);
   if (Array.isArray(exercise.extraDownloadUrls)) {
     exercise.extraDownloadUrls.forEach((entry, index) => push("extraDownloadUrls", entry, index));

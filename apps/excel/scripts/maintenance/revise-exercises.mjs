@@ -159,7 +159,7 @@ function getContextualAction(exercise) {
 function buildStandardInstructions(exercise) {
   const objective = clampText(exercise.description || exercise.title || "l'exemple fourni", 90);
 
-  const openStep = exercise.docxUrl
+  const openStep = exercise.workFileUrl
     ? ""
     : buildOpenWorkbookStep();
 
@@ -219,7 +219,7 @@ function computeMetrics(dataset) {
       Array.isArray(exercise.instructions) &&
       exercise.instructions.some((step) => normalizeText(step).length > 220),
   ).length;
-  const missingWorkFile = exercises.filter((exercise) => !exercise.docxUrl && !exercise.downloadUrl).length;
+  const missingWorkFile = exercises.filter((exercise) => !exercise.workFileUrl && !exercise.downloadUrl).length;
   const missingResultImage = exercises.filter((exercise) => !exercise.imageResultat).length;
   const modulesWithoutExercises = modules.filter(
     (module) => exercises.filter((exercise) => exercise.moduleId === module.id).length === 0,
@@ -300,8 +300,8 @@ function applyWaveRevisions(enriched, auditReport) {
     const extraDownloads = Array.isArray(exercise.extraDownloadUrls)
       ? exercise.extraDownloadUrls.filter((item) => item && item.url)
       : [];
-    if (!exercise.docxUrl && exercise.downloadUrl && extraDownloads.length === 0) {
-      exercise.docxUrl = exercise.downloadUrl;
+    if (!exercise.workFileUrl && exercise.downloadUrl && extraDownloads.length === 0) {
+      exercise.workFileUrl = exercise.downloadUrl;
       exercise.downloadUrl = null;
       exercise.downloadLabel = "";
       normalizedSingleDownload += 1;
@@ -313,8 +313,8 @@ function applyWaveRevisions(enriched, auditReport) {
       clearedDuplicateEnonceImage += 1;
     }
 
-    if (!exercise.docxUrl && FALLBACK_DOCX_BY_ID[exercise.id]) {
-      exercise.docxUrl = FALLBACK_DOCX_BY_ID[exercise.id];
+    if (!exercise.workFileUrl && FALLBACK_DOCX_BY_ID[exercise.id]) {
+      exercise.workFileUrl = FALLBACK_DOCX_BY_ID[exercise.id];
       fixedDocx += 1;
     }
 
@@ -330,7 +330,7 @@ function applyWaveRevisions(enriched, auditReport) {
     }
     exercise.instructions = split;
 
-    if (!exercise.docxUrl && !startsWithOpenWorkbookStep(exercise.instructions[0] || "")) {
+    if (!exercise.workFileUrl && !startsWithOpenWorkbookStep(exercise.instructions[0] || "")) {
       exercise.instructions = dedupe([buildOpenWorkbookStep(), ...exercise.instructions]);
     }
 
@@ -365,7 +365,7 @@ function applyWaveRevisions(enriched, auditReport) {
   enriched.generatedAt = new Date().toISOString();
 
   if (enriched.scrapeSummary) {
-    enriched.scrapeSummary.withDocx = (enriched.exercises || []).filter((exercise) => !!exercise.docxUrl).length;
+    enriched.scrapeSummary.withDocx = (enriched.exercises || []).filter((exercise) => !!exercise.workFileUrl).length;
     enriched.scrapeSummary.withImageResultat = (enriched.exercises || []).filter((exercise) => !!exercise.imageResultat).length;
   }
 
@@ -389,7 +389,7 @@ function syncToBaseDataset(baseDataset, enrichedDataset) {
     baseExercise.title = updated.title;
     baseExercise.description = updated.description || baseExercise.description || null;
     baseExercise.preamble = updated.preamble || "";
-    baseExercise.docxUrl = updated.docxUrl || null;
+    baseExercise.workFileUrl = updated.workFileUrl || null;
     baseExercise.downloadUrl = updated.downloadUrl || null;
     baseExercise.downloadLabel = updated.downloadLabel || "";
     baseExercise.imageEnonce = updated.imageEnonce || null;

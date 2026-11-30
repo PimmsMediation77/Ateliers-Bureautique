@@ -103,7 +103,7 @@ function normalizeUrlItem(item) {
 }
 
 function getFileRole(slot) {
-  if (slot === "docxUrl") return "workfile-primary";
+  if (slot === "workFileUrl") return "workfile-primary";
   if (slot === "downloadUrl" || slot === "extraDownloadUrls") return "workfile-secondary";
   return "image";
 }
@@ -120,7 +120,7 @@ function buildSuggestedFileName(appConfig, exercise, slot, index, url, duplicate
   }
 
   switch (slot) {
-    case "docxUrl":
+    case "workFileUrl":
       return `${base}${extension}`;
     case "downloadUrl":
       return `${base}-annexe-1${extension}`;
@@ -206,7 +206,7 @@ function buildItems() {
         }),
       };
 
-      pushItem(items, appConfig, normalizedExercise, "docxUrl", normalizedExercise.docxUrl, 0, "Fichier principal", downloadInventoryMap, duplicateExerciseMap);
+      pushItem(items, appConfig, normalizedExercise, "workFileUrl", normalizedExercise.workFileUrl, 0, "Fichier principal", downloadInventoryMap, duplicateExerciseMap);
       pushItem(items, appConfig, normalizedExercise, "downloadUrl", normalizedExercise.downloadUrl, 0, normalizedExercise.downloadLabel || "Annexe 1", downloadInventoryMap, duplicateExerciseMap);
 
       if (Array.isArray(normalizedExercise.extraDownloadUrls)) {

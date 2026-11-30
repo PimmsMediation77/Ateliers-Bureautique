@@ -110,7 +110,7 @@ function getExtension(url, fallback = ".bin") {
 }
 
 function getFileRole(slot) {
-  if (slot === "docxUrl") return "principal";
+  if (slot === "workFileUrl") return "principal";
   if (slot === "downloadUrl") return "annexe";
   return "annexe";
 }
@@ -123,7 +123,7 @@ function pushItem(items, appConfig, exercise, slot, sourceUrl, index = 0, label 
 
   const moduleStem = buildCanonicalModuleFolder(exercise);
   const extension = getExtension(url, defaultExtensionForApp(appConfig.app));
-  const isPrimary = slot === "docxUrl";
+  const isPrimary = slot === "workFileUrl";
   const exerciseBaseName = buildExerciseBaseName(appConfig, exercise, duplicateExerciseMap);
   const suggestedFileName = isPrimary
     ? `${exerciseBaseName}${extension}`
@@ -181,7 +181,7 @@ function buildItems() {
         }),
       };
 
-      pushItem(items, appConfig, normalizedExercise, "docxUrl", normalizedExercise.docxUrl, 0, "Fichier principal", duplicateExerciseMap);
+      pushItem(items, appConfig, normalizedExercise, "workFileUrl", normalizedExercise.workFileUrl, 0, "Fichier principal", duplicateExerciseMap);
 
       let annexIndex = 1;
       if (normalizedExercise.downloadUrl) {

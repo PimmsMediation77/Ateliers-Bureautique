@@ -1,6 +1,6 @@
 /**
  * Corrige powerpoint-ex-001 :
- * - pas de fichier de travail (docxUrl)
+ * - pas de fichier de travail (workFileUrl)
  * - point de départ sans images
  * - toutes les images dans résultat attendu
  * - consignes : PPT vierge + modèle PDF (aperçus) non modifiable
@@ -45,7 +45,7 @@ if (!ex) throw new Error("powerpoint-ex-001 introuvable");
 const previousResults = ex.scrape?.resultImages ?? [];
 const rest = previousResults.filter((img) => img.src !== diapo1.src);
 
-ex.docxUrl = null;
+ex.workFileUrl = null;
 ex.imageEnonce = null;
 if (!ex.scrape) ex.scrape = {};
 ex.scrape.enonceImages = [];
@@ -67,7 +67,7 @@ if (fs.existsSync(revisionPath)) {
     "| `powerpoint-ex-001` | exercice-ppt-1 | PPT vierge (pas de fichier de travail) ; modele PDF/apercus en resultat ; `visuels.zip` | OK (corrige 2026-10-09) |"
   );
   const note =
-    "- `powerpoint-ex-001` : retrait du fichier de travail PPT (`docxUrl`) ; " +
+    "- `powerpoint-ex-001` : retrait du fichier de travail PPT (`workFileUrl`) ; " +
     "modele = PDF/apercus non modifiables tous dans **Resultat attendu** ; " +
     "point de depart vide ; demarrage sur presentation vierge.";
   if (!md.includes("powerpoint-ex-001` : retrait du fichier de travail PPT")) {

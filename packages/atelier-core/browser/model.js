@@ -236,8 +236,7 @@ class AtelierModel {
         pageUrl: /^https:\/\/www\.clic-formation\.net\//.test(String(ex.pageUrl || "").trim())
           ? String(ex.pageUrl).trim()
           : "",
-        workFileUrl: ex.workFileUrl || ex.docxUrl || null,
-        docxUrl: ex.docxUrl || ex.workFileUrl || null,
+        workFileUrl: ex.workFileUrl || null,
         downloadUrl: ex.downloadUrl || null,
         downloadLabel: cleanText(ex.downloadLabel || ""),
         extraDownloadUrls: Array.isArray(ex.extraDownloadUrls)

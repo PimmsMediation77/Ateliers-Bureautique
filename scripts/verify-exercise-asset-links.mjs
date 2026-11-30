@@ -45,7 +45,7 @@ function collectExerciseLinks(exercise) {
     });
   };
 
-  push("docxUrl", exercise.docxUrl, 0);
+  push("workFileUrl", exercise.workFileUrl, 0);
   push("downloadUrl", exercise.downloadUrl, 0);
 
   if (Array.isArray(exercise.extraDownloadUrls)) {

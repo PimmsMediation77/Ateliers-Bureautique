@@ -310,7 +310,6 @@ function createView() {
     exercisePickWorkFileBtn: new FakeNode("exercise-pick-workfile-btn"),
     exerciseOpenWorkFileBtn: new FakeNode("exercise-open-workfile-btn"),
     exerciseWorkFileBtn: new FakeNode("exercise-workfile-btn"),
-    exerciseDocxBtn: new FakeNode("exercise-workfile-btn"),
     exerciseDownloadBtn: new FakeNode("exercise-download-btn"),
     headerUser: null,
     progressStatus: "",
@@ -1002,7 +1001,7 @@ export async function registerControllerSessionContractTests({
     harness.model.getNeighbors = () => ({ prevId: "ex-000", nextId: "ex-002" });
     harness.model.getIsDone = (id) => id === "ex-001";
     harness.model.getExerciseById = (id) => id === "ex-001"
-      ? { id: "ex-001", moduleId: "theme-1", moduleName: "Theme 1", num: 1, title: "Exercice 1", docxUrl: "ex-001.xlsx" }
+      ? { id: "ex-001", moduleId: "theme-1", moduleName: "Theme 1", num: 1, title: "Exercice 1", workFileUrl: "ex-001.xlsx" }
       : null;
     harness.storage.supportsWorkFilePicker = () => true;
 
@@ -1018,7 +1017,7 @@ export async function registerControllerSessionContractTests({
         num: 1,
         title: "Exercice 1",
         preamble: "Avant de commencer",
-        docxUrl: "ex-001.xlsx",
+        workFileUrl: "ex-001.xlsx",
         stepHelp: [],
       },
       done: true,

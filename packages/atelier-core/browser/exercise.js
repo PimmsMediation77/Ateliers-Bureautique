@@ -93,7 +93,7 @@ function createAtelierExerciseRuntime(config = {}) {
         : { preamble: "", steps: model.getStepsForExercise(exercise) };
 
       const hasFiles = Boolean(
-        exercise.workFileUrl || exercise.docxUrl || exercise.downloadUrl
+        exercise.workFileUrl || exercise.downloadUrl
         || (exercise.extraDownloadUrls && exercise.extraDownloadUrls.length),
       );
       const steps = (stepsVm.steps || []).map(resolvePlaceholders);

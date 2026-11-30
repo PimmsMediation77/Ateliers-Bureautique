@@ -17,7 +17,7 @@
 ## Interprétation des énoncés / consignes
 
 - Lire le sens de l'énoncé source (page clic-formation ou équivalent) avant d'ajouter un fichier à télécharger.
-- Un exercice n'a **pas toujours** besoin de `docxUrl` / `downloadUrl`.
+- Un exercice n'a **pas toujours** besoin de `workFileUrl` / `downloadUrl`.
 - **Sans fichier** quand l'énoncé demande de créer depuis zéro (document vierge, dossiers, formes, saisie, personnalisation UI, etc.).
   Exemple : https://www.clic-formation.net/gerer-les-documents-dans-word/exercice-1.html
   (créer `Europe` / `france`, puis enregistrer un document en `.docx`, `.doc` et `.pdf`).

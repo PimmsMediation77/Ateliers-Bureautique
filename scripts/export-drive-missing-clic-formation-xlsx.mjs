@@ -187,7 +187,7 @@ function loadAppliedUrl(app, exerciseId, slot) {
   const data = readJson(structuredPath);
   const exercise = (data.exercises || []).find((item) => item.id === exerciseId);
   if (!exercise) return "";
-  if (slot === "docxUrl") return exercise.docxUrl || "";
+  if (slot === "workFileUrl") return exercise.workFileUrl || "";
   if (slot === "downloadUrl") return exercise.downloadUrl || "";
   return "";
 }
