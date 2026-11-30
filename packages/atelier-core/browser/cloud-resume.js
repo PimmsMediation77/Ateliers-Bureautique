@@ -67,8 +67,9 @@ function createAtelierCloudResumeRuntime(config = {}) {
       });
     },
 
-    // Renvoie l'exercice distant s'il est plus récent que la progression locale et différent
-    // du dernier exercice local ; sinon null. N'applique rien : c'est au contrôleur de le faire.
+    // Renvoie { exercise, done } si l'état distant est plus récent que la progression locale et
+    // apporte quelque chose (autre exercice, ou même exercice terminé ailleurs) ; sinon null.
+    // N'applique rien : c'est au contrôleur de le faire.
     async fetchRemoteExercise(session, localUpdatedAt) {
       const cfg = getConfig();
       const folderName = getFolderName(session);
@@ -99,9 +100,10 @@ function createAtelierCloudResumeRuntime(config = {}) {
       if (!exercise) return null;
       const remoteUpdatedAt = typeof entry.updatedAt === "string" ? entry.updatedAt : "";
       if (localUpdatedAt && remoteUpdatedAt && remoteUpdatedAt <= localUpdatedAt) return null;
+      const done = entry.done === true;
       const current = model.getLastExercise();
-      if (current && current.id === exercise.id) return null;
-      return exercise;
+      if (current && current.id === exercise.id && (!done || model.getIsDone(exercise.id))) return null;
+      return { exercise, done };
     },
   };
 }

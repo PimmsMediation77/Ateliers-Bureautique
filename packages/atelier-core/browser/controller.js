@@ -277,6 +277,22 @@ function createAtelierController(config = {}) {
       });
     }
 
+    // Onglet resté ouvert pendant qu'on travaillait sur un autre poste : au retour sur la page,
+    // on revérifie le dernier exercice distant (au plus une fois par minute).
+    if (typeof document !== "undefined" && typeof document.addEventListener === "function") {
+      document.addEventListener("visibilitychange", () => {
+        if (document.visibilityState !== "visible" || !this.isReady || !this.userSession) return;
+        if (Date.now() - (this.lastCloudPullAt || 0) < 60000) return;
+        let localUpdatedAt = "";
+        try {
+          localUpdatedAt = this.#extractProgressUpdatedAt(JSON.parse(this.model.exportProgressJson()));
+        } catch {
+          localUpdatedAt = "";
+        }
+        this.#pullCloudResume(this.userSession, localUpdatedAt).catch(() => {});
+      });
+    }
+
     this.#bootstrap().catch(() => {
       this.view.setHeaderUser("", "");
       this.view.setProgressStatus("Erreur d'initialisation utilisateur.");
@@ -815,16 +831,20 @@ function createAtelierController(config = {}) {
 
   // Reprise depuis n'importe quel poste : applique l'exercice trouvé par cloud-resume.js.
   async #pullCloudResume(session, localUpdatedAt) {
-    const exercise = await this.cloudResumeRuntime.fetchRemoteExercise(session, localUpdatedAt);
+    this.lastCloudPullAt = Date.now();
+    const remote = await this.cloudResumeRuntime.fetchRemoteExercise(session, localUpdatedAt);
     // L'utilisateur a pu changer de dossier pendant la requête.
-    if (!exercise || this.userSession !== session) return;
+    if (!remote || this.userSession !== session) return;
+    const { exercise, done } = remote;
 
     this.model.markExerciseOpened(exercise.id);
+    // Exercice terminé sur l'autre poste : on le coche aussi, pour proposer le suivant.
+    if (done && !this.model.getIsDone(exercise.id)) this.model.markExerciseDone(exercise.id, true);
     this.cloudResumeRuntime.markSynced(session);
     this.#saveProgress();
-    this.view.setProgressStatus(
-      `Dernier exercice retrouvé (autre poste) : Exercice ${exercise.num} - ${exercise.title}.`,
-    );
+    this.view.setProgressStatus(done
+      ? `Exercice terminé sur un autre poste : Exercice ${exercise.num} - ${exercise.title}.`
+      : `Dernier exercice retrouvé (autre poste) : Exercice ${exercise.num} - ${exercise.title}.`);
 
     const route = String(window.location.hash || "").replace(/^#/, "").split("/")[0];
     if (this.isReady && (!route || route === "home")) this.#renderHomePage();

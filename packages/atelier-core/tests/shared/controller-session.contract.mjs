@@ -1137,6 +1137,18 @@ export async function registerControllerSessionContractTests({
     assert.equal(harness.model.getLastExercise(), null);
   });
 
+  test("controller marks done an exercise finished on another computer", async () => {
+    const cloud = createCloudFetch({ exerciseId: "ex-001", updatedAt: "2026-06-25T10:00:00.000Z", done: true });
+    const harness = createCloudHarness(cloud);
+
+    harness.controller.init();
+    await flushAsyncWork(60);
+
+    assert.equal(harness.model.getLastExercise()?.id, "ex-001");
+    assert.deepEqual(harness.model.markedDone, [{ id: "ex-001", done: true }]);
+    assert.match(harness.view.progressStatus, /terminé sur un autre poste/);
+  });
+
   test("controller sends the last opened exercise to the cloud endpoint", async () => {
     const cloud = createCloudFetch(null);
     const harness = createCloudHarness(cloud, { hash: "#exercise/ex-001" });
