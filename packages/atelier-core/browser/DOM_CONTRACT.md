@@ -116,6 +116,7 @@ Source de verite : `SHARED_RUNTIME_SCRIPT_ORDER` dans `packages/atelier-core/run
 - `js/core/user-setup.js`
 - `js/core/progress.js`
 - `js/core/cloud-resume.js`
+- `js/core/alternate-progress.js`
 - `js/core/profile.js`
 - `js/core/controller.js`
 

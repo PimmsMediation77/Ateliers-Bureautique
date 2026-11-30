@@ -13,6 +13,7 @@ export const BROWSER_RUNTIME_MODULES = [
   "user-setup",
   "progress",
   "cloud-resume",
+  "alternate-progress",
   "profile",
   "view",
   "controller",
@@ -60,6 +61,7 @@ export const SHARED_RUNTIME_SCRIPT_ORDER = [
   "js/core/user-setup.js",
   "js/core/progress.js",
   "js/core/cloud-resume.js",
+  "js/core/alternate-progress.js",
   "js/core/profile.js",
   "js/core/controller.js",
 ];

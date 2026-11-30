@@ -17,6 +17,7 @@ const SHARED_CORE_FILES = [
   "user-setup.js",
   "progress.js",
   "cloud-resume.js",
+  "alternate-progress.js",
   "profile.js",
   "controller.js",
 ];
