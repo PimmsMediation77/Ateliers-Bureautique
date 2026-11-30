@@ -16,6 +16,7 @@ Application PowerPoint initialisee depuis le template Excel et alignee sur le so
 - `npm run powerpoint:test` depuis la racine
 - `npm test` depuis `apps/powerpoint`
 - `npm run powerpoint:build:data` regenere `data/exercises.js` a partir de `data/exercises.structured.json`
+- `npm run generate` -> genere `data/exercises.js`, `js/core/` et `css/core/` (non versionnes) ; a lancer apres un clone ou une modification de `packages/atelier-core`.
 - `npm run powerpoint:sync:app` copie l'application et les donnees vers `app/`
 
 ## Source de contenu

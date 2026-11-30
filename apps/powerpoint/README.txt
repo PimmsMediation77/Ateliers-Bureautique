@@ -20,6 +20,7 @@ Source editable des exercices :
 Flux standard :
 - modifier data/exercises.structured.json
 - npm run powerpoint:build:data -> regenere data/exercises.js pour le navigateur
+- npm run generate -> genere data/exercises.js, js/core/ et css/core/ (non versionnes) ; a lancer apres un clone ou une modification de packages/atelier-core.
 - npm run powerpoint:sync:app -> recopie les donnees vers app/data
 
 Scripts presents dans `scripts/` :

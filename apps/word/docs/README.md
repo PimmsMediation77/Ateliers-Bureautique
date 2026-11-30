@@ -32,6 +32,7 @@
 ## Commandes de maintenance
 
 - `npm run build:data` -> regenere `data/exercises.js` a partir de `data/exercises.structured.json`.
+- `npm run generate` -> genere `data/exercises.js`, `js/core/` et `css/core/` (non versionnes) ; a lancer apres un clone ou une modification de `packages/atelier-core`.
 - `npm test` -> execute les tests unitaires.
 - `npm run release` / `npm run release:first` -> versioning `standard-version` (depot git requis).
 - `npm run release:all` -> flux publication complet en Bash (tests + commit auto si worktree dirty + release + push tags).

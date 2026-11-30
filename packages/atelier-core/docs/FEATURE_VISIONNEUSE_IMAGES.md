@@ -35,7 +35,7 @@ Un clic sur une vignette (énoncé, résultat attendu, images illustratives) ouv
 - `apps/*/index.html` : balisage `#image-modal.image-viewer` (les identifiants `image-modal-*` sont conservés).
 - `apps/*/styles.css` : bloc « Visionneuse d'images » (classes `.image-viewer-*`, `.is-detached`, `#exercise-steps > li.is-current-step`), basé sur les variables de thème `--accent`, `--accent-soft`, `--panel`, `--line`.
 
-Après modification : `npm run apps:sync` à la racine, puis `npm run runtime:validate`.
+Après modification : `npm run apps:sync` à la racine (regénère `js/core/` et `app/` des 3 ateliers), puis `npm run <app>:test`.
 
 ## Historique
 

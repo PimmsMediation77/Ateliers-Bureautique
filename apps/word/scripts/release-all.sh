@@ -9,7 +9,7 @@ ensure_git_on_main
 
 npm run test
 
-# Synchroniser js/core et index.html (et regenerer app/, non versionne) avant de committer
+# Synchroniser index.html (et regenerer exercises.js, js/core/, css/core/ et app/, non versionnes) avant de committer
 npm run sync:app
 
 if [[ -n "$(git status --porcelain)" ]]; then

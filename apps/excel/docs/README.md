@@ -11,6 +11,7 @@ Application Excel initialisee depuis le template Word.
 - `npm run excel:test` depuis la racine
 - `npm test` depuis `apps/excel`
 - `npm run excel:build:data` regenere `data/exercises.js` a partir de `data/exercises.structured.json`
+- `npm run generate` -> genere `data/exercises.js`, `js/core/` et `css/core/` (non versionnes) ; a lancer apres un clone ou une modification de `packages/atelier-core`.
 - `npm run excel:sync:app` copie l'application et les donnees vers `app/`
 
 ## Source de contenu

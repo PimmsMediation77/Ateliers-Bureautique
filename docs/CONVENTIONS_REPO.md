@@ -13,11 +13,11 @@ Ce document fixe ce qui doit etre :
 
 ### Sources canoniques
 
-- `apps/*/data/` hors `app/`
-- `apps/*/js/` hors `app/`
-- `apps/*/index.html`
+- `apps/*/data/` sauf `exercises.js` (genere)
+- `apps/*/js/app-config.js` (le reste de `js/` est genere)
+- `apps/*/index.html` (le bloc de scripts partages est mis a jour par `sync:app`)
 - `apps/*/styles.css`
-- `apps/*/styles-redesign-v2.css` (specificites de l'atelier ; la base commune est dans `packages/atelier-core/browser/styles/`, copiee en `apps/*/css/core/`)
+- `apps/*/styles-redesign-v2.css` (specificites de l'atelier ; la base commune est dans `packages/atelier-core/browser/styles/`)
 - `apps/*/deployment-config.json`
 - `apps/*/releases/`
 - `apps/*/README.txt`
@@ -38,9 +38,16 @@ Ce dossier est ignore par Git depuis le 2026-11-04. Il est genere par `npm run a
 - en CI, dans `deploy.yml`, avant la publication GitHub Pages ;
 - en local, pour l'apercu (`pages:preview`) ou pour copier la version distribuable sur un poste.
 
+### Fichiers de travail generes (non versionnes)
+
+- `apps/*/js/core/` et `apps/*/css/core/` : copies de `packages/atelier-core/browser/` (liste dans `runtime-contract.mjs`)
+- `apps/*/data/exercises.js` : `exercises.structured.json` enveloppe pour le navigateur
+
+Ignores par Git depuis le 2026-11-30. Generes par `npm run apps:generate` (ou `npm --prefix apps/<app> run generate`), et automatiquement par `npm test` et `sync:app`. Apres un clone, les generer avant d'ouvrir un `index.html`.
+
 ## A regenerer plutot qu'editer a la main
 
-- `apps/*/data/exercises.js`
+- `apps/*/data/exercises.js`, `apps/*/js/core/*`, `apps/*/css/core/*`
 - `apps/*/app/data/*`
 - `apps/*/app/js/*`
 - `apps/*/app/index.html`
@@ -57,6 +64,7 @@ Ce dossier est ignore par Git depuis le 2026-11-04. Il est genere par `npm run a
 - `logs/`
 - `**/logs/`
 - `apps/*/app/` (genere)
+- `apps/*/js/core/`, `apps/*/css/core/`, `apps/*/data/exercises.js` (generes)
 - fichiers temporaires locaux
 - exports intermediaires recreables non documentes
 

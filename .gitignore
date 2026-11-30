@@ -9,3 +9,7 @@ Thumbs.db
 .pages-preview/
 downloads-assets-source/
 apps/*/app/
+# Generes depuis packages/atelier-core et exercises.structured.json (npm run apps:generate)
+apps/*/js/core/
+apps/*/css/core/
+apps/*/data/exercises.js

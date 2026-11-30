@@ -102,14 +102,20 @@ Ce document liste les éléments HTML minimaux attendus par le runtime partagé 
 
 ## Ordre de chargement des scripts partages
 
+Source de verite : `SHARED_RUNTIME_SCRIPT_ORDER` dans `packages/atelier-core/runtime-contract.mjs` (le bloc `<script>` de chaque `index.html` en est regenere par `sync:app`).
+
 - `js/core/home.js`
 - `js/core/themes.js`
+- `js/core/exercise.js`
+- `js/core/route.js`
+- `js/core/ui-events.js`
 - `js/core/persistence.js`
 - `js/core/session.js`
 - `js/core/workfile.js`
 - `js/core/reminder-modal.js`
 - `js/core/user-setup.js`
 - `js/core/progress.js`
+- `js/core/cloud-resume.js`
 - `js/core/profile.js`
 - `js/core/controller.js`
 

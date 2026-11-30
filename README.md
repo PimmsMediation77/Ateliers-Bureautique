@@ -23,8 +23,8 @@ Depuis la racine (`<app>` = `word`, `excel` ou `powerpoint`) :
 |--------|----------|
 | Tests du socle | `npm run core:test` |
 | Tests d'un atelier (runtime + encodage + tests) | `npm run <app>:test` |
-| Copies du runtime alignees sur le core | `npm run runtime:validate` |
-| Regenerer `exercises.js` depuis le JSON structure | `npm run <app>:build:data` |
+| Generer les fichiers non versionnes (`exercises.js`, `js/core/`, `css/core/`) apres un clone ou une modification du core | `npm run apps:generate` (ou `npm --prefix apps/<app> run generate`) |
+| Regenerer seulement `exercises.js` depuis le JSON structure | `npm run <app>:build:data` |
 | Regenerer `app/` d'un atelier / des trois | `npm run <app>:sync:app` / `npm run apps:sync` |
 | Tout regenerer et valider (donnees + `app/`) | `npm run "do sync"` |
 | Verifier `app/` | `npm run <app>:validate:app-sync` |
@@ -57,7 +57,7 @@ Depuis `apps/<app>`, les commandes locales restent disponibles (`npm test`, `npm
 
 Le socle commun vit maintenant dans `packages/atelier-core` :
 
-- `browser/` : runtime navigateur partage, synchronise vers `apps/*/js/core/` ; `browser/styles/` : CSS commun, synchronise vers `apps/*/css/core/`
+- `browser/` : runtime navigateur partage, copie dans `apps/*/js/core/` ; `browser/styles/` : CSS commun, copie dans `apps/*/css/core/` (copies generees, non versionnees)
 - `scripts/` : sync, validation, release et helpers de build communs
 - `tests/shared/` : contrats de test reutilises par les trois ateliers
 - `cloud-resume/` : script Google de reprise depuis n'importe quel poste (hors runtime navigateur)
@@ -101,11 +101,12 @@ Travail en cours : [TODO.md](TODO.md) (pas de la documentation durable).
 - `docs/` contient la documentation durable du projet.
 - `reports/` contient les inventaires, exports et rapports regenerables.
 - `apps/*/app/` contient la version distribuable/publiee de chaque atelier ; il est **genere** (`npm run apps:sync`) et n'est plus versionne.
+- `apps/*/js/core/`, `apps/*/css/core/` et `apps/*/data/exercises.js` sont aussi **generes** (`npm run apps:generate`, inclus dans `npm test` et `sync:app`) et non versionnes : apres un clone, lancer `npm run apps:generate` avant d'ouvrir un `index.html`.
 - `apps/*/README.txt` documente la source de travail et le flux de developpement.
 - `apps/*/README-app.txt` documente la version distribuable et son usage cote poste utilisateur ; il est copie en `app/README.txt`.
 
 Le dossier `apps/*/app/` ne doit jamais etre modifie a la main : il est ignore par Git et regenere en CI avant chaque deploiement.
-La source canonique reste `apps/*/{data,js,index.html,styles*.css,releases/,README-app.txt}` puis `npm run <app>:sync:app` recopie les elements publies vers `app/`.
+La source canonique reste `apps/*/{data/exercises.structured.json,data/assets,js/app-config.js,index.html,styles*.css,releases/,README-app.txt}` et `packages/atelier-core/browser/`, puis `npm run <app>:sync:app` recopie les elements publies vers `app/`.
 
 La politique detaillee de versionnement et de generation est documentee dans `docs/CONVENTIONS_REPO.md`.
 
@@ -150,7 +151,7 @@ Code partage :
 Donnees d'exercices (meme flux pour les 3 ateliers) :
 
 - la source editable est `apps/<app>/data/exercises.structured.json`
-- `npm run <app>:build:data` regenere `apps/<app>/data/exercises.js`
+- `npm run <app>:build:data` regenere `apps/<app>/data/exercises.js` (non versionne ; aussi fait par `npm test` et `sync:app`)
 - `npm run <app>:sync:app` copie les donnees et fichiers distribues vers `apps/<app>/app`
 
 ## Scripts par app
@@ -169,5 +170,4 @@ Etat par atelier :
 
 ## Evolutions envisagees
 
-- Generer aussi `apps/*/js/core/`, `apps/*/css/core/` et `apps/*/data/exercises.js` en CI, comme `app/` (voir [docs/AUDIT_RESTANT.md](docs/AUDIT_RESTANT.md)).
-- `packages/*` : autres codes communs a extraire au besoin.
+- `packages/*` : autres codes communs a extraire au besoin (voir aussi [docs/AUDIT_RESTANT.md](docs/AUDIT_RESTANT.md)).

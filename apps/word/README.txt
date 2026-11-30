@@ -21,11 +21,12 @@ Structure
 - js/storage.js
 - js/app.js
 - data/exercises.structured.json
-- data/exercises.js
+- data/exercises.js (genere, non versionne)
 - scripts/
 - tests/
 
 Utilisation
+0) Apres un clone : npm run generate (cree data/exercises.js, js/core/ et css/core/, non versionnes).
 1) Ouvrir index.html dans le navigateur.
 2) Aller sur Themes et lancer un exercice.
 3) Suivre les etapes, telecharger le .docx si besoin, comparer avec les images.
@@ -37,6 +38,7 @@ Utilisation
 
 Scripts npm
 - npm run build:data -> regenere data/exercises.js pour le navigateur a partir de data/exercises.structured.json.
+- npm run generate -> genere data/exercises.js, js/core/ et css/core/ (non versionnes) ; a lancer apres un clone ou une modification de packages/atelier-core.
 - npm run repair:encoding -> corrige automatiquement les chaines en mojibake dans les donnees.
 - npm run validate:encoding -> verifie parse JSON/JS, absence BOM et absence de mojibake.
 - npm test -> lance les tests unitaires.

@@ -42,7 +42,7 @@ La note `ARCHITECTURE_VERSION_CONNECTEE.md` documente aussi l'etat reel de la V1
 
 ## Regles de maintenance
 
-- Ne pas modifier directement `apps/*/js/core/*` ni `apps/*/css/core/*` sauf urgence ponctuelle, car ces fichiers sont regeneres
+- Ne jamais modifier `apps/*/js/core/*` ni `apps/*/css/core/*` : ce sont des copies generees et non versionnees (`npm run apps:generate`), ecrasees a chaque `npm test` / `sync:app`
 - Une regle CSS identique dans les 3 ateliers va dans `browser/styles/` ; ne pas la recopier dans les `styles*.css` des ateliers
 - Toute evolution du HTML partage doit rester compatible avec [DOM_CONTRACT.md](./browser/DOM_CONTRACT.md)
 - Si un comportement diverge entre apps, privilegier `app-config.js` avant de dupliquer du code runtime
