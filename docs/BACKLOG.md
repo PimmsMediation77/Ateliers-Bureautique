@@ -21,11 +21,6 @@ Autres backlogs, volontairement séparés :
 - Reste : `controller.js` fait encore ~1 440 lignes et `view.js` ~1 890 (voir audit du 2026-11-27, §4).
 - Critère de fin : chaque sous-domaine (utilisateur, reprise/navigation, progression, fichier de travail) dans son module, comportement inchangé.
 
-### 11 - Documenter l'ajout d'un nouvel atelier (P3, reprend la fin de l'issue 10)
-
-- Le mécanisme existe : `js/app-config.js` + `deployment-config.json` + wrappers `scripts/*.mjs` + contrats de test partagés.
-- Reste : une fiche « Ajouter un atelier » (fichiers à copier, noms globaux, `runtime-contract`, tests, CI, `release-all.sh`), validée en relisant PowerPoint comme dernier atelier ajouté.
-
 ## Clos
 
 | # | Sujet | Preuve dans le dépôt |
@@ -38,3 +33,4 @@ Autres backlogs, volontairement séparés :
 | 7 | `atelier-core` source unique du runtime | `apps/*/js/core/` sont des copies générées, non versionnées (2026-11-30) |
 | 8 | Contrôle anti-dérive core / apps | plus de dérive possible : copies régénérées à chaque `npm test` et `sync:app` ; `validate:app-sync` en CI |
 | 10 | Configuration standard par atelier | `apps/*/js/app-config.js` + `deployment-config.json` ; la documentation d'ajout d'atelier passe dans l'issue 11 |
+| 11 | Documenter l'ajout d'un nouvel atelier | [AJOUTER_UN_ATELIER.md](AJOUTER_UN_ATELIER.md) (2026-11-30), établi en relisant l'ajout de PowerPoint |

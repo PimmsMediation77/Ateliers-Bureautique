@@ -77,6 +77,7 @@ Projet (`docs/`) :
 - [Synchronisation du dépôt](docs/SYNCHRONISATION_DEPOT.md)
 - [Assets de téléchargement](docs/ASSETS_TELECHARGEMENTS.md)
 - [Gestion actif / inactif](docs/GESTION_ACTIF_INACTIF.md)
+- [Ajouter un atelier](docs/AJOUTER_UN_ATELIER.md) — liste de contrôle des fichiers à copier et des listes d'ateliers à compléter
 - [Backlog transverse](docs/BACKLOG.md)
 - [Suivi des audits](docs/AUDIT_RESTANT.md) — renvoie au dernier audit structurel
 - [Revue des exercices (2026-10-23)](docs/REVUE_EXERCICES_2026-10-23.md)
