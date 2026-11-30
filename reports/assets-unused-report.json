@@ -1,15 +1,10 @@
 {
-  "generatedAt": "2026-11-30T09:53:57.963Z",
+  "generatedAt": "2026-11-30T14:20:40.969Z",
   "apps": {
     "word": {
-      "files": 474,
+      "files": 470,
       "references": 470,
-      "unused": [
-        "data/assets/word/avance-21-smart-art/word-ex-001.docx",
-        "data/assets/word/bases-03-saisir-du-texte/word-ex-001.docx",
-        "data/assets/word/bases-08-inserer-une-forme/word-ex-008.docx",
-        "data/assets/word/bases-12-inserer-une-image/word-ex-005-image-resultat.jpg"
-      ],
+      "unused": [],
       "missing": [],
       "duplicateGroups": [
         [
@@ -170,11 +165,9 @@
       ]
     },
     "powerpoint": {
-      "files": 45,
+      "files": 44,
       "references": 44,
-      "unused": [
-        "data/assets/powerpoint/bases-03-animations-et-quiz/powerpoint-ex-002.pptx"
-      ],
+      "unused": [],
       "missing": [],
       "duplicateGroups": []
     }
