@@ -1,94 +1,94 @@
-# Feature: Espace formateur (mode connecte)
+# Feature: Espace formateur (mode connecté)
 
 ## Objectif
 
-Donner au formateur une vue centralisee pour piloter le dispositif multi-postes :
+Donner au formateur une vue centralisée pour piloter le dispositif multi-postes :
 
 - consulter la liste des usagers ;
 - suivre les progressions Word / Excel / PowerPoint ;
-- lire les syntheses QCM / usabilite ;
-- activer ou desactiver des modules par usager.
+- lire les synthèses QCM / usabilité ;
+- activer ou désactiver des modules par usager.
 
-La source de verite est le **serveur local**. L'espace formateur ne lit pas les dossiers locaux des postes et ne fait pas de recuperation de fichiers a l'arrache.
+La source de vérité est le **serveur local**. L'espace formateur ne lit pas les dossiers locaux des postes et ne fait pas de récupération de fichiers à l'arrache.
 
-## Contexte et dependances
+## Contexte et dépendances
 
-Cette feature s'appuie sur la [version connectee](./ARCHITECTURE_VERSION_CONNECTEE.md).
+Cette feature s'appuie sur la [version connectée](./ARCHITECTURE_VERSION_CONNECTEE.md).
 
 Elle n'a de sens que si :
 
-1. un serveur local existe sur le reseau du site ;
-2. les ateliers fonctionnent en **mode connecte** pour les usagers concernes ;
-3. les progressions et feedbacks QCM sont deja pousses vers le serveur via le provider distant.
+1. un serveur local existe sur le réseau du site ;
+2. les ateliers fonctionnent en **mode connecté** pour les usagers concernés ;
+3. les progressions et feedbacks QCM sont déjà poussés vers le serveur via le provider distant.
 
-Documents lies :
+Documents liés :
 
-- [Architecture version connectee](./ARCHITECTURE_VERSION_CONNECTEE.md) — providers, mode local/connecte, sync snapshots, flags ;
-- [QCM et rapport d'usabilite](./FEATURE_QCM_USABILITE.md) — modele `feedback` et heuristiques de rapport ;
-- [Gestion actif / inactif](../../../docs/GESTION_ACTIF_INACTIF.md) — masquage global fichier (complementaire, pas remplace en mode local).
+- [Architecture version connectée](./ARCHITECTURE_VERSION_CONNECTEE.md) — providers, mode local/connecté, sync snapshots, flags ;
+- [QCM et rapport d'usabilité](./FEATURE_QCM_USABILITE.md) — modèle `feedback` et heuristiques de rapport ;
+- [Gestion actif / inactif](../../../docs/GESTION_ACTIF_INACTIF.md) — masquage global fichier (complémentaire, pas remplacé en mode local).
 
-### Etat actuel du produit
+### État actuel du produit
 
-| Element | Etat |
+| Élément | État |
 |---------|------|
-| Ateliers apprenant local-first | Livre |
-| QCM + rapport par usager (dossier local) | Livre |
-| `deployment-config.json` + flags `trainerAdmin`, `centralUserDirectory`, `remoteProgressSync` | Present, desactives |
-| Serveur local + API | Non livre |
-| Providers local / remote | A finaliser |
+| Ateliers apprenant local-first | Livré |
+| QCM + rapport par usager (dossier local) | Livré |
+| `deployment-config.json` + flags `trainerAdmin`, `centralUserDirectory`, `remoteProgressSync` | Présent, désactivés |
+| Serveur local + API | Non livré |
+| Providers local / remote | À finaliser |
 | UI espace formateur | Absente |
 
-## Perimetre V1
+## Périmètre V1
 
 ### Inclus
 
 - page / application formateur distincte du parcours apprenant ;
-- lecture exclusive via API serveur (aucun File System Access cote formateur) ;
-- annuaire usagers : liste, creation, desactivation ;
+- lecture exclusive via API serveur (aucun File System Access côté formateur) ;
+- annuaire usagers : liste, création, désactivation ;
 - fiche usager : progression par atelier (`word`, `excel`, `powerpoint`) ;
-- synthese usabilite par usager (reprise des heuristiques QCM) ;
+- synthèse usabilité par usager (reprise des heuristiques QCM) ;
 - affectation de modules actifs par usager et par atelier ;
 - activation uniquement si serveur joignable et `features.trainerAdmin: true` ;
-- auth legere optionnelle (code formateur / reseau de confiance) — option A sans auth forte acceptable en V1 site interne.
+- auth légère optionnelle (code formateur / réseau de confiance) — option A sans auth forte acceptable en V1 site interne.
 
 ### Exclus (hors scope V1)
 
-- CMS d'edition du catalogue d'exercices (traite a part : [Admin catalogue](./FEATURE_ADMIN_CATALOGUE.md)) ;
-- planning / reservation d'ateliers ;
-- scan ou aggregation de dossiers `ProgressionAtelier` locaux ;
+- CMS d'édition du catalogue d'exercices (traité à part : [Admin catalogue](./FEATURE_ADMIN_CATALOGUE.md)) ;
+- planning / réservation d'ateliers ;
+- scan ou agrégation de dossiers `ProgressionAtelier` locaux ;
 - fusion automatique fine local ↔ serveur ;
-- synchronisation temps reel multi-postes ;
+- synchronisation temps réel multi-postes ;
 - authentification forte (SSO, comptes nominatifs complexes) ;
 - exposition internet du serveur ;
-- remplacement du mode local invite (il reste le chemin par defaut hors serveur).
+- remplacement du mode local invité (il reste le chemin par défaut hors serveur).
 
 ## Principes produits
 
-1. **Serveur = source de verite** en mode connecte ; le local n'est qu'un cache / secours pour l'apprenant.
-2. **Une session apprenant = une source** (local ou serveur), jamais les deux en ecriture parallele en V1.
-3. **Espace formateur = API only** ; pas de dependance au stockage navigateur du poste formateur.
-4. **Mode local intact** : sans serveur, l'atelier apprenant continue comme aujourd'hui ; l'espace formateur n'est pas propose.
-5. **Pas de recuperation magique** : seules les progressions synchronisees en mode connecte sont visibles.
+1. **Serveur = source de vérité** en mode connecté ; le local n'est qu'un cache / secours pour l'apprenant.
+2. **Une session apprenant = une source** (local ou serveur), jamais les deux en écriture parallèle en V1.
+3. **Espace formateur = API only** ; pas de dépendance au stockage navigateur du poste formateur.
+4. **Mode local intact** : sans serveur, l'atelier apprenant continue comme aujourd'hui ; l'espace formateur n'est pas proposé.
+5. **Pas de récupération magique** : seules les progressions synchronisées en mode connecté sont visibles.
 
 ## Parcours
 
-### Apprenant (prerequis d'alimentation)
+### Apprenant (prérequis d'alimentation)
 
-1. Le poste detecte le serveur (`healthcheck`).
-2. L'usager choisit **mode connecte** et un profil serveur.
-3. A chaque validation d'exercice + QCM, le client envoie le snapshot de progression.
-4. Les modules actifs eventuels viennent du serveur (`ModuleAssignment`).
+1. Le poste détecte le serveur (`healthcheck`).
+2. L'usager choisit **mode connecté** et un profil serveur.
+3. À chaque validation d'exercice + QCM, le client envoie le snapshot de progression.
+4. Les modules actifs éventuels viennent du serveur (`ModuleAssignment`).
 
-Sans cette etape, la fiche formateur reste vide ou incomplete pour cet usager.
+Sans cette étape, la fiche formateur reste vide ou incomplète pour cet usager.
 
 ### Formateur
 
-1. Ouvre l'espace formateur (URL dediee ou entree protegee).
-2. Verifie que le serveur est joignable ; sinon message bloquant clair.
+1. Ouvre l'espace formateur (URL dédiée ou entrée protégée).
+2. Vérifie que le serveur est joignable ; sinon message bloquant clair.
 3. Consulte la liste des usagers.
-4. Ouvre une fiche : progression, historique recent, synthese QCM.
+4. Ouvre une fiche : progression, historique récent, synthèse QCM.
 5. Ajuste si besoin les modules actifs pour un usager / atelier.
-6. (Optionnel V1.1) exporte une synthese multi-usagers.
+6. (Optionnel V1.1) exporte une synthèse multi-usagers.
 
 ## Architecture
 
@@ -109,29 +109,29 @@ Poste formateur
 
 ### Couches client
 
-| Couche | Role |
+| Couche | Rôle |
 |--------|------|
-| `localStorageProvider` (existant evolue) | Dossier utilisateur File System Access |
+| `localStorageProvider` (existant évolué) | Dossier utilisateur File System Access |
 | `remoteSyncProvider` | HTTP vers serveur local |
 | Orchestrateur de mode | Healthcheck, choix provider, exposition du statut |
-| Runtime ateliers | Inchange fonctionnellement ; persistance via facade |
+| Runtime ateliers | Inchangé fonctionnellement ; persistance via façade |
 | UI formateur | Nouveau front ; consomme uniquement l'API admin / lecture |
 
-L'espace formateur ne reutilise pas `createAtelierFileStorage` pour ses donnees metier.
+L'espace formateur ne réutilise pas `createAtelierFileStorage` pour ses données métier.
 
-### Emplacement recommande dans le monorepo
+### Emplacement recommandé dans le monorepo
 
-| Piece | Emplacement |
+| Pièce | Emplacement |
 |-------|-------------|
 | Providers / orchestrateur | `packages/atelier-core/browser/` |
-| Contrat API / types partages (si besoin) | `packages/atelier-core/` ou package serveur |
-| Serveur local | nouveau package (ex. `packages/atelier-server`) — a creer |
-| UI formateur | `pages/formateur/` (portail) ou HTML partage sync vers les apps |
+| Contrat API / types partagés (si besoin) | `packages/atelier-core/` ou package serveur |
+| Serveur local | nouveau package (ex. `packages/atelier-server`) — à créer |
+| UI formateur | `pages/formateur/` (portail) ou HTML partagé sync vers les apps |
 | Activation | `apps/*/deployment-config.json` (et copies `app/`) |
 
-## Modele de donnees
+## Modèle de données
 
-Alignement avec la version connectee.
+Alignement avec la version connectée.
 
 ### User
 
@@ -151,7 +151,7 @@ Alignement avec la version connectee.
 
 ### ProgressSnapshot
 
-Reprend le contrat progression v3 deja utilise cote client :
+Reprend le contrat progression v3 déjà utilisé côté client :
 
 ```json
 {
@@ -176,11 +176,11 @@ Reprend le contrat progression v3 deja utilise cote client :
 }
 ```
 
-Regles de sync V1 (snapshots) :
+Règles de sync V1 (snapshots) :
 
-- le client envoie l'etat complet par `appId` ;
-- le serveur remplace si `updatedAt` client est plus recent ;
-- pas de fusion fine champ a champ en V1.
+- le client envoie l'état complet par `appId` ;
+- le serveur remplace si `updatedAt` client est plus récent ;
+- pas de fusion fine champ à champ en V1.
 
 ### ModuleAssignment
 
@@ -194,17 +194,17 @@ Regles de sync V1 (snapshots) :
 }
 ```
 
-- si aucune assignment : politique par defaut documentee cote serveur (ex. tous les modules actifs du catalogue, hors overrides globaux deploiement) ;
-- `allowedThemes` optionnel ; absence = tous les themes autorises pour cet `appId` si `enabled: true`.
+- si aucune assignment : politique par défaut documentée côté serveur (ex. tous les modules actifs du catalogue, hors overrides globaux déploiement) ;
+- `allowedThemes` optionnel ; absence = tous les thèmes autorisés pour cet `appId` si `enabled: true`.
 
 ### UsabilityReport (vue serveur)
 
-Peut etre :
+Peut être :
 
-- derive a la volee depuis `ProgressSnapshot.feedback`, ou
-- materialise via `POST .../usability-reports`.
+- dérivé à la volée depuis `ProgressSnapshot.feedback`, ou
+- matérialisé via `POST .../usability-reports`.
 
-La vue formateur V1 peut se contenter du derive depuis `feedback` pour eviter un double stockage.
+La vue formateur V1 peut se contenter du dérivé depuis `feedback` pour éviter un double stockage.
 
 ## API
 
@@ -212,29 +212,29 @@ Protocole : HTTP JSON sur le LAN.
 
 ### Commun (apprenant + formateur)
 
-| Methode | Chemin | Role |
+| Méthode | Chemin | Rôle |
 |---------|--------|------|
-| `GET` | `/health` | Disponibilite serveur |
-| `GET` | `/config/client` | Capacites (mode connecte, apps, label structure) |
-| `GET` | `/users` | Liste usagers actifs (selection profil) |
-| `GET` | `/users/:id` | Detail usager |
-| `GET` | `/users/:id/modules` | Modules autorises |
+| `GET` | `/health` | Disponibilité serveur |
+| `GET` | `/config/client` | Capacités (mode connecté, apps, label structure) |
+| `GET` | `/users` | Liste usagers actifs (sélection profil) |
+| `GET` | `/users/:id` | Détail usager |
+| `GET` | `/users/:id/modules` | Modules autorisés |
 | `GET` | `/users/:id/progress?appId=` | Snapshot progression |
-| `PUT` | `/users/:id/progress?appId=` | Remplacement snapshot si plus recent |
-| `POST` | `/users/:id/usability-reports?appId=` | Optionnel si materialisation separee |
+| `PUT` | `/users/:id/progress?appId=` | Remplacement snapshot si plus récent |
+| `POST` | `/users/:id/usability-reports?appId=` | Optionnel si matérialisation séparée |
 
 ### Admin formateur
 
-| Methode | Chemin | Role |
+| Méthode | Chemin | Rôle |
 |---------|--------|------|
-| `GET` | `/admin/users` | Liste complete (y compris disabled) |
-| `POST` | `/admin/users` | Creation |
-| `PATCH` | `/admin/users/:id` | Mise a jour (nom, status, …) |
+| `GET` | `/admin/users` | Liste complète (y compris disabled) |
+| `POST` | `/admin/users` | Création |
+| `PATCH` | `/admin/users/:id` | Mise à jour (nom, status, …) |
 | `PUT` | `/admin/users/:id/modules` | Remplacement des assignments |
-| `GET` | `/admin/users/:id/progress?appId=` | Alias lecture (ou reutiliser `GET /users/...`) |
-| `GET` | `/admin/progress-summary` | Optionnel V1.1 — agregat multi-usagers |
+| `GET` | `/admin/users/:id/progress?appId=` | Alias lecture (ou réutiliser `GET /users/...`) |
+| `GET` | `/admin/progress-summary` | Optionnel V1.1 — agrégat multi-usagers |
 
-Reponse type `/config/client` :
+Réponse type `/config/client` :
 
 ```json
 {
@@ -248,19 +248,19 @@ Reponse type `/config/client` :
 
 ## UI formateur V1
 
-### Entree
+### Entrée
 
-- URL dediee recommandee : `pages/formateur/` (ou equivalent deploye) ;
-- alternative : route protegee dans le portail ;
+- URL dédiée recommandée : `pages/formateur/` (ou équivalent déployé) ;
+- alternative : route protégée dans le portail ;
 - visible seulement si `trainerAdmin` + serveur OK ;
-- sinon message : serveur indisponible / feature desactivee.
+- sinon message : serveur indisponible / feature désactivée.
 
-### Ecrans
+### Écrans
 
 #### 1. Accueil / statut
 
 - label structure ;
-- etat serveur ;
+- état serveur ;
 - nombre d'usagers actifs ;
 - liens vers liste usagers.
 
@@ -270,35 +270,35 @@ Colonnes minimales :
 
 - nom / initiales ;
 - statut ;
-- derniere activite (`updatedAt` max des snapshots) ;
-- actions : ouvrir fiche, desactiver.
+- dernière activité (`updatedAt` max des snapshots) ;
+- actions : ouvrir fiche, désactiver.
 
-Actions : creer un usager.
+Actions : créer un usager.
 
 #### 3. Fiche usager
 
 Onglets ou sections par `appId` :
 
-- exercices completes / total visible ;
+- exercices complétés / total visible ;
 - dernier exercice ;
-- courbe ou compteurs simples (reutiliser les notions de la page Progression) ;
-- bloc usabilite :
+- courbe ou compteurs simples (réutiliser les notions de la page Progression) ;
+- bloc usabilité :
   - total feedbacks ;
-  - moyennes difficulte / clarte / autonomie ;
-  - exercices a surveiller ;
+  - moyennes difficulté / clarté / autonomie ;
+  - exercices à surveiller ;
   - dernier feedback.
 
 #### 4. Modules
 
-- liste des themes/modules du catalogue de l'atelier selectionne ;
-- cases a cocher / toggles par usager ;
+- liste des thèmes/modules du catalogue de l'atelier sélectionné ;
+- cases à cocher / toggles par usager ;
 - sauvegarde via `PUT /admin/users/:id/modules`.
 
-Note : le masquage global `availability-overrides.js` reste un levier deploiement contenu ; l'assignment serveur est le levier **par usager** en mode connecte.
+Note : le masquage global `availability-overrides.js` reste un levier déploiement contenu ; l'assignment serveur est le levier **par usager** en mode connecté.
 
 ## Configuration
 
-Fichier editable existant : `deployment-config.json`.
+Fichier éditable existant : `deployment-config.json`.
 
 ```json
 {
@@ -323,113 +323,113 @@ Fichier editable existant : `deployment-config.json`.
 }
 ```
 
-| Flag | Role pour cette feature |
+| Flag | Rôle pour cette feature |
 |------|-------------------------|
-| `server.enabled` | Autorise la detection / usage serveur |
+| `server.enabled` | Autorise la détection / usage serveur |
 | `remoteProgressSync` | Les ateliers poussent/lisent la progression distante |
-| `centralUserDirectory` | Selection profil depuis l'annuaire serveur |
+| `centralUserDirectory` | Sélection profil depuis l'annuaire serveur |
 | `trainerAdmin` | Affiche / autorise l'espace formateur |
 
-Activer `trainerAdmin` sans `remoteProgressSync` ni serveur est un etat invalide : l'UI doit refuser de promettre des donnees.
+Activer `trainerAdmin` sans `remoteProgressSync` ni serveur est un état invalide : l'UI doit refuser de promettre des données.
 
-## Strategie d'authentification V1
+## Stratégie d'authentification V1
 
-Recommandation alignee version connectee : **option A**.
+Recommandation alignée version connectée : **option A**.
 
 - Apprenant : choisit son profil dans la liste serveur (friction minimale).
-- Formateur : acces admin sur le LAN ; code PIN simple optionnel si besoin.
+- Formateur : accès admin sur le LAN ; code PIN simple optionnel si besoin.
 - Pas de SSO en V1.
-- Confidentialite : adapter si le site exige un cloisonnement plus fort (alors option B avant mise en prod).
+- Confidentialité : adapter si le site exige un cloisonnement plus fort (alors option B avant mise en prod).
 
-## Feuille de route d'implementation
+## Feuille de route d'implémentation
 
-Ordre impose (l'UI formateur en dernier).
+Ordre imposé (l'UI formateur en dernier).
 
 ### Phase 0 — Contrats
 
-- figer les schemas `User`, `ProgressSnapshot`, `ModuleAssignment` ;
-- documenter les codes erreur HTTP et la regle `updatedAt` ;
-- etendre le contrat DOM / routes si l'UI est dans le runtime partage.
+- figer les schémas `User`, `ProgressSnapshot`, `ModuleAssignment` ;
+- documenter les codes erreur HTTP et la règle `updatedAt` ;
+- étendre le contrat DOM / routes si l'UI est dans le runtime partagé.
 
 ### Phase 1 — Serveur minimal
 
 - `GET /health`, `GET /config/client` ;
 - CRUD usagers basique ;
 - `GET/PUT` progress par `userId` + `appId` ;
-- stockage serveur simple (SQLite ou fichiers JSON versionnes cote serveur).
+- stockage serveur simple (SQLite ou fichiers JSON versionnés côté serveur).
 
-### Phase 2 — Provider remote + mode connecte apprenant
+### Phase 2 — Provider remote + mode connecté apprenant
 
 - abstraire `loadProgress` / `saveProgress` / modules dans `atelier-core` ;
-- brancher healthcheck + choix local / connecte ;
-- valider qu'un exercice termine en mode connecte apparait bien cote serveur.
+- brancher healthcheck + choix local / connecté ;
+- valider qu'un exercice terminé en mode connecté apparaît bien côté serveur.
 
 ### Phase 3 — Espace formateur lecture seule
 
-- liste + fiche usager + synthese QCM ;
+- liste + fiche usager + synthèse QCM ;
 - flag `trainerAdmin` ;
-- aucun write admin encore (sauf eventuellement creation usager si absente du flux apprenant).
+- aucun write admin encore (sauf éventuellement création usager si absente du flux apprenant).
 
 ### Phase 4 — Pilotage
 
 - `PUT` modules par usager ;
-- creation / desactivation usagers depuis l'UI ;
+- création / désactivation usagers depuis l'UI ;
 - export CSV / JSON multi-usagers (V1.1 acceptable).
 
-### Critere de done V1
+### Critère de done V1
 
-- un usager termine un exercice en mode connecte sur le poste A ;
+- un usager termine un exercice en mode connecté sur le poste A ;
 - le formateur voit la progression et le QCM sur le poste B sans ouvrir de dossier fichier ;
-- un module desactive pour cet usager n'apparait plus dans son atelier connecte ;
-- sans serveur, les ateliers restent utilisables en local et l'espace formateur affiche un etat indisponible.
+- un module désactivé pour cet usager n'apparaît plus dans son atelier connecté ;
+- sans serveur, les ateliers restent utilisables en local et l'espace formateur affiche un état indisponible.
 
 ## Choix techniques
 
-- mutualiser la logique de rapport QCM (heuristiques deja dans le modele client) : calcul cote serveur **ou** reutilisation d'une fonction partagee alimentee par le snapshot ;
+- mutualiser la logique de rapport QCM (heuristiques déjà dans le modèle client) : calcul côté serveur **ou** réutilisation d'une fonction partagée alimentée par le snapshot ;
 - ne pas coupler l'UI formateur au `controller` apprenant ;
-- snapshots complets plutot que patchs granulaires en V1 ;
+- snapshots complets plutôt que patchs granulaires en V1 ;
 - serveur LAN uniquement ; internet non requis ;
-- conserver les fichiers locaux en mode non connecte pour ne pas casser l'existant.
+- conserver les fichiers locaux en mode non connecté pour ne pas casser l'existant.
 
 ## Risques et mitigations
 
 | Risque | Mitigation |
 |--------|------------|
-| UI formateur vide car usagers restent en local | UX claire : mode connecte requis ; doc exploitation site |
-| Confusion profil local vs serveur | Libelles explicites + statut de mode permanent |
-| Ecrasement de progression | Regle `updatedAt` ; une source active par session |
+| UI formateur vide car usagers restent en local | UX claire : mode connecté requis ; doc exploitation site |
+| Confusion profil local vs serveur | Libellés explicites + statut de mode permanent |
+| Écrasement de progression | Règle `updatedAt` ; une source active par session |
 | Feature flag partiel | Guard : `trainerAdmin` implique serveur + sync |
-| Perimetre qui derive vers un CMS | Hors scope explicite ; contenu reste Git / overrides |
-| Securite LAN trop ouverte | PIN formateur ; pas d'exposition WAN |
+| Périmètre qui dérive vers un CMS | Hors scope explicite ; contenu reste Git / overrides |
+| Sécurité LAN trop ouverte | PIN formateur ; pas d'exposition WAN |
 
 ## Exploitation site (cible)
 
-1. Deployer le serveur local sur une machine du site.
+1. Déployer le serveur local sur une machine du site.
 2. Renseigner `server.baseUrl` dans les `deployment-config.json` des ateliers.
 3. Activer `remoteProgressSync`, `centralUserDirectory`, `trainerAdmin`.
-4. Former les mediateurs : usagers en mode connecte pendant les ateliers suivis.
+4. Former les médiateurs : usagers en mode connecté pendant les ateliers suivis.
 5. Ouvrir l'espace formateur sur le poste d'animation.
 
-## Hors scope rappelle et suites
+## Hors scope rappelé et suites
 
 ### V1.1
 
-- `GET /admin/progress-summary` (agregat multi-usagers, par exercice / theme) ;
-- export consolide ;
-- filtre usabilite par theme (lien QCM V1.1).
+- `GET /admin/progress-summary` (agrégat multi-usagers, par exercice / thème) ;
+- export consolidé ;
+- filtre usabilité par thème (lien QCM V1.1).
 
 ### V2
 
 - auth formateur plus stricte ;
 - tableaux de bord comparatifs entre usagers ;
 - historique d'assignments ;
-- eventuellement materialisation avancee des rapports.
+- éventuellement matérialisation avancée des rapports.
 
 ### Explicitement non retenu
 
-- recuperation a l'arrache des dossiers locaux ;
-- dependance a un partage SMB comme source de verite de l'UI formateur (un partage peut exister pour d'autres usages fichier, mais ce n'est pas le backend de cette feature).
+- récupération à l'arrache des dossiers locaux ;
+- dépendance à un partage SMB comme source de vérité de l'UI formateur (un partage peut exister pour d'autres usages fichier, mais ce n'est pas le backend de cette feature).
 
-## Resume
+## Résumé
 
-L'espace formateur est le **dernier maillon** de la chaine connectee : serveur + sync apprenant d'abord, puis UI admin en lecture/pilotage sur API. Il transforme des progressions et QCM deja centralises en outil de suivi de site, sans casser le mode local autonome.
+L'espace formateur est le **dernier maillon** de la chaîne connectée : serveur + sync apprenant d'abord, puis UI admin en lecture/pilotage sur API. Il transforme des progressions et QCM déjà centralisés en outil de suivi de site, sans casser le mode local autonome.

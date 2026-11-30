@@ -1,19 +1,19 @@
-# Architecture cible - version connectee
+# Architecture cible - version connectée
 
-Cette note decrit une evolution de l'application vers un mode hybride :
+Cette note décrit une évolution de l'application vers un mode hybride :
 
-- mode local sans inscription, disponible meme sans serveur
-- mode connecte, active quand un serveur local est joignable
+- mode local sans inscription, disponible même sans serveur
+- mode connecté, activé quand un serveur local est joignable
 - bascule progressive sans casser l'architecture actuelle
 
-L'objectif est de conserver la simplicite actuelle pour un usage autonome, tout en ajoutant une source de verite partagee quand l'environnement reseau le permet.
+L'objectif est de conserver la simplicité actuelle pour un usage autonome, tout en ajoutant une source de vérité partagée quand l'environnement réseau le permet.
 
 ## Objectifs
 
 - centraliser la gestion des utilisateurs et des modules actifs
 - partager la progression entre plusieurs postes
 - conserver un mode local complet pour les usages sans compte
-- detecter si le mode connecte est disponible avant de le proposer
+- détecter si le mode connecté est disponible avant de le proposer
 - permettre une migration progressive depuis le stockage local actuel
 
 ## Constat actuel
@@ -21,27 +21,27 @@ L'objectif est de conserver la simplicite actuelle pour un usage autonome, tout 
 Aujourd'hui, l'application fonctionne en `local-first` par poste :
 
 - chaque machine choisit un dossier utilisateur
-- les profils sont stockes dans `ProgressionAtelier/profil-utilisateur.json`
-- la progression est stockee dans `ProgressionAtelier/progression-atelier.json`
-- les rapports d'usabilite sont stockes localement
+- les profils sont stockés dans `ProgressionAtelier/profil-utilisateur.json`
+- la progression est stockée dans `ProgressionAtelier/progression-atelier.json`
+- les rapports d'usabilité sont stockés localement
 
 Avantages :
 
-- aucun prerequis serveur
+- aucun prérequis serveur
 - fonctionnement simple et robuste en autonomie
 
 Limites :
 
-- pas de referentiel global des utilisateurs
-- pas de gestion formateur centralisee
-- risque de doublons ou d'incoherences entre postes
-- difficile de suivre les modules actifs ou la progression a l'echelle d'un site
+- pas de référentiel global des utilisateurs
+- pas de gestion formateur centralisée
+- risque de doublons ou d'incohérences entre postes
+- difficile de suivre les modules actifs ou la progression à l'échelle d'un site
 
 ## Principe cible
 
-La cible recommande est une architecture `offline-capable, online-when-available`.
+La cible recommandée est une architecture `offline-capable, online-when-available`.
 
-Le poste client doit pouvoir demarrer dans deux modes :
+Le poste client doit pouvoir démarrer dans deux modes :
 
 1. `Mode local`
    - aucun compte requis
@@ -49,12 +49,12 @@ Le poste client doit pouvoir demarrer dans deux modes :
    - aucune synchronisation serveur
 
 2. `Mode connecte`
-   - serveur local detecte et joignable
-   - utilisateur reconnu ou selectionne
+   - serveur local détecté et joignable
+   - utilisateur reconnu ou sélectionné
    - progression, droits et modules actifs fournis par le serveur
-   - cache local pour resilier aux coupures temporaires
+   - cache local pour résister aux coupures temporaires
 
-Le choix du mode ne doit pas etre impose au chargement. L'application doit d'abord verifier si le mode connecte est possible, puis seulement l'afficher comme option.
+Le choix du mode ne doit pas être imposé au chargement. L'application doit d'abord vérifier si le mode connecté est possible, puis seulement l'afficher comme option.
 
 ## Proposition d'architecture
 
@@ -69,110 +69,110 @@ Le runtime navigateur actuel reste la base fonctionnelle :
 - `profile`
 - `progress`
 
-Il evolue vers une couche d'abstraction de persistance avec deux fournisseurs :
+Il évolue vers une couche d'abstraction de persistance avec deux fournisseurs :
 
 - `localStorageProvider`
 - `remoteSyncProvider`
 
-Le controller ne doit pas connaitre les details reseau. Il interagit avec une facade de session et de donnees.
+Le controller ne doit pas connaître les détails réseau. Il interagit avec une façade de session et de données.
 
 ### 2. Serveur local
 
-Le serveur local devient la source de verite du mode connecte.
+Le serveur local devient la source de vérité du mode connecté.
 
-Responsabilites recommandees :
+Responsabilités recommandées :
 
-- referentiel utilisateurs
+- référentiel utilisateurs
 - affectation des modules actifs
 - suivi des progressions
-- publication de metadonnees de version
+- publication de métadonnées de version
 - administration formateur
-- emission de jetons de session legers si necessaire
+- émission de jetons de session légers si nécessaire
 
-Le serveur peut etre heberge sur le reseau local de la structure, sans exposition internet.
+Le serveur peut être hébergé sur le réseau local de la structure, sans exposition internet.
 
-### 3. Stockage local cote client
+### 3. Stockage local côté client
 
-Le stockage local reste utile, meme en mode connecte :
+Le stockage local reste utile, même en mode connecté :
 
 - cache de session
-- cache des progressions recentes
+- cache des progressions récentes
 - conservation du dernier mode choisi
-- mode degrade si le serveur devient indisponible
+- mode dégradé si le serveur devient indisponible
 
-Le local ne doit plus etre la source de verite en mode connecte, seulement un cache de travail.
+Le local ne doit plus être la source de vérité en mode connecté, seulement un cache de travail.
 
-## Detection du mode connecte
+## Détection du mode connecté
 
-La detection doit etre explicite, rapide et non bloquante.
+La détection doit être explicite, rapide et non bloquante.
 
-Sequence recommandee au demarrage :
+Séquence recommandée au démarrage :
 
 1. charger l'application en mode local
-2. lancer un `healthcheck` vers le serveur local en arriere-plan
-3. si le serveur repond dans un delai court, afficher l'option `Utiliser le mode connecte`
+2. lancer un `healthcheck` vers le serveur local en arrière-plan
+3. si le serveur répond dans un délai court, afficher l'option `Utiliser le mode connecte`
 4. sinon conserver uniquement le mode local
 
 Contraintes :
 
-- ne pas bloquer l'interface en attendant le reseau
+- ne pas bloquer l'interface en attendant le réseau
 - ne pas afficher une promesse de connexion si le serveur n'est pas joignable
-- memoriser temporairement le resultat pour eviter des checks trop frequents
+- mémoriser temporairement le résultat pour éviter des checks trop fréquents
 
-Exemple de signaux stockes localement :
+Exemple de signaux stockés localement :
 
 - `serverAvailable`
 - `lastServerCheckAt`
 - `lastConnectedWorkspace`
 - `preferredMode`
 
-## Cas reseau a couvrir explicitement
+## Cas réseau à couvrir explicitement
 
-La version connectee doit distinguer la disponibilite du `serveur local` de la disponibilite `internet`.
+La version connectée doit distinguer la disponibilité du `serveur local` de la disponibilité `internet`.
 
 Principe :
 
-- le mode connecte depend du serveur local
-- internet n'est pas un prerequis fonctionnel du mode connecte
+- le mode connecté dépend du serveur local
+- internet n'est pas un prérequis fonctionnel du mode connecté
 - sans serveur local joignable, l'application doit rester en mode local
 
-### Cas 1 - connecte au reseau local avec internet
+### Cas 1 - connecté au réseau local avec internet
 
 Situation :
 
 - le poste voit le serveur local
-- le poste a aussi acces a internet
+- le poste a aussi accès à internet
 
 Comportement attendu :
 
-- proposer le mode connecte
+- proposer le mode connecté
 - autoriser aussi le mode local
-- utiliser le serveur local comme source de verite si le mode connecte est choisi
+- utiliser le serveur local comme source de vérité si le mode connecté est choisi
 
 Notes :
 
-- l'acces internet peut servir a d'autres usages annexes
-- il ne doit pas changer la logique metier principale
+- l'accès internet peut servir à d'autres usages annexes
+- il ne doit pas changer la logique métier principale
 
-### Cas 2 - connecte au reseau local sans internet
+### Cas 2 - connecté au réseau local sans internet
 
 Situation :
 
 - le poste voit le serveur local
-- le poste n'a pas acces a internet
+- le poste n'a pas accès à internet
 
 Comportement attendu :
 
-- proposer le mode connecte
+- proposer le mode connecté
 - autoriser aussi le mode local
-- fonctionner normalement en mode connecte tant que le serveur local est joignable
+- fonctionner normalement en mode connecté tant que le serveur local est joignable
 
 Notes :
 
-- ce cas doit etre considere comme nominal
-- l'architecture ne doit pas dependre d'un service externe internet pour demarrer ou synchroniser
+- ce cas doit être considéré comme nominal
+- l'architecture ne doit pas dépendre d'un service externe internet pour démarrer ou synchroniser
 
-### Cas 3 - connecte a internet seulement
+### Cas 3 - connecté à internet seulement
 
 Situation :
 
@@ -181,27 +181,27 @@ Situation :
 
 Comportement attendu :
 
-- ne pas proposer le mode connecte base sur le serveur local
-- demarrer en mode local uniquement
-- afficher eventuellement un message du type `Serveur local indisponible`
+- ne pas proposer le mode connecté basé sur le serveur local
+- démarrer en mode local uniquement
+- afficher éventuellement un message du type `Serveur local indisponible`
 
 Notes :
 
 - internet seul ne suffit pas dans l'architecture cible actuelle
-- si un jour un serveur distant ou cloud est introduit, ce cas pourra evoluer
+- si un jour un serveur distant ou cloud est introduit, ce cas pourra évoluer
 - dans la cible de cette note, `internet sans serveur local` reste un cas `mode local`
 
-### Regle de decision
+### Règle de décision
 
-La regle fonctionnelle recommandee est donc :
+La règle fonctionnelle recommandée est donc :
 
-- `serveur local joignable` => mode connecte possible
-- `serveur local non joignable` => mode connecte non propose
-- `internet joignable ou non` => information secondaire, sans impact sur l'eligibilite du mode connecte local
+- `serveur local joignable` => mode connecté possible
+- `serveur local non joignable` => mode connecté non proposé
+- `internet joignable ou non` => information secondaire, sans impact sur l'éligibilité du mode connecté local
 
-### Tableau de decision technique
+### Tableau de décision technique
 
-| Reseau local | Serveur local joignable | Internet | Mode propose a l'utilisateur | Provider actif par defaut | Synchronisation distante |
+| Réseau local | Serveur local joignable | Internet | Mode proposé à l'utilisateur | Provider actif par défaut | Synchronisation distante |
 | --- | --- | --- | --- | --- | --- |
 | oui | oui | oui | `Local` et `Connecte` | `localStorageProvider` au chargement, puis `remoteSyncProvider` si choisi | oui |
 | oui | oui | non | `Local` et `Connecte` | `localStorageProvider` au chargement, puis `remoteSyncProvider` si choisi | oui |
@@ -210,60 +210,60 @@ La regle fonctionnelle recommandee est donc :
 | non | non | oui | `Local` uniquement | `localStorageProvider` | non |
 | non | non | non | `Local` uniquement | `localStorageProvider` | non |
 
-Regles UX associees :
+Règles UX associées :
 
-- l'application demarre toujours en capacite locale
-- le mode connecte n'apparait que si le `healthcheck` du serveur local reussit
-- internet seul n'active jamais le mode connecte dans cette architecture
-- si le serveur local devient indisponible pendant une session connectee, l'interface doit signaler un mode degrade et mettre la synchronisation en attente
+- l'application démarre toujours en capacité locale
+- le mode connecté n'apparaît que si le `healthcheck` du serveur local réussit
+- internet seul n'active jamais le mode connecté dans cette architecture
+- si le serveur local devient indisponible pendant une session connectée, l'interface doit signaler un mode dégradé et mettre la synchronisation en attente
 
 ## Modes utilisateur
 
-### Mode local invite
+### Mode local invité
 
 Usage cible :
 
-- demarrage rapide
+- démarrage rapide
 - utilisateur ponctuel
 - atelier autonome
 
-Caracteristiques :
+Caractéristiques :
 
 - aucun enregistrement obligatoire
-- dossier local choisi manuellement si necessaire
-- progression conservee seulement sur le poste ou le dossier choisi
+- dossier local choisi manuellement si nécessaire
+- progression conservée seulement sur le poste ou le dossier choisi
 
-### Mode connecte utilisateur
+### Mode connecté utilisateur
 
 Usage cible :
 
-- poste relie au serveur local
+- poste relié au serveur local
 - besoin de retrouver un usager sur plusieurs machines
 - besoin de pilotage formateur
 
-Caracteristiques :
+Caractéristiques :
 
-- liste d'utilisateurs centralisee
-- modules actifs decides par le serveur
-- progression synchronisee
+- liste d'utilisateurs centralisée
+- modules actifs décidés par le serveur
+- progression synchronisée
 - rapports consolidables
 
-### Mode connecte formateur
+### Mode connecté formateur
 
 Usage cible :
 
 - administration locale du dispositif
 
-Caracteristiques :
+Caractéristiques :
 
 - gestion des utilisateurs
-- activation ou desactivation des modules
+- activation ou désactivation des modules
 - consultation des progressions
 - export ou lecture des rapports
 
-## Domaine de donnees cible
+## Domaine de données cible
 
-Le modele metier serveur peut etre structure autour des entites suivantes :
+Le modèle métier serveur peut être structuré autour des entités suivantes :
 
 - `User`
   - `id`
@@ -305,7 +305,7 @@ Le modele metier serveur peut etre structure autour des entites suivantes :
 
 ## API cible
 
-Le protocole peut rester simple en HTTP JSON sur le reseau local.
+Le protocole peut rester simple en HTTP JSON sur le réseau local.
 
 Endpoints minimaux :
 
@@ -322,18 +322,18 @@ Endpoints minimaux :
 - `PATCH /admin/users/:id`
 - `PUT /admin/users/:id/modules`
 
-Le serveur peut retourner une configuration de capacites :
+Le serveur peut retourner une configuration de capacités :
 
-- mode connecte autorise ou non
+- mode connecté autorisé ou non
 - login requis ou non
 - apps disponibles
 - nom de la structure
 
-## Strategie de session
+## Stratégie de session
 
-Deux strategies sont possibles.
+Deux stratégies sont possibles.
 
-### Option A - sans authentification forte au debut
+### Option A - sans authentification forte au début
 
 L'utilisateur choisit simplement son profil depuis une liste serveur.
 
@@ -344,67 +344,67 @@ Avantages :
 
 Limites :
 
-- pas adapte si des contraintes fortes de confidentialite apparaissent
+- pas adapté si des contraintes fortes de confidentialité apparaissent
 
-### Option B - authentification legere
+### Option B - authentification légère
 
 Le serveur demande un code, un badge ou un identifiant simple.
 
 Avantages :
 
-- meilleur controle des sessions
+- meilleur contrôle des sessions
 
 Limites :
 
-- plus de complexite UX
+- plus de complexité UX
 
-Recommendation :
+Recommandation :
 
-commencer par l'option A si l'objectif premier est la gestion centralisee plutot que la securisation forte.
+commencer par l'option A si l'objectif premier est la gestion centralisée plutôt que la sécurisation forte.
 
 ## Synchronisation
 
-Le comportement recommande est different selon le mode.
+Le comportement recommandé est différent selon le mode.
 
 ### En mode local
 
-- lecture et ecriture locales uniquement
+- lecture et écriture locales uniquement
 
-### En mode connecte
+### En mode connecté
 
 - chargement initial depuis le serveur
-- ecriture locale immediate pour fluidifier l'UX
+- écriture locale immédiate pour fluidifier l'UX
 - synchronisation serveur ensuite
-- marquage des ecritures en attente si le serveur est temporairement indisponible
+- marquage des écritures en attente si le serveur est temporairement indisponible
 
-La synchronisation doit idealement etre :
+La synchronisation doit idéalement être :
 
 - idempotente
-- horodatee
-- tolerante aux doublons
+- horodatée
+- tolérante aux doublons
 
-Une strategie simple de premiere version :
+Une stratégie simple de première version :
 
-- le client envoie l'etat complet de progression par application
-- le serveur remplace si `updatedAt` client est plus recent
-- un journal fin pourra venir plus tard si necessaire
+- le client envoie l'état complet de progression par application
+- le serveur remplace si `updatedAt` client est plus récent
+- un journal fin pourra venir plus tard si nécessaire
 
-## Decision V1 retenue pour les dossiers utilisateur
+## Décision V1 retenue pour les dossiers utilisateur
 
-La V1 connectee ne doit pas essayer de maintenir deux sources de verite actives en parallele.
+La V1 connectée ne doit pas essayer de maintenir deux sources de vérité actives en parallèle.
 
-Decision retenue :
+Décision retenue :
 
 - sans serveur local disponible, l'application travaille sur le dossier local machine
 - avec serveur local disponible, l'application travaille sur le dossier utilisateur serveur
-- une session n'utilise qu'un seul dossier actif a la fois
-- la synchronisation automatique bidirectionnelle complete n'est pas un objectif de V1
+- une session n'utilise qu'un seul dossier actif à la fois
+- la synchronisation automatique bidirectionnelle complète n'est pas un objectif de V1
 
-Cette regle permet de garder un comportement previsible et de limiter fortement les risques d'ecrasement de progression.
+Cette règle permet de garder un comportement prévisible et de limiter fortement les risques d'écrasement de progression.
 
 ## Structure cible des dossiers utilisateur
 
-Le format de dossier actuel est conserve.
+Le format de dossier actuel est conservé.
 
 Pour chaque utilisateur :
 
@@ -419,18 +419,18 @@ Exemples :
 
 En V1, si le serveur local est accessible, le dossier utilisateur serveur devient la base de travail prioritaire.
 
-## Workflow V1 de selection du dossier actif
+## Workflow V1 de sélection du dossier actif
 
-### Au demarrage
+### Au démarrage
 
 Au lancement de l'application :
 
-1. l'application se charge avec ses capacites locales
+1. l'application se charge avec ses capacités locales
 2. elle lance un `healthcheck` vers le serveur local
-3. elle determine si le dossier utilisateur serveur est accessible
+3. elle détermine si le dossier utilisateur serveur est accessible
 4. elle choisit un `dossier actif` pour la session
 
-Regle de priorite :
+Règle de priorité :
 
 - `serveur joignable` + `dossier utilisateur serveur accessible` => dossier actif `serveur`
 - sinon => dossier actif `local`
@@ -440,77 +440,77 @@ Regle de priorite :
 Pendant une session :
 
 - le dossier actif ne change pas brutalement
-- l'application lit et ecrit uniquement dans la source active
+- l'application lit et écrit uniquement dans la source active
 - si le serveur redevient disponible en cours d'usage, l'application signale seulement qu'une reprise est possible plus tard
 
 Exemple de message :
 
 - `Serveur local de nouveau disponible. Synchronisation possible a la prochaine ouverture.`
 
-### Au retour du reseau local
+### Au retour du réseau local
 
-Quand le serveur local redevient disponible, la comparaison entre dossier local et dossier serveur se fait preferentiellement :
+Quand le serveur local redevient disponible, la comparaison entre dossier local et dossier serveur se fait préférentiellement :
 
-- au redemarrage
+- au redémarrage
 - ou sur action explicite de l'utilisateur
 
 La V1 ne doit pas tenter une bascule silencieuse en plein milieu d'une session.
 
 ## UI actuellement en place dans la V1
 
-La V1 deployee ne se limite plus a une simple priorite implicite local/serveur.
+La V1 déployée ne se limite plus à une simple priorité implicite local/serveur.
 
-L'interface actuelle met deja en place :
+L'interface actuelle met déjà en place :
 
 - un statut runtime visible (`Mode local`, `Serveur local disponible`, `Serveur local indisponible, mode local`)
 - un choix explicite dans la modale utilisateur entre `Dossier local` et `Dossier serveur`
-- une aide contextuelle differente selon le mode choisi
-- une re-utilisation prioritaire des dossiers deja enregistres pour le mode courant
-- une page profil qui affiche le mode actif, le dossier actif et les chemins reseau configures
+- une aide contextuelle différente selon le mode choisi
+- une réutilisation prioritaire des dossiers déjà enregistrés pour le mode courant
+- une page profil qui affiche le mode actif, le dossier actif et les chemins réseau configurés
 
-## Parcours utilisateur V1 actuellement implemente
+## Parcours utilisateur V1 actuellement implémenté
 
 ### Parcours local
 
 Quand l'utilisateur choisit `Dossier local` :
 
 - l'interface parle de `choisir ou creer un dossier local`
-- les dossiers deja memorises en local sont proposes en priorite
-- la session reste totalement utilisable meme sans serveur local
+- les dossiers déjà mémorisés en local sont proposés en priorité
+- la session reste totalement utilisable même sans serveur local
 
 ### Parcours serveur
 
 Quand l'utilisateur choisit `Dossier serveur` :
 
 - l'interface parle d'`ouvrir un dossier serveur existant`
-- si `networkShares.userFoldersRoot` est renseigne, ce chemin est affiche comme repere
-- les dossiers deja memorises cote serveur sont proposes en priorite
+- si `networkShares.userFoldersRoot` est renseigné, ce chemin est affiché comme repère
+- les dossiers déjà mémorisés côté serveur sont proposés en priorité
 
 Important :
 
-- en V1, le parcours serveur vise d'abord l'ouverture d'un dossier deja existant sur le partage
-- la creation automatisee d'une arborescence serveur administree n'est pas encore un objectif
+- en V1, le parcours serveur vise d'abord l'ouverture d'un dossier déjà existant sur le partage
+- la création automatisée d'une arborescence serveur administrée n'est pas encore un objectif
 
-## Role concret de `deployment-config.json` en V1
+## Rôle concret de `deployment-config.json` en V1
 
-Le fichier `deployment-config.json` ne sert plus seulement a preparer une architecture future.
+Le fichier `deployment-config.json` ne sert plus seulement à préparer une architecture future.
 
-En V1 actuelle, il pilote deja :
+En V1 actuelle, il pilote déjà :
 
-- l'activation ou non de la detection serveur
+- l'activation ou non de la détection serveur
 - l'URL et le `healthcheck` du serveur local
-- le libelle de l'environnement poste
-- les chemins reseau affiches dans le profil
-- le chemin repere du partage utilisateurs via `networkShares.userFoldersRoot`
+- le libellé de l'environnement poste
+- les chemins réseau affichés dans le profil
+- le chemin repère du partage utilisateurs via `networkShares.userFoldersRoot`
 
-Consequence pratique :
+Conséquence pratique :
 
-- une fois le reseau local pret, il suffit souvent de renseigner ce fichier pour que le poste sache quoi privilegier et quoi afficher
-- l'acces au dossier reste toutefois soumis a la permission navigateur lors de la premiere ouverture
+- une fois le réseau local prêt, il suffit souvent de renseigner ce fichier pour que le poste sache quoi privilégier et quoi afficher
+- l'accès au dossier reste toutefois soumis à la permission navigateur lors de la première ouverture
 
-## Etats fonctionnels de V1
+## États fonctionnels de V1
 
-### Etat 1 - session locale
+### État 1 - session locale
 
 Conditions :
 
@@ -519,10 +519,10 @@ Conditions :
 
 Comportement :
 
-- lecture et ecriture sur le dossier local
+- lecture et écriture sur le dossier local
 - interface en `Mode local`
 
-### Etat 2 - session serveur
+### État 2 - session serveur
 
 Conditions :
 
@@ -531,42 +531,42 @@ Conditions :
 
 Comportement :
 
-- lecture et ecriture sur le dossier serveur
+- lecture et écriture sur le dossier serveur
 - interface en `Mode connecte`
 
-### Etat 3 - serveur revenu pendant une session locale
+### État 3 - serveur revenu pendant une session locale
 
 Conditions :
 
-- session locale deja ouverte
+- session locale déjà ouverte
 - serveur local de nouveau joignable
 
 Comportement :
 
 - on garde la session locale en cours
 - on affiche une information de reprise
-- aucune bascule automatique immediate
+- aucune bascule automatique immédiate
 
-### Etat 4 - divergence detectee au prochain chargement
+### État 4 - divergence détectée au prochain chargement
 
 Conditions :
 
-- un etat local existe
-- un etat serveur existe
+- un état local existe
+- un état serveur existe
 - les deux ne sont pas identiques
 
 Comportement :
 
-- on applique les regles de resolution de conflit V1
+- on applique les règles de résolution de conflit V1
 
-## Metadonnees minimales a ajouter aux progres
+## Métadonnées minimales à ajouter aux progrès
 
-Pour rendre les decisions fiables, chaque fichier de progression doit embarquer au minimum :
+Pour rendre les décisions fiables, chaque fichier de progression doit embarquer au minimum :
 
 - `updatedAt`
 - `deviceId`
 - `storageMode`
-- `lastSyncAt` optionnel en V1 mais recommande
+- `lastSyncAt` optionnel en V1 mais recommandé
 
 Exemple :
 
@@ -581,9 +581,9 @@ Exemple :
 }
 ```
 
-## Regles de comparaison au redemarrage
+## Règles de comparaison au redémarrage
 
-Quand le serveur local est accessible, la V1 compare l'etat local et l'etat serveur.
+Quand le serveur local est accessible, la V1 compare l'état local et l'état serveur.
 
 ### Cas 1 - seul le serveur existe
 
@@ -598,37 +598,37 @@ Action :
 - proposer de copier la version locale vers le serveur
 - puis continuer sur le serveur si l'utilisateur confirme
 
-### Cas 3 - local et serveur existent, serveur plus recent
+### Cas 3 - local et serveur existent, serveur plus récent
 
 Action :
 
 - charger le serveur
 - optionnellement archiver ou ignorer la copie locale
 
-### Cas 4 - local et serveur existent, local plus recent
+### Cas 4 - local et serveur existent, local plus récent
 
 Action :
 
 - proposer de remplacer le serveur par le local
 - ou de rester local pour cette session
 
-### Cas 5 - local et serveur ont diverge
+### Cas 5 - local et serveur ont divergé
 
 Exemple :
 
-- travail hors reseau sur un poste
-- progression modifiee aussi depuis un autre poste sur le serveur
+- travail hors réseau sur un poste
+- progression modifiée aussi depuis un autre poste sur le serveur
 
 Action V1 :
 
 - ne pas faire de fusion automatique fine
-- demander une decision explicite
+- demander une décision explicite
 
-## Resolution de conflit V1
+## Résolution de conflit V1
 
-La resolution de conflit V1 doit rester simple.
+La résolution de conflit V1 doit rester simple.
 
-Choix proposes :
+Choix proposés :
 
 - `Garder la version serveur`
 - `Garder la version locale`
@@ -636,17 +636,17 @@ Choix proposes :
 
 Objectif :
 
-- eviter tout ecrasement silencieux
-- reporter les fusions complexes a une version ulterieure
+- éviter tout écrasement silencieux
+- reporter les fusions complexes à une version ultérieure
 
-Etat implemente actuellement :
+État implémenté actuellement :
 
-- si une version plus recente est detectee de l'autre cote (`local` ou `serveur`), l'application ouvre une modale dediee
+- si une version plus récente est détectée de l'autre côté (`local` ou `serveur`), l'application ouvre une modale dédiée
 - cette modale remplace le `confirm()` navigateur
-- elle presente la version actuelle, la version proposee et leurs dates connues
+- elle présente la version actuelle, la version proposée et leurs dates connues
 - l'utilisateur choisit explicitement quelle version utiliser pour la session en cours
 
-## Messages UI recommandes
+## Messages UI recommandés
 
 Messages de statut utiles :
 
@@ -662,23 +662,23 @@ Messages de statut utiles :
 
 ### V1 fait
 
-- priorite au dossier serveur quand il est disponible
+- priorité au dossier serveur quand il est disponible
 - repli sur dossier local sinon
 - un seul dossier actif par session
-- comparaison des etats au redemarrage
-- reprise assistee en cas de divergence
+- comparaison des états au redémarrage
+- reprise assistée en cas de divergence
 
 ### V1 ne fait pas
 
 - fusion automatique fine de deux progressions
-- synchronisation temps reel multi-postes
-- double ecriture simultanee local + serveur comme source de verite
+- synchronisation temps réel multi-postes
+- double écriture simultanée local + serveur comme source de vérité
 
-## Evolution du code actuel
+## Évolution du code actuel
 
 Pour rester compatible avec l'existant, la migration devrait se faire en couches.
 
-### Etape 1 - abstraire le stockage
+### Étape 1 - abstraire le stockage
 
 Introduire une interface logique du type :
 
@@ -689,69 +689,69 @@ Introduire une interface logique du type :
 - `loadModuleAssignments(userRef)`
 - `saveUsabilityReport(appId, userRef, report)`
 
-L'implementation actuelle fichier/local devient un provider.
+L'implémentation actuelle fichier/local devient un provider.
 
-### Etape 2 - ajouter un provider serveur
+### Étape 2 - ajouter un provider serveur
 
-Creer un provider reseau qui consomme l'API locale.
+Créer un provider réseau qui consomme l'API locale.
 
-### Etape 3 - ajouter un orchestrateur de mode
+### Étape 3 - ajouter un orchestrateur de mode
 
-Creer un composant de decision qui :
+Créer un composant de décision qui :
 
-- detecte le serveur
+- détecte le serveur
 - choisit le provider actif
-- expose l'etat de connectivite au controller
+- expose l'état de connectivité au controller
 
-### Etape 4 - ajouter l'UI de choix de mode
+### Étape 4 - ajouter l'UI de choix de mode
 
-Ajouter un ecran ou bandeau de type :
+Ajouter un écran ou bandeau de type :
 
 - `Continuer en local`
 - `Utiliser le mode connecte`
 
-Cette UI n'apparait que si le serveur est disponible.
+Cette UI n'apparaît que si le serveur est disponible.
 
-### Etape 5 - ajouter l'administration formateur
+### Étape 5 - ajouter l'administration formateur
 
-Construire une page admin se basant uniquement sur l'API serveur, sans dependre du stockage local.
+Construire une page admin se basant uniquement sur l'API serveur, sans dépendre du stockage local.
 
-Specification detaillee : [FEATURE_ESPACE_FORMATEUR.md](./FEATURE_ESPACE_FORMATEUR.md).
+Spécification détaillée : [FEATURE_ESPACE_FORMATEUR.md](./FEATURE_ESPACE_FORMATEUR.md).
 
-## Preparation du terrain des maintenant
+## Préparation du terrain dès maintenant
 
-Oui, il est possible de preparer le terrain pour qu'une future mise en service sur reseau local repose surtout sur de la configuration.
+Oui, il est possible de préparer le terrain pour qu'une future mise en service sur réseau local repose surtout sur de la configuration.
 
-Le repo a deja un point d'entree de configuration par application dans :
+Le repo a déjà un point d'entrée de configuration par application dans :
 
 - `apps/word/js/app-config.js`
 - `apps/excel/js/app-config.js`
 - `apps/powerpoint/js/app-config.js`
 
-Ces fichiers portent deja les noms globaux, les identifiants de stockage et certaines conventions de fichiers. C'est le bon endroit pour brancher ensuite une configuration de connectivite.
+Ces fichiers portent déjà les noms globaux, les identifiants de stockage et certaines conventions de fichiers. C'est le bon endroit pour brancher ensuite une configuration de connectivité.
 
-### Objectif de cette preparation
+### Objectif de cette préparation
 
-Permettre le scenario suivant :
+Permettre le scénario suivant :
 
-1. le code du mode hybride est deja en place
+1. le code du mode hybride est déjà en place
 2. le serveur local devient accessible plus tard
 3. on renseigne quelques valeurs de configuration
-4. le mode connecte devient disponible sans refonte de logique
+4. le mode connecté devient disponible sans refonte de logique
 
-### Strategie recommandee
+### Stratégie recommandée
 
-Introduire une configuration applicative etendue, separee entre :
+Introduire une configuration applicative étendue, séparée entre :
 
-- configuration stable versionnee dans le repo
-- configuration editable de deploiement
+- configuration stable versionnée dans le repo
+- configuration éditable de déploiement
 
-### Fichier editable recommande
+### Fichier éditable recommandé
 
-Recommendation simple :
+Recommandation simple :
 
-- conserver `app-config.js` pour la configuration technique versionnee
-- ajouter un fichier editable de deploiement, par exemple `deployment-config.json`
+- conserver `app-config.js` pour la configuration technique versionnée
+- ajouter un fichier éditable de déploiement, par exemple `deployment-config.json`
 
 Exemples de chemin possibles :
 
@@ -759,13 +759,13 @@ Exemples de chemin possibles :
 - `apps/excel/app/deployment-config.json`
 - `apps/powerpoint/app/deployment-config.json`
 
-ou, si le meme environnement doit piloter toutes les apps :
+ou, si le même environnement doit piloter toutes les apps :
 
 - `pages/config/deployment-config.json`
 
-La seconde option est preferable si le serveur local, les chemins reseau et les politiques de mode doivent etre mutualises entre Word, Excel et PowerPoint.
+La seconde option est préférable si le serveur local, les chemins réseau et les politiques de mode doivent être mutualisés entre Word, Excel et PowerPoint.
 
-### Contenu type du fichier editable
+### Contenu type du fichier éditable
 
 Exemple :
 
@@ -801,104 +801,104 @@ Exemple :
 
 - URL du serveur local
 - endpoint de `healthcheck`
-- delai maximal avant de considerer le serveur indisponible
-- mode par defaut
-- autorisation du mode local invite
-- activation ou non des fonctions connectees
-- chemins reseau optionnels si vous voulez plus tard stocker certains exports dans des dossiers partages
+- délai maximal avant de considérer le serveur indisponible
+- mode par défaut
+- autorisation du mode local invité
+- activation ou non des fonctions connectées
+- chemins réseau optionnels si vous voulez plus tard stocker certains exports dans des dossiers partagés
 
 ### Attention sur les dossiers
 
-Un fichier de configuration peut tres bien contenir des `chemins cibles`, mais il ne pourra pas, a lui seul, donner l'acces au navigateur a des dossiers reseau.
+Un fichier de configuration peut très bien contenir des `chemins cibles`, mais il ne pourra pas, à lui seul, donner l'accès au navigateur à des dossiers réseau.
 
-Avec l'architecture actuelle basee sur la File System Access API :
+Avec l'architecture actuelle basée sur la File System Access API :
 
-- le navigateur doit obtenir une autorisation utilisateur pour acceder a un dossier
-- un chemin type `Z:\\Dossiers\\Ateliers` ne suffit pas a ouvrir automatiquement ce dossier
+- le navigateur doit obtenir une autorisation utilisateur pour accéder à un dossier
+- un chemin type `Z:\\Dossiers\\Ateliers` ne suffit pas à ouvrir automatiquement ce dossier
 
 Conclusion :
 
 - oui pour configurer `quel dossier on souhaite utiliser`
-- non pour garantir un acces automatique complet uniquement par chemin
+- non pour garantir un accès automatique complet uniquement par chemin
 
-Le plus realiste est donc :
+Le plus réaliste est donc :
 
 - configurer des `dossiers recommandes` ou `libelles de partage`
-- laisser le navigateur demander l'autorisation la premiere fois
-- memoriser ensuite le handle localement quand c'est possible
+- laisser le navigateur demander l'autorisation la première fois
+- mémoriser ensuite le handle localement quand c'est possible
 
-### Ce qu'on peut rendre operationnel par simple configuration plus tard
+### Ce qu'on peut rendre opérationnel par simple configuration plus tard
 
-Si le code est prepare a l'avance, les elements suivants pourront etre actives surtout par configuration :
+Si le code est préparé à l'avance, les éléments suivants pourront être activés surtout par configuration :
 
 - URL du serveur local
-- activation du mode connecte
+- activation du mode connecté
 - affichage du bouton `Utiliser le mode connecte`
 - timeout et politique de bascule
 - activation de la page formateur
-- choix des features connectees
+- choix des features connectées
 
-### Ce qui demandera quand meme du code en amont
+### Ce qui demandera quand même du code en amont
 
-Pour que cette promesse tienne, il faudra preparer maintenant :
+Pour que cette promesse tienne, il faudra préparer maintenant :
 
 - l'abstraction `provider local` / `provider distant`
-- le chargeur de configuration editable
+- le chargeur de configuration éditable
 - le `healthcheck` serveur
 - l'orchestrateur de mode
-- les drapeaux de fonctionnalites
+- les drapeaux de fonctionnalités
 
-Une fois ces briques en place, l'ouverture du reseau local pourra effectivement se faire avec peu de changements, souvent limites a :
+Une fois ces briques en place, l'ouverture du réseau local pourra effectivement se faire avec peu de changements, souvent limités à :
 
 - modifier une URL
-- activer quelques booleens
-- renseigner quelques chemins ou libelles d'environnement
+- activer quelques booléens
+- renseigner quelques chemins ou libellés d'environnement
 
-## Recommandation concrete
+## Recommandation concrète
 
-La meilleure preparation est :
+La meilleure préparation est :
 
-1. ajouter un chargeur de configuration de deploiement
-2. definir des cles stables pour `server`, `features` et `environment`
-3. brancher la detection du serveur sur cette config
+1. ajouter un chargeur de configuration de déploiement
+2. définir des clés stables pour `server`, `features` et `environment`
+3. brancher la détection du serveur sur cette config
 4. garder le mode local totalement fonctionnel en absence de config ou de serveur
 
-Ainsi, quand le reseau local sera pret, tu pourras surtout renseigner un fichier editable plutot que reouvrir l'architecture de fond.
+Ainsi, quand le réseau local sera prêt, tu pourras surtout renseigner un fichier éditable plutôt que réouvrir l'architecture de fond.
 
-## Contraintes UX recommandees
+## Contraintes UX recommandées
 
-- l'utilisateur ne doit jamais etre bloque si le serveur est absent
+- l'utilisateur ne doit jamais être bloqué si le serveur est absent
 - le mode local doit rester un premier chemin valide
-- le mode connecte ne doit etre propose qu'en cas de disponibilite confirmee
-- les messages de statut doivent etre simples : `Mode local`, `Serveur disponible`, `Synchronisation en attente`
+- le mode connecté ne doit être proposé qu'en cas de disponibilité confirmée
+- les messages de statut doivent être simples : `Mode local`, `Serveur disponible`, `Synchronisation en attente`
 
-## Risques a anticiper
+## Risques à anticiper
 
-- confusion entre profil local et profil serveur si les libelles sont flous
-- divergence de progression si on autorise des usages mixtes sans regle de fusion
-- dependance excessive au reseau si le cache local est insuffisant
-- dette technique si le mode connecte est ajoute directement dans le controller sans abstraction
+- confusion entre profil local et profil serveur si les libellés sont flous
+- divergence de progression si on autorise des usages mixtes sans règle de fusion
+- dépendance excessive au réseau si le cache local est insuffisant
+- dette technique si le mode connecté est ajouté directement dans le controller sans abstraction
 
 ## Recommandations
 
 - garder le mode local comme mode de secours officiel
-- introduire des providers de donnees avant toute UI admin
+- introduire des providers de données avant toute UI admin
 - commencer par une synchro simple par snapshot
-- separer clairement `identite locale invite` et `identite serveur`
+- séparer clairement `identite locale invite` et `identite serveur`
 - afficher le mode courant en permanence dans l'interface
 
-## Feuille de route suggeree
+## Feuille de route suggérée
 
-1. definir le contrat de donnees commun client/serveur
+1. définir le contrat de données commun client/serveur
 2. abstraire le stockage actuel dans `atelier-core`
 3. ajouter le `server availability check`
-4. implementer un provider HTTP local
-5. afficher le choix `local` ou `connecte` seulement si le serveur est detecte
-6. ajouter la liste centralisee des utilisateurs
+4. implémenter un provider HTTP local
+5. afficher le choix `local` ou `connecte` seulement si le serveur est détecté
+6. ajouter la liste centralisée des utilisateurs
 7. ajouter la gestion des modules actifs
-8. ajouter la vue formateur (detail : [FEATURE_ESPACE_FORMATEUR.md](./FEATURE_ESPACE_FORMATEUR.md))
+8. ajouter la vue formateur (détail : [FEATURE_ESPACE_FORMATEUR.md](./FEATURE_ESPACE_FORMATEUR.md))
 
-## Decision cible
+## Décision cible
 
 La meilleure cible pour ce projet est une architecture hybride :
 

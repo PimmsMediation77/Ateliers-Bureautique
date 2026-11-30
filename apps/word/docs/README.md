@@ -17,45 +17,45 @@
 ## Installation
 
 1. Copier le dossier `word-atelier/` complet sur le poste.
-2. Ouvrir `index.html` dans un navigateur recent (Edge/Chrome).
+2. Ouvrir `index.html` dans un navigateur récent (Edge/Chrome).
 3. Au premier lancement:
    - choisir le dossier utilisateur,
-   - saisir le prenom,
+   - saisir le prénom,
    - valider.
 
 ## Gestion utilisateur
 
 - `Changer d'utilisateur`: recharge un autre dossier utilisateur.
-- `Reinitialiser progression`: remet a zero uniquement l'avancement.
-- `Reinitialiser profil local`: oublie le prenom et le dossier memorise sur ce poste.
+- `Réinitialiser progression`: remet à zéro uniquement l'avancement.
+- `Réinitialiser profil local`: oublie le prénom et le dossier mémorisé sur ce poste.
 
 ## Commandes de maintenance
 
-- `npm run build:data` -> regenere `data/exercises.js` a partir de `data/exercises.structured.json`.
-- `npm run generate` -> genere `data/exercises.js`, `js/core/` et `css/core/` (non versionnes) ; a lancer apres un clone ou une modification de `packages/atelier-core`.
-- `npm test` -> execute les tests unitaires.
-- `npm run release` / `npm run release:first` -> versioning `standard-version` (depot git requis).
+- `npm run build:data` -> régénère `data/exercises.js` à partir de `data/exercises.structured.json`.
+- `npm run generate` -> génère `data/exercises.js`, `js/core/` et `css/core/` (non versionnés) ; à lancer après un clone ou une modification de `packages/atelier-core`.
+- `npm test` -> exécute les tests unitaires.
+- `npm run release` / `npm run release:first` -> versioning `standard-version` (dépôt git requis).
 - `npm run release:all` -> flux publication complet en Bash (tests + commit auto si worktree dirty + release + push tags).
 - `npm run "do rel"` -> alias de `npm run release:all`.
-  - `release:all` reduit le blocage "worktree non propre" en committant les changements avant `standard-version`.
-  - met a jour aussi le numero de version dans le header (`index.html`).
-  - alimente la page `/releases` (`releases/release*.{json,js}`, recopie dans `app/releases/` par `sync:app`).
-  - bloque la release si des commits non explicites sont detectes.
+  - `release:all` réduit le blocage "worktree non propre" en committant les changements avant `standard-version`.
+  - met à jour aussi le numéro de version dans le header (`index.html`).
+  - alimente la page `/releases` (`releases/release*.{json,js}`, recopié dans `app/releases/` par `sync:app`).
+  - bloque la release si des commits non explicites sont détectés.
   - bloque aussi la release si le worktree git contient des changements en cours.
 
 ## Commits explicites (release)
 
-- Format impose: `type(scope): description` (ou `type: description`).
+- Format imposé: `type(scope): description` (ou `type: description`).
 - Exemples valides: `feat(auth): ...`, `fix(ui): ...`, `docs: ...`, `refactor(data): ...`.
 - Marquage rupture: `feat(api)!: ...` ou footer `BREAKING CHANGE: ...`.
 
 ## Source de contenu
 
-- La source editable des exercices Word est `data/exercises.structured.json`.
-- Apres modification, lancer `npm run build:data` pour regenerer `data/exercises.js`.
-- Le pipeline Word ne genere plus de fichiers de scraping, revision ou audit.
+- La source éditable des exercices Word est `data/exercises.structured.json`.
+- Après modification, lancer `npm run build:data` pour régénérer `data/exercises.js`.
+- Le pipeline Word ne génère plus de fichiers de scraping, révision ou audit.
 
 ## Actif / inactif
 
-- Le pilotage de disponibilite se fait dans `data/availability-overrides.js`.
+- Le pilotage de disponibilité se fait dans `data/availability-overrides.js`.
 - Le mode d'emploi complet est dans [docs/GESTION_ACTIF_INACTIF.md](../../../docs/GESTION_ACTIF_INACTIF.md).

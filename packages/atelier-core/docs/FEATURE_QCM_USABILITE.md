@@ -1,32 +1,32 @@
-# Feature: QCM de fin d'exercice et rapport d'usabilite
+# Feature: QCM de fin d'exercice et rapport d'usabilité
 
 ## Objectif
 
-Ajouter un mini-QCM a la fin de l'exercice, au moment de la sauvegarde logique, pour:
+Ajouter un mini-QCM à la fin de l'exercice, au moment de la sauvegarde logique, pour:
 
 - capter un ressenti utilisateur rapide,
 - mesurer la progression d'autonomie de l'apprenant,
-- produire un premier rapport d'usabilite exploitable par un formateur.
+- produire un premier rapport d'usabilité exploitable par un formateur.
 
-## Perimetre V1
+## Périmètre V1
 
-- QCM obligatoire quand un exercice est marque comme termine depuis l'ecran exercice.
-- Stockage du feedback dans le fichier de progression utilisateur deja existant.
-- Rapport d'usabilite visible dans la page `Progression`.
+- QCM obligatoire quand un exercice est marqué comme terminé depuis l'écran exercice.
+- Stockage du feedback dans le fichier de progression utilisateur déjà existant.
+- Rapport d'usabilité visible dans la page `Progression`.
 - Export automatique de `rapport-usabilite.json` dans `ProgressionAtelier`.
-- Aucune centralisation multi-utilisateurs cote serveur en V1.
+- Aucune centralisation multi-utilisateurs côté serveur en V1.
 
 ## Parcours utilisateur
 
 ### Validation d'un exercice
 
-Quand l'utilisateur clique sur `Marquer comme fait` ou `Suivant` depuis un exercice non termine:
+Quand l'utilisateur clique sur `Marquer comme fait` ou `Suivant` depuis un exercice non terminé:
 
 1. la modale de rappel de sauvegarde s'affiche,
 2. si l'utilisateur continue, le QCM de fin d'exercice s'affiche,
-3. l'utilisateur repond au QCM,
-4. l'exercice est marque termine,
-5. la progression enrichie est enregistree.
+3. l'utilisateur répond au QCM,
+4. l'exercice est marqué terminé,
+5. la progression enrichie est enregistrée.
 
 ### QCM
 
@@ -47,11 +47,11 @@ Questions V1:
 - `Commentaire`
   - champ libre optionnel, court
 
-## Donnees
+## Données
 
 Le fichier de progression utilisateur passe en `version: 3`.
 
-Nouvelle cle: `feedback`
+Nouvelle clé: `feedback`
 
 ```json
 {
@@ -73,32 +73,32 @@ Nouvelle cle: `feedback`
 }
 ```
 
-Regles V1:
+Règles V1:
 
 - un seul feedback actif par exercice et par utilisateur,
-- une nouvelle validation du meme exercice remplace l'entree precedente,
-- les valeurs invalides sont ignorees a l'import,
-- les feedbacks d'exercices supprimes du catalogue sont filtres.
+- une nouvelle validation du même exercice remplace l'entrée précédente,
+- les valeurs invalides sont ignorées à l'import,
+- les feedbacks d'exercices supprimés du catalogue sont filtrés.
 
-## Rapport d'usabilite V1
+## Rapport d'usabilité V1
 
 Le rapport visible dans `Progression` expose:
 
 - nombre total de feedbacks,
-- moyenne de difficulte,
-- moyenne de clarte,
+- moyenne de difficulté,
+- moyenne de clarté,
 - moyenne d'autonomie,
-- exercices a surveiller:
-  - difficulte forte,
-  - clarte faible,
+- exercices à surveiller:
+  - difficulté forte,
+  - clarté faible,
   - autonomie faible,
 - dernier feedback saisi.
 
-Le meme rapport est exporte en JSON dans:
+Le même rapport est exporté en JSON dans:
 
 - `Dossier utilisateur/ProgressionAtelier/rapport-usabilite.json`
 
-Une version lisible humainement est aussi exportee dans:
+Une version lisible humainement est aussi exportée dans:
 
 - `Dossier utilisateur/ProgressionAtelier/rapport-usabilite.md`
 
@@ -106,11 +106,11 @@ Une version lisible humainement est aussi exportee dans:
 
 Scores internes V1:
 
-- difficulte
+- difficulté
   - `easy` = 1
   - `adapted` = 2
   - `hard` = 3
-- clarte
+- clarté
   - `unclear` = 1
   - `medium` = 2
   - `clear` = 3
@@ -119,35 +119,35 @@ Scores internes V1:
   - `partial` = 2
   - `independent` = 3
 
-Interpretation:
+Interprétation:
 
-- difficulte haute + clarte basse = friction probable de l'exercice,
+- difficulté haute + clarté basse = friction probable de l'exercice,
 - autonomie haute dans le temps = progression de l'utilisateur,
-- clarte haute + difficulte adaptee = exercice pedagogiquement stable.
+- clarté haute + difficulté adaptée = exercice pédagogiquement stable.
 
 ## Choix techniques
 
-- implementation dans `packages/atelier-core` pour mutualiser Word, Excel et PowerPoint,
+- implémentation dans `packages/atelier-core` pour mutualiser Word, Excel et PowerPoint,
 - conservation du flux de sauvegarde existant,
-- enrichissement du modele plutot que creation d'un second fichier,
-- rapport calcule cote client a partir du JSON de progression.
+- enrichissement du modèle plutôt que création d'un second fichier,
+- rapport calculé côté client à partir du JSON de progression.
 
 ## Hors scope V1
 
-- agregat multi-utilisateurs automatique,
-- role ou page formateur separee,
-- export consolide dossier par dossier,
-- questionnaire differencie par type d'atelier.
+- agrégat multi-utilisateurs automatique,
+- rôle ou page formateur séparée,
+- export consolidé dossier par dossier,
+- questionnaire différencié par type d'atelier.
 
 ## Suite probable
 
 ### V1.1
 
-- filtre par theme dans le rapport.
-- rapport reformule pour l'apprenant (« Mon ressenti ») dans la page `#progres` (voir [FEATURE_ACCUEIL_PROGRES.md](./FEATURE_ACCUEIL_PROGRES.md)).
+- filtre par thème dans le rapport.
+- rapport reformulé pour l'apprenant (« Mon ressenti ») dans la page `#progres` (voir [FEATURE_ACCUEIL_PROGRES.md](./FEATURE_ACCUEIL_PROGRES.md)).
 
 ### V2
 
 - vue `Formateur` via serveur (voir [FEATURE_ESPACE_FORMATEUR.md](./FEATURE_ESPACE_FORMATEUR.md)),
-- synthese croisee par utilisateur, exercice et theme sur API,
-- plus de scan de dossiers utilisateurs locaux comme strategie cible.
+- synthèse croisée par utilisateur, exercice et thème sur API,
+- plus de scan de dossiers utilisateurs locaux comme stratégie cible.

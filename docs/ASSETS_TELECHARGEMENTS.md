@@ -1,8 +1,8 @@
-# Assets de telechargement
+# Assets de téléchargement
 
 ## Objectif
 
-Eviter les doublons dans le dossier utilisateur en imposant une nomenclature stable pour tous les fichiers telecharges depuis les ateliers.
+Éviter les doublons dans le dossier utilisateur en imposant une nomenclature stable pour tous les fichiers téléchargés depuis les ateliers.
 
 ## Convention de nommage
 
@@ -15,14 +15,14 @@ Eviter les doublons dans le dossier utilisateur en imposant une nomenclature sta
   - `word-ex-003-annexe-2.jpg`
   - `excel-ex-005-annexe-1.png`
 
-Regles :
+Règles :
 
-- Prefixe app obligatoire : `word`, `excel`, `powerpoint`
-- Numero d'exercice toujours sur 3 chiffres : `ex-001`
+- Préfixe app obligatoire : `word`, `excel`, `powerpoint`
+- Numéro d'exercice toujours sur 3 chiffres : `ex-001`
 - Pas de sous-dossier par type (`workfiles`, `images`, etc.)
-- Le dossier de module est numerote : `<section>-<ordre sur 2 chiffres>-<slug>`, par exemple `bases-03-saisir-du-texte` (convention definie dans `scripts/lib/module-folder.mjs`)
+- Le dossier de module est numéroté : `<section>-<ordre sur 2 chiffres>-<slug>`, par exemple `bases-03-saisir-du-texte` (convention définie dans `scripts/lib/module-folder.mjs`)
 - Le fichier principal ne porte pas le suffixe `annexe-*`
-- Tous les fichiers supplementaires d'un meme exercice utilisent `annexe-1`, `annexe-2`, etc.
+- Tous les fichiers supplémentaires d'un même exercice utilisent `annexe-1`, `annexe-2`, etc.
 
 ## Arborescence cible
 
@@ -44,20 +44,20 @@ apps/powerpoint/data/assets/powerpoint/
 
 ## Inventaire
 
-Le fichier maitre est :
+Le fichier maître est :
 
 - `reports/download-assets-inventory.json`
 
-Une version tableur est generee pour travail manuel :
+Une version tableur est générée pour travail manuel :
 
 - `reports/download-assets-inventory.xlsx`
 - `reports/sources-a-telecharger-par-exercice-v2.xlsx` pour le suivi manuel historique quand il est encore utile
 
-Les telechargements source sont centralises dans un dossier mere dedie :
+Les téléchargements source sont centralisés dans un dossier mère dédié :
 
 - `downloads-assets-source/`
 
-Le script de recuperation y recree directement l'arborescence finale par app/module, sans le prefixe `assets/`.
+Le script de récupération y recrée directement l'arborescence finale par app/module, sans le préfixe `assets/`.
 
 Colonnes utiles :
 
@@ -77,12 +77,12 @@ Colonnes utiles :
 
 ## Serving primary (GitHub Pages)
 
-Les fichiers telechargeables par les usagers sont servis depuis GitHub Pages via des chemins locaux :
+Les fichiers téléchargeables par les usagers sont servis depuis GitHub Pages via des chemins locaux :
 
 - URL cible : `data/assets/{app}/{module}/{fichier}`
-- Fichiers versions dans `apps/*/data/assets/` (puis synchronises vers `apps/*/app/data/assets/`)
+- Fichiers versionnés dans `apps/*/data/assets/` (puis synchronisés vers `apps/*/app/data/assets/`)
 
-Commande de bascule / preparation :
+Commande de bascule / préparation :
 
 ```bash
 npm run assets:github-primary
@@ -91,11 +91,11 @@ npm run "do sync"
 npm run assets:check-links
 ```
 
-Google Drive reste un canal de preparation / sync optionnel, pas la source servie aux usagers.
+Google Drive reste un canal de préparation / sync optionnel, pas la source servie aux usagers.
 
-## Workflow Drive public (preparation)
+## Workflow Drive public (préparation)
 
-Si les fichiers sont ranges dans un Google Drive partage en lecture, l'inventaire peut etre enrichi automatiquement a partir du dossier racine Drive.
+Si les fichiers sont rangés dans un Google Drive partagé en lecture, l'inventaire peut être enrichi automatiquement à partir du dossier racine Drive.
 
 Exemple :
 
@@ -112,26 +112,26 @@ Le script :
 
 Condition importante :
 
-- le dossier Drive et ses sous-dossiers doivent etre accessibles en lecture par lien
+- le dossier Drive et ses sous-dossiers doivent être accessibles en lecture par lien
 
-## Workflow recommande
+## Workflow recommandé
 
-1. Generer ou regenerer l'inventaire.
-2. Deposer / recuperer les fichiers source (`downloads-assets-source/` ou Drive).
+1. Générer ou régénérer l'inventaire.
+2. Déposer / récupérer les fichiers source (`downloads-assets-source/` ou Drive).
 3. Les nommer avec `suggestedFileName` et les ranger par module.
 4. Lancer `npm run assets:github-primary` pour copier vers `apps/*/data/assets/` et poser les URLs `data/...`.
 5. Appliquer l'inventaire (`assets:apply`) puis `npm run "do sync"`.
-6. Verifier les liens (`npm run assets:check-links`) avant publication.
+6. Vérifier les liens (`npm run assets:check-links`) avant publication.
 
 ## Commandes
 
-Generer l'inventaire :
+Générer l'inventaire :
 
 ```bash
 npm run assets:inventory
 ```
 
-Recuperer les fichiers source :
+Récupérer les fichiers source :
 
 ```bash
 npm run assets:fetch
@@ -143,25 +143,25 @@ Bascule GitHub Pages (primary) :
 npm run assets:github-primary
 ```
 
-Appliquer l'inventaire aux donnees :
+Appliquer l'inventaire aux données :
 
 ```bash
 npm run assets:apply
 ```
 
-Verifier les liens de telechargement :
+Vérifier les liens de téléchargement :
 
 ```bash
 npm run assets:check-links
 ```
 
-Enrichir automatiquement depuis Google Drive public (preparation) :
+Enrichir automatiquement depuis Google Drive public (préparation) :
 
 ```bash
 npm run assets:drive -- --root "https://drive.google.com/drive/folders/..."
 ```
 
-Puis regenerer les bundles de donnees :
+Puis régénérer les bundles de données :
 
 ```bash
 npm run "do sync"

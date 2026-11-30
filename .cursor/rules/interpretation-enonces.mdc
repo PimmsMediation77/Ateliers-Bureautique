@@ -1,10 +1,10 @@
 ---
-description: Interpreter les enonces avant d'ajouter un fichier a telecharger
+description: Interpréter les énoncés avant d'ajouter un fichier à télécharger
 alwaysApply: true
 ---
 
-# Interpretation des enonces / fichiers telechargeables
+# Interprétation des énoncés / fichiers téléchargeables
 
-La regle de reference est dans `AGENTS.md`, section « Interpretation des enonces / consignes » : @AGENTS.md
+La règle de référence est dans `AGENTS.md`, section « Interprétation des énoncés / consignes » : @AGENTS.md
 
-Ne pas la recopier ici, pour eviter que les deux versions divergent.
+Ne pas la recopier ici, pour éviter que les deux versions divergent.

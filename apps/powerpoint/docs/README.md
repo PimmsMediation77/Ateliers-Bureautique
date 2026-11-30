@@ -1,6 +1,6 @@
 # Atelier PowerPoint
 
-Application PowerPoint initialisee depuis le template Excel et alignee sur le socle partage.
+Application PowerPoint initialisée depuis le template Excel et alignée sur le socle partagé.
 
 ## Source cible
 
@@ -15,16 +15,16 @@ Application PowerPoint initialisee depuis le template Excel et alignee sur le so
 
 - `npm run powerpoint:test` depuis la racine
 - `npm test` depuis `apps/powerpoint`
-- `npm run powerpoint:build:data` regenere `data/exercises.js` a partir de `data/exercises.structured.json`
-- `npm run generate` -> genere `data/exercises.js`, `js/core/` et `css/core/` (non versionnes) ; a lancer apres un clone ou une modification de `packages/atelier-core`.
-- `npm run powerpoint:sync:app` copie l'application et les donnees vers `app/`
+- `npm run powerpoint:build:data` régénère `data/exercises.js` à partir de `data/exercises.structured.json`
+- `npm run generate` -> génère `data/exercises.js`, `js/core/` et `css/core/` (non versionnés) ; à lancer après un clone ou une modification de `packages/atelier-core`.
+- `npm run powerpoint:sync:app` copie l'application et les données vers `app/`
 
 ## Source de contenu
 
-- La source editable des exercices PowerPoint est `data/exercises.structured.json`.
-- Apres modification, lancer `npm run powerpoint:build:data` pour regenerer `data/exercises.js`.
+- La source éditable des exercices PowerPoint est `data/exercises.structured.json`.
+- Après modification, lancer `npm run powerpoint:build:data` pour régénérer `data/exercises.js`.
 
 ## Actif / inactif
 
-- Le pilotage de disponibilite se fait dans `data/availability-overrides.js`.
+- Le pilotage de disponibilité se fait dans `data/availability-overrides.js`.
 - Le mode d'emploi complet est dans [docs/GESTION_ACTIF_INACTIF.md](../../../docs/GESTION_ACTIF_INACTIF.md).

@@ -1,3 +1,3 @@
-# Revision coherence - Atelier Excel
+# Révision cohérence - Atelier Excel
 
-A lancer apres import des exercices Tableur.
+À lancer après import des exercices Tableur.

@@ -1,3 +1,3 @@
 # Template consignes - Atelier Excel
 
-A adapter apres analyse des exercices Tableur.
+À adapter après analyse des exercices Tableur.

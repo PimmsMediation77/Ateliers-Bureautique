@@ -1,18 +1,18 @@
 # Gestion actif / inactif des modules et exercices
 
-Cette V1 permet de masquer un module ou un exercice sans modifier les donnees source des exercices.
+Cette V1 permet de masquer un module ou un exercice sans modifier les données source des exercices.
 
-## Fichiers a modifier
+## Fichiers à modifier
 
 - Word : `apps/word/data/availability-overrides.js`
 - Excel : `apps/excel/data/availability-overrides.js`
 - PowerPoint : `apps/powerpoint/data/availability-overrides.js`
 
-Ces fichiers sont charges automatiquement par l'application.
+Ces fichiers sont chargés automatiquement par l'application.
 
 ## Format
 
-Exemple general :
+Exemple général :
 
 ```js
 window.WORD_ATELIER_AVAILABILITY_OVERRIDES = {
@@ -25,14 +25,14 @@ window.WORD_ATELIER_AVAILABILITY_OVERRIDES = {
 };
 ```
 
-Regles :
+Règles :
 
-- `active: false` masque l'element.
+- `active: false` masque l'élément.
 - si un module est inactif, tous ses exercices deviennent indisponibles.
-- si un exercice est inactif, seul cet exercice est masque.
-- si un identifiant n'apparait pas dans le fichier, il reste actif.
+- si un exercice est inactif, seul cet exercice est masqué.
+- si un identifiant n'apparaît pas dans le fichier, il reste actif.
 
-## Desactiver un module
+## Désactiver un module
 
 Exemple :
 
@@ -47,10 +47,10 @@ window.WORD_ATELIER_AVAILABILITY_OVERRIDES = {
 
 Effet :
 
-- le module `m29` n'apparait plus dans l'atelier
-- les exercices rattaches a `m29` n'apparaissent plus
+- le module `m29` n'apparaît plus dans l'atelier
+- les exercices rattachés à `m29` n'apparaissent plus
 
-## Desactiver un exercice
+## Désactiver un exercice
 
 Exemple :
 
@@ -65,12 +65,12 @@ window.WORD_ATELIER_AVAILABILITY_OVERRIDES = {
 
 Effet :
 
-- seul l'exercice `ex-001` est masque
+- seul l'exercice `ex-001` est masqué
 - le reste du module reste visible
 
-## Reactiver un element
+## Réactiver un élément
 
-Deux possibilites :
+Deux possibilités :
 
 - supprimer la ligne correspondante du fichier
 - ou mettre `active: true`
@@ -96,11 +96,11 @@ Exemple de recherche :
 - module : `"id": "m29"`
 - exercice : `"id": "ex-001"`
 
-## Apres modification
+## Après modification
 
 Si tu lances l'application depuis les fichiers sources de `apps/<atelier>`, la modification est prise en compte au rechargement de la page.
 
-Si tu utilises aussi la copie distribuee dans `app/`, relancer :
+Si tu utilises aussi la copie distribuée dans `app/`, relancer :
 
 - `npm run word:sync:app`
 - `npm run excel:sync:app`
@@ -110,6 +110,6 @@ Si tu utilises aussi la copie distribuee dans `app/`, relancer :
 
 - il n'y a pas encore d'interface formateur
 - le pilotage se fait par fichier
-- le reglage est global a l'atelier, pas encore par utilisateur
+- le réglage est global à l'atelier, pas encore par utilisateur
 
-Cette approche est volontairement simple pour preparer une future couche formateur plus riche.
+Cette approche est volontairement simple pour préparer une future couche formateur plus riche.
