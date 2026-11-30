@@ -297,6 +297,12 @@ class AtelierView {
     this.homeOtherLink.textContent = vm.otherLabel || "";
     this.homeOtherLink.setAttribute("href", "#home");
     this.homeOtherLink.setAttribute("data-guest-action", vm.otherLabel ? "switch-user" : "");
+    if (vm.startAction) {
+      this.homeStartBtn.setAttribute("data-guest-action", vm.startAction);
+    } else {
+      this.homeStartBtn.removeAttribute("data-guest-action");
+    }
+    this.setHomeHint(vm.hint || "");
   }
 
   // Attente visible pendant l'ouverture du dossier (demande d'autorisation du navigateur).
@@ -308,10 +314,16 @@ class AtelierView {
     } else {
       this.homeStartBtn.removeAttribute("aria-busy");
     }
-    this.setHomeHint(busy ? hint : "");
+    if (busy) {
+      this.setHomeHint(hint, "wait");
+      return;
+    }
+    // N'efface que le message d'attente : l'accueil a pu afficher entre-temps une aide durable.
+    const current = typeof document !== "undefined" ? document.getElementById("home-wait-hint") : null;
+    if (current && current.getAttribute("data-kind") === "wait") this.setHomeHint("");
   }
 
-  setHomeHint(text) {
+  setHomeHint(text, kind = "info") {
     const actions = this.homeStartBtn ? this.homeStartBtn.closest(".home-actions") : null;
     if (!actions || typeof document === "undefined") return;
     let hint = document.getElementById("home-wait-hint");
@@ -325,6 +337,7 @@ class AtelierView {
       actions.insertAdjacentElement("afterend", hint);
     }
     hint.textContent = frenchTypography(text || "");
+    hint.setAttribute("data-kind", text ? kind : "");
     hint.hidden = !text;
   }
 
@@ -342,6 +355,8 @@ class AtelierView {
     this.homeOtherLink.textContent = "Choisir un autre exercice →";
     this.homeOtherLink.setAttribute("href", "#themes");
     this.homeOtherLink.removeAttribute("data-guest-action");
+    this.homeStartBtn.removeAttribute("data-guest-action");
+    this.setHomeHint("");
 
     this.homeKicker.textContent = vm.kicker || "";
     this.homeExerciseLabel.textContent = vm.exerciseLabel || "";

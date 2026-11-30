@@ -79,15 +79,21 @@ function createAtelierUiEventsRuntime(config = {}) {
       // Reprise : la demande d'accès du navigateur peut mettre plusieurs secondes (voire ne
       // jamais s'afficher). Sans retour visuel, l'apprenant recliquait ou pensait l'atelier bloqué.
       let homeStartBusy = false;
-      document.getElementById("home-start-btn").addEventListener("click", async () => {
+      document.getElementById("home-start-btn").addEventListener("click", async (event) => {
+        const startBtn = event && event.currentTarget;
+        if (startBtn && typeof startBtn.getAttribute === "function"
+          && startBtn.getAttribute("data-guest-action") === "reload") {
+          window.location.reload();
+          return;
+        }
         if (!isReady()) {
           if (homeStartBusy) return;
           homeStartBusy = true;
           const setBusy = typeof view.setHomeBusy === "function" ? view.setHomeBusy.bind(view) : () => {};
           const setHint = typeof view.setHomeHint === "function" ? view.setHomeHint.bind(view) : () => {};
-          setBusy(true, "⏳ Ouverture de votre dossier… Si une fenêtre demande l'accès, cliquez sur « Autoriser à chaque visite ».");
+          setBusy(true, "⏳ Ouverture de votre dossier… Si une fenêtre s'ouvre sur votre dossier, cliquez sur « Sélectionner un dossier », puis autorisez l'accès.");
           const slowTimer = setTimeout(() => {
-            setHint("⏳ Toujours en cours… Vous ne voyez aucune fenêtre ? Regardez en haut de l'écran, près de l'adresse du site. Sinon, patientez quelques secondes : le choix de votre prénom va s'afficher.");
+            setHint("⏳ Toujours en cours… Vous ne voyez aucune fenêtre ? Regardez en haut de l'écran, près de l'adresse du site. Une petite icône y est peut-être apparue : cliquez dessus, puis sur « Autoriser à chaque visite ».", "wait");
           }, 5000);
           let ready = false;
           try {

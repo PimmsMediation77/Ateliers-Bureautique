@@ -24,6 +24,16 @@ function withTimeout(promise, delayMs, errorName = "TimeoutError") {
   ]);
 }
 
+// Lecture d'un dossier déjà autorisé : au-delà, le dossier est considéré comme inaccessible.
+const FOLDER_READ_TIMEOUT_MS = 8000;
+
+// Traces dans la console (F12) pour diagnostiquer un poste où l'ouverture du dossier bloque.
+function traceStep(message) {
+  if (typeof console !== "undefined" && typeof console.info === "function") {
+    console.info(`[atelier] ${new Date().toLocaleTimeString("fr-FR")} ${message}`);
+  }
+}
+
 function withPermissionTimeout(promise) {
   return withTimeout(promise, PERMISSION_TIMEOUT_MS, "PermissionTimeoutError");
 }
@@ -100,6 +110,17 @@ function createAtelierUserSetupRuntime(config = {}) {
         let rootHandle = initialRootHandle || null;
         let resolvedInitials = deriveInitials(rootHandle, defaults.initials);
         let savedFolders = Array.isArray(defaults.savedWorkFolders) ? defaults.savedWorkFolders.slice() : [];
+        // Dossiers enregistrés avant la mémorisation du prénom : on reprend celui du dernier
+        // utilisateur connu quand le nom de dossier correspond (sinon la carte affichait « YR »).
+        const knownUser = defaults.knownUser && typeof defaults.knownUser === "object" ? defaults.knownUser : null;
+        if (knownUser && knownUser.firstName && knownUser.folderName) {
+          for (const folder of savedFolders) {
+            if (!folder.firstName && folder.name === knownUser.folderName) {
+              folder.firstName = knownUser.firstName;
+              if (!folder.initials && knownUser.initials) folder.initials = knownUser.initials;
+            }
+          }
+        }
         let preferredStorageMode = getPreferredStorageMode();
         let configuredUserFoldersRootLabel = getConfiguredUserFoldersRootLabel();
         let isOpeningFolder = false;
@@ -118,8 +139,8 @@ function createAtelierUserSetupRuntime(config = {}) {
           // La fenêtre du navigateur rouvre le dernier dossier choisi (Documents/<autre utilisateur>).
           return [
             "1. Cliquez sur le bouton ci-dessous : la fenêtre s'ouvre peut-être dans le dossier d'une autre personne.",
-            "2. Remontez dans « Documents », cliquez sur « Nouveau dossier » et nommez-le avec votre prénom.",
-            "3. Entrez dans ce dossier, puis cliquez sur « Sélectionner un dossier ».",
+            "2. Dans « Documents », ouvrez le dossier à votre prénom (première fois : créez-le avec « Nouveau dossier »).",
+            "3. Une fois dans ce dossier, cliquez sur « Sélectionner un dossier ».",
           ].join("\n");
         };
 
@@ -373,9 +394,48 @@ function createAtelierUserSetupRuntime(config = {}) {
           try {
             let selectedHandle = folder.handle;
             let initials = deriveInitials(selectedHandle, "");
-            let ok = await withPermissionTimeout(storage.ensureWritePermission(selectedHandle));
+            let ok = false;
+            traceStep(`Carte « ${label} » : vérification de l'autorisation…`);
+            const alreadyGranted = typeof storage.queryDirectoryPermission === "function"
+              ? await storage.queryDirectoryPermission(selectedHandle, "readwrite")
+              : null;
+            traceStep(`Autorisation déjà accordée : ${alreadyGranted}`);
+            if (alreadyGranted === false && typeof storage.openUserDirectory === "function") {
+              // Pas de requestPermission sur un dossier mémorisé : sur certains profils Chrome la
+              // demande reste invisible et bloque tout. Le sélecteur s'ouvre dans le dossier de la
+              // personne, qui n'a qu'à cliquer sur « Sélectionner un dossier ».
+              const waitingText = [
+                `Une fenêtre s'ouvre dans le dossier de ${label}.`,
+                "Cliquez simplement sur « Sélectionner un dossier », puis sur « Autoriser ».",
+              ].join("\n");
+              status.textContent = waitingText;
+              const slowTimer = setTimeout(() => {
+                if (status.textContent !== waitingText) return;
+                status.textContent = `${waitingText}\nLa fenêtre ne s'est pas ouverte ? Appuyez sur F5 pour recharger la page, puis réessayez.`;
+              }, PICKER_SLOW_HINT_MS);
+              traceStep("Ouverture du sélecteur dans le dossier enregistré…");
+              try {
+                selectedHandle = await Promise.resolve(storage.openUserDirectory(folder.handle))
+                  .finally(() => clearTimeout(slowTimer));
+              } catch (error) {
+                if (error && error.name === "AbortError") {
+                  status.textContent = "Sélection annulée. Cliquez à nouveau sur votre prénom.";
+                  return;
+                }
+                throw error;
+              }
+              ok = await withPermissionTimeout(storage.ensureWritePermission(selectedHandle));
+            } else {
+              ok = await withPermissionTimeout(storage.ensureWritePermission(selectedHandle));
+            }
+            traceStep(`Accès en écriture : ${ok}`);
             if (ok) {
-              selectedHandle = await storage.resolveUserRootHandle(selectedHandle, initials);
+              traceStep("Lecture du dossier (recherche de ProgressionAtelier)…");
+              selectedHandle = await withTimeout(
+                storage.resolveUserRootHandle(selectedHandle, initials),
+                FOLDER_READ_TIMEOUT_MS,
+                "FolderReadTimeoutError",
+              );
               ok = await withPermissionTimeout(storage.ensureWritePermission(selectedHandle));
             }
             if (!ok) {
@@ -384,7 +444,13 @@ function createAtelierUserSetupRuntime(config = {}) {
             }
 
             initials = deriveInitials(selectedHandle, "");
-            const profile = await storage.loadUserProfile(selectedHandle, initials, false);
+            traceStep("Lecture du profil (prénom)…");
+            const profile = await withTimeout(
+              storage.loadUserProfile(selectedHandle, initials, false),
+              FOLDER_READ_TIMEOUT_MS,
+              "FolderReadTimeoutError",
+            );
+            traceStep(`Profil lu : ${profile && profile.firstName ? profile.firstName : "aucun"}`);
             const profileInitials = profile ? storage.normalizeInitials(profile.initials) : "";
             if (profileInitials) initials = profileInitials;
             const firstName = storage.normalizeFirstName(profile && profile.firstName ? profile.firstName : "");
@@ -403,7 +469,13 @@ function createAtelierUserSetupRuntime(config = {}) {
             }
 
             initials = deriveInitials(selectedHandle, initials);
-            await storage.ensureProgressDirectory(selectedHandle, initials, true);
+            traceStep("Ouverture de ProgressionAtelier…");
+            await withTimeout(
+              storage.ensureProgressDirectory(selectedHandle, initials, true),
+              FOLDER_READ_TIMEOUT_MS,
+              "FolderReadTimeoutError",
+            );
+            traceStep("Dossier prêt : chargement de la progression.");
             closeModal({
               rootHandle: selectedHandle,
               initials,
@@ -411,6 +483,28 @@ function createAtelierUserSetupRuntime(config = {}) {
               storageMode: getFolderStorageMode(folder),
             });
           } catch (error) {
+            traceStep(`Échec : ${error && error.name} ${error && error.message}`);
+            if (error && error.name === "PermissionQueryTimeoutError") {
+              // Dossier mémorisé bloqué : on l'oublie et on recharge la page une fois
+              // (seul moyen d'annuler la demande restée en attente dans le navigateur).
+              status.textContent = "Ce dossier doit être choisi à nouveau. La page va se recharger…";
+              try {
+                await storage.forgetSavedFolders();
+                window.sessionStorage.setItem("atelier-folders-reset", "1");
+              } catch {
+                // Rechargement quand même : la liste sera relue.
+              }
+              window.location.reload();
+              return;
+            }
+            if (error && error.name === "FolderReadTimeoutError") {
+              status.textContent = [
+                `Le dossier de ${label} ne répond pas.`,
+                "S'il est dans OneDrive, vérifiez que OneDrive est démarré et synchronisé, puis réessayez.",
+                "Sinon, cliquez sur « Mon prénom n'est pas dans la liste : ouvrir mon dossier ».",
+              ].join("\n");
+              return;
+            }
             status.textContent = error && error.name === "PermissionTimeoutError"
               ? PERMISSION_HIDDEN_MESSAGE
               : `Impossible d'ouvrir le dossier de ${label}. Vérifiez qu'il est toujours accessible.`;
@@ -527,6 +621,12 @@ function createAtelierUserSetupRuntime(config = {}) {
               storageMode: preferredStorageMode,
             }]);
             await storage.setSavedWorkFolders(savedFolders);
+
+            // Dossier déjà associé à un prénom : inutile de le faire confirmer, on valide directement.
+            if (profile && storage.normalizeFirstName(profile.firstName || "")) {
+              await validateSelection();
+              return;
+            }
 
             setPickButtonMode("change-folder");
             setFirstNameVisibility(true);

@@ -109,7 +109,11 @@ function createAtelierSessionRuntime(config = {}) {
   async function persistResolvedSession(session) {
     await storage.ensureProgressDirectory(session.rootHandle, session.initials, true);
     await storage.saveUserProfile(session.rootHandle, session.initials, session.firstName);
-    await storage.addSavedWorkFolder(session.rootHandle, { storageMode: session.storageMode || "" });
+    await storage.addSavedWorkFolder(session.rootHandle, {
+      storageMode: session.storageMode || "",
+      firstName: session.firstName || "",
+      initials: session.initials || "",
+    });
     await storage.setSavedRootHandle(session.rootHandle);
     await storage.setSavedInitials(session.initials);
     await storage.setSavedFirstName(session.firstName);

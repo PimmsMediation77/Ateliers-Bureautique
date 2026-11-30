@@ -2,6 +2,14 @@
 // Certains Chrome (plein écran, fenêtre sans barre d'adresse…) n'affichent jamais la demande
 // d'autorisation : la promesse reste alors en attente pour toujours. On abandonne après ce délai.
 const PERMISSION_TIMEOUT_MS = 15000;
+// Recherche du dossier enregistré au chargement de la page (sans demande d'autorisation).
+const BOOTSTRAP_SESSION_TIMEOUT_MS = 6000;
+// Marqueur (sessionStorage) : dossiers mémorisés oubliés puis page rechargée une fois.
+const FOLDERS_RESET_FLAG = "atelier-folders-reset";
+
+function isStuckFolderError(error) {
+  return Boolean(error && error.name === "PermissionQueryTimeoutError");
+}
 
 function withPermissionTimeout(promise) {
   let timer = null;
@@ -15,6 +23,12 @@ function withPermissionTimeout(promise) {
       }, PERMISSION_TIMEOUT_MS);
     }),
   ]);
+}
+
+function traceStep(message) {
+  if (typeof console !== "undefined" && typeof console.info === "function") {
+    console.info(`[atelier] ${new Date().toLocaleTimeString("fr-FR")} ${message}`);
+  }
 }
 
 function createAtelierController(config = {}) {
@@ -38,6 +52,10 @@ function createAtelierController(config = {}) {
     this.pendingPermissionSession = null;
     // Message à afficher à la prochaine ouverture de « Qui êtes-vous ? » ("permission-hidden").
     this.setupNotice = "";
+    // Demande d'accès restée invisible : seule une nouvelle page peut l'annuler.
+    this.permissionBlocked = false;
+    // Dossiers mémorisés oubliés car bloqués : l'accueil invite à rechoisir le dossier.
+    this.foldersReset = false;
     this.saveQueue = Promise.resolve();
     this.exerciseWorkFileToken = 0;
     this.deploymentConfig = null;
@@ -246,6 +264,18 @@ function createAtelierController(config = {}) {
     // Show the default landing page immediately while async storage/session
     // bootstrap resolves, so the UI never appears blank on slow or limited browsers.
     this.view.showPage("home");
+    // Tant que la reprise automatique cherche le dossier, pas de « Commencer » cliquable :
+    // un clic à ce moment lançait un second parcours d'identification en parallèle.
+    if (typeof this.view.renderHomeGuest === "function") {
+      this.view.renderHomeGuest({
+        mode: "loading",
+        kicker: "Un instant…",
+        headline: "Recherche de votre dossier en cours…",
+        startLabel: "",
+        startIcon: "",
+        otherLabel: "",
+      });
+    }
 
     this.#bootstrap().catch(() => {
       this.view.setHeaderUser("", "");
@@ -277,7 +307,42 @@ function createAtelierController(config = {}) {
       return;
     }
 
-    const session = await this.#resolveUserSession(false, { allowPermissionPrompt: false });
+    // Reprise automatique bornée dans le temps : un dossier enregistré lent ou inaccessible
+    // (OneDrive, partage réseau, profil Chrome avec autorisations bloquées…) figeait l'accueil.
+    // Passé ce délai, on affiche l'accueil « Reprendre mon atelier » (choix manuel du dossier).
+    try {
+      this.foldersReset = window.sessionStorage.getItem(FOLDERS_RESET_FLAG) === "1";
+      window.sessionStorage.removeItem(FOLDERS_RESET_FLAG);
+    } catch {
+      this.foldersReset = false;
+    }
+
+    traceStep("Démarrage : recherche du dossier enregistré…");
+    const resolution = this.#resolveUserSession(false, { allowPermissionPrompt: false });
+    resolution.catch(() => {});
+    let bootTimer = null;
+    let timedOut = false;
+    let session = null;
+    try {
+      session = await Promise.race([
+        resolution.finally(() => clearTimeout(bootTimer)),
+        new Promise((resolve) => {
+          bootTimer = setTimeout(() => {
+            timedOut = true;
+            resolve(null);
+          }, BOOTSTRAP_SESSION_TIMEOUT_MS);
+        }),
+      ]);
+    } catch (error) {
+      if (!isStuckFolderError(error)) throw error;
+      await this.#recoverFromStuckFolders();
+      return;
+    }
+    if (timedOut && typeof console !== "undefined") {
+      console.warn("[atelier] Reprise automatique trop lente : passage à l'identification manuelle.");
+    } else {
+      traceStep(`Démarrage : ${session ? (session.permissionRequired ? "autorisation à redemander" : "session prête") : "aucune session"}.`);
+    }
     if (!session) {
       const snapshot = this.persistenceRuntime.getPersistedUserSnapshot();
       if (snapshot && (snapshot.firstName || snapshot.initials)) {
@@ -299,7 +364,9 @@ function createAtelierController(config = {}) {
       this.view.setHeaderUser(session.firstName || "", session.initials || "");
       this.view.setProgressStatus("Accès dossier requis. Cliquez sur « Commencer » pour autoriser l'accès.");
       this.#renderFromHash();
-      if (!this.#isIdentityConfirmedToday(session)) this.#openIdentityCheck(session);
+      // Sans dossier mémorisé, il faudra de toute façon le rechoisir : ce choix vaut
+      // confirmation d'identité (sinon « Êtes-vous X ? » puis choix du dossier faisaient doublon).
+      if (session.rootHandle && !this.#isIdentityConfirmedToday(session)) this.#openIdentityCheck(session);
       return;
     }
 
@@ -438,9 +505,11 @@ function createAtelierController(config = {}) {
         : null;
       return { mode: reason === "file-protocol" ? "file" : "unsupported" };
     }
+    if (this.permissionBlocked) return { mode: "blocked" };
     const pending = this.pendingPermissionSession;
     const snapshot = this.persistenceRuntime.getPersistedUserSnapshot();
     const firstName = (pending && pending.firstName) || (snapshot && snapshot.firstName) || "";
+    if (this.foldersReset) return { mode: "reselect", firstName };
     if (pending || firstName || (snapshot && snapshot.initials)) return { mode: "reauth", firstName };
     return { mode: "none" };
   }
@@ -472,11 +541,13 @@ function createAtelierController(config = {}) {
   }
 
   async #activateSession(session, options = {}) {
+    traceStep(`Activation de la session de ${session && session.firstName ? session.firstName : "?"}…`);
     this.userSession = session;
     this.pendingPermissionSession = null;
     // Toute activation hors reprise automatique est un choix explicite de l'utilisateur.
     if (!options.fromBootstrap) this.#markIdentityConfirmed(session);
     await this.#loadProgressForSession(session);
+    traceStep("Progression chargée.");
     this.isReady = true;
     if (options.targetHash && String(options.targetHash).trim()) {
       window.location.hash = String(options.targetHash).trim();
@@ -495,15 +566,46 @@ function createAtelierController(config = {}) {
     const pending = this.pendingPermissionSession;
     let selectedHandle = pending.rootHandle;
     let ok = false;
+    traceStep("Reprendre : vérification de l'autorisation…");
     try {
-      ok = await withPermissionTimeout(this.storage.requestDirectoryPermission(selectedHandle, "readwrite"));
+      ok = typeof this.storage.queryDirectoryPermission === "function"
+        ? await this.storage.queryDirectoryPermission(selectedHandle, "readwrite")
+        : false;
+      if (!ok && typeof this.storage.openUserDirectory === "function") {
+        // Redemander l'accès à un dossier mémorisé (requestPermission) ne s'affiche pas sur
+        // certains profils Chrome et bloque la page. Rouvrir le sélecteur directement dans le
+        // dossier de la personne fonctionne partout : un clic sur « Sélectionner un dossier ».
+        try {
+          selectedHandle = await this.storage.openUserDirectory(pending.rootHandle);
+        } catch (error) {
+          if (error && error.name === "AbortError") {
+            this.view.setProgressStatus("Sélection annulée.");
+            return false;
+          }
+          throw error;
+        }
+        ok = await withPermissionTimeout(this.storage.ensureWritePermission(selectedHandle));
+      } else if (!ok) {
+        ok = await withPermissionTimeout(this.storage.requestDirectoryPermission(selectedHandle, "readwrite"));
+      }
       if (ok) {
         selectedHandle = await this.storage.resolveUserRootHandle(selectedHandle, pending.initials || "");
         ok = await withPermissionTimeout(this.storage.requestDirectoryPermission(selectedHandle, "readwrite"));
       }
     } catch (error) {
       ok = false;
-      if (error && error.name === "PermissionTimeoutError") this.setupNotice = "permission-hidden";
+      if (isStuckFolderError(error)) {
+        await this.#recoverFromStuckFolders();
+        return false;
+      }
+      if (error && error.name === "PermissionTimeoutError") {
+        // La demande reste en attente dans le navigateur et bloque aussi le choix d'un dossier :
+        // ouvrir « Qui êtes-vous ? » menait à un sélecteur qui ne s'ouvre jamais.
+        // On affiche plutôt l'accueil « accès bloqué » avec un bouton de rechargement.
+        this.permissionBlocked = true;
+        this.#renderHomePage();
+        return false;
+      }
     }
 
     // Accès refusé ou dossier introuvable (supprimé, renommé, autre poste) : sans repli,
@@ -520,6 +622,33 @@ function createAtelierController(config = {}) {
 
     await this.#activateSession(session, { render: true });
     return true;
+  }
+
+  // Le navigateur ne répond plus pour les dossiers mémorisés (vu sur un profil Chrome après de
+  // nombreux essais). Tant qu'une de ces demandes est en attente, la page reste bloquée : on oublie
+  // ces dossiers (les fichiers ne sont pas touchés) et on recharge une seule fois la page.
+  async #recoverFromStuckFolders() {
+    traceStep("Dossier enregistré sans réponse du navigateur : il sera choisi à nouveau.");
+    try {
+      await this.storage.forgetSavedFolders();
+    } catch {
+      // Sans effet si la base locale est indisponible.
+    }
+    this.pendingPermissionSession = null;
+    let alreadyReloaded = this.foldersReset;
+    if (!alreadyReloaded) {
+      try {
+        window.sessionStorage.setItem(FOLDERS_RESET_FLAG, "1");
+      } catch {
+        alreadyReloaded = true;
+      }
+    }
+    if (!alreadyReloaded) {
+      window.location.reload();
+      return;
+    }
+    this.permissionBlocked = true;
+    this.#renderHomePage();
   }
 
   // Ouvre le choix de l'utilisateur / du dossier quand la reprise automatique échoue.
@@ -1428,7 +1557,8 @@ function createAtelierController(config = {}) {
     this.setupNotice = "";
     // Derrière la fenêtre, l'accueil « invité » plutôt qu'un « Chargement… » figé.
     if (!this.isReady) this.#renderHomePage();
-    return this.userSetupRuntime.show(initialRootHandle, { ...defaults, notice });
+    const knownUser = this.persistenceRuntime.getPersistedUserSnapshot() || null;
+    return this.userSetupRuntime.show(initialRootHandle, { ...defaults, notice, knownUser });
 
   }
 }

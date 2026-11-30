@@ -54,6 +54,26 @@ const GUEST_STATES = {
     startIcon: "▶",
     otherLabel: "Ce n'est pas moi",
   },
+  // Dossiers mémorisés oubliés car le navigateur ne répondait plus : on les fait rechoisir.
+  reselect: {
+    kicker: "Reprendre mon atelier",
+    headline: (firstName) => `${firstName ? `Bonjour ${firstName} ! ` : ""}Pour continuer, choisissez à nouveau votre dossier (une seule fois).`,
+    startLabel: "Choisir mon dossier",
+    startIcon: "📁",
+    otherLabel: "Ce n'est pas moi",
+  },
+  // La demande d'accès au dossier ne s'est pas affichée (souvent : Chrome l'a rendue « discrète »
+  // après plusieurs refus). Elle reste en attente jusqu'au rechargement de la page.
+  blocked: {
+    kicker: "Accès au dossier bloqué",
+    headline: () => "Le navigateur n'a pas affiché sa demande d'accès. Cliquez sur « Recharger la page », "
+      + "puis à nouveau sur « Reprendre mon atelier ».",
+    hint: "Si cela recommence : cliquez sur l'icône à gauche de l'adresse du site, "
+      + "puis sur « Réinitialiser les autorisations », et rechargez la page.",
+    startLabel: "Recharger la page",
+    startIcon: "🔄",
+    startAction: "reload",
+  },
   // Ouvert en file:// : l'accès aux dossiers est impossible, quel que soit le navigateur.
   file: {
     kicker: "Atelier ouvert depuis un fichier",
@@ -89,6 +109,8 @@ function createAtelierHomeRuntime(config = {}) {
           startLabel: def.startLabel,
           startIcon: def.startIcon,
           otherLabel: def.otherLabel || "",
+          hint: def.hint || "",
+          startAction: def.startAction || "",
         });
         return;
       }

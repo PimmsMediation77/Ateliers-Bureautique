@@ -94,15 +94,33 @@ function createAtelierFileStorage(config = {}) {
     });
   }
 
+  // queryPermission répond normalement en quelques millisecondes. Sur certains profils Chrome,
+  // pour un dossier mémorisé, il ne répond jamais et bloque tout accès à ce dossier : on le
+  // signale par une erreur dédiée pour que l'atelier oublie ces dossiers et les fasse rechoisir.
+  #queryPermissionWithTimeout(handle, opts) {
+    let timer = null;
+    return Promise.race([
+      Promise.resolve(handle.queryPermission(opts)).finally(() => clearTimeout(timer)),
+      new Promise((_resolve, reject) => {
+        timer = setTimeout(() => {
+          const error = new Error("Le navigateur ne répond pas pour ce dossier enregistré.");
+          error.name = "PermissionQueryTimeoutError";
+          reject(error);
+        }, 3000);
+      }),
+    ]);
+  }
+
   async ensureDirectoryPermission(handle, mode = "readwrite") {
     if (!handle) return false;
     try {
       const opts = { mode };
-      const current = await handle.queryPermission(opts);
+      const current = await this.#queryPermissionWithTimeout(handle, opts);
       if (current === "granted") return true;
       const requested = await handle.requestPermission(opts);
       return requested === "granted";
-    } catch {
+    } catch (error) {
+      if (error && error.name === "PermissionQueryTimeoutError") throw error;
       return false;
     }
   }
@@ -111,10 +129,20 @@ function createAtelierFileStorage(config = {}) {
     if (!handle) return false;
     try {
       const opts = { mode };
-      return (await handle.queryPermission(opts)) === "granted";
-    } catch {
+      return (await this.#queryPermissionWithTimeout(handle, opts)) === "granted";
+    } catch (error) {
+      if (error && error.name === "PermissionQueryTimeoutError") throw error;
       return false;
     }
+  }
+
+  // Oublie les dossiers mémorisés (pas les fichiers !) : ils seront choisis à nouveau.
+  async forgetSavedFolders() {
+    const results = await Promise.all([
+      this.#deleteSetting("rootHandle"),
+      this.#setSetting("workFolders", []),
+    ]);
+    return results.every(Boolean);
   }
 
   async requestDirectoryPermission(handle, mode = "readwrite") {
@@ -401,6 +429,9 @@ function createAtelierFileStorage(config = {}) {
         handle,
         lastUsedAt: typeof item.lastUsedAt === "string" ? item.lastUsedAt : "",
         storageMode: typeof item.storageMode === "string" ? item.storageMode : "",
+        // Prénom mémorisé : la liste « Qui êtes-vous ? » l'affiche sans lire le dossier.
+        firstName: typeof item.firstName === "string" ? item.firstName : "",
+        initials: typeof item.initials === "string" ? item.initials : "",
       });
     }
     return folders.filter((folder) => folder.id);
@@ -416,6 +447,8 @@ function createAtelierFileStorage(config = {}) {
         handle: item.handle,
         lastUsedAt: typeof item.lastUsedAt === "string" ? item.lastUsedAt : "",
         storageMode: typeof item.storageMode === "string" ? item.storageMode : "",
+        firstName: typeof item.firstName === "string" ? item.firstName : "",
+        initials: typeof item.initials === "string" ? item.initials : "",
       }))
       .filter((item) => item.id);
     return this.#setSetting("workFolders", payload);
@@ -429,6 +462,8 @@ function createAtelierFileStorage(config = {}) {
     const now = new Date().toISOString();
     const existing = await this.getSavedWorkFolders();
     const storageMode = typeof metadata.storageMode === "string" ? metadata.storageMode.trim() : "";
+    const firstName = this.normalizeFirstName(metadata.firstName || "");
+    const initials = this.normalizeInitials(metadata.initials || "");
     let updated = false;
 
     for (const folder of existing) {
@@ -444,6 +479,8 @@ function createAtelierFileStorage(config = {}) {
       folder.name = handle.name || folder.name;
       folder.lastUsedAt = now;
       if (storageMode) folder.storageMode = storageMode;
+      if (firstName) folder.firstName = firstName;
+      if (initials) folder.initials = initials;
       updated = true;
       break;
     }
@@ -455,6 +492,8 @@ function createAtelierFileStorage(config = {}) {
         handle,
         lastUsedAt: now,
         storageMode,
+        firstName,
+        initials,
       });
     }
 
