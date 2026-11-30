@@ -2,6 +2,31 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [1.27.1](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/word-v1.27.0...word-v1.27.1) (2026-11-30)
+
+
+### Bug Fixes
+
+* **core:** attente visible et issues de secours à la reprise de l'atelier ([39f42a9](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/39f42a9ecc9bb2a9361c5171740c1d9255ebc949))
+* **core:** débloque la reprise quand le navigateur ne répond plus pour le dossier enregistré ([981a673](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/981a673e040e96acdd11bd4fed9f48ac861e8e7f))
+* **core:** libelle PowerPoint de l'etape de lancement ([c9d7e78](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/c9d7e78836a19af2b1dbffa8855285eed8acfa1c))
+* **core:** reprise entre postes, exercice terminé ailleurs et onglet resté ouvert ([4466aca](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/4466aca197158b86610d7f5defc9a7f6880349a5))
+* **release:** corrige le CHANGELOG global et les tags bureautique-v ([551f4f0](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/551f4f032435f6ec287bc1d48213856f710ccb12))
+
+
+### Refactoring
+
+* **build:** genere js/core, css/core et exercises.js au lieu de les versionner ([6d956f3](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/6d956f3a5f54ec06d552fc069971758b909153e6))
+* **core:** isole la reprise distante dans cloud-resume.js ([fd03a93](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/fd03a93282cdadcb71c402d21fdea0be1d481371))
+
+
+### Documentation
+
+* ajoute la fiche « Ajouter un atelier » ([f2975b0](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/f2975b0739d86ee38fa7f5512cea7b3003b72ddf))
+* **audit:** trie le backlog et nettoie les assets orphelins ([d53374c](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/d53374c877bb8bfe8527ce9f15c9ee5911ec75a7))
+* **powerpoint:** supprime l'audit copié d'Excel et corrige le template ([d37e245](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/d37e245a935baa0685a6d268cd1cee6d518174d6))
+* rétablit les accents dans la documentation en français ([e59899c](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/e59899c35f488aec00f7ad2da7ea8302190bdb88))
+
 ## [1.27.0](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/word-v1.26.0...word-v1.27.0) (2026-11-30)
 
 
