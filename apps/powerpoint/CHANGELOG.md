@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [0.1.78](///compare/powerpoint-v0.1.77...powerpoint-v0.1.78) (2026-11-30)
+
+
+### Features
+
+* **core:** active la reprise du dernier exercice depuis n'importe quel poste b23b245
+
+
+### Documentation
+
+* **audit:** audit structurel du 2026-11-27 80b7282
+
 ### [0.1.77](///compare/powerpoint-v0.1.76...powerpoint-v0.1.77) (2026-11-27)
 
 
