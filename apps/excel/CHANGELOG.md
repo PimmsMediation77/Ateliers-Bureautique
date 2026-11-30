@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [1.20.0](///compare/excel-v1.19.0...excel-v1.20.0) (2026-11-30)
+
+
+### Features
+
+* **core:** active la reprise du dernier exercice depuis n'importe quel poste b23b245
+
+
+### Documentation
+
+* **audit:** audit structurel du 2026-11-27 80b7282
+
 ## [1.19.0](///compare/excel-v1.18.1...excel-v1.19.0) (2026-11-27)
 
 
