@@ -1,9 +1,30 @@
 # Audit restant
 
-Dernier audit structurel : **2026-11-04** → [AUDIT_STRUCTUREL_2026-11-04.md](AUDIT_STRUCTUREL_2026-11-04.md)
-(audit precedent : 2026-07-15, dont ce fichier etait la synthese)
+Dernier audit structurel : **2026-11-27** → [AUDIT_STRUCTUREL_2026-11-27.md](AUDIT_STRUCTUREL_2026-11-27.md)
+(audits precedents : 2026-11-04 → [AUDIT_STRUCTUREL_2026-11-04.md](AUDIT_STRUCTUREL_2026-11-04.md) ; 2026-07-15, dont ce fichier etait la synthese)
 
-## Chantiers ouverts, par ordre de priorite
+## Chantiers ouverts (audit 2026-11-27), par ordre de priorite
+
+1. **Rapide** (~1 h) :
+   - `.versionrc.json` racine avec `tagPrefix: "bureautique-v"` : le CHANGELOG racine (483 Ko) recopie tout l'historique depuis `v0.1.27` a chaque version ; puis nettoyage du CHANGELOG
+   - champ `repository` dans les `package.json` (liens `///compare/...` casses dans tous les CHANGELOG)
+   - `.gitattributes` (`* text=auto eol=lf`, `binary` pour les assets)
+   - `ARCHITECTURE.md` : ajouter `FEATURE_ACCUEIL_PROGRES` et `FEATURE_ADMIN_CATALOGUE` a l'index, retirer « (prevue) » de la visionneuse
+   - `README.md` : sections « Flux recommande », « Organisation cible », liste des commandes et contrats partages a mettre a jour (PowerPoint, `do sync`, `pages:preview`, `release:all`, `assets:*`, `runtime:validate`)
+   - supprimer `assets/` (racine, `.gitkeep` seuls) et le gabarit vide `TODO.md` (ou le remplir)
+2. **Reprise distante (`cloud-resume`)**, avant commit :
+   - sortir la logique de `controller.js` dans un module dedie
+   - acces Apps Script ouvert a « Tout le monde » sans authentification : ajouter un jeton ou accepter le risque explicitement
+   - mention RGPD (nom de dossier stocke chez Google), purge programmee par declencheur (quota ~500 Ko)
+   - indexer le dossier dans `README.md` / `ARCHITECTURE.md`
+3. **Moyen terme** :
+   - generer `apps/*/js/core/`, `apps/*/css/core/` et `apps/*/data/exercises.js` en CI au lieu de les versionner
+   - trier les 3 backlogs (`docs/BACKLOG.md` non revu depuis le 2026-06-24, backlog et issues Word `modernisation-2024/`)
+   - publier les releases par lots (4 versions globales le 27/11, 30 commits de release sur 45)
+   - verifier les fichiers `apps/word/data/ex-00*.png|jpg` (cites seulement par un test de contrat), relancer `npm run assets:unused`
+4. **Plus tard** : decouper `view.js` (1 889 lignes) et `controller.js` (1 518 lignes)
+
+## Chantiers de l'audit 2026-11-04 (clos)
 
 1. ~~**Rapide**~~ — fait le 2026-11-04 :
    - `deploy.yml` lance `core:test`, les tests des 3 ateliers (runtime + encodage + tests) et `validate:app-sync` avant de publier ; Node 22 requis pour les globs de `node --test`
@@ -40,9 +61,10 @@ Les assets passent avant la sortie de `app/` parce que chaque fichier supprime d
 
 Question de suivi pour le prochain audit :
 
-- "Les ecarts CSS restants entre ateliers ont-ils ete tranches, et `apps/*/js/core/` / `apps/*/css/core/` peuvent-ils a leur tour devenir generes ?"
+- "Le CHANGELOG racine ne contient-il plus qu'une section par version, et `apps/*/js/core/`, `apps/*/css/core/` et `exercises.js` sont-ils generes en CI ?"
+- (question du 2026-11-04, reponse le 2026-11-27 : ecarts CSS tranches ; `js/core/` et `css/core/` toujours versionnes)
 
-## Etat acquis (verifie le 2026-11-04)
+## Etat acquis (verifie le 2026-11-04, reconfirme le 2026-11-27)
 
 - `docs/` contient de la documentation durable (la todo est a la racine : `TODO.md`)
 - `reports/` contient les inventaires et rapports regenerables
