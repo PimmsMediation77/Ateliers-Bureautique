@@ -17,6 +17,7 @@ export const BROWSER_RUNTIME_MODULES = [
   "alternate-progress",
   "exercise-feedback",
   "profile",
+  "view-helpers",
   "view",
   "controller",
   "app-runtime",
@@ -73,6 +74,7 @@ export const SHARED_RUNTIME_SCRIPT_ORDER = [
 export const APP_RUNTIME_SETUP_SCRIPT_ORDER = [
   "js/app-config.js",
   "js/core/model.js",
+  "js/core/view-helpers.js",
   "js/core/view.js",
   "js/core/storage.js",
   ...SHARED_RUNTIME_SCRIPT_ORDER.slice(0, 5),
