@@ -1,9 +1,7 @@
 (() => {
 const {
-  SVG_NS,
   escapeHtml,
   frenchTypography,
-  shortDate,
   getThemeColors,
   pickTrailWindow,
   formatProgressLine,
@@ -77,21 +75,10 @@ class AtelierView {
     this.activeExerciseTabIndex = 0;
     this.currentExerciseVm = null;
 
-    this.progressCompleted = document.getElementById("progress-stat-completed");
-    this.progressRate = document.getElementById("progress-stat-rate");
-    this.progressStreak = document.getElementById("progress-stat-streak");
-    this.progressLevel = document.getElementById("progress-stat-level");
-    this.progressCurve = document.getElementById("progress-curve");
-    this.progressRing = document.getElementById("progress-ring");
-    this.progressLevelScale = document.getElementById("progress-level-scale");
-    this.progressThemeList = document.getElementById("progress-theme-list");
-    this.completionToast = null;
-    this.completionToastTimer = null;
+    this.progressView = window.createAtelierProgressView({ documentRef: document, windowRef: window });
     this.progressUserPath = document.getElementById("progress-user-path");
     this.progressStatus = document.getElementById("progress-file-status");
     this.runtimeStatus = document.getElementById("runtime-status");
-    this.progressUsabilitySummary = document.getElementById("progress-usability-summary");
-    this.progressUsabilityList = document.getElementById("progress-usability-list");
     this.headerUserBadge = document.getElementById("header-user-badge");
     this.headerUserName = this.headerUserBadge ? this.headerUserBadge.querySelector(".header-user-name") : null;
     this.headerRuntimeStatus = document.getElementById("header-runtime-status");
@@ -1005,199 +992,29 @@ class AtelierView {
     }
   }
 
+  // Page « Mes progrès » et notification de fin d'exercice : voir view-progress.js.
   renderProgress(vm) {
-    if (this.progressCompleted) this.progressCompleted.textContent = frenchTypography(formatProgressLine(vm));
-    if (this.progressLevel) this.progressLevel.textContent = vm.level;
-    if (this.progressRing) this.progressRing.innerHTML = renderProgressRing(vm.percent);
-    if (this.progressLevelScale) this.progressLevelScale.innerHTML = renderLevelScale(vm.levels, vm.level);
-    this.renderThemeProgress(vm.themeRows);
-    if (this.progressCurve) this.renderCurve(vm.curveSeries);
-    this.renderUsabilityReport(vm.usabilityReport);
+    this.progressView.render(vm);
   }
 
   renderThemeProgress(rows) {
-    if (!this.progressThemeList) return;
-    const list = Array.isArray(rows) ? rows : [];
-    if (!list.length) {
-      this.progressThemeList.innerHTML = `<li class="empty">Aucun thème disponible.</li>`;
-      return;
-    }
-    this.progressThemeList.innerHTML = list
-      .map((row) => {
-        const complete = row.total > 0 && row.done >= row.total;
-        const href = `#affinity/${encodeURIComponent(row.affinityId || "")}/${encodeURIComponent(row.id)}`;
-        const label = `${row.name} : ${row.done} exercice${row.done > 1 ? "s" : ""} terminé${row.done > 1 ? "s" : ""} sur ${row.total}`;
-        return `
-          <li>
-            <a class="progress-theme-row${complete ? " is-complete" : ""}" href="${href}" aria-label="${escapeHtml(frenchTypography(label))}">
-              <span class="progress-theme-name">${escapeHtml(frenchTypography(row.name))}</span>
-              <span class="progress-theme-bar" aria-hidden="true"><span style="width:${row.percent}%"></span></span>
-              <span class="progress-theme-count" aria-hidden="true">${row.done}/${row.total}${complete ? " ✓" : ""}</span>
-            </a>
-          </li>`;
-      })
-      .join("");
+    this.progressView.renderThemeProgress(rows);
   }
 
-  // « Mon ressenti » : réponses du QCM de fin d'exercice, formulées pour l'apprenant.
-  // Le rapport détaillé (moyennes, vigilance) reste exporté pour le formateur.
   renderUsabilityReport(report) {
-    if (!this.progressUsabilitySummary || !this.progressUsabilityList) return;
-    const safeReport = report && typeof report === "object" ? report : {};
-    const totalFeedback = Number(safeReport.totalFeedback || 0);
-
-    if (!totalFeedback || !safeReport.counts) {
-      this.progressUsabilitySummary.innerHTML = "";
-      this.progressUsabilitySummary.hidden = true;
-      this.progressUsabilityList.innerHTML = `<li>Votre ressenti apparaîtra ici après votre premier exercice terminé.</li>`;
-      return;
-    }
-
-    const { autonomy = {}, difficulty = {} } = safeReport.counts;
-    const tiles = [
-      ["💪", "En autonomie", autonomy.independent],
-      ["🤝", "Avec un peu d'aide", autonomy.partial],
-      ["🙋", "Avec de l'aide", autonomy.assisted],
-      ["😓", "Trouvés difficiles", difficulty.hard],
-    ];
-    this.progressUsabilitySummary.hidden = false;
-    this.progressUsabilitySummary.innerHTML = tiles
-      .map(([icon, label, count]) => `
-        <div class="stat feeling-stat">
-          <p><span aria-hidden="true">${icon}</span> ${escapeHtml(label)}</p>
-          <strong>${Number(count || 0)}</strong>
-        </div>`)
-      .join("");
-
-    const flagLabels = {
-      "difficulte elevee": "trouvé difficile",
-      "clarte faible": "consignes peu claires",
-      "autonomie faible": "fait avec de l'aide",
-    };
-    const flagged = Array.isArray(safeReport.flaggedExercises) ? safeReport.flaggedExercises : [];
-    if (!flagged.length) {
-      this.progressUsabilityList.innerHTML = "<li>Aucun exercice à revoir : continuez comme ça !</li>";
-      return;
-    }
-    this.progressUsabilityList.innerHTML = [
-      `<li class="feeling-list-head">À revoir si vous le souhaitez :</li>`,
-      ...flagged.map((row) => `
-        <li>
-          <a href="#exercise/${encodeURIComponent(row.exerciseId)}"><strong>${escapeHtml(frenchTypography(row.exerciseLabel))}</strong></a>
-          — ${escapeHtml(row.flags.map((flag) => flagLabels[flag] || flag).join(", "))}
-          ${row.comment ? `<br><em>${escapeHtml(row.comment)}</em>` : ""}
-        </li>`),
-    ].join("");
+    this.progressView.renderUsabilityReport(report);
   }
 
-  // Notification de fin d'exercice : survit au passage à l'exercice suivant.
   showCompletionToast(vm) {
-    if (!this.completionToast) {
-      const toast = document.createElement("div");
-      toast.className = "completion-toast";
-      toast.setAttribute("role", "status");
-      toast.setAttribute("aria-live", "polite");
-      toast.hidden = true;
-      toast.addEventListener("click", (event) => {
-        if (event.target.closest(".completion-toast-close, .completion-toast-link")) this.hideCompletionToast();
-      });
-      document.body.appendChild(toast);
-      this.completionToast = toast;
-    }
-    const title = vm.exerciseNum ? `Exercice ${vm.exerciseNum} terminé` : "Exercice terminé";
-    this.completionToast.innerHTML = `
-      <span class="completion-toast-icon" aria-hidden="true">✓</span>
-      <span class="completion-toast-text">
-        <strong>${escapeHtml(title)}</strong>
-        <span>${escapeHtml(frenchTypography(`Palier : ${vm.level} · ${vm.percent} % de l'atelier`))}</span>
-      </span>
-      <a class="completion-toast-link" href="#progress">📊 Voir mes progrès</a>
-      <button class="completion-toast-close" type="button" aria-label="Fermer la notification">×</button>`;
-    this.completionToast.hidden = false;
-    window.clearTimeout(this.completionToastTimer);
-    this.completionToastTimer = window.setTimeout(() => this.hideCompletionToast(), 10000);
+    this.progressView.showCompletionToast(vm);
   }
 
   hideCompletionToast() {
-    window.clearTimeout(this.completionToastTimer);
-    if (this.completionToast) this.completionToast.hidden = true;
+    this.progressView.hideCompletionToast();
   }
 
   renderCurve(series) {
-    const svg = this.progressCurve;
-    while (svg.firstChild) svg.removeChild(svg.firstChild);
-    if (!series || series.length === 0) return;
-
-    const width = 860;
-    const height = 220;
-    const left = 46;
-    const right = 16;
-    const top = 14;
-    const bottom = 28;
-    const chartW = width - left - right;
-    const chartH = height - top - bottom;
-
-    const maxValue = Math.max(8, ...series.map((p) => p.value));
-    for (let i = 0; i <= 4; i += 1) {
-      const y = top + (i / 4) * chartH;
-      this.#addLine(svg, left, y, left + chartW, y, "#e7dfd4", 1);
-      const val = Math.round(maxValue - (i / 4) * maxValue);
-      this.#addText(svg, 8, y + 4, String(val), "#738292", 11);
-    }
-
-    const points = series.map((entry, index) => {
-      const x = left + (index / (series.length - 1)) * chartW;
-      const y = top + chartH - (entry.value / maxValue) * chartH;
-      return { x, y, value: entry.value, day: entry.day };
-    });
-
-    const poly = document.createElementNS(SVG_NS, "polyline");
-    poly.setAttribute("points", points.map((p) => `${p.x},${p.y}`).join(" "));
-    poly.setAttribute("fill", "none");
-    poly.setAttribute("stroke", "#2e6f76");
-    poly.setAttribute("stroke-width", "3");
-    poly.setAttribute("stroke-linecap", "round");
-    poly.setAttribute("stroke-linejoin", "round");
-    svg.appendChild(poly);
-
-    const first = points[0];
-    const last = points[points.length - 1];
-    this.#addCircle(svg, first.x, first.y, 4, "#bc6f34");
-    this.#addCircle(svg, last.x, last.y, 5, "#2e6f76");
-    this.#addText(svg, last.x - 5, Math.max(12, last.y - 10), String(last.value), "#2e6f76", 11, "700");
-    this.#addText(svg, left, height - 8, shortDate(first.day), "#6c7b8a", 11);
-    this.#addText(svg, width - 46, height - 8, shortDate(last.day), "#6c7b8a", 11);
-  }
-
-  #addLine(svg, x1, y1, x2, y2, color, width) {
-    const line = document.createElementNS(SVG_NS, "line");
-    line.setAttribute("x1", String(x1));
-    line.setAttribute("y1", String(y1));
-    line.setAttribute("x2", String(x2));
-    line.setAttribute("y2", String(y2));
-    line.setAttribute("stroke", color);
-    line.setAttribute("stroke-width", String(width));
-    svg.appendChild(line);
-  }
-
-  #addCircle(svg, x, y, r, fill) {
-    const dot = document.createElementNS(SVG_NS, "circle");
-    dot.setAttribute("cx", String(x));
-    dot.setAttribute("cy", String(y));
-    dot.setAttribute("r", String(r));
-    dot.setAttribute("fill", fill);
-    svg.appendChild(dot);
-  }
-
-  #addText(svg, x, y, text, fill, size, weight) {
-    const label = document.createElementNS(SVG_NS, "text");
-    label.setAttribute("x", String(x));
-    label.setAttribute("y", String(y));
-    label.setAttribute("fill", fill);
-    label.setAttribute("font-size", String(size));
-    if (weight) label.setAttribute("font-weight", weight);
-    label.textContent = text;
-    svg.appendChild(label);
+    this.progressView.renderCurve(series);
   }
 
   setProgressUserPath(message) {
