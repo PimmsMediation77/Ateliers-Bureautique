@@ -26,4 +26,4 @@ Flux standard :
 Scripts présents dans `scripts/` :
 - flux courant : `build-data-js`, `sync-app`, `validate-encoding`, `repair-encoding`
 - publication : `run-release-all`, `release-all.sh`, `update-release-artifacts`, `validate-release-*`, `standard-version-*`
-- maintenance de contenu : `maintenance/scrape-exercises.mjs`, `maintenance/revise-exercises.mjs`, `maintenance/audit-exercises.mjs`
+- maintenance de contenu : `npm run scrape:data`, `revise:data`, `audit:data` (scripts communs dans `packages/atelier-core/scripts/maintenance/`)

@@ -1,9 +1,9 @@
 import fs from "node:fs/promises";
 import path from "node:path";
-import { fileURLToPath } from "node:url";
+import { resolveMaintenanceApp } from "./maintenance-app-config.mjs";
 
-const SCRIPT_DIR = path.dirname(fileURLToPath(import.meta.url));
-const ROOT = path.resolve(SCRIPT_DIR, "..", "..");
+const APP = resolveMaintenanceApp();
+const ROOT = APP.root;
 const INPUT_PATH = path.join(ROOT, "data", "exercises.json");
 const OUTPUT_PATH = path.join(ROOT, "data", "exercises.structured.json");
 const LOG_JSON_PATH = path.join(ROOT, "logs", "scrape-report.json");
@@ -24,7 +24,7 @@ const DECORATIVE_IMAGE_PATTERNS = [
   "/modules/",
 ];
 
-const EXERCISE_IMAGE_HINT = /\/images\/(02-word|03-word|03-powerpoint|powerpoint|word|tableau|publipostage|document|exercices|niveau)/i;
+const EXERCISE_IMAGE_HINT = new RegExp(`/images/(02-word|03-word|03-${APP.key}|${APP.key}|word|tableau|publipostage|document|exercices|niveau)`, "i");
 
 const LEVEL_MAP = {
   1: "Debutant",
@@ -325,7 +325,7 @@ function buildImageAwareExerciseContent(enonceHtml) {
 }
 
 function findDocxUrl(html) {
-  const matches = [...html.matchAll(/https?:\/\/[^"' >]+\.(?:pptx|xls|xlsm|zip|docx)/gi)].map((m) => m[0]);
+  const matches = [...html.matchAll(new RegExp(String.raw`https?://[^"' >]+\.(?:${APP.officeExtension}|xls|xlsm|zip|docx)`, "gi"))].map((m) => m[0]);
   if (!matches.length) return null;
   return normalizeUrl(matches[0]);
 }
@@ -413,7 +413,7 @@ async function buildCatalogFromIndex() {
   let headingMatch;
   while ((headingMatch = h3Regex.exec(articleHtml)) !== null) {
     const title = cleanCatalogTitle(headingMatch[1]);
-    if (/^(PowerPoint|Fonctions|Pr[ée]parez|Exercices complets)/i.test(title)) {
+    if (new RegExp(`^(${APP.label}|Fonctions|Pr[ée]parez|Exercices complets)`, "i").test(title)) {
       headings.push({ title, index: headingMatch.index, end: h3Regex.lastIndex });
     }
   }
@@ -466,7 +466,7 @@ async function buildCatalogFromIndex() {
         globalIndex += 1;
         const cleanTitle = normalizeSpace(title.replace(/^Exercice\s*\d+\s*[:-]?\s*/i, "")) || label || `Exercice ${numInModule}`;
         moduleExercises.push({
-          id: `powerpoint-ex-${String(globalIndex).padStart(3, "0")}`,
+          id: `${APP.key}-ex-${String(globalIndex).padStart(3, "0")}`,
           globalIndex,
           moduleId,
           moduleName,

@@ -1,9 +1,9 @@
 import fs from "node:fs/promises";
 import path from "node:path";
-import { fileURLToPath } from "node:url";
+import { resolveMaintenanceApp } from "./maintenance-app-config.mjs";
 
-const SCRIPT_DIR = path.dirname(fileURLToPath(import.meta.url));
-const ROOT = path.resolve(SCRIPT_DIR, "..", "..");
+const APP = resolveMaintenanceApp();
+const ROOT = APP.root;
 
 const ENRICHED_PATH = path.join(ROOT, "data", "exercises.structured.json");
 const BASE_PATH = path.join(ROOT, "data", "exercises.json");
@@ -113,17 +113,17 @@ function clampText(value, maxLen = 90) {
 }
 
 function buildOpenWorkbookStep() {
-  return 'Ouvrez Microsoft Excel : cliquez sur le bouton Demarrer, recherchez "Excel", puis ouvrez l\'application. Ensuite, cliquez sur "Classeur vierge" pour creer un nouveau classeur, puis enregistrez-le avant de commencer.';
+  return `Ouvrez Microsoft ${APP.label} : cliquez sur le bouton Demarrer, recherchez "${APP.label}", puis ouvrez l'application. Ensuite, cliquez sur "${APP.blankDocumentLabel}" pour creer un nouveau classeur, puis enregistrez-le avant de commencer.`;
 }
 
 function startsWithOpenWorkbookStep(step) {
   const text = normalizeTitleKey(step);
   return (
-    text.includes("ouvrez microsoft excel") ||
+    text.includes(`ouvrez microsoft ${APP.key}`) ||
     text.includes("classeur vierge") ||
     text.includes("nouveau classeur") ||
     text.includes("vous partez d'un nouveau classeur") ||
-    text.includes("creez un nouveau classeur excel")
+    text.includes(`creez un nouveau classeur ${APP.key}`)
   );
 }
 
@@ -153,7 +153,7 @@ function getContextualAction(exercise) {
   if (moduleName.includes("pourcentage") || moduleName.includes("addition") || moduleName.includes("soustraction") || moduleName.includes("multiplication") || moduleName.includes("division")) {
     return "Saisissez la formule adaptee puis recopiez-la correctement en controlant references et resultat calcule.";
   }
-  return "Appliquez les outils Excel utiles (saisie, formules, mise en forme, donnees ou insertion) pour obtenir le rendu attendu.";
+  return `Appliquez les outils ${APP.label} utiles (saisie, formules, mise en forme, donnees ou insertion) pour obtenir le rendu attendu.`;
 }
 
 function buildStandardInstructions(exercise) {
