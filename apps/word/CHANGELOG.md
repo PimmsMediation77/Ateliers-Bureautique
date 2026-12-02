@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [1.28.0](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/word-v1.27.2...word-v1.28.0) (2026-12-02)
+
+
+### Features
+
+* **maintenance:** outil d'import clic-formation pour créer ou mettre à jour un atelier ([055f0a9](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/055f0a94bc69434920a90fef52563695e8820033))
+
 ### [1.27.2](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/word-v1.27.1...word-v1.27.2) (2026-12-02)
 
 
