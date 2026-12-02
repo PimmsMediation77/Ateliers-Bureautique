@@ -1,7 +1,196 @@
 {
-  "version": "0.1.79",
-  "updatedAt": "2026-11-30T13:09:31.068Z",
+  "version": "0.1.80",
+  "updatedAt": "2026-12-02T11:11:11.423Z",
   "releases": [
+    {
+      "version": "0.1.80",
+      "tag": "powerpoint-v0.1.80",
+      "date": "2026-12-02",
+      "releaseType": "patch",
+      "impact": {
+        "level": "medium",
+        "rationale": "Nouvelles fonctionnalites ou changements techniques structurants."
+      },
+      "summary": "Version corrective orientee stabilite.",
+      "elements": [
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "1.20.2",
+          "breaking": false,
+          "hash": "797aa26"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "1.27.2",
+          "breaking": false,
+          "hash": "4be8a75"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "",
+          "description": "prepare monorepo release",
+          "breaking": false,
+          "hash": "c0ca348"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "powerpoint",
+          "description": "retire la copie du catalogue Excel des données de maintenance",
+          "breaking": false,
+          "hash": "21b6bcf"
+        },
+        {
+          "type": "fix",
+          "typeLabel": "Correction",
+          "scope": "powerpoint",
+          "description": "consignes générées sans vocabulaire Excel",
+          "breaking": false,
+          "hash": "f8faab9"
+        },
+        {
+          "type": "docs",
+          "typeLabel": "Documentation",
+          "scope": "",
+          "description": "découpage de base.css et fusion des scripts de maintenance",
+          "breaking": false,
+          "hash": "dfe5153"
+        },
+        {
+          "type": "refactor",
+          "typeLabel": "Refactoring",
+          "scope": "core",
+          "description": "fusionne les scripts de maintenance Excel et PowerPoint",
+          "breaking": false,
+          "hash": "3067ce5"
+        },
+        {
+          "type": "refactor",
+          "typeLabel": "Refactoring",
+          "scope": "core",
+          "description": "découpe base.css en cinq feuilles communes par page",
+          "breaking": false,
+          "hash": "6f02f81"
+        },
+        {
+          "type": "docs",
+          "typeLabel": "Documentation",
+          "scope": "",
+          "description": "découpage de la vue terminé (backlog #9)",
+          "breaking": false,
+          "hash": "c391615"
+        },
+        {
+          "type": "refactor",
+          "typeLabel": "Refactoring",
+          "scope": "core",
+          "description": "isole la visionneuse d'images dans view-image-viewer.js",
+          "breaking": false,
+          "hash": "daa0ffc"
+        },
+        {
+          "type": "refactor",
+          "typeLabel": "Refactoring",
+          "scope": "core",
+          "description": "isole la fenêtre d'aide des étapes dans view-help-modal.js",
+          "breaking": false,
+          "hash": "0e1edf5"
+        },
+        {
+          "type": "refactor",
+          "typeLabel": "Refactoring",
+          "scope": "core",
+          "description": "isole la page « Mes progrès » dans view-progress.js",
+          "breaking": false,
+          "hash": "14e89c1"
+        },
+        {
+          "type": "refactor",
+          "typeLabel": "Refactoring",
+          "scope": "core",
+          "description": "sort les fonctions utilitaires de la vue dans view-helpers.js",
+          "breaking": false,
+          "hash": "b8e0837"
+        },
+        {
+          "type": "docs",
+          "typeLabel": "Documentation",
+          "scope": "",
+          "description": "avancement du découpage du contrôleur (backlog #9)",
+          "breaking": false,
+          "hash": "ac9b08d"
+        },
+        {
+          "type": "refactor",
+          "typeLabel": "Refactoring",
+          "scope": "core",
+          "description": "regroupe les rappels d'enregistrement dans reminder-modal.js",
+          "breaking": false,
+          "hash": "f411528"
+        },
+        {
+          "type": "refactor",
+          "typeLabel": "Refactoring",
+          "scope": "core",
+          "description": "isole la fenêtre de ressenti dans exercise-feedback.js",
+          "breaking": false,
+          "hash": "ffbf631"
+        },
+        {
+          "type": "refactor",
+          "typeLabel": "Refactoring",
+          "scope": "core",
+          "description": "isole la vérification d'identité dans identity-check.js",
+          "breaking": false,
+          "hash": "1b7fa80"
+        },
+        {
+          "type": "refactor",
+          "typeLabel": "Refactoring",
+          "scope": "core",
+          "description": "isole la progression concurrente dans alternate-progress.js",
+          "breaking": false,
+          "hash": "f93bbf8"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "assets",
+          "description": "supprime les 5 assets non référencés après relecture des énoncés",
+          "breaking": false,
+          "hash": "7465b10"
+        },
+        {
+          "type": "refactor",
+          "typeLabel": "Refactoring",
+          "scope": "core",
+          "description": "renomme docxUrl en workFileUrl dans les données et retire les alias",
+          "breaking": false,
+          "hash": "ec8ff28"
+        }
+      ],
+      "counts": {
+        "feat": 0,
+        "fix": 1,
+        "perf": 0,
+        "refactor": 11,
+        "docs": 3,
+        "test": 0,
+        "chore": 6,
+        "build": 0,
+        "ci": 0,
+        "style": 0,
+        "revert": 0,
+        "other": 0,
+        "breaking": 0,
+        "total": 21
+      }
+    },
     {
       "version": "0.1.79",
       "tag": "powerpoint-v0.1.79",

@@ -2,6 +2,35 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [0.1.80](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/powerpoint-v0.1.79...powerpoint-v0.1.80) (2026-12-02)
+
+
+### Bug Fixes
+
+* **powerpoint:** consignes générées sans vocabulaire Excel ([f8faab9](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/f8faab99a942bcc35f81a77b0a3c952fd687e652))
+
+
+### Refactoring
+
+* **core:** découpe base.css en cinq feuilles communes par page ([6f02f81](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/6f02f81f5bbcf2d03eda71d995681033b795e85b))
+* **core:** fusionne les scripts de maintenance Excel et PowerPoint ([3067ce5](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/3067ce53e8ed90d3b52f9dae0ba52bf9d7625322))
+* **core:** isole la fenêtre d'aide des étapes dans view-help-modal.js ([0e1edf5](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/0e1edf51a35448406f93b015f163e1a8163e0181))
+* **core:** isole la fenêtre de ressenti dans exercise-feedback.js ([ffbf631](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/ffbf631d523e4663ca26078f4bd1add0807f9fdc))
+* **core:** isole la page « Mes progrès » dans view-progress.js ([14e89c1](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/14e89c106b2342143e1b6018ed82aa8a5d72b35f))
+* **core:** isole la progression concurrente dans alternate-progress.js ([f93bbf8](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/f93bbf8d9fb09ec03cade528fbc589560f399d73))
+* **core:** isole la vérification d'identité dans identity-check.js ([1b7fa80](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/1b7fa8087cd2dd3130e8aa04d4be5904d2328154))
+* **core:** isole la visionneuse d'images dans view-image-viewer.js ([daa0ffc](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/daa0ffcd5157890758fb8563594a51d7c178628a))
+* **core:** regroupe les rappels d'enregistrement dans reminder-modal.js ([f411528](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/f411528d9736c5cef4fe4a2794d5640d5618b927))
+* **core:** renomme docxUrl en workFileUrl dans les données et retire les alias ([ec8ff28](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/ec8ff28921e764fdac1998268804236f30e345a6)), closes [#6](https://github.com/PimmsMediation77/Ateliers-Bureautique/issues/6)
+* **core:** sort les fonctions utilitaires de la vue dans view-helpers.js ([b8e0837](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/b8e0837aea14e2ffb463e369083123a5fbfc1aa1))
+
+
+### Documentation
+
+* avancement du découpage du contrôleur (backlog [#9](https://github.com/PimmsMediation77/Ateliers-Bureautique/issues/9)) ([ac9b08d](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/ac9b08d06c95daae3a32de02eb72fbaf09d4ad19))
+* découpage de base.css et fusion des scripts de maintenance ([dfe5153](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/dfe51535f5fce9c83ca3f6c07a8f17c8aba8bbf7))
+* découpage de la vue terminé (backlog [#9](https://github.com/PimmsMediation77/Ateliers-Bureautique/issues/9)) ([c391615](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/c3916152939bf03d1d7a7f163d3e9442b06616dc))
+
 ### [0.1.79](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/powerpoint-v0.1.78...powerpoint-v0.1.79) (2026-11-30)
 
 
