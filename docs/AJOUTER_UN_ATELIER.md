@@ -49,6 +49,16 @@ Puis remplacer partout `powerpoint` / `PowerPoint` / `POWERPOINT` par `<app>` / 
 - `data/assets/<app>/` : fichiers à télécharger, nommés selon [ASSETS_TELECHARGEMENTS.md](ASSETS_TELECHARGEMENTS.md) (`<app>-ex-001.xxx`, dossiers `<section>-<ordre>-<slug>`).
 - Rappel : un exercice n'a pas toujours de fichier à télécharger (voir `AGENTS.md`).
 
+**Remplir le catalogue.** Deux façons, selon la source :
+
+- **À la main** (cas de PowerPoint, 6 exercices) : écrire `exercises.structured.json` exercice par exercice à partir des pages clic-formation, en suivant `TEMPLATE_CONSIGNES_FORMAT.md` et les règles d'`AGENTS.md`. C'est la voie recommandée pour un petit catalogue.
+- **Par aspiration** (cas d'Excel) : `npm run scrape:data` dans `apps/<app>` lit une page sommaire clic-formation, liste modules et exercices, puis récupère consignes, images et fichiers de chaque page.
+  1. Ajouter l'atelier dans `packages/atelier-core/scripts/maintenance/maintenance-app-config.mjs` : `label`, `officeExtension` et `indexUrl` (la page sommaire, par exemple `tableur.html` pour Excel). Sans `indexUrl`, le script refuse de tourner.
+  2. Le script a été écrit pour la page sommaire Excel : vérifier sur le résultat que modules et exercices sont bien reconnus, et adapter le découpage si la page est construite autrement.
+  3. **Il écrase `data/exercises.structured.json`** : ne le lancer que sur un atelier neuf, ou après avoir commité, pour comparer avec `git diff`.
+  4. Relire ensuite chaque exercice à la main (titres d'étapes, fichiers obligatoires ou non) : l'aspiration donne une base, pas des consignes prêtes.
+- `npm run audit:data` produit `logs/audit-report.json` : consignes trop courtes, fichiers ou images de résultat manquants, modules vides. Utile à chaque étape de la relecture.
+
 ## 3. Les endroits du dépôt qui listent les ateliers
 
 Ces fichiers contiennent la liste `word` / `excel` / `powerpoint` en dur : y ajouter `<app>`.

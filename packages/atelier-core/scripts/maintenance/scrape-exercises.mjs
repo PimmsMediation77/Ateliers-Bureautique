@@ -8,7 +8,12 @@ const INPUT_PATH = path.join(ROOT, "data", "exercises.json");
 const OUTPUT_PATH = path.join(ROOT, "data", "exercises.structured.json");
 const LOG_JSON_PATH = path.join(ROOT, "logs", "scrape-report.json");
 const LOG_TXT_PATH = path.join(ROOT, "logs", "scrape-report.txt");
-const INDEX_URL = "https://www.clic-formation.net/tableur.html";
+const INDEX_URL = APP.indexUrl;
+if (!INDEX_URL) {
+  // Garde-fou : sans page sommaire propre à l'atelier, le script lirait le catalogue d'un autre
+  // atelier et écraserait data/exercises.structured.json (déjà arrivé à PowerPoint avec Excel).
+  throw new Error(`Pas de page sommaire clic-formation pour ${APP.label} : voir maintenance-app-config.mjs.`);
+}
 
 const BASE_URL = "https://www.clic-formation.net";
 const CONCURRENCY = 6;

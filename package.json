@@ -50,7 +50,6 @@
     "excel:repair:encoding": "npm --prefix apps/excel run repair:encoding",
     "excel:validate:encoding": "npm --prefix apps/excel run validate:encoding",
     "excel:scrape:data": "npm --prefix apps/excel run scrape:data",
-    "excel:revise:data": "npm --prefix apps/excel run revise:data",
     "excel:audit:data": "npm --prefix apps/excel run audit:data",
     "excel:test": "npm --prefix apps/excel test",
     "powerpoint:build:data": "npm --prefix apps/powerpoint run build:data",

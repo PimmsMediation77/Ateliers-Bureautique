@@ -15,7 +15,6 @@
     "repair:encoding": "node scripts/repair-encoding.mjs",
     "validate:encoding": "node scripts/validate-encoding.mjs",
     "scrape:data": "node ../../packages/atelier-core/scripts/maintenance/scrape-exercises.mjs .",
-    "revise:data": "node ../../packages/atelier-core/scripts/maintenance/revise-exercises.mjs .",
     "audit:data": "node ../../packages/atelier-core/scripts/maintenance/audit-exercises.mjs .",
     "test": "node scripts/generate.mjs && node scripts/validate-encoding.mjs && node --test \"tests/**/*.test.mjs\"",
     "release": "standard-version",
