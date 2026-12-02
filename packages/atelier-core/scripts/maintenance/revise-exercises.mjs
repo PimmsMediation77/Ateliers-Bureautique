@@ -113,17 +113,20 @@ function clampText(value, maxLen = 90) {
 }
 
 function buildOpenWorkbookStep() {
-  return `Ouvrez Microsoft ${APP.label} : cliquez sur le bouton Demarrer, recherchez "${APP.label}", puis ouvrez l'application. Ensuite, cliquez sur "${APP.blankDocumentLabel}" pour creer un nouveau classeur, puis enregistrez-le avant de commencer.`;
+  return `Ouvrez Microsoft ${APP.label} : cliquez sur le bouton Demarrer, recherchez "${APP.label}", puis ouvrez l'application. Ensuite, cliquez sur "${APP.blankDocumentLabel}" pour creer ${APP.newDocument}, puis enregistrez-le avant de commencer.`;
 }
 
 function startsWithOpenWorkbookStep(step) {
   const text = normalizeTitleKey(step);
   return (
     text.includes(`ouvrez microsoft ${APP.key}`) ||
+    text.includes(APP.blankDocumentLabel.toLowerCase()) ||
+    text.includes(APP.newDocument.replace(/^une? /, "")) ||
+    text.includes(`vous partez d'${APP.newDocument}`) ||
+    text.includes(`creez ${APP.newDocument} ${APP.key}`) ||
+    // Données PowerPoint reprises d'Excel : anciennes consignes « nouveau classeur ».
     text.includes("classeur vierge") ||
-    text.includes("nouveau classeur") ||
-    text.includes("vous partez d'un nouveau classeur") ||
-    text.includes(`creez un nouveau classeur ${APP.key}`)
+    text.includes("nouveau classeur")
   );
 }
 
@@ -153,7 +156,7 @@ function getContextualAction(exercise) {
   if (moduleName.includes("pourcentage") || moduleName.includes("addition") || moduleName.includes("soustraction") || moduleName.includes("multiplication") || moduleName.includes("division")) {
     return "Saisissez la formule adaptee puis recopiez-la correctement en controlant references et resultat calcule.";
   }
-  return `Appliquez les outils ${APP.label} utiles (saisie, formules, mise en forme, donnees ou insertion) pour obtenir le rendu attendu.`;
+  return `Appliquez les outils ${APP.label} utiles (${APP.toolsHint}) pour obtenir le rendu attendu.`;
 }
 
 function buildStandardInstructions(exercise) {
@@ -164,14 +167,14 @@ function buildStandardInstructions(exercise) {
     : buildOpenWorkbookStep();
 
   const compareStep = exercise.imageResultat
-    ? "Comparez votre feuille avec l'image de resultat attendu puis corrigez les ecarts."
+    ? `Comparez ${APP.yourWork} avec l'image de resultat attendu puis corrigez les ecarts.`
     : exercise.imageEnonce
       ? "Verifiez votre rendu avec l'image fournie puis corrigez les differences."
-      : "Relisez le classeur et verifiez la coherence des donnees, calculs et formats avant validation.";
+      : APP.reviewStep;
 
   return dedupe([
     openStep,
-    `Construisez la structure principale du classeur a partir de cet objectif: ${objective}.`,
+    `Construisez la structure principale ${APP.ofDocument} a partir de cet objectif: ${objective}.`,
     getContextualAction(exercise),
     compareStep,
     "Enregistrez votre travail puis marquez l'exercice comme termine.",
