@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [1.21.0](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/excel-v1.20.2...excel-v1.21.0) (2026-12-02)
+
+
+### Features
+
+* **maintenance:** outil d'import clic-formation pour créer ou mettre à jour un atelier ([055f0a9](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/055f0a94bc69434920a90fef52563695e8820033))
+
 ### [1.20.2](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/excel-v1.20.1...excel-v1.20.2) (2026-12-02)
 
 
