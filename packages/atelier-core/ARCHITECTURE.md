@@ -5,7 +5,7 @@
 ## Ce qui vit ici
 
 - `browser/` : runtime front partagé, synchronisé ensuite vers `apps/*/js/core/`
-- `browser/styles/` : feuilles CSS communes (`base.css`, `redesign.css`), synchronisées vers `apps/*/css/core/` et chargées avant `styles.css` / `styles-redesign-v2.css` de chaque atelier, qui ne gardent que leurs spécificités (thème, écarts voulus)
+- `browser/styles/` : feuilles CSS communes (`base.css`, `home-themes.css`, `exercise.css`, `modals.css`, `progress.css` — tranches successives de l'ancien `base.css`, chargées dans cet ordre — et `redesign.css`), synchronisées vers `apps/*/css/core/` et chargées avant `styles.css` / `styles-redesign-v2.css` de chaque atelier, qui ne gardent que leurs spécificités (thème, écarts voulus)
 - `scripts/` : outillage partagé de build, sync, validation et release
 - `tests/shared/` : contrats de test réutilisés par chaque app
 - `runtime-contract.mjs` : ordre et conventions de chargement du runtime navigateur

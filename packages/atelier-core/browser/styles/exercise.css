@@ -1,0 +1,442 @@
+/* Feuille commune aux ateliers : exercise.css (page exercice : liste, étapes, images, statistiques, profil, boutons)
+   Source : packages/atelier-core/browser/styles/exercise.css, copiée vers apps/<atelier>/css/core/ : ne pas modifier les copies.
+   Les feuilles communes base, home-themes, exercise, modals et progress se suivent dans cet ordre
+   (même cascade que l'ancien base.css d'un seul tenant), juste avant styles.css de chaque atelier. */
+
+.exercise-list {
+  display: grid;
+  gap: 8px;
+}
+
+.exercise-row {
+  position: relative;
+  border: 2px solid #e3dccf;
+  border-radius: 10px;
+  padding: 12px;
+  background: #fffcf8;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 12px;
+}
+
+.exercise-row.clickable {
+  cursor: pointer;
+}
+
+.exercise-row.clickable::after {
+  content: attr(data-hover-label);
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  background: rgba(24, 79, 88, 0.18);
+  color: #0f4450;
+  font-size: 1.02rem;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  opacity: 0;
+  transform: translateY(8px);
+  transition: opacity 160ms ease, transform 160ms ease;
+  pointer-events: none;
+}
+
+.exercise-row.clickable:hover {
+  border-color: #c8dbe8;
+  background: #f8fcff;
+}
+
+.exercise-row.clickable:hover::after,
+.exercise-row.clickable:focus-visible::after {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.exercise-row.clickable.done:hover {
+  border-color: #95bfa7;
+  background: #edf8f1;
+}
+
+.exercise-row.clickable:focus-visible {
+  outline: 3px solid #93b8d6;
+  outline-offset: 2px;
+}
+
+.exercise-row.done {
+  border-color: #a6ccb4;
+  background: #f2faf4;
+}
+
+.exercise-row-title {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 800;
+}
+
+.exercise-row-sub {
+  margin: 4px 0 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.exercise-row-actions {
+  display: grid;
+  gap: 6px;
+  align-content: start;
+}
+
+.exercise-top-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.exercise-intro-card {
+  display: grid;
+  gap: 8px;
+}
+
+.exercise-intro-card .exercise-top-row {
+  order: 1;
+}
+
+.exercise-intro-card #exercise-theme-line {
+  order: 2;
+  margin: 0 auto;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: #e8f2f3;
+  border: 1px solid #bcd6da;
+  color: #1e5f66;
+  font-weight: 800;
+  text-align: center;
+}
+
+.exercise-intro-card #exercise-title {
+  order: 3;
+  margin: 0;
+  text-align: center;
+  color: #153e62;
+}
+
+.status-pill {
+  display: inline-block;
+  border-radius: 999px;
+  border: 1px solid #c7d8cc;
+  background: #eef8f2;
+  color: #2f6c4a;
+  padding: 4px 10px;
+  font-size: 0.85rem;
+  font-weight: 800;
+}
+
+.status-pill.todo {
+  border-color: #cfd6de;
+  background: #edf1f5;
+  color: #4b5b6c;
+}
+
+.steps-list {
+  margin: 0;
+  padding-left: 20px;
+  display: grid;
+  gap: 7px;
+}
+
+.steps-list li {
+  line-height: 1.42;
+}
+
+.steps-list li > strong {
+  display: contents;
+  /* Le titre d'une étape tient toujours sur une seule ligne */
+  white-space: nowrap;
+}
+
+.steps-list.steps-copy-mode {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.steps-list.steps-copy-mode .steps-instruction {
+  margin: 0;
+  line-height: 1.45;
+}
+
+.steps-list.steps-copy-mode .steps-copy-block {
+  margin: 0;
+  border: 1px solid #d7d0c4;
+  border-radius: 8px;
+  background: #fffdf9;
+  padding: 12px;
+  white-space: pre-wrap;
+  word-break: break-word;
+  line-height: 1.4;
+  font-family: "Arial", "Helvetica Neue", Helvetica, sans-serif;
+  font-size: 0.95rem;
+}
+
+.steps-list.steps-has-copy {
+  display: grid;
+  gap: 10px;
+}
+
+.steps-list.steps-has-copy li.copy-step {
+  display: list-item;
+}
+
+.steps-list.steps-has-copy .steps-instruction {
+  margin: 0;
+  line-height: 1.45;
+}
+
+.steps-list.steps-has-copy .steps-copy-block {
+  margin: 8px 0 0;
+  border: 1px solid #d7d0c4;
+  border-radius: 8px;
+  background: #fffdf9;
+  padding: 12px;
+  white-space: pre-wrap;
+  word-break: break-word;
+  line-height: 1.4;
+  font-family: "Arial", "Helvetica Neue", Helvetica, sans-serif;
+  font-size: 0.95rem;
+}
+
+.steps-list.steps-paragraph-mode {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.steps-list.steps-paragraph-mode .steps-paragraph-text {
+  margin: 0;
+  line-height: 1.45;
+}
+
+.asset-actions {
+  margin-bottom: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.images-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.images-grid.single-image-block {
+  grid-template-columns: 1fr;
+}
+
+.images-grid.single-image-block .single-image-card {
+  grid-column: 1 / -1;
+}
+
+.images-grid.single-image-block .single-image-card .image-stack {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  width: 100%;
+}
+
+.extra-wrap {
+  margin-top: 14px;
+}
+
+.extra-wrap h3 {
+  margin: 0 0 8px;
+  font-size: 1rem;
+  color: #41515f;
+}
+
+.extra-images {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.extra-image {
+  border: 1px solid #d7d0c4;
+  border-radius: 8px;
+  background: #fff;
+  overflow: hidden;
+  padding: 0;
+  width: 100%;
+  cursor: zoom-in;
+}
+
+.extra-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.image-card {
+  margin: 0;
+  border: 2px solid #e4dccf;
+  border-radius: 10px;
+  padding: 10px;
+  background: #fdfbf7;
+}
+
+.image-card figcaption {
+  margin-bottom: 8px;
+  font-weight: 700;
+  color: #445463;
+}
+
+.image-zoomable {
+  cursor: zoom-in;
+}
+
+.image-card.empty img {
+  display: none;
+}
+
+.image-empty {
+  border: 1px dashed #cec4b4;
+  border-radius: 8px;
+  padding: 24px 10px;
+  text-align: center;
+  color: #80735f;
+  font-size: 0.92rem;
+}
+
+.exercise-actions-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.stat {
+  border: 2px solid #e6dfd3;
+  border-radius: 10px;
+  padding: 12px;
+  background: #fdfbf7;
+}
+
+.stat p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.stat strong {
+  font-size: 1.3rem;
+}
+
+#progress-curve {
+  width: 100%;
+  height: 220px;
+  border: 2px solid #e6dfd3;
+  border-radius: 10px;
+  background: #fffdfa;
+}
+
+.progress-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.profile-tips {
+  margin: 0;
+  padding-left: 18px;
+  display: grid;
+  gap: 7px;
+}
+
+.btn {
+  border: 2px solid transparent;
+  border-radius: 10px;
+  padding: 10px 14px;
+  font: inherit;
+  font-size: 0.98rem;
+  font-weight: 800;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--accent);
+  color: #fff;
+}
+
+.btn.has-icon {
+  gap: 8px;
+}
+
+.btn.has-icon::before {
+  content: attr(data-icon);
+  font-size: 0.98em;
+  line-height: 1;
+}
+
+.btn.has-icon.icon-right::before {
+  content: "";
+  display: none;
+}
+
+.btn.has-icon.icon-right::after {
+  content: attr(data-icon);
+  font-size: 0.98em;
+  line-height: 1;
+}
+
+.btn-large {
+  padding: 12px 16px;
+  font-size: 1.02rem;
+}
+
+.btn-soft {
+  background: #fff;
+  color: #385468;
+  border-color: #cad6e1;
+}
+
+.btn-danger {
+  background: #fff2f2;
+  color: var(--danger);
+  border-color: #e9c4c4;
+}
+
+.exercise-row-actions .btn[data-action="toggle-done"],
+#exercise-toggle-done-btn {
+  background: #edf1f5;
+  color: #4b5b6c;
+  border-color: #cfd6de;
+}
+
+.exercise-row-actions .btn[data-action="toggle-done"].done,
+#exercise-toggle-done-btn.done {
+  background: var(--ok);
+  color: #fff;
+  border-color: #2a6b4b;
+}
+
+.btn.done {
+  background: var(--ok);
+}
+
+.empty {
+  border: 2px dashed #d7cbba;
+  border-radius: 10px;
+  padding: 18px;
+  text-align: center;
+  color: #7d705d;
+}

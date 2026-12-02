@@ -1,0 +1,467 @@
+/* Feuille commune aux ateliers : modals.css (visionneuse d'images, fenêtres de réglage, de rappel, de ressenti et d'aide)
+   Source : packages/atelier-core/browser/styles/modals.css, copiée vers apps/<atelier>/css/core/ : ne pas modifier les copies.
+   Les feuilles communes base, home-themes, exercise, modals et progress se suivent dans cet ordre
+   (même cascade que l'ancien base.css d'un seul tenant), juste avant styles.css de chaque atelier. */
+
+.image-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(23, 29, 36, 0.82);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 18px;
+}
+
+.image-modal[hidden] {
+  display: none;
+}
+
+.image-modal-stage {
+  width: min(1200px, 94vw);
+  height: min(82vh, calc(100vh - 100px));
+  overflow: auto;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+}
+
+.image-modal img {
+  max-width: min(1200px, 94vw);
+  max-height: 90vh;
+  border-radius: 10px;
+  border: 2px solid #fff;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+  background: #fff;
+  cursor: zoom-in;
+  user-select: none;
+}
+
+.image-modal-action-btn {
+  display: inline-grid;
+  place-items: center;
+  z-index: 1;
+}
+
+.image-modal-close {
+  position: fixed;
+  top: 14px;
+  right: 16px;
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  border: 0;
+  background: #fff;
+  color: #1f2c39;
+  font-size: 1.5rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.image-modal-nav {
+  position: fixed;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 48px;
+  height: 48px;
+  border-radius: 999px;
+  border: 0;
+  background: rgba(255, 255, 255, 0.96);
+  color: #1f2c39;
+  font-size: 2rem;
+  font-weight: 400;
+  cursor: pointer;
+}
+
+.image-modal-nav[disabled] {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.image-modal-prev {
+  left: 16px;
+}
+
+.image-modal-next {
+  right: 16px;
+}
+
+.image-modal-counter {
+  position: fixed;
+  bottom: 18px;
+  left: 50%;
+  transform: translateX(-50%);
+  margin: 0;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.96);
+  color: #1f2c39;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.image-modal-caption {
+  margin: 0;
+  max-width: min(900px, calc(100vw - 40px));
+  padding: 10px 14px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.96);
+  color: #1f2c39;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  text-align: center;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.18);
+}
+
+.image-modal-hint {
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 0.85rem;
+  margin: 0;
+  text-align: center;
+  padding: 0 8px;
+}
+
+@media (max-width: 720px) {
+  .image-modal-nav {
+    width: 42px;
+    height: 42px;
+    font-size: 1.7rem;
+  }
+
+  .image-modal-prev {
+    left: 10px;
+  }
+
+  .image-modal-next {
+    right: 10px;
+  }
+}
+
+.image-thumb-hint {
+  display: block;
+  font-size: 0.78rem;
+  color: #80735f;
+  text-align: center;
+  padding: 4px 6px 6px;
+  line-height: 1.2;
+}
+
+#user-setup-modal {
+  align-items: flex-start;
+  overflow-y: auto;
+  padding: 14px;
+}
+
+.user-setup-content {
+  background: #fff;
+  padding: 2em;
+  border-radius: 10px;
+  width: min(520px, calc(100vw - 28px));
+  max-height: calc(100vh - 28px);
+  overflow-y: auto;
+  margin: 0 auto;
+  text-align: left;
+  box-shadow: 0 2px 16px #0002;
+}
+
+.exercise-feedback-section {
+  margin-top: 18px;
+  padding: 16px 18px;
+  border: 1px solid #d8e0ea;
+  border-radius: 16px;
+  background: linear-gradient(180deg, #ffffff 0%, #f8fbff 100%);
+}
+
+.exercise-feedback-section-tips {
+  border-color: #c9d7ea;
+  background: linear-gradient(180deg, #f8fbff 0%, #eef5ff 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.85);
+}
+
+.exercise-feedback-form {
+  background: #fffdfb;
+}
+
+.exercise-feedback-section-head {
+  margin-bottom: 10px;
+}
+
+.exercise-feedback-eyebrow {
+  margin: 0 0 4px;
+  color: #5f7592;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.exercise-feedback-section-title {
+  margin: 0;
+  color: #21364c;
+  font-size: 1.05rem;
+}
+
+.exercise-feedback-form label.field:first-of-type {
+  margin-top: 6px;
+}
+
+.save-reminder-steps {
+  margin: 10px 0 0;
+  padding-left: 20px;
+  line-height: 1.5;
+}
+
+.save-reminder-steps.is-unnumbered {
+  list-style: none;
+  padding-left: 0;
+}
+
+.save-reminder-substeps {
+  margin: 8px 0 0;
+  padding-left: 22px;
+  list-style: disc;
+}
+
+.word-close-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.2em;
+  height: 1.2em;
+  margin: 0 0.08em;
+  border: 1px solid #b72f2f;
+  border-radius: 3px;
+  background: linear-gradient(180deg, #dc4e4e 0%, #c63f3f 100%);
+  color: #fff;
+  font-weight: 800;
+  font-size: 0.9em;
+  line-height: 1;
+  vertical-align: -0.08em;
+}
+
+/* Visionneuse d'images : panneau sur toute la fenêtre de l'appli (écran partagé appli | Office),
+   détachable dans une fenêtre flottante qui reste au-dessus d'Office (Document Picture-in-Picture). */
+body.image-viewer-open { overflow: hidden; }
+
+body.image-viewer-pip { margin: 0; overflow: hidden; background: var(--panel); }
+
+.image-viewer {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: grid;
+  grid-template-rows: auto auto auto minmax(0, 1fr) auto;
+  background: var(--panel);
+  color: var(--ink);
+}
+
+.image-viewer[hidden],
+.image-viewer [hidden] { display: none; }
+
+.image-viewer-top { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 10px 12px; background: var(--accent); }
+
+.image-viewer-btn { min-height: 40px; padding: 6px 16px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, 0.75); background: rgba(255, 255, 255, 0.14); color: #fff; font: inherit; font-size: 0.95rem; font-weight: 700; cursor: pointer; }
+
+.image-viewer-btn:hover { background: rgba(255, 255, 255, 0.28); }
+
+.image-viewer-btn.is-solid { background: #fff; border-color: #fff; color: var(--accent); }
+
+.image-viewer-btn.is-solid:hover { background: var(--accent-soft); }
+
+.image-viewer-btn:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+
+.image-viewer-tabs { display: flex; flex-wrap: wrap; gap: 4px; margin-left: auto; padding: 3px; border-radius: 999px; background: rgba(0, 0, 0, 0.18); }
+
+.image-viewer-tab { padding: 6px 12px; border: 0; border-radius: 999px; background: transparent; color: #fff; font: inherit; font-size: 0.88rem; cursor: pointer; }
+
+.image-viewer-tab[aria-pressed="true"] { background: #fff; color: var(--accent); font-weight: 700; }
+
+.image-viewer-tab:focus-visible { outline: 3px solid #fff; outline-offset: 1px; }
+
+.image-viewer-step { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 10px; padding: 8px 12px; background: var(--accent-soft); border-bottom: 1px solid var(--line); }
+
+.image-viewer-step-text { margin: 0; font-size: 0.95rem; line-height: 1.4; }
+
+.image-viewer-step-text strong { margin-right: 4px; color: var(--accent); }
+
+.image-viewer-round { display: grid; place-items: center; flex: 0 0 auto; width: 40px; height: 40px; padding: 0; border: 1px solid var(--line); border-radius: 50%; background: var(--panel); color: var(--accent); font-size: 1.4rem; line-height: 1; cursor: pointer; }
+
+.image-viewer-round:disabled { opacity: 0.35; cursor: default; }
+
+.image-viewer-bar { display: flex; align-items: center; gap: 8px; min-height: 52px; padding: 6px 12px; border-bottom: 1px solid var(--line); }
+
+.image-viewer-caption { flex: 1; min-width: 0; margin: 0; font-size: 0.95rem; font-weight: 700; }
+
+.image-viewer-counter { color: var(--muted); font-size: 0.9rem; font-variant-numeric: tabular-nums; }
+
+.image-viewer-stage { position: relative; min-height: 0; overflow: hidden; background: var(--bg); cursor: zoom-in; touch-action: none; }
+
+.image-viewer-stage.is-zoomed { cursor: grab; }
+
+.image-viewer-stage.is-grabbing { cursor: grabbing; }
+
+.image-viewer-stage img { position: absolute; top: 0; left: 0; max-width: none; max-height: none; transform-origin: 0 0; background: #fff; box-shadow: 0 2px 12px rgba(0, 0, 0, 0.18); user-select: none; -webkit-user-drag: none; }
+
+.image-viewer-hint { position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%); width: max-content; max-width: calc(100% - 24px); margin: 0; padding: 8px 14px; border-radius: 10px; background: rgba(19, 35, 52, 0.88); color: #fff; font-size: 0.9rem; text-align: center; pointer-events: none; }
+
+.image-viewer-toolbar { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 6px; padding: 8px 10px; border-top: 1px solid var(--line); background: var(--panel); }
+
+.image-viewer-tool { min-height: 40px; padding: 6px 14px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); color: var(--accent); font: inherit; font-size: 0.92rem; font-weight: 700; cursor: pointer; }
+
+.image-viewer-tool:hover { background: var(--accent-soft); }
+
+.image-viewer-tool.is-icon { width: 44px; padding: 0; font-size: 1.3rem; }
+
+.image-viewer-zoom { min-width: 56px; color: var(--muted); font-size: 0.9rem; text-align: center; font-variant-numeric: tabular-nums; }
+
+.image-viewer-round:focus-visible,
+.image-viewer-tool:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+/* Fenêtre flottante : interface compacte. */
+.image-viewer.is-detached .image-viewer-top { padding: 6px 8px; }
+
+.image-viewer.is-detached .image-viewer-btn { min-height: 34px; padding: 4px 12px; font-size: 0.85rem; }
+
+.image-viewer.is-detached .image-viewer-step { gap: 6px; padding: 6px 8px; }
+
+.image-viewer.is-detached .image-viewer-step-text,
+.image-viewer.is-detached .image-viewer-caption { font-size: 0.85rem; }
+
+.image-viewer.is-detached .image-viewer-round { width: 34px; height: 34px; font-size: 1.2rem; }
+
+.image-viewer.is-detached .image-viewer-bar { min-height: 42px; padding: 4px 8px; }
+
+.image-viewer.is-detached .image-viewer-tool { min-height: 34px; padding: 4px 10px; font-size: 0.85rem; }
+
+.image-viewer.is-detached .image-viewer-tool.is-icon { width: 36px; }
+
+.image-viewer.is-detached .image-viewer-hint { display: none; }
+
+/* Étape en cours : cliquable dans la liste, reprise par le rappel d'étape de la visionneuse. */
+#exercise-steps > li { padding-left: 8px; padding-right: 8px; border-radius: 8px; cursor: pointer; }
+
+#exercise-steps > li:hover { background: var(--accent-soft); }
+
+#exercise-steps > li.is-current-step { background: var(--accent-soft); box-shadow: inset 0 0 0 2px var(--accent); }
+
+/* Bouton « Détails » d'une étape et fenêtre d'aide associée (fiches helpTopics) */
+.step-help-btn {
+  flex-shrink: 0;
+  align-self: flex-start;
+  margin-left: 8px;
+  padding: 1px 10px;
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 700;
+  line-height: 1.5;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.step-help-btn:hover,
+.step-help-btn:focus-visible {
+  background: var(--accent);
+  color: #fff;
+}
+
+.help-modal {
+  z-index: 1100;
+}
+
+.help-modal-content {
+  display: flex;
+  flex-direction: column;
+  width: min(820px, calc(100vw - 28px));
+  max-height: calc(100vh - 36px);
+  border-radius: 12px;
+  background: #fff;
+  color: var(--ink);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+}
+
+.help-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--line);
+}
+
+.help-modal-title {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.help-modal-close {
+  padding: 6px 14px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.help-modal-close:hover,
+.help-modal-close:focus-visible {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.help-modal-body {
+  padding: 16px 18px 20px;
+  overflow: auto;
+  line-height: 1.5;
+}
+
+.help-modal-intro {
+  margin: 0 0 10px;
+}
+
+.help-modal-steps {
+  margin: 0 0 14px;
+  padding-left: 1.6em;
+}
+
+.help-modal-steps li {
+  margin: 4px 0;
+}
+
+.help-modal-figure {
+  margin: 14px 0 0;
+}
+
+.help-modal-figure img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  cursor: zoom-in;
+}
+
+.help-modal-figure img.is-zoomed {
+  max-width: none;
+  cursor: zoom-out;
+}
+
+.help-modal-figure figcaption {
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.help-modal-source {
+  margin: 14px 0 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}

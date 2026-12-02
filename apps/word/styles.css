@@ -1,6 +1,7 @@
 /* Specificites de l'atelier Word (styles.css).
-   La base commune est dans css/core/base.css (source : packages/atelier-core/browser/styles/base.css),
-   chargee juste avant ce fichier : n'ajouter ici que ce qui differe des autres ateliers. */
+   La base commune est dans css/core/ : base.css, home-themes.css, exercise.css, modals.css et progress.css
+   (source : packages/atelier-core/browser/styles/), chargées juste avant ce fichier :
+   n'ajouter ici que ce qui differe des autres ateliers. */
 
 /* Word module theme: editorial document workspace */
 :root {

@@ -27,8 +27,9 @@ export const BROWSER_RUNTIME_MODULES = [
   "app-bootstrap",
 ];
 
-// Feuilles CSS communes, chargees avant styles.css / styles-redesign-v2.css de chaque atelier.
-export const BROWSER_RUNTIME_STYLES = ["base", "redesign"];
+// Feuilles CSS communes, chargees avant styles.css / styles-redesign-v2.css de chaque atelier
+// (base, home-themes, exercise, modals, progress : dans cet ordre, avant styles.css).
+export const BROWSER_RUNTIME_STYLES = ["base", "home-themes", "exercise", "modals", "progress", "redesign"];
 
 export const BROWSER_RUNTIME_FILES = [
   ...BROWSER_RUNTIME_MODULES.map((moduleName) => ({
