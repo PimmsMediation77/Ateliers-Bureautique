@@ -49,15 +49,45 @@ Puis remplacer partout `powerpoint` / `PowerPoint` / `POWERPOINT` par `<app>` / 
 - `data/assets/<app>/` : fichiers à télécharger, nommés selon [ASSETS_TELECHARGEMENTS.md](ASSETS_TELECHARGEMENTS.md) (`<app>-ex-001.xxx`, dossiers `<section>-<ordre>-<slug>`).
 - Rappel : un exercice n'a pas toujours de fichier à télécharger (voir `AGENTS.md`).
 
-**Remplir le catalogue.** Deux façons, selon la source :
+### Remplir le catalogue : l'outil d'import clic-formation
 
-- **À la main** (cas de PowerPoint, 6 exercices) : écrire `exercises.structured.json` exercice par exercice à partir des pages clic-formation, en suivant `TEMPLATE_CONSIGNES_FORMAT.md` et les règles d'`AGENTS.md`. C'est la voie recommandée pour un petit catalogue.
-- **Par aspiration** (cas d'Excel) : `npm run scrape:data` dans `apps/<app>` lit une page sommaire clic-formation, liste modules et exercices, puis récupère consignes, images et fichiers de chaque page.
-  1. Ajouter l'atelier dans `packages/atelier-core/scripts/maintenance/maintenance-app-config.mjs` : `label`, `officeExtension` et `indexUrl` (la page sommaire, par exemple `tableur.html` pour Excel). Sans `indexUrl`, le script refuse de tourner.
-  2. Le script a été écrit pour la page sommaire Excel : vérifier sur le résultat que modules et exercices sont bien reconnus, et adapter le découpage si la page est construite autrement.
-  3. **Il écrase `data/exercises.structured.json`** : ne le lancer que sur un atelier neuf, ou après avoir commité, pour comparer avec `git diff`.
-  4. Relire ensuite chaque exercice à la main (titres d'étapes, fichiers obligatoires ou non) : l'aspiration donne une base, pas des consignes prêtes.
-- `npm run audit:data` produit `logs/audit-report.json` : consignes trop courtes, fichiers ou images de résultat manquants, modules vides. Utile à chaque étape de la relecture.
+`npm run atelier:import -- <atelier>` (racine du dépôt) refait ce qui a servi à constituer Word et Excel : il lit la **page sommaire** clic-formation de l'atelier (sections, modules, liens d'exercices), puis chaque page d'exercice (consignes, images, fichier de travail). Il n'écrit que dans `apps/<atelier>/data/import/` (ignoré par Git) et **ne modifie jamais** `exercises.structured.json`.
+
+| Commande | Effet |
+|---|---|
+| `npm run atelier:import -- powerbi --index https://www.clic-formation.net/powerbi.html --label "Power BI" --catalogue` | Essai sur un sommaire pas encore configuré : liste modules et exercices (rapide, une seule page lue) |
+| `npm run atelier:import -- powerbi --index … --label "Power BI"` | Idem, plus la lecture de chaque page d'exercice |
+| `npm run atelier:import -- excel --catalogue` | Atelier existant : compare le sommaire du site au catalogue publié |
+
+Fichiers produits dans `apps/<atelier>/data/import/` :
+
+- `rapport.txt` : modules et nombre d'exercices ; pour un atelier existant, les exercices **présents sur le site mais pas dans le catalogue** et ceux **qui ne sont plus au sommaire** ; bilan des pages lues (consignes, fichiers, images, échecs) ;
+- `catalogue.json` : modules et exercices du sommaire ;
+- `exercises.scraped.json` : les exercices au format de `exercises.structured.json`, avec les adresses du site (images et fichiers pas encore rapatriés).
+
+Pages sommaires essayées le 2026-12-02 :
+
+| Sommaire | Résultat |
+|---|---|
+| `word.html` | 34 modules, 237 exercices ; tous les exercices publiés retrouvés |
+| `tableur.html` (Excel) | 46 modules, 245 exercices (244 avec consignes) ; tous les exercices publiés retrouvés |
+| `powerbi.html` | 18 modules, 37 exercices, 37 pages lues avec consignes |
+| `access.html` | 3 modules, 4 exercices seulement : sommaire à examiner, adaptation probable |
+| `pao.html` (Publisher) | 12 exercices, chacun rangé comme un module : modules à regrouper à la main |
+
+PowerPoint n'a pas de sommaire : ses 6 exercices ont été saisis à la main.
+
+**Marche à suivre pour un nouvel atelier**
+
+1. Essayer le sommaire avec `--index` et `--label` et `--catalogue`, lire `rapport.txt`.
+2. Ajouter l'atelier dans `packages/atelier-core/scripts/maintenance/maintenance-app-config.mjs` (`label`, `officeExtension`, `indexUrl`) ; la commande devient `npm run atelier:import -- <atelier>`.
+3. Lancer l'import complet, puis construire `exercises.structured.json` à partir de `exercises.scraped.json` : choisir les exercices, relire chaque consigne (règles d'`AGENTS.md` et `TEMPLATE_CONSIGNES_FORMAT.md` : titres d'étapes, fichier obligatoire ou non).
+4. Rapatrier images et fichiers dans `data/assets/<app>/` avec les scripts d'assets (`assets:inventory`, `assets:fetch`, `assets:apply`, voir [ASSETS_TELECHARGEMENTS.md](ASSETS_TELECHARGEMENTS.md)), après y avoir ajouté l'atelier (§ 3).
+5. `npm run audit:data` dans `apps/<app>` (`logs/audit-report.json`) : consignes trop courtes, fichiers ou images manquants, modules vides.
+
+**Mettre à jour un atelier existant** : `npm run atelier:import -- word --catalogue`, puis reprendre à la main les exercices signalés comme nouveaux (au 2026-12-02 : 25 pour Word, dont les cas ASCA UL11/UL21 et les macros ; 9 pour Excel).
+
+L'outil a été écrit pour la mise en page des sommaires clic-formation (titres `h3` de section, menus `data-level="1"` pour les modules). Si un sommaire est construit autrement, le rapport affiche 0 module : adapter `buildCatalogFromIndex` dans `scrape-exercises.mjs`.
 
 ## 3. Les endroits du dépôt qui listent les ateliers
 

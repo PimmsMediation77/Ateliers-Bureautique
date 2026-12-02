@@ -13,3 +13,6 @@ apps/*/app/
 apps/*/js/core/
 apps/*/css/core/
 apps/*/data/exercises.js
+
+# Imports clic-formation (npm run atelier:import) : matière de travail, jamais publiée
+apps/*/data/import/

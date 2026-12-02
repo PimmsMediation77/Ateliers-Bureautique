@@ -1,18 +1,27 @@
+// Outil d'import clic-formation : lit la page sommaire d'un atelier (sections h3, modules,
+// liens d'exercices), puis chaque page d'exercice (consignes, images, fichiers).
+// N'écrit QUE dans apps/<atelier>/data/import/ (non versionné) : le catalogue publié
+// (data/exercises.structured.json) n'est jamais modifié. Voir docs/AJOUTER_UN_ATELIER.md.
+//   npm run atelier:import -- excel               catalogue + pages d'exercices
+//   npm run atelier:import -- excel --catalogue   catalogue seul (rapide)
+//   npm run atelier:import -- powerbi --index https://www.clic-formation.net/powerbi.html --label "Power BI" --catalogue
 import fs from "node:fs/promises";
 import path from "node:path";
 import { resolveMaintenanceApp } from "./maintenance-app-config.mjs";
 
 const APP = resolveMaintenanceApp();
 const ROOT = APP.root;
-const INPUT_PATH = path.join(ROOT, "data", "exercises.json");
-const OUTPUT_PATH = path.join(ROOT, "data", "exercises.structured.json");
-const LOG_JSON_PATH = path.join(ROOT, "logs", "scrape-report.json");
-const LOG_TXT_PATH = path.join(ROOT, "logs", "scrape-report.txt");
+const IMPORT_DIR = path.join(ROOT, "data", "import");
+const CATALOGUE_PATH = path.join(IMPORT_DIR, "catalogue.json");
+const OUTPUT_PATH = path.join(IMPORT_DIR, "exercises.scraped.json");
+const LOG_JSON_PATH = path.join(IMPORT_DIR, "scrape-report.json");
+const LOG_TXT_PATH = path.join(IMPORT_DIR, "rapport.txt");
+const PUBLISHED_PATH = path.join(ROOT, "data", "exercises.structured.json");
 const INDEX_URL = APP.indexUrl;
 if (!INDEX_URL) {
-  // Garde-fou : sans page sommaire propre à l'atelier, le script lirait le catalogue d'un autre
-  // atelier et écraserait data/exercises.structured.json (déjà arrivé à PowerPoint avec Excel).
-  throw new Error(`Pas de page sommaire clic-formation pour ${APP.label} : voir maintenance-app-config.mjs.`);
+  // Sans page sommaire propre à l'atelier, l'import lirait le catalogue d'un autre atelier
+  // (déjà arrivé à PowerPoint avec le sommaire Excel).
+  throw new Error(`Pas de page sommaire clic-formation pour ${APP.label} : ajoutez indexUrl dans maintenance-app-config.mjs, ou passez --index <url>.`);
 }
 
 const BASE_URL = "https://www.clic-formation.net";
@@ -412,15 +421,23 @@ function parseLevelFromCatalogLink(tag) {
 
 async function buildCatalogFromIndex() {
   const html = await fetchWithRetry(INDEX_URL);
-  const articleHtml = extractArticleBody(html) || html;
-  const h3Regex = /<h3\b[^>]*>([\s\S]*?)<\/h3>/gi;
-  const headings = [];
-  let headingMatch;
-  while ((headingMatch = h3Regex.exec(articleHtml)) !== null) {
-    const title = cleanCatalogTitle(headingMatch[1]);
-    if (new RegExp(`^(${APP.label}|Fonctions|Pr[ée]parez|Exercices complets)`, "i").test(title)) {
-      headings.push({ title, index: headingMatch.index, end: h3Regex.lastIndex });
+  const sectionTitle = new RegExp(`^(${APP.label.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}|Fonctions|Pr[ée]parez|Exercices complets)`, "i");
+  const findHeadings = (source) => {
+    const h3Regex = /<h3\b[^>]*>([\s\S]*?)<\/h3>/gi;
+    const found = [];
+    let headingMatch;
+    while ((headingMatch = h3Regex.exec(source)) !== null) {
+      const title = cleanCatalogTitle(headingMatch[1]);
+      if (sectionTitle.test(title)) found.push({ title, index: headingMatch.index, end: h3Regex.lastIndex });
     }
+    return found;
+  };
+  // Word et Excel : sections dans le corps de l'article ; Power BI, Access… : dans les modules de la page.
+  let articleHtml = extractArticleBody(html) || html;
+  let headings = findHeadings(articleHtml);
+  if (!headings.length) {
+    articleHtml = html;
+    headings = findHeadings(articleHtml);
   }
 
   const modules = [];
@@ -678,10 +695,84 @@ function dedupeSteps(steps) {
   return [...new Set((steps || []).map((s) => cleanInstructionLine(String(s))).filter(Boolean))];
 }
 
+// « Clic-Formation - Exercice: importer des données » → « Importer des données ».
+function cleanPageTitle(value) {
+  const text = normalizeSpace(String(value || ""))
+    .replace(/^clic[- ]formation\s*[-:|]\s*/i, "")
+    .replace(/^exercice\s*\d*\s*[:-]\s*/i, "")
+    .replace(/\s*-\s*exercice\s*\d+\s*$/i, "")
+    .trim();
+  return text ? text.charAt(0).toUpperCase() + text.slice(1) : "";
+}
+
+// Compare le catalogue lu sur le site au catalogue publié de l'atelier (par adresse de page).
+async function compareWithPublished(dataset) {
+  let published = null;
+  try {
+    published = JSON.parse(stripBom(await fs.readFile(PUBLISHED_PATH, "utf8")));
+  } catch {
+    return { publishedExists: false, lines: ["Catalogue publié : aucun (nouvel atelier)."] };
+  }
+  const key = (url) => String(url || "").replace(/^https?:\/\/(www\.)?/, "").replace(/[?#].*$/, "").toLowerCase();
+  const site = new Map((dataset.exercises || []).filter((ex) => ex.pageUrl).map((ex) => [key(ex.pageUrl), ex]));
+  const mine = new Map((published.exercises || []).filter((ex) => ex.pageUrl).map((ex) => [key(ex.pageUrl), ex]));
+  const added = [...site.entries()].filter(([url]) => !mine.has(url)).map(([, ex]) => ex);
+  const removed = [...mine.entries()].filter(([url]) => !site.has(url)).map(([, ex]) => ex);
+  const label = (ex) => `- ${ex.moduleName || ex.moduleId || "?"} · ${ex.title || ex.id} · ${ex.pageUrl}`;
+  return {
+    publishedExists: true,
+    added: added.length,
+    removed: removed.length,
+    lines: [
+      `Catalogue publié : ${(published.exercises || []).length} exercices, dont ${mine.size} avec une page source.`,
+      `Communs au site et au catalogue publié : ${[...site.keys()].filter((url) => mine.has(url)).length}`,
+      "",
+      `Sur le site mais pas dans le catalogue publié (${added.length}) :`,
+      ...(added.length ? added.map(label) : ["- aucun"]),
+      "",
+      `Dans le catalogue publié mais plus au sommaire du site (${removed.length}) :`,
+      ...(removed.length ? removed.map(label) : ["- aucun"]),
+    ],
+  };
+}
+
+function catalogueLines(dataset) {
+  const byModule = new Map();
+  for (const ex of dataset.exercises || []) {
+    if (!byModule.has(ex.moduleId)) byModule.set(ex.moduleId, []);
+    byModule.get(ex.moduleId).push(ex);
+  }
+  const lines = [`Modules (${(dataset.modules || []).length}) et exercices (${(dataset.exercises || []).length}) :`];
+  for (const mod of dataset.modules || []) {
+    const list = byModule.get(mod.id) || [];
+    lines.push(`- [${mod.section}] ${mod.name} : ${list.length} exercice(s)`);
+  }
+  return lines;
+}
+
 async function main() {
   const start = Date.now();
+  await fs.mkdir(IMPORT_DIR, { recursive: true });
   const dataset = await buildCatalogFromIndex();
-  await fs.writeFile(INPUT_PATH, JSON.stringify(dataset, null, 2), "utf8");
+  await fs.writeFile(CATALOGUE_PATH, `${JSON.stringify(dataset, null, 2)}\n`, "utf8");
+  const comparison = await compareWithPublished(dataset);
+  const header = [
+    `Import clic-formation : ${APP.label}`,
+    `Sommaire : ${INDEX_URL}`,
+    `Date : ${new Date().toISOString()}`,
+    "",
+    ...catalogueLines(dataset),
+    "",
+    ...comparison.lines,
+  ];
+
+  if (APP.catalogueOnly) {
+    await fs.writeFile(LOG_TXT_PATH, `${header.join("\n")}\n`, "utf8");
+    console.log(`Catalogue : ${(dataset.modules || []).length} modules, ${(dataset.exercises || []).length} exercices.`);
+    if (comparison.publishedExists) console.log(`Nouveaux sur le site : ${comparison.added} ; plus au sommaire : ${comparison.removed}.`);
+    console.log(`Rapport : ${path.relative(process.cwd(), LOG_TXT_PATH)}`);
+    return;
+  }
 
   const exercises = dataset.exercises || [];
   const withUrls = exercises.filter((ex) => ex.pageUrl);
@@ -720,7 +811,8 @@ async function main() {
 
     return {
       ...ex,
-      title: ex.title || scraped.titleFromPage || ex.title,
+      // Sommaire sans infobulle (Power BI…) : « Exercice 3 » seul, le titre de la page est plus parlant.
+      title: (/^exercice\s*\d+$/i.test(ex.title || "") && cleanPageTitle(scraped.titleFromPage)) || ex.title || scraped.titleFromPage,
       level: ex.level || scraped.level || 0,
       levelLabel: ex.levelLabel || scraped.levelLabel || null,
       workFileUrl: scraped.workFileUrl || ex.workFileUrl || null,
@@ -766,32 +858,38 @@ async function main() {
     exercises: enrichedExercises,
   };
 
-  await fs.writeFile(OUTPUT_PATH, JSON.stringify(output, null, 2), "utf8");
+  await fs.writeFile(OUTPUT_PATH, `${JSON.stringify(output, null, 2)}\n`, "utf8");
   await fs.writeFile(LOG_JSON_PATH, JSON.stringify({ scrapeResults, summary: output.scrapeSummary }, null, 2), "utf8");
+  const s = output.scrapeSummary;
   await fs.writeFile(
     LOG_TXT_PATH,
     [
-      `Scrape summary`,
-      `- total: ${output.scrapeSummary.totalExercises}`,
-      `- attempted: ${output.scrapeSummary.attempted}`,
-      `- ok: ${output.scrapeSummary.ok}`,
-      `- failed: ${output.scrapeSummary.failed}`,
-      `- with instructions: ${output.scrapeSummary.withInstructions}`,
-      `- with docx: ${output.scrapeSummary.withDocx}`,
-      `- with enonce image: ${output.scrapeSummary.withImageEnonce}`,
-      `- with result image: ${output.scrapeSummary.withImageResultat}`,
-      `- duration (s): ${output.scrapeSummary.durationSeconds}`,
-      ``,
-      `Failed items:`,
-      ...scrapeResults
-        .filter((item) => !item.ok)
-        .map((item) => `- ${item.id} | ${item.url || ""} | ${item.reason || "unknown"} | ${item.error || ""}`),
-    ].join("\n"),
+      ...header,
+      "",
+      "Pages d'exercices :",
+      `- lues : ${s.ok} sur ${s.attempted} (échecs : ${s.failed})`,
+      `- avec consignes : ${s.withInstructions}`,
+      `- avec fichier de travail : ${s.withDocx}`,
+      `- avec image d'énoncé : ${s.withImageEnonce}`,
+      `- avec image de résultat : ${s.withImageResultat}`,
+      `- durée : ${s.durationSeconds} s`,
+      "",
+      "Échecs :",
+      ...(s.failed
+        ? scrapeResults
+          .filter((item) => !item.ok)
+          .map((item) => `- ${item.id} | ${item.url || ""} | ${item.reason || "inconnu"} | ${item.error || ""}`)
+        : ["- aucun"]),
+      "",
+      `Résultat : ${path.relative(ROOT, OUTPUT_PATH)} (format de exercises.structured.json, adresses distantes).`,
+      "À relire et reprendre exercice par exercice : ce fichier n'est pas publié.",
+    ].join("\n") + "\n",
     "utf8",
   );
 
-  console.log("Done.");
-  console.log(output.scrapeSummary);
+  console.log(`Pages lues : ${s.ok}/${s.attempted} ; avec consignes : ${s.withInstructions}.`);
+  if (comparison.publishedExists) console.log(`Nouveaux sur le site : ${comparison.added} ; plus au sommaire : ${comparison.removed}.`);
+  console.log(`Rapport : ${path.relative(process.cwd(), LOG_TXT_PATH)}`);
 }
 
 main().catch((error) => {
