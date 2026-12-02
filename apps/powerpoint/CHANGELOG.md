@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [0.1.81](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/powerpoint-v0.1.80...powerpoint-v0.1.81) (2026-12-02)
+
+
+### Features
+
+* **maintenance:** outil d'import clic-formation pour créer ou mettre à jour un atelier ([055f0a9](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/055f0a94bc69434920a90fef52563695e8820033))
+
 ### [0.1.80](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/powerpoint-v0.1.79...powerpoint-v0.1.80) (2026-12-02)
 
 
