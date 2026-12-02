@@ -1,7 +1,84 @@
 window.RELEASES_DATA = {
-  "version": "1.55.2",
-  "updatedAt": "2026-12-02T11:11:19.756Z",
+  "version": "1.56.0",
+  "updatedAt": "2026-12-02T13:04:06.954Z",
   "releases": [
+    {
+      "version": "1.56.0",
+      "tag": "bureautique-v1.56.0",
+      "date": "2026-12-02",
+      "releaseType": "minor",
+      "impact": {
+        "level": "medium",
+        "rationale": "Nouvelles fonctionnalites ou changements techniques structurants."
+      },
+      "summary": "Version mineure avec nouvelles fonctionnalites et ameliorations.",
+      "elements": [
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "0.1.81",
+          "breaking": false,
+          "hash": "569c3ea"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "1.21.0",
+          "breaking": false,
+          "hash": "c4f8f41"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "1.28.0",
+          "breaking": false,
+          "hash": "1309f50"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "",
+          "description": "prepare monorepo release",
+          "breaking": false,
+          "hash": "3a1389b"
+        },
+        {
+          "type": "feat",
+          "typeLabel": "Fonctionnalite",
+          "scope": "maintenance",
+          "description": "outil d'import clic-formation pour créer ou mettre à jour un atelier",
+          "breaking": false,
+          "hash": "055f0a9"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "maintenance",
+          "description": "supprime revise-exercises et sécurise scrape-exercises",
+          "breaking": false,
+          "hash": "a5db643"
+        }
+      ],
+      "counts": {
+        "feat": 1,
+        "fix": 0,
+        "perf": 0,
+        "refactor": 0,
+        "docs": 0,
+        "test": 0,
+        "chore": 5,
+        "build": 0,
+        "ci": 0,
+        "style": 0,
+        "revert": 0,
+        "other": 0,
+        "breaking": 0,
+        "total": 6
+      }
+    },
     {
       "version": "1.55.2",
       "tag": "bureautique-v1.55.2",
