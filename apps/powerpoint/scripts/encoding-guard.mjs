@@ -16,7 +16,6 @@ const guard = createEncodingGuard({
   root: ROOT,
   globalName: "POWERPOINT_ATELIER_DATA",
   dataFileRelativePaths: [
-    "data/exercises.enriched.json",
     "data/exercises.json",
     "data/exercises.structured.json",
     "data/exercises.js",
