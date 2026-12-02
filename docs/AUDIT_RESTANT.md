@@ -35,6 +35,7 @@ Dernier audit structurel : **2026-11-27** → [AUDIT_STRUCTUREL_2026-11-27.md](A
    - documentation en français : accents rétablis le 2026-11-30 dans toutes les docs rédigées en ASCII ; règle : écrire la doc avec ses accents
 4. ~~**Découper `controller.js` et `view.js`**~~ — fait les 2026-11-30 et 2026-12-01 : contrôleur 1 590 → 1 037 lignes (`alternate-progress.js`, `identity-check.js`, `exercise-feedback.js`, `reminder-modal.js`), vue 1 930 → 1 062 lignes (`view-helpers.js`, `view-progress.js`, `view-help-modal.js`, `view-image-viewer.js`) ; suite facultative dans le backlog #9
 5. ~~**Vocabulaire `docxUrl`**~~ — fait le 2026-11-30 : champ renommé `workFileUrl` dans les données, scripts et tests ; alias retirés du core (backlog #6)
+6. ~~**Autres gros fichiers**~~ — fait le 2026-12-02 : `base.css` (2 198 lignes) découpé en cinq feuilles communes chargées à la suite (`base`, `home-themes`, `exercise`, `modals`, `progress` ; mêmes 337 règles, même ordre) ; scripts de maintenance `scrape`, `revise` et `audit` d'Excel et PowerPoint fusionnés dans `packages/atelier-core/scripts/maintenance/`. Restent volontairement en l'état : `model.js` (932), `storage.js` (800) et `user-setup.js` (794), dont le découpage rapporterait peu pour un risque réel (dossiers, reprise multi-postes)
 
 ## Chantiers de l'audit 2026-11-04 (clos)
 
