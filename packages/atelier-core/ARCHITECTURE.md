@@ -31,6 +31,7 @@
 - [Architecture cible de la version connectée](./docs/ARCHITECTURE_VERSION_CONNECTEE.md)
 - [Espace formateur (mode connecté)](./docs/FEATURE_ESPACE_FORMATEUR.md) — spécification
 - [Admin catalogue (CRUD modules et exercices)](./docs/FEATURE_ADMIN_CATALOGUE.md) — spécification
+- [Niveaux de difficulté et tableau de contrôle](./docs/FEATURE_NIVEAUX_DIFFICULTE.md) — premier écran de l'admin livré (`npm run admin`)
 - [Reprise du dernier exercice depuis n'importe quel poste](./cloud-resume/README.md) — script Google (`cloud-resume/Code.gs`) et module `browser/cloud-resume.js`
 
 La note `ARCHITECTURE_VERSION_CONNECTEE.md` documente aussi l'état réel de la V1 actuellement déployée :

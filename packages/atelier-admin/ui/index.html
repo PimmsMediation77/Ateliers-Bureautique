@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin des ateliers · Niveaux de difficulté</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <header class="admin-header">
+    <div class="admin-header-inner">
+      <p class="admin-kicker">Admin des ateliers · outil local</p>
+      <h1>Niveaux de difficulté</h1>
+      <nav class="app-tabs" aria-label="Atelier">
+        <button type="button" class="app-tab" data-app="word">Word</button>
+        <button type="button" class="app-tab" data-app="excel">Excel</button>
+        <button type="button" class="app-tab" data-app="powerpoint">PowerPoint</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="admin-main">
+    <p id="load-status" class="status" role="status" aria-live="polite">Chargement…</p>
+
+    <section aria-labelledby="summary-title" class="panel">
+      <h2 id="summary-title" class="visually-hidden">Synthèse</h2>
+      <div id="summary" class="summary-grid"></div>
+    </section>
+
+    <details class="panel" id="modules-panel">
+      <summary><h2>Répartition par module</h2></summary>
+      <p class="hint">Cliquez sur un module pour filtrer le tableau.</p>
+      <div id="modules-overview" class="modules-overview"></div>
+    </details>
+
+    <section aria-labelledby="table-title" class="panel">
+      <h2 id="table-title">Exercices</h2>
+      <form id="filters" class="filters" onsubmit="return false">
+        <label>Recherche
+          <input type="search" id="filter-search" placeholder="Titre ou id…">
+        </label>
+        <label>Module
+          <select id="filter-module"><option value="">Tous les modules</option></select>
+        </label>
+        <label>Niveau enregistré
+          <select id="filter-level"><option value="">Tous</option></select>
+        </label>
+        <label class="check"><input type="checkbox" id="filter-alerts"> Alertes seulement</label>
+        <label class="check"><input type="checkbox" id="filter-pending"> Modifiés seulement</label>
+        <label class="check"><input type="checkbox" id="filter-hide-inactive" checked> Masquer les inactifs</label>
+      </form>
+      <p id="table-count" class="hint" aria-live="polite"></p>
+      <div class="table-wrap">
+        <table class="levels-table">
+          <thead>
+            <tr>
+              <th scope="col">Exercice</th>
+              <th scope="col">Niveau enregistré</th>
+              <th scope="col" title="Estimation à partir des notions détectées dans l'énoncé">Score calculé</th>
+              <th scope="col">Avis apprenants</th>
+              <th scope="col">Proposé</th>
+              <th scope="col">Alertes</th>
+            </tr>
+          </thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel legend" aria-labelledby="legend-title">
+      <h2 id="legend-title">Comment lire ce tableau</h2>
+      <ul>
+        <li><strong>Niveau enregistré</strong> : la décision, écrite dans <code>exercises.structured.json</code>. Le libellé est déduit du référentiel.</li>
+        <li><strong>Score calculé</strong> : estimation à partir des notions repérées dans l'énoncé. La longueur n'est pas prise en compte (les exercices débutants sont les plus guidés, donc les plus longs). C'est une aide, pas une vérité : le niveau clic-formation est souvent relatif au thème.</li>
+        <li><strong>Avis apprenants</strong> : réponses « Trop facile / Adaptée / Difficile », pris en compte à partir de 5 avis. Collecte : <code>npm run feedback:collect -- &lt;dossier&gt;</code>.</li>
+        <li><strong>Proposé</strong> : niveau suggéré, jamais à plus d'un cran du niveau enregistré. Un énoncé jugé peu clair est signalé au lieu d'être reclassé.</li>
+        <li>Après enregistrement : <code>npm run do sync</code> pour régénérer les applications, puis un commit ciblé.</li>
+      </ul>
+    </section>
+  </main>
+
+  <div id="savebar" class="savebar" hidden>
+    <p id="savebar-text" role="status" aria-live="polite"></p>
+    <div class="savebar-actions">
+      <button type="button" id="btn-reset" class="btn btn-secondary">Annuler les modifications</button>
+      <button type="button" id="btn-save" class="btn btn-primary">Enregistrer</button>
+    </div>
+  </div>
+
+  <script src="levels.js"></script>
+</body>
+</html>
