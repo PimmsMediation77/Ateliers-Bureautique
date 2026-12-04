@@ -574,14 +574,16 @@
       "imageResultat": null,
       "imageEnonceCaption": null,
       "imageResultatCaption": null,
-      "description": "Découvrez les réglages de l'onglet Affichage, dont figer les volets.",
-      "preamble": "Cet exercice vous fera découvrir quelques réglages de l'onglet \"Affichage\".",
+      "description": "Découvrez l'onglet Affichage : figer les volets, fractionner, zoomer et changer de mode d'affichage.",
+      "preamble": "Dans un grand tableau, les titres disparaissent dès que vous faites défiler la feuille : on ne sait plus à quel mois ni à quelle personne correspond une cellule. Figer les volets garde la ligne des titres (ou la première colonne) toujours visible pendant le défilement ; libérer les volets rend à la feuille son défilement normal. Vous découvrirez aussi les autres réglages de l'onglet « Affichage ». Ces réglages modifient seulement ce que vous voyez à l'écran, jamais le contenu du tableau.",
       "instructions": [
-        "Figez la ligne supérieure de la feuille.",
-        "Refaites ensuite l'opération en figeant la première colonne.",
-        "Fractionnez la page.",
-        "Appliquez un zoom à 180 %.",
-        "Affichez la feuille en mode \"Saut de page\", puis en mode \"Mise en page\"."
+        "Figer la ligne 1 : onglet « Affichage » > « Figer les volets » > « Figer la ligne supérieure ». Faites défiler la feuille vers le bas avec la molette : la ligne des mois reste toujours visible en haut.",
+        "Libérer les volets : « Affichage » > « Figer les volets » > « Libérer les volets ». Faites défiler à nouveau : la ligne des mois disparaît avec le reste du tableau.",
+        "Figer la colonne A : « Affichage » > « Figer les volets » > « Figer la première colonne ». Faites défiler vers la droite : les prénoms restent visibles. Libérez ensuite les volets comme à l'étape précédente.",
+        "Fractionner la page : cliquez sur la cellule A13, puis « Affichage » > « Fractionner ». La feuille est coupée en deux zones qui défilent chacune de leur côté. Cliquez de nouveau sur « Fractionner » pour revenir à une seule zone.",
+        "Zoom à 180 % : « Affichage » > « Zoom », cochez « Personnalisé », tapez 180, puis cliquez sur OK. Revenez ensuite à l'affichage normal avec le bouton « 100 % ».",
+        "Mode Saut de page : « Affichage » > « Avec sauts de page ». Les pointillés bleus montrent où le tableau sera coupé à l'impression (Page 1, Page 2, Page 3).",
+        "Mode Mise en page : « Affichage » > « Mise en page ». La feuille apparaît comme une page imprimée, avec ses marges et son en-tête. Revenez enfin au mode « Normal »."
       ],
       "levelLabel": "Debutant",
       "scrape": {
@@ -594,38 +596,40 @@
         "resultImages": [
           {
             "src": "data/assets/excel/bases-01-prise-en-main/excel-ex-003-scrape-resultat-1.jpg",
-            "caption": "Figer les colonnes et/ou les lignes : Présentez le fichier de façon à figer la ligne supérieure. Remarquez dans l'exemple le numéro des deux premières lignes."
+            "caption": "Figer la ligne 1 : la feuille défile jusqu'à la ligne 23, mais la ligne des mois reste en haut."
           },
           {
             "src": "data/assets/excel/bases-01-prise-en-main/excel-ex-003-scrape-resultat-2.jpg",
-            "caption": "Figer les colonnes et/ou les lignes : Même exercice que le précédent en figeant la première colonne."
+            "caption": "Figer la colonne A : la feuille défile jusqu'à la colonne F, mais les prénoms restent à gauche."
           },
           {
             "src": "data/assets/excel/bases-01-prise-en-main/excel-ex-003-scrape-resultat-3.jpg",
-            "caption": "Fractionner la page : Fractionnez la page de façon à avoir deux fois le même affichage comme ci-dessous."
+            "caption": "Fractionner la page : deux zones de la même feuille, chacune avec son propre défilement."
           },
           {
             "src": "data/assets/excel/bases-01-prise-en-main/excel-ex-003-scrape-resultat-4.jpg",
-            "caption": "Le zoom : Augmentez le zoom du fichier exemple à 180%."
-          },
-          {
-            "src": "data/assets/excel/bases-01-prise-en-main/excel-ex-003-scrape-resultat-5.jpg",
-            "caption": "Mode d'affichage : Affichez votre feuille en mode \"Saut de page\" et \"Mise en page\"."
+            "caption": "Zoom à 180 % : les cellules s'affichent en plus grand."
           },
           {
             "src": "data/assets/excel/bases-01-prise-en-main/excel-ex-003-scrape-resultat-6.jpg",
-            "caption": "Mode d'affichage : Affichez votre feuille en mode \"Saut de page\" et \"Mise en page\"."
+            "caption": "Mode Saut de page : le tableau est découpé en 3 pages, séparées par des pointillés bleus."
+          },
+          {
+            "src": "data/assets/excel/bases-01-prise-en-main/excel-ex-003-scrape-resultat-5.jpg",
+            "caption": "Mode Mise en page : la feuille apparaît comme une page imprimée, avec la zone « Ajouter un en-tête »."
           }
         ]
       },
       "section": "bases",
       "moduleSlug": "prise-en-main",
       "consignes": [
-        "Figez la ligne supérieure de la feuille.",
-        "Refaites ensuite l'opération en figeant la première colonne.",
-        "Fractionnez la page.",
-        "Appliquez un zoom à 180 %.",
-        "Affichez la feuille en mode \"Saut de page\", puis en mode \"Mise en page\"."
+        "Figer la ligne 1 : onglet « Affichage » > « Figer les volets » > « Figer la ligne supérieure ». Faites défiler la feuille vers le bas avec la molette : la ligne des mois reste toujours visible en haut.",
+        "Libérer les volets : « Affichage » > « Figer les volets » > « Libérer les volets ». Faites défiler à nouveau : la ligne des mois disparaît avec le reste du tableau.",
+        "Figer la colonne A : « Affichage » > « Figer les volets » > « Figer la première colonne ». Faites défiler vers la droite : les prénoms restent visibles. Libérez ensuite les volets comme à l'étape précédente.",
+        "Fractionner la page : cliquez sur la cellule A13, puis « Affichage » > « Fractionner ». La feuille est coupée en deux zones qui défilent chacune de leur côté. Cliquez de nouveau sur « Fractionner » pour revenir à une seule zone.",
+        "Zoom à 180 % : « Affichage » > « Zoom », cochez « Personnalisé », tapez 180, puis cliquez sur OK. Revenez ensuite à l'affichage normal avec le bouton « 100 % ».",
+        "Mode Saut de page : « Affichage » > « Avec sauts de page ». Les pointillés bleus montrent où le tableau sera coupé à l'impression (Page 1, Page 2, Page 3).",
+        "Mode Mise en page : « Affichage » > « Mise en page ». La feuille apparaît comme une page imprimée, avec ses marges et son en-tête. Revenez enfin au mode « Normal »."
       ],
       "criteria": [],
       "originalConsignes": [
