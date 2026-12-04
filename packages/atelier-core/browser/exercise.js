@@ -39,8 +39,8 @@ function createAtelierExerciseRuntime(config = {}) {
     const appLower = officeAppName.toLowerCase();
     let docType = "Classeur vierge";
     if (appLower.includes("word")) docType = "Document vierge";
-    else if (appLower.includes("powerpoint")) docType = "Nouvelle presentation";
-    return `Lancez ${officeAppName} : cliquez sur le bouton Demarrer (icone Windows en bas a gauche de l'ecran), tapez "${officeAppName}" dans la barre de recherche, puis cliquez sur le resultat. Dans la page d'accueil, cliquez sur "${docType}" pour creer un nouveau document vide.`;
+    else if (appLower.includes("powerpoint")) docType = "Nouvelle présentation";
+    return `Lancez ${officeAppName} : cliquez sur le bouton Démarrer (icône Windows en bas à gauche de l'écran), tapez « ${officeAppName} » dans la barre de recherche, puis cliquez sur le résultat. Dans la page d'accueil, cliquez sur « ${docType} » pour créer un nouveau document vide.`;
   }
 
   function hasLaunchInstruction(steps) {

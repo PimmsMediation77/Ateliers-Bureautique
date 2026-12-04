@@ -420,7 +420,7 @@
       "description": "Enregistrez vos premiers classeurs sur le bureau sous des noms précis.",
       "preamble": "La prise en main du logiciel concerne en premier lieu l'enregistrement de votre travail.",
       "instructions": [
-        "Ouvrez Microsoft Excel : cliquez sur le bouton Demarrer, recherchez \"Excel\", puis ouvrez l'application. Ensuite, cliquez sur \"Classeur vierge\" pour creer un nouveau classeur, puis enregistrez-le avant de commencer.",
+        "Ouvrez Microsoft Excel : cliquez sur le bouton Démarrer, recherchez « Excel », puis ouvrez l'application. Ensuite, cliquez sur « Classeur vierge » pour créer un nouveau classeur, puis enregistrez-le avant de commencer.",
         "Pour ce premier exercice, vous enregistrez deux classeurs sur le bureau de votre ordinateur : le premier fichier s'appellera \"statistiques.xlsx\", le second \"chiffres.xlsx\".",
         "Les deux classeurs peuvent rester vides.",
         "Ensuite, vous créez un dossier \"societe-aleou\" toujours sur le bureau de l'ordinateur.",
@@ -449,7 +449,7 @@
       "section": "bases",
       "moduleSlug": "prise-en-main",
       "consignes": [
-        "Ouvrez Microsoft Excel : cliquez sur le bouton Demarrer, recherchez \"Excel\", puis ouvrez l'application. Ensuite, cliquez sur \"Classeur vierge\" pour creer un nouveau classeur, puis enregistrez-le avant de commencer.",
+        "Ouvrez Microsoft Excel : cliquez sur le bouton Démarrer, recherchez « Excel », puis ouvrez l'application. Ensuite, cliquez sur « Classeur vierge » pour créer un nouveau classeur, puis enregistrez-le avant de commencer.",
         "Pour ce premier exercice, vous enregistrez deux classeurs sur le bureau de votre ordinateur : le premier fichier s'appellera \"statistiques.xlsx\", le second \"chiffres.xlsx\".",
         "Les deux classeurs peuvent rester vides.",
         "Ensuite, vous créez un dossier \"societe-aleou\" toujours sur le bureau de l'ordinateur.",
@@ -503,7 +503,7 @@
       "description": "Renommez, colorez, ajoutez et déplacez les feuilles d'un classeur.",
       "preamble": "Par défaut, Excel vous propose 3 feuilles par classeur, l'exercice suivant vous les fait manipuler. Reproduisez les trois étapes dans votre tableur.",
       "instructions": [
-        "Ouvrez Microsoft Excel : cliquez sur le bouton Demarrer, recherchez \"Excel\", puis ouvrez l'application. Ensuite, cliquez sur \"Classeur vierge\" pour creer un nouveau classeur, puis enregistrez-le avant de commencer.",
+        "Ouvrez Microsoft Excel : cliquez sur le bouton Démarrer, recherchez « Excel », puis ouvrez l'application. Ensuite, cliquez sur « Classeur vierge » pour créer un nouveau classeur, puis enregistrez-le avant de commencer.",
         "Par défaut, Excel vous propose 3 feuilles par classeur, l'exercice suivant vous les fait manipuler.",
         "Reproduisez les trois étapes dans votre tableur."
       ],
@@ -533,7 +533,7 @@
       "section": "bases",
       "moduleSlug": "prise-en-main",
       "consignes": [
-        "Ouvrez Microsoft Excel : cliquez sur le bouton Demarrer, recherchez \"Excel\", puis ouvrez l'application. Ensuite, cliquez sur \"Classeur vierge\" pour creer un nouveau classeur, puis enregistrez-le avant de commencer.",
+        "Ouvrez Microsoft Excel : cliquez sur le bouton Démarrer, recherchez « Excel », puis ouvrez l'application. Ensuite, cliquez sur « Classeur vierge » pour créer un nouveau classeur, puis enregistrez-le avant de commencer.",
         "Par défaut, Excel vous propose 3 feuilles par classeur, l'exercice suivant vous les fait manipuler.",
         "Reproduisez les trois étapes dans votre tableur."
       ],
@@ -1773,7 +1773,7 @@
       "description": "Créez un style de cellule personnalisé avec Nouveau style de cellule.",
       "preamble": "",
       "instructions": [
-        "Ouvrez Microsoft Excel : cliquez sur le bouton Demarrer, recherchez \"Excel\", puis ouvrez l'application. Ensuite, cliquez sur \"Classeur vierge\" pour creer un nouveau classeur, puis enregistrez-le avant de commencer.",
+        "Ouvrez Microsoft Excel : cliquez sur le bouton Démarrer, recherchez « Excel », puis ouvrez l'application. Ensuite, cliquez sur « Classeur vierge » pour créer un nouveau classeur, puis enregistrez-le avant de commencer.",
         "Vous créez ce style avec la fonctionnalité \"Nouveau style de cellule\".",
         "Dans la capture écran, c'est ce qu'il vous faut reproduire."
       ],
@@ -1794,7 +1794,7 @@
       "section": "bases",
       "moduleSlug": "mise-en-forme",
       "consignes": [
-        "Ouvrez Microsoft Excel : cliquez sur le bouton Demarrer, recherchez \"Excel\", puis ouvrez l'application. Ensuite, cliquez sur \"Classeur vierge\" pour creer un nouveau classeur, puis enregistrez-le avant de commencer.",
+        "Ouvrez Microsoft Excel : cliquez sur le bouton Démarrer, recherchez « Excel », puis ouvrez l'application. Ensuite, cliquez sur « Classeur vierge » pour créer un nouveau classeur, puis enregistrez-le avant de commencer.",
         "Vous créez ce style avec la fonctionnalité \"Nouveau style de cellule\".",
         "Dans la capture écran, c'est ce qu'il vous faut reproduire."
       ],
@@ -2029,7 +2029,7 @@
       "pageUrl": "https://www.clic-formation.net/integrer-une-image/exercice-1.html",
       "workFileUrl": "data/assets/excel/bases-05-integrer-une-image/excel-ex-001.xlsx",
       "downloadUrl": "data/assets/excel/bases-05-integrer-une-image/excel-ex-001-annexe-1.zip",
-      "downloadLabel": "Telecharger le 2e fichier",
+      "downloadLabel": "Télécharger le 2e fichier",
       "imageEnonce": null,
       "imageResultat": null,
       "imageEnonceCaption": null,
@@ -2088,7 +2088,7 @@
       "pageUrl": "https://www.clic-formation.net/integrer-une-image/exercice-2.html",
       "workFileUrl": "data/assets/excel/bases-05-integrer-une-image/excel-ex-002.xlsx",
       "downloadUrl": "data/assets/excel/bases-05-integrer-une-image/excel-ex-002-annexe-1.zip",
-      "downloadLabel": "Telecharger les images (ZIP)",
+      "downloadLabel": "Télécharger les images (ZIP)",
       "imageEnonce": null,
       "imageResultat": null,
       "imageEnonceCaption": null,
@@ -2386,7 +2386,7 @@
       "pageUrl": "https://www.clic-formation.net/integrer-une-image/exercice-6.html",
       "workFileUrl": "data/assets/excel/bases-05-integrer-une-image/excel-ex-006.xlsx",
       "downloadUrl": "data/assets/excel/bases-05-integrer-une-image/excel-ex-006-annexe-1.zip",
-      "downloadLabel": "Telecharger le 2e fichier",
+      "downloadLabel": "Télécharger le 2e fichier",
       "imageEnonce": null,
       "imageResultat": null,
       "imageEnonceCaption": null,
@@ -2535,7 +2535,7 @@
       "description": "Poignée de recopie",
       "preamble": "",
       "instructions": [
-        "Ouvrez Microsoft Excel : cliquez sur le bouton Demarrer, recherchez \"Excel\", puis ouvrez l'application. Ensuite, cliquez sur \"Classeur vierge\" pour creer un nouveau classeur, puis enregistrez-le avant de commencer.",
+        "Ouvrez Microsoft Excel : cliquez sur le bouton Démarrer, recherchez « Excel », puis ouvrez l'application. Ensuite, cliquez sur « Classeur vierge » pour créer un nouveau classeur, puis enregistrez-le avant de commencer.",
         "Fusionner A1 et B1 jusqu'à la ligne 3 avec la poignée de recopie.",
         "Fusionner C1-->C3.",
         "Insérer les prénoms et les fond de couleur des cellules.",
@@ -2558,7 +2558,7 @@
       "section": "bases",
       "moduleSlug": "poignee-de-recopie",
       "consignes": [
-        "Ouvrez Microsoft Excel : cliquez sur le bouton Demarrer, recherchez \"Excel\", puis ouvrez l'application. Ensuite, cliquez sur \"Classeur vierge\" pour creer un nouveau classeur, puis enregistrez-le avant de commencer.",
+        "Ouvrez Microsoft Excel : cliquez sur le bouton Démarrer, recherchez « Excel », puis ouvrez l'application. Ensuite, cliquez sur « Classeur vierge » pour créer un nouveau classeur, puis enregistrez-le avant de commencer.",
         "Fusionner A1 et B1 jusqu'à la ligne 3 avec la poignée de recopie.",
         "Fusionner C1-->C3.",
         "Insérer les prénoms et les fond de couleur des cellules.",
@@ -2605,7 +2605,7 @@
       "description": "Poignée de recopie",
       "preamble": "",
       "instructions": [
-        "Ouvrez Microsoft Excel : cliquez sur le bouton Demarrer, recherchez \"Excel\", puis ouvrez l'application. Ensuite, cliquez sur \"Classeur vierge\" pour creer un nouveau classeur, puis enregistrez-le avant de commencer.",
+        "Ouvrez Microsoft Excel : cliquez sur le bouton Démarrer, recherchez « Excel », puis ouvrez l'application. Ensuite, cliquez sur « Classeur vierge » pour créer un nouveau classeur, puis enregistrez-le avant de commencer.",
         "cellules à saisir maximum, à faire en moins d'une minute.",
         "A3 : Saisir 1 (format euro).",
         "A4 : Saisir 1,50 (format euro).",
@@ -2630,7 +2630,7 @@
       "section": "bases",
       "moduleSlug": "poignee-de-recopie",
       "consignes": [
-        "Ouvrez Microsoft Excel : cliquez sur le bouton Demarrer, recherchez \"Excel\", puis ouvrez l'application. Ensuite, cliquez sur \"Classeur vierge\" pour creer un nouveau classeur, puis enregistrez-le avant de commencer.",
+        "Ouvrez Microsoft Excel : cliquez sur le bouton Démarrer, recherchez « Excel », puis ouvrez l'application. Ensuite, cliquez sur « Classeur vierge » pour créer un nouveau classeur, puis enregistrez-le avant de commencer.",
         "cellules à saisir maximum, à faire en moins d'une minute.",
         "A3 : Saisir 1 (format euro).",
         "A4 : Saisir 1,50 (format euro).",
@@ -2683,7 +2683,7 @@
       "description": "Poignée de recopie",
       "preamble": "",
       "instructions": [
-        "Ouvrez Microsoft Excel : cliquez sur le bouton Demarrer, recherchez \"Excel\", puis ouvrez l'application. Ensuite, cliquez sur \"Classeur vierge\" pour creer un nouveau classeur, puis enregistrez-le avant de commencer.",
+        "Ouvrez Microsoft Excel : cliquez sur le bouton Démarrer, recherchez « Excel », puis ouvrez l'application. Ensuite, cliquez sur « Classeur vierge » pour créer un nouveau classeur, puis enregistrez-le avant de commencer.",
         "Reproduisez ce tableau en ne saisissant que la cellule B1 et la cellule A2.",
         "Utilisez la poignée de recopie vers le bas, puis vers la droite.",
         "Les bordures ne sont pas obligatoires."
@@ -2703,7 +2703,7 @@
       "section": "bases",
       "moduleSlug": "poignee-de-recopie",
       "consignes": [
-        "Ouvrez Microsoft Excel : cliquez sur le bouton Demarrer, recherchez \"Excel\", puis ouvrez l'application. Ensuite, cliquez sur \"Classeur vierge\" pour creer un nouveau classeur, puis enregistrez-le avant de commencer.",
+        "Ouvrez Microsoft Excel : cliquez sur le bouton Démarrer, recherchez « Excel », puis ouvrez l'application. Ensuite, cliquez sur « Classeur vierge » pour créer un nouveau classeur, puis enregistrez-le avant de commencer.",
         "Reproduisez ce tableau en ne saisissant que la cellule B1 et la cellule A2.",
         "Utilisez la poignée de recopie vers le bas, puis vers la droite.",
         "Les bordures ne sont pas obligatoires."
@@ -2749,7 +2749,7 @@
       "description": "Poignée de recopie",
       "preamble": "",
       "instructions": [
-        "Ouvrez Microsoft Excel : cliquez sur le bouton Demarrer, recherchez \"Excel\", puis ouvrez l'application. Ensuite, cliquez sur \"Classeur vierge\" pour creer un nouveau classeur, puis enregistrez-le avant de commencer.",
+        "Ouvrez Microsoft Excel : cliquez sur le bouton Démarrer, recherchez « Excel », puis ouvrez l'application. Ensuite, cliquez sur « Classeur vierge » pour créer un nouveau classeur, puis enregistrez-le avant de commencer.",
         "Appliquez un fond gris aux cellules A1 et B2.",
         "Utilisez ensuite la poignée de recopie horizontalement jusqu'en colonne G, puis verticalement jusqu'à la ligne 23."
       ],
@@ -2768,7 +2768,7 @@
       "section": "bases",
       "moduleSlug": "poignee-de-recopie",
       "consignes": [
-        "Ouvrez Microsoft Excel : cliquez sur le bouton Demarrer, recherchez \"Excel\", puis ouvrez l'application. Ensuite, cliquez sur \"Classeur vierge\" pour creer un nouveau classeur, puis enregistrez-le avant de commencer.",
+        "Ouvrez Microsoft Excel : cliquez sur le bouton Démarrer, recherchez « Excel », puis ouvrez l'application. Ensuite, cliquez sur « Classeur vierge » pour créer un nouveau classeur, puis enregistrez-le avant de commencer.",
         "Appliquez un fond gris aux cellules A1 et B2.",
         "Utilisez ensuite la poignée de recopie horizontalement jusqu'en colonne G, puis verticalement jusqu'à la ligne 23."
       ],
@@ -2811,7 +2811,7 @@
       "description": "Poignée de recopie",
       "preamble": "",
       "instructions": [
-        "Ouvrez Microsoft Excel : cliquez sur le bouton Demarrer, recherchez \"Excel\", puis ouvrez l'application. Ensuite, cliquez sur \"Classeur vierge\" pour creer un nouveau classeur, puis enregistrez-le avant de commencer.",
+        "Ouvrez Microsoft Excel : cliquez sur le bouton Démarrer, recherchez « Excel », puis ouvrez l'application. Ensuite, cliquez sur « Classeur vierge » pour créer un nouveau classeur, puis enregistrez-le avant de commencer.",
         "Vous réalisez le tableau ci-dessous.",
         "En saisissant 8 cellules avec le bon format de cellule, ça devrait suffire…c'est parti !!"
       ],
@@ -2830,7 +2830,7 @@
       "section": "bases",
       "moduleSlug": "poignee-de-recopie",
       "consignes": [
-        "Ouvrez Microsoft Excel : cliquez sur le bouton Demarrer, recherchez \"Excel\", puis ouvrez l'application. Ensuite, cliquez sur \"Classeur vierge\" pour creer un nouveau classeur, puis enregistrez-le avant de commencer.",
+        "Ouvrez Microsoft Excel : cliquez sur le bouton Démarrer, recherchez « Excel », puis ouvrez l'application. Ensuite, cliquez sur « Classeur vierge » pour créer un nouveau classeur, puis enregistrez-le avant de commencer.",
         "Vous réalisez le tableau ci-dessous.",
         "En saisissant 8 cellules avec le bon format de cellule, ça devrait suffire…c'est parti !!"
       ],
@@ -2995,7 +2995,7 @@
       "description": "Importez des données d'une page web dans une liste personnalisée.",
       "preamble": "",
       "instructions": [
-        "Ouvrez Microsoft Excel : cliquez sur le bouton Demarrer, recherchez \"Excel\", puis ouvrez l'application. Ensuite, cliquez sur \"Classeur vierge\" pour creer un nouveau classeur, puis enregistrez-le avant de commencer.",
+        "Ouvrez Microsoft Excel : cliquez sur le bouton Démarrer, recherchez « Excel », puis ouvrez l'application. Ensuite, cliquez sur « Classeur vierge » pour créer un nouveau classeur, puis enregistrez-le avant de commencer.",
         "Objectif : Exploiter les données depuis internet pour les intégrer dans une liste personnalisable.",
         "Vous récupérez sur ce site internet les Capitales asiatiques et vous les importées dans vos listes personnalisées.",
         "Si le copier-coller depuis internet vous pose un problème (liens et cellules grisées), vous passez le texte (via copier-coller) par le bloc note puis Excel.",
@@ -3019,7 +3019,7 @@
       "section": "bases",
       "moduleSlug": "poignee-de-recopie",
       "consignes": [
-        "Ouvrez Microsoft Excel : cliquez sur le bouton Demarrer, recherchez \"Excel\", puis ouvrez l'application. Ensuite, cliquez sur \"Classeur vierge\" pour creer un nouveau classeur, puis enregistrez-le avant de commencer.",
+        "Ouvrez Microsoft Excel : cliquez sur le bouton Démarrer, recherchez « Excel », puis ouvrez l'application. Ensuite, cliquez sur « Classeur vierge » pour créer un nouveau classeur, puis enregistrez-le avant de commencer.",
         "Objectif : Exploiter les données depuis internet pour les intégrer dans une liste personnalisable.",
         "Vous récupérez sur ce site internet les Capitales asiatiques et vous les importées dans vos listes personnalisées.",
         "Si le copier-coller depuis internet vous pose un problème (liens et cellules grisées), vous passez le texte (via copier-coller) par le bloc note puis Excel.",
@@ -3243,7 +3243,7 @@
       "pageUrl": "https://www.clic-formation.net/addition/exercices-3-addition.html",
       "workFileUrl": "data/assets/excel/bases-07-faire-une-addition/excel-ex-003.xlsx",
       "downloadUrl": null,
-      "downloadLabel": "Telecharger le 2e fichier",
+      "downloadLabel": "Télécharger le 2e fichier",
       "imageEnonce": null,
       "imageResultat": null,
       "imageEnonceCaption": null,
@@ -4716,7 +4716,7 @@
       "pageUrl": "https://www.clic-formation.net/division/exercice-2-division.html",
       "workFileUrl": "data/assets/excel/bases-10-faire-une-division/excel-ex-002.xlsx",
       "downloadUrl": "data/assets/excel/bases-10-faire-une-division/excel-ex-002-annexe-1.xlsx",
-      "downloadLabel": "Telecharger le 2e fichier",
+      "downloadLabel": "Télécharger le 2e fichier",
       "imageEnonce": null,
       "imageResultat": null,
       "imageEnonceCaption": null,
@@ -5425,7 +5425,7 @@
       "pageUrl": "https://www.clic-formation.net/pourcentage/exercice-3-pourcentage.html",
       "workFileUrl": "data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-003.xlsx",
       "downloadUrl": "data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-003-annexe-1.xlsx",
-      "downloadLabel": "Telecharger le 2e fichier",
+      "downloadLabel": "Télécharger le 2e fichier",
       "imageEnonce": null,
       "imageResultat": null,
       "imageEnonceCaption": null,
@@ -5480,7 +5480,7 @@
       "pageUrl": "https://www.clic-formation.net/pourcentage/exercice-4-pourcentage.html",
       "workFileUrl": "data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-004.xlsx",
       "downloadUrl": "data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-004-annexe-1.xlsx",
-      "downloadLabel": "Telecharger le 2e fichier",
+      "downloadLabel": "Télécharger le 2e fichier",
       "imageEnonce": null,
       "imageResultat": null,
       "imageEnonceCaption": null,
@@ -5600,7 +5600,7 @@
       "pageUrl": "https://www.clic-formation.net/pourcentage/exercice-6-pourcentage.html",
       "workFileUrl": "data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-006.xlsx",
       "downloadUrl": "data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-006-annexe-1.xlsx",
-      "downloadLabel": "Telecharger le 2e fichier",
+      "downloadLabel": "Télécharger le 2e fichier",
       "imageEnonce": null,
       "imageResultat": null,
       "imageEnonceCaption": null,
@@ -5911,7 +5911,7 @@
       "description": "Graphique Excel",
       "preamble": "",
       "instructions": [
-        "Ouvrez Microsoft Excel : cliquez sur le bouton Demarrer, recherchez \"Excel\", puis ouvrez l'application. Ensuite, cliquez sur \"Classeur vierge\" pour creer un nouveau classeur, puis enregistrez-le avant de commencer.",
+        "Ouvrez Microsoft Excel : cliquez sur le bouton Démarrer, recherchez « Excel », puis ouvrez l'application. Ensuite, cliquez sur « Classeur vierge » pour créer un nouveau classeur, puis enregistrez-le avant de commencer.",
         "Graphique 1 : Graphique sur l'évolution des ventes dans le Nord Est.",
         "Graphique 2 : Graphique en 3D sur la répartition des ventes en 2002.",
         "Graphique 3 : Graphique en pourcentage sur la répartition des ventes en 2005.",
@@ -5936,7 +5936,7 @@
       "section": "bases",
       "moduleSlug": "graphiques",
       "consignes": [
-        "Ouvrez Microsoft Excel : cliquez sur le bouton Demarrer, recherchez \"Excel\", puis ouvrez l'application. Ensuite, cliquez sur \"Classeur vierge\" pour creer un nouveau classeur, puis enregistrez-le avant de commencer.",
+        "Ouvrez Microsoft Excel : cliquez sur le bouton Démarrer, recherchez « Excel », puis ouvrez l'application. Ensuite, cliquez sur « Classeur vierge » pour créer un nouveau classeur, puis enregistrez-le avant de commencer.",
         "Graphique 1 : Graphique sur l'évolution des ventes dans le Nord Est.",
         "Graphique 2 : Graphique en 3D sur la répartition des ventes en 2002.",
         "Graphique 3 : Graphique en pourcentage sur la répartition des ventes en 2005.",
@@ -6109,7 +6109,7 @@
       "pageUrl": "https://www.clic-formation.net/graphiques1/exercice-4-graphique.html",
       "workFileUrl": "data/assets/excel/bases-12-graphiques/excel-ex-004.xlsx",
       "downloadUrl": "data/assets/excel/bases-12-graphiques/excel-ex-004-annexe-1.xlsx",
-      "downloadLabel": "Telecharger les ressources",
+      "downloadLabel": "Télécharger les ressources",
       "imageEnonce": null,
       "imageResultat": null,
       "imageEnonceCaption": null,
@@ -6193,7 +6193,7 @@
       "extraDownloadUrls": [
         {
           "url": "data/assets/excel/bases-12-graphiques/excel-ex-004-annexe-2.xlsx",
-          "label": "Telecharger le 3e fichier"
+          "label": "Télécharger le 3e fichier"
         }
       ],
       "extraImages": []
@@ -7127,7 +7127,7 @@
       "description": "Reproduisez le tableau et mettez les données chiffrées au format monétaire.",
       "preamble": "",
       "instructions": [
-        "Ouvrez Microsoft Excel : cliquez sur le bouton Demarrer, recherchez \"Excel\", puis ouvrez l'application. Ensuite, cliquez sur \"Classeur vierge\" pour creer un nouveau classeur, puis enregistrez-le avant de commencer.",
+        "Ouvrez Microsoft Excel : cliquez sur le bouton Démarrer, recherchez « Excel », puis ouvrez l'application. Ensuite, cliquez sur « Classeur vierge » pour créer un nouveau classeur, puis enregistrez-le avant de commencer.",
         "Reproduisez ce tableau.",
         "Appliquez le format monétaire aux données numériques."
       ],
@@ -7148,7 +7148,7 @@
       "section": "avance",
       "moduleSlug": "format-de-cellule",
       "consignes": [
-        "Ouvrez Microsoft Excel : cliquez sur le bouton Demarrer, recherchez \"Excel\", puis ouvrez l'application. Ensuite, cliquez sur \"Classeur vierge\" pour creer un nouveau classeur, puis enregistrez-le avant de commencer.",
+        "Ouvrez Microsoft Excel : cliquez sur le bouton Démarrer, recherchez « Excel », puis ouvrez l'application. Ensuite, cliquez sur « Classeur vierge » pour créer un nouveau classeur, puis enregistrez-le avant de commencer.",
         "Reproduisez ce tableau.",
         "Appliquez le format monétaire aux données numériques."
       ],
@@ -7667,7 +7667,7 @@
       "description": "Trouvez la formule qui se recopie sur tout le tableau, colonne par colonne.",
       "preamble": "",
       "instructions": [
-        "Ouvrez Microsoft Excel : cliquez sur le bouton Demarrer, recherchez \"Excel\", puis ouvrez l'application. Ensuite, cliquez sur \"Classeur vierge\" pour creer un nouveau classeur, puis enregistrez-le avant de commencer.",
+        "Ouvrez Microsoft Excel : cliquez sur le bouton Démarrer, recherchez « Excel », puis ouvrez l'application. Ensuite, cliquez sur « Classeur vierge » pour créer un nouveau classeur, puis enregistrez-le avant de commencer.",
         "Construire le tableau sur Excel.",
         "Vous devez trouver l'opération, à insérer dans les cellules bleues, elle va vous permettre d'utiliser la poignée de recopie sur tout le tableau, colonne par colonne.",
         "Attention, il y a plusieurs solutions pour saisir sa formule (indice : $A$1 ou A$1)."
@@ -7689,7 +7689,7 @@
       "section": "avance",
       "moduleSlug": "reference-absolue",
       "consignes": [
-        "Ouvrez Microsoft Excel : cliquez sur le bouton Demarrer, recherchez \"Excel\", puis ouvrez l'application. Ensuite, cliquez sur \"Classeur vierge\" pour creer un nouveau classeur, puis enregistrez-le avant de commencer.",
+        "Ouvrez Microsoft Excel : cliquez sur le bouton Démarrer, recherchez « Excel », puis ouvrez l'application. Ensuite, cliquez sur « Classeur vierge » pour créer un nouveau classeur, puis enregistrez-le avant de commencer.",
         "Construire le tableau sur Excel.",
         "Vous devez trouver l'opération, à insérer dans les cellules bleues, elle va vous permettre d'utiliser la poignée de recopie sur tout le tableau, colonne par colonne.",
         "Attention, il y a plusieurs solutions pour saisir sa formule (indice : $A$1 ou A$1)."
@@ -7839,7 +7839,7 @@
       "description": "Remplissez toute une table de multiplication en bloquant la ligne ou la colonne.",
       "preamble": "",
       "instructions": [
-        "Ouvrez Microsoft Excel : cliquez sur le bouton Demarrer, recherchez \"Excel\", puis ouvrez l'application. Ensuite, cliquez sur \"Classeur vierge\" pour creer un nouveau classeur, puis enregistrez-le avant de commencer.",
+        "Ouvrez Microsoft Excel : cliquez sur le bouton Démarrer, recherchez « Excel », puis ouvrez l'application. Ensuite, cliquez sur « Classeur vierge » pour créer un nouveau classeur, puis enregistrez-le avant de commencer.",
         "Reproduisez cette table de multiplication à l'aide de la poignée de recopie, verticalement puis horizontalement.",
         "Réfléchissez au blocage de ligne et de colonne nécessaire pour obtenir le bon résultat."
       ],
@@ -7860,7 +7860,7 @@
       "section": "avance",
       "moduleSlug": "reference-absolue",
       "consignes": [
-        "Ouvrez Microsoft Excel : cliquez sur le bouton Demarrer, recherchez \"Excel\", puis ouvrez l'application. Ensuite, cliquez sur \"Classeur vierge\" pour creer un nouveau classeur, puis enregistrez-le avant de commencer.",
+        "Ouvrez Microsoft Excel : cliquez sur le bouton Démarrer, recherchez « Excel », puis ouvrez l'application. Ensuite, cliquez sur « Classeur vierge » pour créer un nouveau classeur, puis enregistrez-le avant de commencer.",
         "Reproduisez cette table de multiplication à l'aide de la poignée de recopie, verticalement puis horizontalement.",
         "Réfléchissez au blocage de ligne et de colonne nécessaire pour obtenir le bon résultat."
       ],
@@ -8584,7 +8584,7 @@
       "pageUrl": "https://www.clic-formation.net/tri/exercice-6-tri-filtre.html",
       "workFileUrl": "data/assets/excel/avance-04-trier-et-filtrer/excel-ex-006.xlsx",
       "downloadUrl": "data/assets/excel/avance-04-trier-et-filtrer/excel-ex-006-annexe-1.xlsx",
-      "downloadLabel": "Telecharger le 2e fichier",
+      "downloadLabel": "Télécharger le 2e fichier",
       "imageEnonce": null,
       "imageResultat": null,
       "imageEnonceCaption": null,
@@ -9374,7 +9374,7 @@
       "pageUrl": "https://www.clic-formation.net/mise-en-forme-conditionnelle/exercice-9.html",
       "workFileUrl": "data/assets/excel/avance-05-mise-en-forme-conditionnelle/excel-ex-009.xlsx",
       "downloadUrl": "data/assets/excel/avance-05-mise-en-forme-conditionnelle/excel-ex-009-annexe-1.xlsx",
-      "downloadLabel": "Telecharger le 2e fichier",
+      "downloadLabel": "Télécharger le 2e fichier",
       "imageEnonce": null,
       "imageResultat": null,
       "imageEnonceCaption": null,
@@ -9922,7 +9922,7 @@
       "pageUrl": "https://www.clic-formation.net/validation-des-donnees/exercice-8-convertir-des-donnees.html",
       "workFileUrl": "data/assets/excel/avance-06-outils-de-donnees/excel-ex-009.xlsx",
       "downloadUrl": "data/assets/excel/avance-06-outils-de-donnees/excel-ex-009-annexe-1.xlsx",
-      "downloadLabel": "Telecharger le 2e fichier",
+      "downloadLabel": "Télécharger le 2e fichier",
       "imageEnonce": null,
       "imageResultat": null,
       "imageEnonceCaption": null,
@@ -10488,7 +10488,7 @@
       "pageUrl": "https://www.clic-formation.net/lier-des-feuilles-de-calculs/exercice-8.html",
       "workFileUrl": "data/assets/excel/avance-07-lier-des-feuilles/excel-ex-008.xlsx",
       "downloadUrl": "data/assets/excel/avance-07-lier-des-feuilles/excel-ex-008-annexe-1.zip",
-      "downloadLabel": "Telecharger le 2e fichier",
+      "downloadLabel": "Télécharger le 2e fichier",
       "imageEnonce": null,
       "imageResultat": null,
       "imageEnonceCaption": null,
@@ -11247,7 +11247,7 @@
       "pageUrl": "https://www.clic-formation.net/fonctions-base-de-donnees/tableau-croise-dynamique-1.html",
       "workFileUrl": "data/assets/excel/avance-09-tableaux-croises-dynamiques/excel-ex-001.xlsx",
       "downloadUrl": "data/assets/excel/avance-09-tableaux-croises-dynamiques/excel-ex-001-annexe-1.xlsx",
-      "downloadLabel": "Telecharger le 2e fichier",
+      "downloadLabel": "Télécharger le 2e fichier",
       "imageEnonce": "data/assets/excel/avance-09-tableaux-croises-dynamiques/excel-ex-001-scrape-resultat-1.gif",
       "imageResultat": "data/assets/excel/avance-09-tableaux-croises-dynamiques/excel-ex-001-scrape-resultat-2.jpg",
       "imageEnonceCaption": null,
@@ -13572,7 +13572,7 @@
       "description": "Enregistrez une macro qui recrée un planning mensuel en un clic.",
       "preamble": "",
       "instructions": [
-        "Ouvrez Microsoft Excel : cliquez sur le bouton Demarrer, recherchez \"Excel\", puis ouvrez l'application. Ensuite, cliquez sur \"Classeur vierge\" pour creer un nouveau classeur, puis enregistrez-le avant de commencer.",
+        "Ouvrez Microsoft Excel : cliquez sur le bouton Démarrer, recherchez « Excel », puis ouvrez l'application. Ensuite, cliquez sur « Classeur vierge » pour créer un nouveau classeur, puis enregistrez-le avant de commencer.",
         "Le planning ci-dessous est à réaliser chaque mois pour tous les employés.",
         "Afin de gagner du temps vous lancer l'enregistrement d'une MACRO et vous réalisez ce tableau.",
         "A la fin de la réalisation vous \"arrêter l'enregistrement\".",
@@ -13596,7 +13596,7 @@
       "section": "avance",
       "moduleSlug": "macro",
       "consignes": [
-        "Ouvrez Microsoft Excel : cliquez sur le bouton Demarrer, recherchez \"Excel\", puis ouvrez l'application. Ensuite, cliquez sur \"Classeur vierge\" pour creer un nouveau classeur, puis enregistrez-le avant de commencer.",
+        "Ouvrez Microsoft Excel : cliquez sur le bouton Démarrer, recherchez « Excel », puis ouvrez l'application. Ensuite, cliquez sur « Classeur vierge » pour créer un nouveau classeur, puis enregistrez-le avant de commencer.",
         "Le planning ci-dessous est à réaliser chaque mois pour tous les employés.",
         "Afin de gagner du temps vous lancer l'enregistrement d'une MACRO et vous réalisez ce tableau.",
         "A la fin de la réalisation vous \"arrêter l'enregistrement\".",
@@ -13637,7 +13637,7 @@
       "pageUrl": "https://www.clic-formation.net/macro/exercice-3-macro.html",
       "workFileUrl": "data/assets/excel/avance-12-macro/excel-ex-003.xlsx",
       "downloadUrl": "data/assets/excel/avance-12-macro/excel-ex-003-annexe-1.zip",
-      "downloadLabel": "Telecharger le 2e fichier",
+      "downloadLabel": "Télécharger le 2e fichier",
       "imageEnonce": null,
       "imageResultat": null,
       "imageEnonceCaption": null,
@@ -16720,7 +16720,7 @@
       "pageUrl": "https://www.clic-formation.net/cas-fiche-dintervention.html",
       "workFileUrl": "data/assets/excel/complets-05-cas-fiche-d-intervention/excel-ex-001.xlsx",
       "downloadUrl": "data/assets/excel/complets-05-cas-fiche-d-intervention/excel-ex-001-annexe-1.xlsx",
-      "downloadLabel": "Telecharger le 2e fichier",
+      "downloadLabel": "Télécharger le 2e fichier",
       "imageEnonce": null,
       "imageResultat": null,
       "imageEnonceCaption": null,
@@ -16971,7 +16971,7 @@
       "pageUrl": "https://www.clic-formation.net/cas-fiche-horticole.html",
       "workFileUrl": "data/assets/excel/complets-08-cas-fiche-horticole/excel-ex-001.xlsx",
       "downloadUrl": "data/assets/excel/complets-08-cas-fiche-horticole/excel-ex-001-annexe-1.zip",
-      "downloadLabel": "Telecharger le 2e fichier",
+      "downloadLabel": "Télécharger le 2e fichier",
       "imageEnonce": null,
       "imageResultat": null,
       "imageEnonceCaption": null,

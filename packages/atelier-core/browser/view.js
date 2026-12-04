@@ -687,7 +687,7 @@ class AtelierView {
       link.target = "_blank";
       link.rel = "noopener";
       link.href = item.url;
-      link.textContent = item.label || "Telecharger un fichier";
+      link.textContent = item.label || "Télécharger un fichier";
       link.download = this.#getExerciseDownloadFileName(this.currentExerciseVm && this.currentExerciseVm.exercise, item.url, {
         typeLabel: item.label || "fichier-annexe",
       });

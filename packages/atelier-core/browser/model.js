@@ -245,14 +245,14 @@ class AtelierModel {
               if (typeof item === "string") {
                 return {
                   url: item.trim(),
-                  label: `Telecharger le ${index + 3}e fichier`,
+                  label: `Télécharger le ${index + 3}e fichier`,
                 };
               }
               const url = String(item && item.url || "").trim();
               if (!url) return null;
               return {
                 url,
-                label: cleanText(item.label || `Telecharger le ${index + 3}e fichier`),
+                label: cleanText(item.label || `Télécharger le ${index + 3}e fichier`),
               };
             })
             .filter(Boolean)

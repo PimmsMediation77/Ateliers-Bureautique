@@ -1823,7 +1823,7 @@
       "description": "Copiez le texte fourni et personnalisez les puces avec un caractere special.",
       "consignes": [],
       "instructions": [
-        "1. Ouvrez Microsoft Word: cliquez sur le bouton Demarrer, recherchez \"Word\", puis ouvrez l'application. Ensuite, cliquez sur \"Document vierge\" pour creer un nouveau document.",
+        "1. Ouvrez Microsoft Word : cliquez sur le bouton Démarrer, recherchez « Word », puis ouvrez l'application. Ensuite, cliquez sur « Document vierge » pour créer un nouveau document.",
         "2. Copier-coller le texte suivant:\nDifferents fournisseurs d'accès :\n- Free,\n- Orange,\n- Nordnet,\n- Oleane,\n- Neuf.",
         "3. Insérez des puces en les personnalisant avec un caractère spécial \"ordinateur\"."
       ],
@@ -1842,7 +1842,7 @@
       "criteria": [],
       "originalConsignes": [],
       "originalInstructions": [
-        "1. Ouvrez Microsoft Word: cliquez sur le bouton Demarrer, recherchez \"Word\", puis ouvrez l'application. Ensuite, cliquez sur \"Document vierge\" pour creer un nouveau document.",
+        "1. Ouvrez Microsoft Word : cliquez sur le bouton Démarrer, recherchez « Word », puis ouvrez l'application. Ensuite, cliquez sur « Document vierge » pour créer un nouveau document.",
         "2. Copier-coller le texte suivant:\nDifferents fournisseurs d'accès :\n- Free,\n- Orange,\n- Nordnet,\n- Oleane,\n- Neuf.",
         "3. Insérez des puces en les personnalisant avec un caractère spécial \"ordinateur\"."
       ]
@@ -1940,7 +1940,7 @@
         "Photo en fin de texte centré dans la colonne."
       ],
       "downloadUrl": "data/assets/word/bases-06-mise-en-colonne/word-ex-001-annexe-1.jpg",
-      "downloadLabel": "Telecharger l'image"
+      "downloadLabel": "Télécharger l'image"
     },
     {
       "id": "ex-031",
@@ -2090,7 +2090,7 @@
         "Avant le titre, insérer un saut de colonne pour le faire passer."
       ],
       "downloadUrl": "data/assets/word/bases-06-mise-en-colonne/word-ex-004-annexe-1.zip",
-      "downloadLabel": "Telecharger les images"
+      "downloadLabel": "Télécharger les images"
     },
     {
       "id": "ex-034",
@@ -2196,7 +2196,7 @@
         "Les titres de chaque page sont dans la même police que le texte de la première page et de grande taille."
       ],
       "downloadUrl": "data/assets/word/bases-06-mise-en-colonne/word-ex-006-annexe-1.zip",
-      "downloadLabel": "Telecharger les illustrations"
+      "downloadLabel": "Télécharger les illustrations"
     },
     {
       "id": "ex-036",
@@ -2669,7 +2669,7 @@
         "Enregistrez votre travail puis marquez l'exercice comme terminé."
       ],
       "downloadUrl": "data/assets/word/bases-08-inserer-une-forme/word-ex-006-annexe-1.zip",
-      "downloadLabel": "Telecharger les photos"
+      "downloadLabel": "Télécharger les photos"
     },
     {
       "id": "ex-047",
@@ -3068,7 +3068,7 @@
         "Vous justifiez le texte dans la zone et laissez la place pour le titre \"Mont Blanc Mario Colonel\"."
       ],
       "downloadUrl": "data/assets/word/bases-09-zone-de-texte/word-ex-005-annexe-1.jpg",
-      "downloadLabel": "Telecharger l'image"
+      "downloadLabel": "Télécharger l'image"
     },
     {
       "id": "ex-056",
@@ -3334,7 +3334,7 @@
         "Déplacez la seconde image en fin de première ligne du second paragraphe."
       ],
       "downloadUrl": "data/assets/word/bases-12-inserer-une-image/word-ex-001-annexe-1.zip",
-      "downloadLabel": "Telecharger les visuels"
+      "downloadLabel": "Télécharger les visuels"
     },
     {
       "id": "ex-062",
@@ -3378,7 +3378,7 @@
         "Accéder au menu mise en forme et jouer avec votre talent artistique."
       ],
       "downloadUrl": "data/assets/word/bases-12-inserer-une-image/word-ex-002-annexe-1.zip",
-      "downloadLabel": "Telecharger les visuels"
+      "downloadLabel": "Télécharger les visuels"
     },
     {
       "id": "ex-063",
@@ -3423,7 +3423,7 @@
         "Grouper chaque zone avec sa photo et positionner l'ensemble."
       ],
       "downloadUrl": "data/assets/word/bases-12-inserer-une-image/word-ex-003-annexe-1.zip",
-      "downloadLabel": "Telecharger les images"
+      "downloadLabel": "Télécharger les images"
     },
     {
       "id": "ex-064",
@@ -3467,7 +3467,7 @@
         "L'habillage qui permet de réaliser cette présentation est \"Adapté\"."
       ],
       "downloadUrl": "data/assets/word/bases-12-inserer-une-image/word-ex-004-image-enonce.jpg",
-      "downloadLabel": "Telecharger l'image"
+      "downloadLabel": "Télécharger l'image"
     },
     {
       "id": "ex-065",
@@ -3566,7 +3566,7 @@
         "Groupez les deux blocs pour pouvoir les déplacer ensemble."
       ],
       "downloadUrl": "data/assets/word/bases-12-inserer-une-image/word-ex-006-annexe-1.zip",
-      "downloadLabel": "Telecharger les photos"
+      "downloadLabel": "Télécharger les photos"
     },
     {
       "id": "ex-067",
@@ -3614,7 +3614,7 @@
         "Vous rognez les visuels pour avoir un \"gros plan\" des poules."
       ],
       "downloadUrl": "data/assets/word/bases-12-inserer-une-image/word-ex-007-annexe-1.zip",
-      "downloadLabel": "Telecharger les visuels"
+      "downloadLabel": "Télécharger les visuels"
     },
     {
       "id": "ex-068",
@@ -3662,7 +3662,7 @@
         "Le travail est à présenter globalement comme dans le résultat attendu."
       ],
       "downloadUrl": "data/assets/word/bases-12-inserer-une-image/word-ex-008-annexe-1.zip",
-      "downloadLabel": "Telecharger les images"
+      "downloadLabel": "Télécharger les images"
     },
     {
       "id": "ex-069",
@@ -3716,7 +3716,7 @@
         "En pied de page, insérez la numérotation."
       ],
       "downloadUrl": "data/assets/word/bases-12-inserer-une-image/word-ex-009-annexe-1.zip",
-      "downloadLabel": "Telecharger les images"
+      "downloadLabel": "Télécharger les images"
     },
     {
       "id": "ex-070",
@@ -3773,7 +3773,7 @@
         "Insertion vidéo via menu \"Vidéo en ligne\"."
       ],
       "downloadUrl": "data/assets/word/bases-12-inserer-une-image/word-ex-010-annexe-1.webp",
-      "downloadLabel": "Telecharger l'image de fond"
+      "downloadLabel": "Télécharger l'image de fond"
     },
     {
       "id": "ex-071",
@@ -3907,7 +3907,7 @@
         "Insérez le logo dans l'en-tête du document."
       ],
       "downloadUrl": "data/assets/word/bases-13-en-tete-et-pied-de-page/word-ex-003-annexe-1.png",
-      "downloadLabel": "Telecharger le logo"
+      "downloadLabel": "Télécharger le logo"
     },
     {
       "id": "ex-074",
@@ -4300,7 +4300,7 @@
         "Trame de fond en gris pour la troisième ligne."
       ],
       "downloadUrl": "data/assets/word/bases-14-inserer-un-tableau/word-ex-007-annexe-1.jpg",
-      "downloadLabel": "Telecharger la photo miniature"
+      "downloadLabel": "Télécharger la photo miniature"
     },
     {
       "id": "ex-082",

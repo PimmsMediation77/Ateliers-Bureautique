@@ -163,7 +163,7 @@ function createAtelierWorkFileRuntime(config = {}) {
     const fileName = getDownloadFileNameFromLink(linkEl);
     await storage.setSavedExerciseDownload(buildWorkFileProfileKey(), exerciseId, fileName, href);
     await refreshExerciseWorkFileState(exerciseId, {
-      statusText: `Telechargement lance. Ouvrez le document dans ${officeAppName}, cliquez sur "Activer la modification", enregistrez ${fileName} dans votre dossier utilisateur, puis cliquez sur "Selectionner mon fichier".`,
+      statusText: `Téléchargement lancé. Ouvrez le document dans ${officeAppName}, cliquez sur « Activer la modification », enregistrez ${fileName} dans votre dossier utilisateur, puis cliquez sur « Sélectionner mon fichier ».`,
     });
   }
 
