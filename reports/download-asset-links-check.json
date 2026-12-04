@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generatedAt": "2026-12-02T13:03:29.098Z",
-    "checked": 406,
+    "generatedAt": "2026-12-04T14:48:39.583Z",
+    "checked": 425,
     "failures": 0,
     "warnings": 0,
     "allowRemote": false,
@@ -2861,6 +2861,156 @@
       }
     },
     {
+      "app": "word",
+      "exerciseId": "ex-214",
+      "slot": "workFileUrl",
+      "url": "data/assets/word/complets-33-sujets-asca/word-ex-001.docx",
+      "kind": "local",
+      "ok": true,
+      "details": {
+        "ok": true,
+        "dataExists": true,
+        "packagedExists": true,
+        "dataPath": "apps/word/data/assets/word/complets-33-sujets-asca/word-ex-001.docx",
+        "packagedPath": "apps/word/app/data/assets/word/complets-33-sujets-asca/word-ex-001.docx"
+      }
+    },
+    {
+      "app": "word",
+      "exerciseId": "ex-214",
+      "slot": "downloadUrl",
+      "url": "data/assets/word/complets-33-sujets-asca/word-ex-001-sujet.pdf",
+      "kind": "local",
+      "ok": true,
+      "details": {
+        "ok": true,
+        "dataExists": true,
+        "packagedExists": true,
+        "dataPath": "apps/word/data/assets/word/complets-33-sujets-asca/word-ex-001-sujet.pdf",
+        "packagedPath": "apps/word/app/data/assets/word/complets-33-sujets-asca/word-ex-001-sujet.pdf"
+      }
+    },
+    {
+      "app": "word",
+      "exerciseId": "ex-215",
+      "slot": "downloadUrl",
+      "url": "data/assets/word/complets-33-sujets-asca/word-ex-002-sujet.pdf",
+      "kind": "local",
+      "ok": true,
+      "details": {
+        "ok": true,
+        "dataExists": true,
+        "packagedExists": true,
+        "dataPath": "apps/word/data/assets/word/complets-33-sujets-asca/word-ex-002-sujet.pdf",
+        "packagedPath": "apps/word/app/data/assets/word/complets-33-sujets-asca/word-ex-002-sujet.pdf"
+      }
+    },
+    {
+      "app": "word",
+      "exerciseId": "ex-216",
+      "slot": "downloadUrl",
+      "url": "data/assets/word/complets-33-sujets-asca/word-ex-003-sujet.pdf",
+      "kind": "local",
+      "ok": true,
+      "details": {
+        "ok": true,
+        "dataExists": true,
+        "packagedExists": true,
+        "dataPath": "apps/word/data/assets/word/complets-33-sujets-asca/word-ex-003-sujet.pdf",
+        "packagedPath": "apps/word/app/data/assets/word/complets-33-sujets-asca/word-ex-003-sujet.pdf"
+      }
+    },
+    {
+      "app": "word",
+      "exerciseId": "ex-217",
+      "slot": "downloadUrl",
+      "url": "data/assets/word/complets-33-sujets-asca/word-ex-004-sujet.pdf",
+      "kind": "local",
+      "ok": true,
+      "details": {
+        "ok": true,
+        "dataExists": true,
+        "packagedExists": true,
+        "dataPath": "apps/word/data/assets/word/complets-33-sujets-asca/word-ex-004-sujet.pdf",
+        "packagedPath": "apps/word/app/data/assets/word/complets-33-sujets-asca/word-ex-004-sujet.pdf"
+      }
+    },
+    {
+      "app": "word",
+      "exerciseId": "ex-218",
+      "slot": "downloadUrl",
+      "url": "data/assets/word/complets-33-sujets-asca/word-ex-005-sujet.pdf",
+      "kind": "local",
+      "ok": true,
+      "details": {
+        "ok": true,
+        "dataExists": true,
+        "packagedExists": true,
+        "dataPath": "apps/word/data/assets/word/complets-33-sujets-asca/word-ex-005-sujet.pdf",
+        "packagedPath": "apps/word/app/data/assets/word/complets-33-sujets-asca/word-ex-005-sujet.pdf"
+      }
+    },
+    {
+      "app": "word",
+      "exerciseId": "ex-219",
+      "slot": "workFileUrl",
+      "url": "data/assets/word/complets-33-sujets-asca/word-ex-006.docx",
+      "kind": "local",
+      "ok": true,
+      "details": {
+        "ok": true,
+        "dataExists": true,
+        "packagedExists": true,
+        "dataPath": "apps/word/data/assets/word/complets-33-sujets-asca/word-ex-006.docx",
+        "packagedPath": "apps/word/app/data/assets/word/complets-33-sujets-asca/word-ex-006.docx"
+      }
+    },
+    {
+      "app": "word",
+      "exerciseId": "ex-219",
+      "slot": "downloadUrl",
+      "url": "data/assets/word/complets-33-sujets-asca/word-ex-006-sujet.pdf",
+      "kind": "local",
+      "ok": true,
+      "details": {
+        "ok": true,
+        "dataExists": true,
+        "packagedExists": true,
+        "dataPath": "apps/word/data/assets/word/complets-33-sujets-asca/word-ex-006-sujet.pdf",
+        "packagedPath": "apps/word/app/data/assets/word/complets-33-sujets-asca/word-ex-006-sujet.pdf"
+      }
+    },
+    {
+      "app": "word",
+      "exerciseId": "ex-220",
+      "slot": "downloadUrl",
+      "url": "data/assets/word/complets-33-sujets-asca/word-ex-007-sujet.pdf",
+      "kind": "local",
+      "ok": true,
+      "details": {
+        "ok": true,
+        "dataExists": true,
+        "packagedExists": true,
+        "dataPath": "apps/word/data/assets/word/complets-33-sujets-asca/word-ex-007-sujet.pdf",
+        "packagedPath": "apps/word/app/data/assets/word/complets-33-sujets-asca/word-ex-007-sujet.pdf"
+      }
+    },
+    {
+      "app": "word",
+      "exerciseId": "ex-221",
+      "slot": "downloadUrl",
+      "url": "data/assets/word/complets-33-sujets-asca/word-ex-008-sujet.pdf",
+      "kind": "local",
+      "ok": true,
+      "details": {
+        "ok": true,
+        "dataExists": true,
+        "packagedExists": true,
+        "dataPath": "apps/word/data/assets/word/complets-33-sujets-asca/word-ex-008-sujet.pdf",
+        "packagedPath": "apps/word/app/data/assets/word/complets-33-sujets-asca/word-ex-008-sujet.pdf"
+      }
+    },
+    {
       "app": "excel",
       "exerciseId": "excel-ex-003",
       "slot": "workFileUrl",
@@ -3143,21 +3293,6 @@
         "packagedExists": true,
         "dataPath": "apps/excel/data/assets/excel/bases-05-integrer-une-image/excel-ex-006-annexe-1.zip",
         "packagedPath": "apps/excel/app/data/assets/excel/bases-05-integrer-une-image/excel-ex-006-annexe-1.zip"
-      }
-    },
-    {
-      "app": "excel",
-      "exerciseId": "excel-ex-029",
-      "slot": "workFileUrl",
-      "url": "data/assets/excel/bases-06-poignee-de-recopie/excel-ex-001.xlsx",
-      "kind": "local",
-      "ok": true,
-      "details": {
-        "ok": true,
-        "dataExists": true,
-        "packagedExists": true,
-        "dataPath": "apps/excel/data/assets/excel/bases-06-poignee-de-recopie/excel-ex-001.xlsx",
-        "packagedPath": "apps/excel/app/data/assets/excel/bases-06-poignee-de-recopie/excel-ex-001.xlsx"
       }
     },
     {
@@ -5697,32 +5832,182 @@
     },
     {
       "app": "excel",
-      "exerciseId": "excel-ex-200",
-      "slot": "workFileUrl",
-      "url": "data/assets/excel/asca-02-ul11-word/excel-ex-001.docx",
+      "exerciseId": "excel-ex-209",
+      "slot": "downloadUrl",
+      "url": "data/assets/excel/asca-03-ul21-excel/excel-ex-002-sujet.pdf",
       "kind": "local",
       "ok": true,
       "details": {
         "ok": true,
         "dataExists": true,
         "packagedExists": true,
-        "dataPath": "apps/excel/data/assets/excel/asca-02-ul11-word/excel-ex-001.docx",
-        "packagedPath": "apps/excel/app/data/assets/excel/asca-02-ul11-word/excel-ex-001.docx"
+        "dataPath": "apps/excel/data/assets/excel/asca-03-ul21-excel/excel-ex-002-sujet.pdf",
+        "packagedPath": "apps/excel/app/data/assets/excel/asca-03-ul21-excel/excel-ex-002-sujet.pdf"
       }
     },
     {
       "app": "excel",
-      "exerciseId": "excel-ex-205",
-      "slot": "workFileUrl",
-      "url": "data/assets/excel/asca-02-ul11-word/excel-ex-006.docx",
+      "exerciseId": "excel-ex-210",
+      "slot": "downloadUrl",
+      "url": "data/assets/excel/asca-03-ul21-excel/excel-ex-003-sujet.pdf",
       "kind": "local",
       "ok": true,
       "details": {
         "ok": true,
         "dataExists": true,
         "packagedExists": true,
-        "dataPath": "apps/excel/data/assets/excel/asca-02-ul11-word/excel-ex-006.docx",
-        "packagedPath": "apps/excel/app/data/assets/excel/asca-02-ul11-word/excel-ex-006.docx"
+        "dataPath": "apps/excel/data/assets/excel/asca-03-ul21-excel/excel-ex-003-sujet.pdf",
+        "packagedPath": "apps/excel/app/data/assets/excel/asca-03-ul21-excel/excel-ex-003-sujet.pdf"
+      }
+    },
+    {
+      "app": "excel",
+      "exerciseId": "excel-ex-211",
+      "slot": "downloadUrl",
+      "url": "data/assets/excel/asca-03-ul21-excel/excel-ex-004-sujet.pdf",
+      "kind": "local",
+      "ok": true,
+      "details": {
+        "ok": true,
+        "dataExists": true,
+        "packagedExists": true,
+        "dataPath": "apps/excel/data/assets/excel/asca-03-ul21-excel/excel-ex-004-sujet.pdf",
+        "packagedPath": "apps/excel/app/data/assets/excel/asca-03-ul21-excel/excel-ex-004-sujet.pdf"
+      }
+    },
+    {
+      "app": "excel",
+      "exerciseId": "excel-ex-212",
+      "slot": "downloadUrl",
+      "url": "data/assets/excel/asca-03-ul21-excel/excel-ex-005-sujet.pdf",
+      "kind": "local",
+      "ok": true,
+      "details": {
+        "ok": true,
+        "dataExists": true,
+        "packagedExists": true,
+        "dataPath": "apps/excel/data/assets/excel/asca-03-ul21-excel/excel-ex-005-sujet.pdf",
+        "packagedPath": "apps/excel/app/data/assets/excel/asca-03-ul21-excel/excel-ex-005-sujet.pdf"
+      }
+    },
+    {
+      "app": "excel",
+      "exerciseId": "excel-ex-213",
+      "slot": "downloadUrl",
+      "url": "data/assets/excel/asca-03-ul21-excel/excel-ex-006-sujet.pdf",
+      "kind": "local",
+      "ok": true,
+      "details": {
+        "ok": true,
+        "dataExists": true,
+        "packagedExists": true,
+        "dataPath": "apps/excel/data/assets/excel/asca-03-ul21-excel/excel-ex-006-sujet.pdf",
+        "packagedPath": "apps/excel/app/data/assets/excel/asca-03-ul21-excel/excel-ex-006-sujet.pdf"
+      }
+    },
+    {
+      "app": "excel",
+      "exerciseId": "excel-ex-214",
+      "slot": "downloadUrl",
+      "url": "data/assets/excel/asca-03-ul21-excel/excel-ex-007-sujet.pdf",
+      "kind": "local",
+      "ok": true,
+      "details": {
+        "ok": true,
+        "dataExists": true,
+        "packagedExists": true,
+        "dataPath": "apps/excel/data/assets/excel/asca-03-ul21-excel/excel-ex-007-sujet.pdf",
+        "packagedPath": "apps/excel/app/data/assets/excel/asca-03-ul21-excel/excel-ex-007-sujet.pdf"
+      }
+    },
+    {
+      "app": "excel",
+      "exerciseId": "excel-ex-215",
+      "slot": "downloadUrl",
+      "url": "data/assets/excel/asca-03-ul21-excel/excel-ex-008-sujet.pdf",
+      "kind": "local",
+      "ok": true,
+      "details": {
+        "ok": true,
+        "dataExists": true,
+        "packagedExists": true,
+        "dataPath": "apps/excel/data/assets/excel/asca-03-ul21-excel/excel-ex-008-sujet.pdf",
+        "packagedPath": "apps/excel/app/data/assets/excel/asca-03-ul21-excel/excel-ex-008-sujet.pdf"
+      }
+    },
+    {
+      "app": "excel",
+      "exerciseId": "excel-ex-216",
+      "slot": "downloadUrl",
+      "url": "data/assets/excel/asca-03-ul21-excel/excel-ex-009-sujet.pdf",
+      "kind": "local",
+      "ok": true,
+      "details": {
+        "ok": true,
+        "dataExists": true,
+        "packagedExists": true,
+        "dataPath": "apps/excel/data/assets/excel/asca-03-ul21-excel/excel-ex-009-sujet.pdf",
+        "packagedPath": "apps/excel/app/data/assets/excel/asca-03-ul21-excel/excel-ex-009-sujet.pdf"
+      }
+    },
+    {
+      "app": "excel",
+      "exerciseId": "excel-ex-217",
+      "slot": "downloadUrl",
+      "url": "data/assets/excel/asca-03-ul21-excel/excel-ex-010-sujet.pdf",
+      "kind": "local",
+      "ok": true,
+      "details": {
+        "ok": true,
+        "dataExists": true,
+        "packagedExists": true,
+        "dataPath": "apps/excel/data/assets/excel/asca-03-ul21-excel/excel-ex-010-sujet.pdf",
+        "packagedPath": "apps/excel/app/data/assets/excel/asca-03-ul21-excel/excel-ex-010-sujet.pdf"
+      }
+    },
+    {
+      "app": "excel",
+      "exerciseId": "excel-ex-218",
+      "slot": "downloadUrl",
+      "url": "data/assets/excel/asca-03-ul21-excel/excel-ex-011-sujet.pdf",
+      "kind": "local",
+      "ok": true,
+      "details": {
+        "ok": true,
+        "dataExists": true,
+        "packagedExists": true,
+        "dataPath": "apps/excel/data/assets/excel/asca-03-ul21-excel/excel-ex-011-sujet.pdf",
+        "packagedPath": "apps/excel/app/data/assets/excel/asca-03-ul21-excel/excel-ex-011-sujet.pdf"
+      }
+    },
+    {
+      "app": "excel",
+      "exerciseId": "excel-ex-219",
+      "slot": "downloadUrl",
+      "url": "data/assets/excel/asca-03-ul21-excel/excel-ex-012-sujet.pdf",
+      "kind": "local",
+      "ok": true,
+      "details": {
+        "ok": true,
+        "dataExists": true,
+        "packagedExists": true,
+        "dataPath": "apps/excel/data/assets/excel/asca-03-ul21-excel/excel-ex-012-sujet.pdf",
+        "packagedPath": "apps/excel/app/data/assets/excel/asca-03-ul21-excel/excel-ex-012-sujet.pdf"
+      }
+    },
+    {
+      "app": "excel",
+      "exerciseId": "excel-ex-220",
+      "slot": "downloadUrl",
+      "url": "data/assets/excel/asca-03-ul21-excel/excel-ex-013-sujet.pdf",
+      "kind": "local",
+      "ok": true,
+      "details": {
+        "ok": true,
+        "dataExists": true,
+        "packagedExists": true,
+        "dataPath": "apps/excel/data/assets/excel/asca-03-ul21-excel/excel-ex-013-sujet.pdf",
+        "packagedPath": "apps/excel/app/data/assets/excel/asca-03-ul21-excel/excel-ex-013-sujet.pdf"
       }
     },
     {
