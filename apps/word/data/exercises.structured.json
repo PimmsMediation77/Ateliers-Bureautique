@@ -372,7 +372,7 @@
       "workFileUrl": "",
       "imageEnonce": "data/assets/word/bases-01-prise-en-main/word-ex-002-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-01-prise-en-main/word-ex-002-image-resultat.jpg",
-      "description": "Personnalisez la barre d'acces rapide pour obtenir un rendu proche du modele.",
+      "description": "Personnalisez la barre d'accès rapide pour obtenir un rendu proche du modèle.",
       "consignes": [],
       "instructions": [
         "Ouvrez Word depuis le menu Démarrer ou la barre de recherche Windows : tapez \"Word\", cliquez sur l'application Microsoft Word, puis choisissez \"Document vierge\" pour commencer.",
@@ -420,7 +420,7 @@
       "workFileUrl": "",
       "imageEnonce": "data/assets/word/bases-01-prise-en-main/word-ex-003-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-01-prise-en-main/word-ex-003-image-resultat.jpg",
-      "description": "Personnalisez les onglets du ruban pour reproduire le resultat attendu.",
+      "description": "Personnalisez les onglets du ruban pour reproduire le résultat attendu.",
       "consignes": [],
       "instructions": [
         "Cherchez l'icône Microsoft Word sur votre Bureau ou dans le menu Démarrer. Si vous ne la trouvez pas, cliquez sur la barre de recherche Windows, tapez « Word », puis cliquez sur Microsoft Word.",
@@ -472,7 +472,7 @@
       "workFileUrl": "",
       "imageEnonce": "",
       "imageResultat": "data/assets/word/bases-02-gerer-les-documents/word-ex-001-image-resultat.jpg",
-      "description": "Creez une arborescence de dossiers dans votre dossier utilisateur et enregistrez un document Word dans trois formats.",
+      "description": "Créez une arborescence de dossiers dans votre dossier utilisateur et enregistrez un document Word dans trois formats.",
       "consignes": [],
       "instructions": [
         "Dans votre dossier utilisateur « {dossierUtilisateur} », créez un dossier nommé Europe.",
@@ -739,7 +739,7 @@
       "workFileUrl": null,
       "imageEnonce": "data/assets/word/bases-03-saisir-du-texte/word-ex-004-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-03-saisir-du-texte/word-ex-004-image-resultat.jpg",
-      "description": "Saisissez les mois de l'annee et reutilisez le pinceau de reproduction de mise en forme.",
+      "description": "Saisissez les mois de l'année et réutilisez le pinceau de reproduction de mise en forme.",
       "consignes": [],
       "instructions": [
         "Ouvrez Word depuis le menu Démarrer ou la barre de recherche Windows : tapez \"Word\", cliquez sur l'application Microsoft Word, puis choisissez \"Document vierge\" pour commencer.",
@@ -784,7 +784,7 @@
       "workFileUrl": null,
       "imageEnonce": "data/assets/word/bases-03-saisir-du-texte/word-ex-005-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-03-saisir-du-texte/word-ex-005-image-enonce.jpg",
-      "description": "Reproduisez la phrase modele et appliquez le surlignage demande.",
+      "description": "Reproduisez la phrase modèle et appliquez le surlignage demandé.",
       "consignes": [],
       "instructions": [
         "Ouvrez Word depuis le menu Démarrer ou la barre de recherche Windows : tapez \"Word\", cliquez sur l'application Microsoft Word, puis choisissez \"Document vierge\" pour commencer.",
@@ -1145,7 +1145,7 @@
       "originalConsignes": [],
       "originalInstructions": [
         "Mettez les titres du texte ci-dessous en gras, centré, couleur verte, taille 20, souligné.",
-        "Reproduisez la même mise en forme sur l’ensemble des titres sans repasser par les outils du groupe « police ». Grace au \"Pinceau\" de reproduction de mis en forme. Bloc \"Presse Papier\"."
+        "Reproduisez la même mise en forme sur l’ensemble des titres sans repasser par les outils du groupe « police ». Grâce au \"Pinceau\" de reproduction de mis en forme. Bloc \"Presse Papier\"."
       ]
     },
     {
@@ -1820,11 +1820,11 @@
       "workFileUrl": null,
       "imageEnonce": "data/assets/word/bases-05-puces-et-numeros/word-ex-007-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-05-puces-et-numeros/word-ex-007-image-enonce.jpg",
-      "description": "Copiez le texte fourni et personnalisez les puces avec un caractere special.",
+      "description": "Copiez le texte fourni et personnalisez les puces avec un caractère spécial.",
       "consignes": [],
       "instructions": [
         "1. Ouvrez Microsoft Word : cliquez sur le bouton Démarrer, recherchez « Word », puis ouvrez l'application. Ensuite, cliquez sur « Document vierge » pour créer un nouveau document.",
-        "2. Copier-coller le texte suivant:\nDifferents fournisseurs d'accès :\n- Free,\n- Orange,\n- Nordnet,\n- Oleane,\n- Neuf.",
+        "2. Copier-coller le texte suivant:\nDifférents fournisseurs d'accès :\n- Free,\n- Orange,\n- Nordnet,\n- Oleane,\n- Neuf.",
         "3. Insérez des puces en les personnalisant avec un caractère spécial \"ordinateur\"."
       ],
       "scrape": {
@@ -1843,7 +1843,7 @@
       "originalConsignes": [],
       "originalInstructions": [
         "1. Ouvrez Microsoft Word : cliquez sur le bouton Démarrer, recherchez « Word », puis ouvrez l'application. Ensuite, cliquez sur « Document vierge » pour créer un nouveau document.",
-        "2. Copier-coller le texte suivant:\nDifferents fournisseurs d'accès :\n- Free,\n- Orange,\n- Nordnet,\n- Oleane,\n- Neuf.",
+        "2. Copier-coller le texte suivant:\nDifférents fournisseurs d'accès :\n- Free,\n- Orange,\n- Nordnet,\n- Oleane,\n- Neuf.",
         "3. Insérez des puces en les personnalisant avec un caractère spécial \"ordinateur\"."
       ]
     },
@@ -2540,7 +2540,7 @@
       "workFileUrl": null,
       "imageEnonce": "data/assets/word/bases-08-inserer-une-forme/word-ex-004-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-08-inserer-une-forme/word-ex-004-image-enonce.jpg",
-      "description": "Reproduisez la composition en formes en vous aidant du modele fourni.",
+      "description": "Reproduisez la composition en formes en vous aidant du modèle fourni.",
       "consignes": [],
       "instructions": [
         "Ouvrez Word depuis le menu Démarrer ou la barre de recherche Windows : tapez \"Word\", cliquez sur l'application Microsoft Word, puis choisissez \"Document vierge\" pour commencer.",
@@ -2587,7 +2587,7 @@
       "workFileUrl": null,
       "imageEnonce": "data/assets/word/bases-08-inserer-une-forme/word-ex-005-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-08-inserer-une-forme/word-ex-005-image-resultat.jpg",
-      "description": "Reproduisez l'organigramme avec des formes Word (aucun fichier a telecharger).",
+      "description": "Reproduisez l'organigramme avec des formes Word (aucun fichier à télécharger).",
       "consignes": [],
       "instructions": [
         "Ouvrez Word et choisissez un document vierge (cet exercice ne comporte pas de fichier de travail).",
@@ -3242,7 +3242,7 @@
       ],
       "originalConsignes": [],
       "originalInstructions": [
-        "Inserez les sauts via Mise en page > Sauts puis vérifiez la structure du document.",
+        "Insérez les sauts via Mise en page > Sauts puis vérifiez la structure du document.",
         "Comparez votre document avec l'image de résultat attendu puis corrigez les écarts.",
         "Enregistrez votre travail puis marquez l'exercice comme terminé."
       ]
@@ -3287,7 +3287,7 @@
       ],
       "originalConsignes": [],
       "originalInstructions": [
-        "Inserez les sauts via Mise en page > Sauts puis vérifiez la structure du document.",
+        "Insérez les sauts via Mise en page > Sauts puis vérifiez la structure du document.",
         "Comparez votre document avec l'image de résultat attendu puis corrigez les écarts.",
         "Enregistrez votre travail puis marquez l'exercice comme terminé."
       ]
@@ -3968,7 +3968,7 @@
       "workFileUrl": null,
       "imageEnonce": "data/assets/word/bases-14-inserer-un-tableau/word-ex-001-image-enonce.gif",
       "imageResultat": "data/assets/word/bases-14-inserer-un-tableau/word-ex-001-image-enonce.gif",
-      "description": "Creez un tableau d'une colonne et 26 lignes, puis saisissez la liste comme sur l'exemple.",
+      "description": "Créez un tableau d'une colonne et 26 lignes, puis saisissez la liste comme sur l'exemple.",
       "consignes": [],
       "instructions": [
         "Ouvrez votre traitement de texte (document vierge, aucun fichier obligatoire à télécharger) et insérez un tableau de 1 colonne et 26 lignes.",
@@ -4546,7 +4546,7 @@
       "workFileUrl": null,
       "imageEnonce": "data/assets/word/bases-15-mise-en-forme-tableau/word-ex-004-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-15-mise-en-forme-tableau/word-ex-004-image-resultat.jpg",
-      "description": "Creez deux calendriers imprimables sur une page A4 en paysage.",
+      "description": "Créez deux calendriers imprimables sur une page A4 en paysage.",
       "consignes": [],
       "instructions": [
         "Ouvrez Word depuis le menu Démarrer ou la barre de recherche Windows : tapez \"Word\", cliquez sur l'application Microsoft Word, puis choisissez \"Document vierge\" pour commencer.",
@@ -5282,7 +5282,7 @@
       "originalConsignes": [],
       "originalInstructions": [
         "Pour cet exercice, vous utilisez la tabulation pour centrer et aligner à droite.",
-        "L'aide en fin de résultat attendu vous donne un aperçu final de la boite de dialogue \"tabulations\"."
+        "L'aide en fin de résultat attendu vous donne un aperçu final de la boîte de dialogue \"tabulations\"."
       ]
     },
     {
@@ -5346,7 +5346,7 @@
       "workFileUrl": null,
       "imageEnonce": "data/assets/word/avance-17-regles-et-tabulations/word-ex-006-image-enonce.jpg",
       "imageResultat": "data/assets/word/avance-17-regles-et-tabulations/word-ex-006-image-enonce.jpg",
-      "description": "Collez le texte fourni, puis reglez les marges selon le modele.",
+      "description": "Collez le texte fourni, puis réglez les marges selon le modèle.",
       "consignes": [],
       "instructions": [
         "Ouvrez Word depuis le menu Démarrer ou la barre de recherche Windows : tapez \"Word\", cliquez sur l'application Microsoft Word, puis choisissez \"Document vierge\" pour commencer.",
@@ -5464,7 +5464,7 @@
       "originalConsignes": [],
       "originalInstructions": [
         "Construisez la structure principale du document à partir de cet objectif : Téléchargez le document de travail.",
-        "Utilisez Accueil > Remplacer pour automatiser les corrections demandees.",
+        "Utilisez Accueil > Remplacer pour automatiser les corrections demandées.",
         "Comparez votre document avec l'image de résultat attendu puis corrigez les écarts.",
         "Enregistrez votre travail puis marquez l'exercice comme terminé."
       ]
@@ -5509,7 +5509,7 @@
       ],
       "originalConsignes": [],
       "originalInstructions": [
-        "Utilisez Accueil > Remplacer pour automatiser les corrections demandees.",
+        "Utilisez Accueil > Remplacer pour automatiser les corrections demandées.",
         "Comparez votre document avec l'image de résultat attendu puis corrigez les écarts.",
         "Enregistrez votre travail puis marquez l'exercice comme terminé."
       ]
@@ -5779,7 +5779,7 @@
       ],
       "originalConsignes": [],
       "originalInstructions": [
-        "Utilisez Accueil > Remplacer pour automatiser les corrections demandees.",
+        "Utilisez Accueil > Remplacer pour automatiser les corrections demandées.",
         "Comparez votre document avec l'image de résultat attendu puis corrigez les écarts.",
         "Enregistrez votre travail puis marquez l'exercice comme terminé."
       ]
@@ -6315,7 +6315,7 @@
       "description": "Vous téléchargez le document Word",
       "consignes": [],
       "instructions": [
-        "Faites apparaitre les règles supérieures.",
+        "Faites apparaître les règles supérieures.",
         "Insérez une tabulation au centre de la page.",
         "Vous insérez le texte que vous souhaitez."
       ],
@@ -6334,7 +6334,7 @@
       "criteria": [],
       "originalConsignes": [],
       "originalInstructions": [
-        "Faites apparaitre les règles supérieures.",
+        "Faites apparaître les règles supérieures.",
         "Insérez une tabulation au centre de la page.",
         "Vous insérez le texte que vous souhaitez."
       ]
@@ -6469,7 +6469,7 @@
       "originalConsignes": [],
       "originalInstructions": [
         "Construisez la structure principale du document à partir de cet objectif : Dans le menu Insertion-->smart Art, vous trouvez le groupe \"processus\", et faites une.",
-        "Inserez un SmartArt via Insertion > SmartArt puis ajustez les blocs.",
+        "Insérez un SmartArt via Insertion > SmartArt puis ajustez les blocs.",
         "Comparez votre document avec l'image de résultat attendu puis corrigez les écarts.",
         "Enregistrez votre travail puis marquez l'exercice comme terminé."
       ]
@@ -6556,7 +6556,7 @@
       "originalConsignes": [],
       "originalInstructions": [
         "Construisez la structure principale du document à partir de cet objectif : Téléchargez les visuels.",
-        "Inserez un SmartArt via Insertion > SmartArt puis ajustez les blocs.",
+        "Insérez un SmartArt via Insertion > SmartArt puis ajustez les blocs.",
         "Comparez votre document avec l'image de résultat attendu puis corrigez les écarts.",
         "Enregistrez votre travail puis marquez l'exercice comme terminé."
       ],
@@ -6691,7 +6691,7 @@
       "originalConsignes": [],
       "originalInstructions": [
         "Construisez la structure principale du document à partir de cet objectif : Téléchargez votre fichier de travail ici.",
-        "Inserez un SmartArt via Insertion > SmartArt puis ajustez les blocs.",
+        "Insérez un SmartArt via Insertion > SmartArt puis ajustez les blocs.",
         "Comparez votre document avec l'image de résultat attendu puis corrigez les écarts.",
         "Enregistrez votre travail puis marquez l'exercice comme terminé."
       ]
@@ -6821,7 +6821,7 @@
       "workFileUrl": null,
       "imageEnonce": "data/assets/word/avance-22-modeles/word-ex-003-image-enonce.jpg",
       "imageResultat": "data/assets/word/avance-22-modeles/word-ex-003-image-enonce.jpg",
-      "description": "Creez puis enregistrez un modele Word personnalise pour un courrier d'assurance.",
+      "description": "Créez puis enregistrez un modèle Word personnalisé pour un courrier d'assurance.",
       "consignes": [],
       "instructions": [
         "Ouvrez Word depuis le menu Démarrer ou la barre de recherche Windows : tapez \"Word\", cliquez sur l'application Microsoft Word, puis choisissez \"Document vierge\" pour commencer.",
@@ -6902,7 +6902,7 @@
       "workFileUrl": null,
       "imageEnonce": "data/assets/word/avance-22-modeles/word-ex-004-image-enonce.jpg",
       "imageResultat": "data/assets/word/avance-22-modeles/word-ex-004-image-enonce.jpg",
-      "description": "Creez puis enregistrez un modele Word personnalise avec zones de saisie.",
+      "description": "Créez puis enregistrez un modèle Word personnalisé avec zones de saisie.",
       "consignes": [],
       "instructions": [
         "Ouvrez Word depuis le menu Démarrer ou la barre de recherche Windows : tapez \"Word\", cliquez sur l'application Microsoft Word, puis choisissez \"Document vierge\" pour commencer.",
@@ -7182,14 +7182,14 @@
           "data/assets/word/avance-23-styles/word-ex-004-image-enonce.jpg"
         ]
       },
-      "preamble": "Avec le raccourci CTRL+Maj+ALT+S, vous accédez à la boite de dialogue de modification des styles. Vous choisissez le style normal que vous avez modifié en fonction de la capture écran ci-dessous.",
+      "preamble": "Avec le raccourci CTRL+Maj+ALT+S, vous accédez à la boîte de dialogue de modification des styles. Vous choisissez le style normal que vous avez modifié en fonction de la capture écran ci-dessous.",
       "criteria": [
         "Ouvrir la fenêtre de gestion des styles (Ctrl+Maj+Alt+S) et modifier un style existant.",
         "Comprendre l'effet de l'option « Nouveaux documents basés sur ce modèle »."
       ],
       "originalConsignes": [],
       "originalInstructions": [
-        "Avec le raccourci CTRL+Maj+ALT+S, vous accédez à la boite de dialogue de modification des styles. Vous choisissez le style normal que vous avez modifié en fonction de la capture écran ci-dessous.",
+        "Avec le raccourci CTRL+Maj+ALT+S, vous accédez à la boîte de dialogue de modification des styles. Vous choisissez le style normal que vous avez modifié en fonction de la capture écran ci-dessous.",
         "Pensez à cocher l'option \"Nouveaux documents basé sur ce modèle\". (ATTENTION si vous cochez tous les nouveaux documents que vous allez produire avec votre logiciel seront modifiés de la même façon.)."
       ]
     },
@@ -7397,7 +7397,7 @@
       "originalConsignes": [],
       "originalInstructions": [
         "Construisez la structure principale du document à partir de cet objectif : Télécharger ci-contre les données et la lettre type.",
-        "Configurez les etapes de l'onglet Publipostage (source, champs, apercu) jusqu'au rendu attendu.",
+        "Configurez les étapes de l'onglet Publipostage (source, champs, aperçu) jusqu'au rendu attendu.",
         "Comparez votre document avec l'image de résultat attendu puis corrigez les écarts.",
         "Enregistrez votre travail puis marquez l'exercice comme terminé."
       ],
@@ -7420,7 +7420,7 @@
       "workFileUrl": "data/assets/word/avance-24-publipostage/word-ex-004.docx",
       "imageEnonce": "data/assets/word/avance-24-publipostage/word-ex-004-image-enonce.jpg",
       "imageResultat": "data/assets/word/avance-24-publipostage/word-ex-004-image-enonce.jpg",
-      "description": "Preparez un publipostage a partir des donnees et de la lettre type.",
+      "description": "Préparez un publipostage à partir des données et de la lettre type.",
       "consignes": [],
       "instructions": [
         "Fichiers : téléchargez la lettre type (Word) et le carnet d'adresses (Excel).",
@@ -7480,7 +7480,7 @@
       "workFileUrl": null,
       "imageEnonce": "data/assets/word/avance-24-publipostage/word-ex-005-image-enonce.webp",
       "imageResultat": null,
-      "description": "Realisez un publipostage avec champs conditionnels pour valider votre maitrise.",
+      "description": "Réalisez un publipostage avec champs conditionnels pour valider votre maîtrise.",
       "consignes": [],
       "instructions": [
         "Ouvrez Word depuis le menu Démarrer ou la barre de recherche Windows : tapez \"Word\", cliquez sur l'application Microsoft Word, puis choisissez \"Document vierge\" pour commencer.",
@@ -7550,7 +7550,7 @@
       "originalConsignes": [],
       "originalInstructions": [
         "Construisez la structure principale du document à partir de cet objectif : Téléchargez votre document de travail ci-contre.",
-        "Configurez les etapes de l'onglet Publipostage (source, champs, apercu) jusqu'au rendu attendu.",
+        "Configurez les étapes de l'onglet Publipostage (source, champs, aperçu) jusqu'au rendu attendu.",
         "Comparez votre document avec l'image de résultat attendu puis corrigez les écarts.",
         "Enregistrez votre travail puis marquez l'exercice comme terminé."
       ]
@@ -7645,7 +7645,7 @@
       "originalConsignes": [],
       "originalInstructions": [
         "Construisez la structure principale du document à partir de cet objectif : Téléchargez ci-contre vos fichiers de travailL'objectif de l'exercice est de créer un.",
-        "Configurez les etapes de l'onglet Publipostage (source, champs, apercu) jusqu'au rendu attendu.",
+        "Configurez les étapes de l'onglet Publipostage (source, champs, aperçu) jusqu'au rendu attendu.",
         "Comparez votre document avec l'image de résultat attendu puis corrigez les écarts.",
         "Enregistrez votre travail puis marquez l'exercice comme terminé."
       ],
@@ -8110,7 +8110,7 @@
       "workFileUrl": null,
       "imageEnonce": null,
       "imageResultat": "data/assets/word/avance-26-lier-le-document/word-ex-001-image-enonce.jpg",
-      "description": "Collez un tableau Excel dans Word et verifiez que la liaison fonctionne.",
+      "description": "Collez un tableau Excel dans Word et vérifiez que la liaison fonctionne.",
       "consignes": [],
       "instructions": [
         "Ouvrez Word depuis le menu Démarrer ou la barre de recherche Windows : tapez \"Word\", cliquez sur l'application Microsoft Word, puis choisissez \"Document vierge\" pour commencer.",
@@ -8508,10 +8508,10 @@
       "workFileUrl": "data/assets/word/avance-27-champs-et-formulaire/word-ex-003.docx",
       "imageEnonce": null,
       "imageResultat": "data/assets/word/avance-27-champs-et-formulaire/word-ex-003-image-enonce.webp",
-      "description": "Vous réalisez le questionnaire suivant avec l'outil d'insertion des contrôles de l'onglet developpeur, vous utilisez les bons contôles:",
+      "description": "Vous réalisez le questionnaire suivant avec l'outil d'insertion des contrôles de l'onglet développeur, vous utilisez les bons contrôles:",
       "consignes": [],
       "instructions": [
-        "Vous réalisez le questionnaire suivant avec l'outil d'insertion des contrôles de l'onglet developpeur, vous utilisez les bons contôles : .",
+        "Vous réalisez le questionnaire suivant avec l'outil d'insertion des contrôles de l'onglet développeur, vous utilisez les bons contrôles : .",
         "Date du questionnaire (sélecteur de date).",
         "Le sommet de l’Espinouse (case à cocher).",
         "Le sommet du Mont Caroux (case à cocher).",
@@ -8538,7 +8538,7 @@
       "criteria": [],
       "originalConsignes": [],
       "originalInstructions": [
-        "Vous réalisez le questionnaire suivant avec l'outil d'insertion des contrôles de l'onglet developpeur, vous utilisez les bons contôles : .",
+        "Vous réalisez le questionnaire suivant avec l'outil d'insertion des contrôles de l'onglet développeur, vous utilisez les bons contrôles : .",
         "Date du questionnaire (sélecteur de date).",
         "La photo ci-contre représente (Cochez la bonne réponse) (case à cocher avec un smiley sourire pour symboliser la coche (voir ci-dessous le résultat).",
         "Le sommet de l’Espinouse (case à cocher).",
@@ -10132,7 +10132,7 @@
       "workFileUrl": null,
       "imageEnonce": "data/assets/word/complets-31-niveau-3-intermediaire/word-ex-005-image-enonce.webp",
       "imageResultat": "data/assets/word/complets-31-niveau-3-intermediaire/word-ex-005-image-enonce.webp",
-      "description": "Combinez saut de section, colonnes, collages Excel et reglages de marges.",
+      "description": "Combinez saut de section, colonnes, collages Excel et réglages de marges.",
       "consignes": [],
       "instructions": [
         "Ouvrez Word depuis le menu Démarrer ou la barre de recherche Windows : tapez \"Word\", cliquez sur l'application Microsoft Word, puis choisissez \"Document vierge\" pour commencer.",

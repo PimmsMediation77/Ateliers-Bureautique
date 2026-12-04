@@ -61,7 +61,7 @@
         "Diapositive 5 : appliquez une police originale au titre puis construisez un tableau avec alternance de couleurs sur les lignes.",
         "Comparez votre diaporama aux aperçus du Résultat attendu puis enregistrez avant de marquer l'exercice comme terminé."
       ],
-      "levelLabel": "Debutant",
+      "levelLabel": "🟢 Débutant ⭐",
       "scrape": {
         "ok": true,
         "url": "https://www.clic-formation.net/exercice-ppt-1.html",
@@ -107,19 +107,19 @@
       ],
       "criteria": [],
       "originalConsignes": [
-        "Le modele a telecharger est pret a l'emploi, le texte est place sur chaque page, le fond de page avec logo place.",
-        "Les visuels sont a telecharger au format zip et a decompresser avant utilisation.",
+        "Le modèle à télécharger est prêt à l'emploi, le texte est placé sur chaque page, le fond de page avec logo placé.",
+        "Les visuels sont à télécharger au format zip et à décompresser avant utilisation.",
         "Diapositive 1: Insertion d'une image simple.",
         "Diapositive 2: Un titre en WordArt et une zone de texte avec liste a puce.",
-        "Diapositive 3: Une zone de texte avec fond de couleur en titre, insertion d'images et d'objet fleche. Les images du haut sont alignees par le bas.",
-        "Diapositive 4: SI vous avez quelques notions Excel, vous pouvez realiser ce graphique simple, sinon on passe.",
+        "Diapositive 3 : Une zone de texte avec fond de couleur en titre, insertion d'images et d'objet flèche. Les images du haut sont alignées par le bas.",
+        "Diapositive 4 : si vous avez quelques notions Excel, vous pouvez réaliser ce graphique simple, sinon on passe.",
         "Diapositive 5: Un titre avec police originale et un tableau avec couleur de fond des lignes en alternance."
       ],
       "originalInstructions": [
-        "Inserer une image simple.",
+        "Insérer une image simple.",
         "Creer un titre en WordArt et une liste a puces.",
         "Ajouter formes, images et alignements.",
-        "Realiser un graphique simple si possible.",
+        "Réaliser un graphique simple si possible.",
         "Finaliser avec un tableau et une mise en forme soignee."
       ],
       "paragraphMode": false,
@@ -160,7 +160,7 @@
         "Diapositives 6, 7 et 8 : si vous connaissez les graphiques Excel, « Insertion » > « Graphique » : une courbe pour l'évolution du chiffre d'affaires (6), un anneau pour sa répartition (7), un histogramme groupé 2008 / 2009 pour la provenance des groupes (8). Les chiffres sont sur les images du résultat. Sinon, passez cette étape.",
         "Diapositive 10 : sélectionnez le premier logo, « Animations » > « Apparaître » ; pour les suivants, réglez « Démarrer » sur « Après la précédente » afin qu'ils apparaissent l'un après l'autre. Testez avec F5, puis enregistrez."
       ],
-      "levelLabel": "Intermediaire",
+      "levelLabel": "🟡 Intermédiaire ⭐⭐",
       "scrape": {
         "ok": true,
         "url": "https://www.clic-formation.net/exercice-ppt-2.html",
@@ -235,16 +235,16 @@
       ],
       "criteria": [],
       "originalConsignes": [
-        "Le fichier a telecharger contient les textes de chaque diapositive.",
-        "Les visuels sont a telecharger au format ZIP et a decompresser avant utilisation.",
-        "Creation d'un masque de diapositive : forme RVB 116-19-72, date du jour, illustrations, degrade, liens web et logo.",
-        "Distribuer le masque puis realiser l'ensemble des diapositives.",
-        "Page 3 : etiquettes en entree. Pages 6-7-8 : graphiques si possible. Page 10 : animation decalee sur les logos."
+        "Le fichier à télécharger contient les textes de chaque diapositive.",
+        "Les visuels sont à télécharger au format ZIP et à décompresser avant utilisation.",
+        "Création d'un masque de diapositive : forme RVB 116-19-72, date du jour, illustrations, dégradé, liens web et logo.",
+        "Distribuer le masque puis réaliser l'ensemble des diapositives.",
+        "Page 3 : étiquettes en entrée. Pages 6-7-8 : graphiques si possible. Page 10 : animation décalée sur les logos."
       ],
       "originalInstructions": [
         "Creer le masque.",
         "Distribuer le masque aux diapositives.",
-        "Animer les etiquettes et logos.",
+        "Animer les étiquettes et logos.",
         "Ajouter les graphiques si possible.",
         "Comparer a la solution."
       ],
@@ -279,7 +279,7 @@
         "Travaillez les formes automatiques et les liens hypertexte pour obtenir une navigation claire et fiable.",
         "Testez tous les liens en mode diaporama, puis corrigez les impasses ou boucles de navigation."
       ],
-      "levelLabel": "Intermediaire",
+      "levelLabel": "🟡 Intermédiaire ⭐⭐",
       "scrape": {
         "ok": true,
         "url": "https://www.clic-formation.net/exercice-ppt-3.html",
@@ -347,12 +347,12 @@
         "Ajouter les liens et boutons internes.",
         "Tester les parcours en mode diaporama.",
         "Corriger les liens manquants.",
-        "Enregistrer la presentation."
+        "Enregistrer la présentation."
       ],
       "originalInstructions": [
         "Creer les index.",
         "Relier chaque groupe a sa suite.",
-        "Prevoir le retour a l'index.",
+        "Prévoir le retour à l'index.",
         "Tester la navigation.",
         "Corriger les erreurs."
       ],
@@ -388,7 +388,7 @@
         "Ajoutez le logo avec un lien hypertexte vers la page Wikipédia du Mont Blanc.",
         "Testez chaque réponse en mode diaporama pour vérifier l'ordre des animations et la lecture des sons."
       ],
-      "levelLabel": "Intermediaire",
+      "levelLabel": "🟡 Intermédiaire ⭐⭐",
       "scrape": {
         "ok": true,
         "url": "https://www.clic-formation.net/exercice-ppt-5.html",
@@ -412,17 +412,17 @@
       "criteria": [],
       "originalConsignes": [
         "Mettre en oeuvre les animations trajectoire et l'insertion de son.",
-        "Sous chaque rectangle bleu : message non a reviser ou oui bravo.",
-        "Au clic, le carre bleu descend et laisse apparaitre le message avec cri ou applaudissements.",
-        "Le dossier medias contient la photo de fond du Mont Blanc et le logo de lien hypertexte.",
+        "Sous chaque rectangle bleu : message non à réviser ou oui bravo.",
+        "Au clic, le carré bleu descend et laisse apparaître le message avec cri ou applaudissements.",
+        "Le dossier médias contient la photo de fond du Mont Blanc et le logo de lien hypertexte.",
         "Le logo ouvre la page Wikipedia du Mont Blanc."
       ],
       "originalInstructions": [
         "Animer les carres bleus.",
-        "Reveler les messages.",
+        "Révéler les messages.",
         "Associer les sons.",
         "Ajouter le lien externe.",
-        "Verifier le rendu."
+        "Vérifier le rendu."
       ],
       "paragraphMode": false,
       "extraImages": [],
@@ -455,7 +455,7 @@
         "Appliquez des animations d'entrée ou de déplacement pour que la maison s'assemble au clic sur le bouton.",
         "Ajustez l'ordre et le timing pour obtenir un rendu lisible et fluide."
       ],
-      "levelLabel": "Debutant",
+      "levelLabel": "🟢 Débutant ⭐",
       "scrape": {
         "ok": true,
         "url": "https://www.clic-formation.net/exercice-ppt-6.html",
@@ -489,15 +489,15 @@
       "originalConsignes": [
         "Mettre en oeuvre des animations au choix.",
         "Les formes de la maison sont a creer avec des formes de couleurs.",
-        "Les placer a l'exterieur de la diapo, puis les assembler au clic sur le bouton bleu.",
-        "Aucun fichier de demarrage : creation depuis une presentation vierge."
+        "Les placer à l'extérieur de la diapo, puis les assembler au clic sur le bouton bleu.",
+        "Aucun fichier de démarrage : création depuis une présentation vierge."
       ],
       "originalInstructions": [
         "Dessiner les formes.",
         "Les positionner hors champ.",
         "Ajouter le bouton bleu.",
         "Lancer l'assemblage au clic.",
-        "Verifier le resultat."
+        "Vérifier le résultat."
       ],
       "paragraphMode": false,
       "extraImages": [],
@@ -532,7 +532,7 @@
         "Diapositive 6 : réalisez la composition finale avec un modèle SmartArt.",
         "Testez les animations, comparez aux visuels de détail et ajustez le rythme des apparitions."
       ],
-      "levelLabel": "Intermediaire",
+      "levelLabel": "🟡 Intermédiaire ⭐⭐",
       "scrape": {
         "ok": true,
         "url": "https://www.clic-formation.net/exercice-ppt-7.html",
@@ -583,16 +583,16 @@
       "criteria": [],
       "originalConsignes": [
         "Le fichier PPTX reprend le texte brut dans des zones de texte simples.",
-        "Le fichier ZIP reprend les medias a incorporer dans le diaporama.",
-        "Diapositives 1 a 5 : apparitions au clic, icones decalees, roue crantee a grouper.",
-        "Diapositive 6 : realiser avec les modeles SmartArt.",
-        "Tester l'animation complete."
+        "Le fichier ZIP reprend les médias à incorporer dans le diaporama.",
+        "Diapositives 1 à 5 : apparitions au clic, icônes décalées, roue crantée à grouper.",
+        "Diapositive 6 : réaliser avec les modèles SmartArt.",
+        "Tester l'animation complète."
       ],
       "originalInstructions": [
         "Mettre en forme la diapositive 1.",
         "Animer les blocs de la diapositive 2.",
-        "Animer les icones de la diapositive 3.",
-        "Gerer les apparitions des diapositives 4 et 5.",
+        "Animer les icônes de la diapositive 3.",
+        "Gérer les apparitions des diapositives 4 et 5.",
         "Finaliser avec un SmartArt sur la diapositive 6."
       ],
       "paragraphMode": false,
@@ -607,7 +607,7 @@
   "schema": {
     "description": "Objectif court de l'exercice",
     "preamble": "Contexte ou information avant de commencer",
-    "instructions": "Actions a realiser",
-    "criteria": "Contraintes de rendu ou criteres de reussite"
+    "instructions": "Actions à réaliser",
+    "criteria": "Contraintes de rendu ou critères de réussite"
   }
 }
