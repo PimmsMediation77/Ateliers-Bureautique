@@ -38,28 +38,28 @@
       "moduleName": "Diaporamas",
       "moduleNameClean": "Diaporamas",
       "num": 1,
-      "title": "Creation d'un diaporama simple",
+      "title": "Création d'un diaporama simple",
       "level": 1,
       "pageUrl": "https://www.clic-formation.net/exercice-ppt-1.html",
       "workFileUrl": null,
       "downloadUrl": "data/assets/powerpoint/bases-01-diaporamas/powerpoint-ex-001-visuels.zip",
-      "downloadLabel": "Telecharger les visuels",
+      "downloadLabel": "Télécharger les visuels",
       "imageEnonce": null,
       "imageResultat": "data/assets/powerpoint/bases-01-diaporamas/powerpoint-ex-001-image-resultat.jpg",
-      "imageEnonceCaption": "Point de depart",
-      "imageResultatCaption": "Resultat attendu",
+      "imageEnonceCaption": "Point de départ",
+      "imageResultatCaption": "Résultat attendu",
       "description": "Construire un diaporama de 5 diapositives avec images, WordArt, tableau et graphique simple.",
-      "preamble": "Aucun fichier de travail a telecharger : partez d'une presentation PowerPoint vierge. Le modele de reference est un PDF non modifiable ; ses apercus (toutes les diapositives) sont dans le bloc Resultat attendu. Les visuels a inserer sont disponibles en ZIP.",
+      "preamble": "Aucun fichier de travail à télécharger : partez d'une présentation PowerPoint vierge. Le modèle de référence est un PDF non modifiable ; ses aperçus (toutes les diapositives) sont dans le bloc Résultat attendu. Les visuels à insérer sont disponibles en ZIP.",
       "instructions": [
-        "Ouvrez PowerPoint et creez une nouvelle presentation vierge (Fichier > Nouveau).",
-        "Consultez le modele de reference (PDF / apercus) dans le bloc Resultat attendu pour reproduire la structure et la mise en forme.",
-        "Telechargez le ZIP des visuels, decompressez-le, puis utilisez ces images pour les insertions demandees.",
-        "Diapositive 1 : inserez une image simple et ajustez sa taille pour obtenir un rendu propre.",
-        "Diapositive 2 : creez un titre en WordArt et une zone de texte avec une liste a puces.",
-        "Diapositive 3 : ajoutez un titre avec fond de couleur, plusieurs images et une fleche. Alignez les images du haut par le bas.",
-        "Diapositive 4 : realisez le graphique simple si vous avez quelques notions Excel, sinon passez a la suite.",
+        "Ouvrez PowerPoint et créez une nouvelle présentation vierge (Fichier > Nouveau).",
+        "Consultez le modèle de référence (PDF / aperçus) dans le bloc Résultat attendu pour reproduire la structure et la mise en forme.",
+        "Téléchargez le ZIP des visuels, décompressez-le, puis utilisez ces images pour les insertions demandées.",
+        "Diapositive 1 : insérez une image simple et ajustez sa taille pour obtenir un rendu propre.",
+        "Diapositive 2 : créez un titre en WordArt et une zone de texte avec une liste à puces.",
+        "Diapositive 3 : ajoutez un titre avec fond de couleur, plusieurs images et une flèche. Alignez les images du haut par le bas.",
+        "Diapositive 4 : réalisez le graphique simple si vous avez quelques notions Excel, sinon passez à la suite.",
         "Diapositive 5 : appliquez une police originale au titre puis construisez un tableau avec alternance de couleurs sur les lignes.",
-        "Comparez votre diaporama aux apercus du Resultat attendu puis enregistrez avant de marquer l'exercice comme termine."
+        "Comparez votre diaporama aux aperçus du Résultat attendu puis enregistrez avant de marquer l'exercice comme terminé."
       ],
       "levelLabel": "Debutant",
       "scrape": {
@@ -95,15 +95,15 @@
       "section": "bases",
       "moduleSlug": "diaporamas",
       "consignes": [
-        "Ouvrez PowerPoint et creez une nouvelle presentation vierge (Fichier > Nouveau).",
-        "Consultez le modele de reference (PDF / apercus) dans le bloc Resultat attendu pour reproduire la structure et la mise en forme.",
-        "Telechargez le ZIP des visuels, decompressez-le, puis utilisez ces images pour les insertions demandees.",
-        "Diapositive 1 : inserez une image simple et ajustez sa taille pour obtenir un rendu propre.",
-        "Diapositive 2 : creez un titre en WordArt et une zone de texte avec une liste a puces.",
-        "Diapositive 3 : ajoutez un titre avec fond de couleur, plusieurs images et une fleche. Alignez les images du haut par le bas.",
-        "Diapositive 4 : realisez le graphique simple si vous avez quelques notions Excel, sinon passez a la suite.",
+        "Ouvrez PowerPoint et créez une nouvelle présentation vierge (Fichier > Nouveau).",
+        "Consultez le modèle de référence (PDF / aperçus) dans le bloc Résultat attendu pour reproduire la structure et la mise en forme.",
+        "Téléchargez le ZIP des visuels, décompressez-le, puis utilisez ces images pour les insertions demandées.",
+        "Diapositive 1 : insérez une image simple et ajustez sa taille pour obtenir un rendu propre.",
+        "Diapositive 2 : créez un titre en WordArt et une zone de texte avec une liste à puces.",
+        "Diapositive 3 : ajoutez un titre avec fond de couleur, plusieurs images et une flèche. Alignez les images du haut par le bas.",
+        "Diapositive 4 : réalisez le graphique simple si vous avez quelques notions Excel, sinon passez à la suite.",
         "Diapositive 5 : appliquez une police originale au titre puis construisez un tableau avec alternance de couleurs sur les lignes.",
-        "Comparez votre diaporama aux apercus du Resultat attendu puis enregistrez avant de marquer l'exercice comme termine."
+        "Comparez votre diaporama aux aperçus du Résultat attendu puis enregistrez avant de marquer l'exercice comme terminé."
       ],
       "criteria": [],
       "originalConsignes": [
@@ -133,29 +133,32 @@
       "moduleName": "Diaporamas",
       "moduleNameClean": "Diaporamas",
       "num": 2,
-      "title": "Creer un diaporama avec un masque",
+      "title": "Créer un diaporama avec un masque",
       "level": 2,
       "pageUrl": "https://www.clic-formation.net/exercice-ppt-2.html",
       "workFileUrl": "data/assets/powerpoint/bases-01-diaporamas/powerpoint-ex-002.pptx",
       "downloadUrl": "data/assets/powerpoint/bases-01-diaporamas/powerpoint-ex-002-visuels.zip",
-      "downloadLabel": "Telecharger les visuels",
+      "downloadLabel": "Télécharger les visuels",
       "imageEnonce": "data/assets/powerpoint/bases-01-diaporamas/powerpoint-ex-002-image-enonce.webp",
       "imageResultat": "data/assets/powerpoint/bases-01-diaporamas/powerpoint-ex-002-image-resultat.jpg",
-      "imageEnonceCaption": "Consigne",
-      "imageResultatCaption": "Resultat attendu",
-      "description": "Construire un masque de diapositive puis le decliner sur un diaporama de 10 pages.",
-      "preamble": "Le fichier de travail contient les textes. L'essentiel consiste a creer un masque de diapositive, puis a le distribuer. Les visuels sont dans le ZIP a decompresser.",
+      "imageEnonceCaption": null,
+      "imageResultatCaption": null,
+      "description": "Créez un masque de diapositive commun aux 10 pages, puis mettez en forme le contenu de chaque diapositive.",
+      "preamble": "Le masque des diapositives est la page modèle du diaporama : ce que vous y placez (bandeau, photos, date, logo, liens) apparaît automatiquement sur toutes les diapositives. Vous ne le faites qu'une fois, et une modification du masque se répercute partout. Le fichier de travail contient les textes des 10 diapositives ; le ZIP contient les photos et les logos. Les repères 1 à 6 de la consigne correspondent aux étapes du masque.",
       "instructions": [
-        "Ouvrez le fichier de travail dans PowerPoint : il contient les textes de chaque diapositive.",
-        "Telechargez le ZIP des visuels, decompressez-le, puis utilisez le dossier illustrations (photos et logos).",
-        "Passez dans l'affichage Masque des diapositives.",
-        "Inserez une forme avec une couleur proche du RVB 116-19-72.",
-        "Ajoutez la date du jour, les illustrations, une forme en degrade et une zone de texte avec trois adresses web cliquables.",
-        "Placez egalement le logo fourni dans le dossier illustrations sur le masque.",
-        "Appliquez le masque a l'ensemble des diapositives puis mettez en forme les pages 1 a 10.",
-        "Sur la page 3, faites entrer les etiquettes en animation apres avoir groupe les formes si besoin.",
-        "Sur les pages 6, 7 et 8, creez les graphiques si vous pouvez, puis sur la page 10 ajoutez une animation decalee sur les logos.",
-        "Verifiez chaque diapositive avec les apercus de solution et enregistrez votre travail."
+        "Fichiers de travail : téléchargez le fichier PowerPoint et le ZIP des visuels. Clic droit sur le ZIP > « Extraire tout » : vous obtenez le dossier « illustrations » (photos, logos et bandeau « la Somme »). Ouvrez le fichier PowerPoint.",
+        "Ouvrir le masque : « Affichage » > « Masque des diapositives ». Dans la colonne de gauche, cliquez sur la grande vignette tout en haut : c'est le masque principal, commun à toutes les dispositions.",
+        "Forme du titre (1) : « Insertion » > « Formes » > « Rectangle : coins arrondis », dessinez-le en haut à gauche. Clic droit > « Format de la forme » > « Remplissage » > « Couleur » > « Autres couleurs » > onglet « Personnalisées » : Rouge 116, Vert 19, Bleu 72. Clic droit > « Mettre à l'arrière-plan », puis placez la zone de titre dessus et écrivez son texte en blanc.",
+        "Date du jour (2) : « Insertion » > « Zone de texte », cliquez sous le titre, puis « Insertion » > « Date et heure » : choisissez le format « lundi 19 avril 2010 », cochez « Mettre à jour automatiquement », puis « OK ».",
+        "Photos (3) : « Insertion » > « Images » > « Cet appareil », sélectionnez photo_01, photo_02 et photo_03 dans le dossier « illustrations ». Placez-les côte à côte en haut à droite, puis « Format de l'image » > « Aligner » > « Aligner en haut ».",
+        "Bandeau dégradé (4) : dessinez un rectangle sous les photos. Clic droit > « Format de la forme » > « Remplissage » > « Remplissage dégradé », avec des tons violets.",
+        "Adresses web (5) : sur le bandeau, insérez une zone de texte avec www.somme-groupes.com – www.clevacances-somme.com – www.gites-de-france-somme.com. Sélectionnez chaque adresse, clic droit > « Lien », tapez l'adresse complète (https://…), puis « OK ».",
+        "Logo (6) : insérez l'image « pied » du dossier « illustrations » et placez-la en bas de la diapositive.",
+        "Fermer le masque : « Masque des diapositives » > « Fermer le mode Masque ». Tous les éléments apparaissent sur chaque diapositive, mais on ne peut pas les sélectionner : pour les modifier, il faut revenir dans le masque. Si une diapositive ne les affiche pas : clic droit sur la diapositive > « Format de l'arrière-plan », puis décochez « Masquer les graphiques d'arrière-plan ».",
+        "Diapositives 1 à 10 : mettez en forme le texte de chaque diapositive comme dans le résultat attendu et insérez les logos logo_01 à logo_04 là où ils apparaissent.",
+        "Diapositive 3 : créez les étiquettes de l'équipe avec des rectangles à coins arrondis. Sélectionnez-les avec Ctrl+clic > « Format de la forme » > « Grouper », puis « Animations » > « Entrée brusque » pour les faire entrer sur la diapositive.",
+        "Diapositives 6, 7 et 8 : si vous connaissez les graphiques Excel, « Insertion » > « Graphique » : une courbe pour l'évolution du chiffre d'affaires (6), un anneau pour sa répartition (7), un histogramme groupé 2008 / 2009 pour la provenance des groupes (8). Les chiffres sont sur les images du résultat. Sinon, passez cette étape.",
+        "Diapositive 10 : sélectionnez le premier logo, « Animations » > « Apparaître » ; pour les suivants, réglez « Démarrer » sur « Après la précédente » afin qu'ils apparaissent l'un après l'autre. Testez avec F5, puis enregistrez."
       ],
       "levelLabel": "Intermediaire",
       "scrape": {
@@ -167,65 +170,68 @@
         "enonceImages": [
           {
             "src": "data/assets/powerpoint/bases-01-diaporamas/powerpoint-ex-002-image-enonce.webp",
-            "caption": "Consigne generale"
+            "caption": "Consigne du masque : repères 1 à 6 (forme du titre, date, photos, bandeau dégradé, adresses web, logo)."
           }
         ],
         "resultImages": [
           {
             "src": "data/assets/powerpoint/bases-01-diaporamas/powerpoint-ex-002-image-resultat.jpg",
-            "caption": "Diapositive 1"
+            "caption": "Diapositive 1 : page de titre « Assemblée Générale » avec les logos."
           },
           {
             "src": "data/assets/powerpoint/bases-01-diaporamas/powerpoint-ex-002-scrape-resultat-2.jpg",
-            "caption": "Diapositive 2"
+            "caption": "Diapositive 2 : sommaire de la présentation."
           },
           {
             "src": "data/assets/powerpoint/bases-01-diaporamas/powerpoint-ex-002-scrape-resultat-3.jpg",
-            "caption": "Diapositive 3"
+            "caption": "Diapositive 3 : étiquettes de l'équipe, groupées et animées."
           },
           {
             "src": "data/assets/powerpoint/bases-01-diaporamas/powerpoint-ex-002-scrape-resultat-4.jpg",
-            "caption": "Diapositive 4"
+            "caption": "Diapositive 4 : titre de partie « Année 2009 »."
           },
           {
             "src": "data/assets/powerpoint/bases-01-diaporamas/powerpoint-ex-002-scrape-resultat-5.jpg",
-            "caption": "Diapositive 5"
+            "caption": "Diapositive 5 : chiffres clés du rapport d'activités."
           },
           {
             "src": "data/assets/powerpoint/bases-01-diaporamas/powerpoint-ex-002-scrape-resultat-6.jpg",
-            "caption": "Diapositive 6"
+            "caption": "Diapositive 6 : courbe de l'évolution du chiffre d'affaires."
           },
           {
             "src": "data/assets/powerpoint/bases-01-diaporamas/powerpoint-ex-002-scrape-resultat-7.jpg",
-            "caption": "Diapositive 7"
+            "caption": "Diapositive 7 : anneau de la répartition du chiffre d'affaires 2009."
           },
           {
             "src": "data/assets/powerpoint/bases-01-diaporamas/powerpoint-ex-002-scrape-resultat-8.jpg",
-            "caption": "Diapositive 8"
+            "caption": "Diapositive 8 : histogramme de la provenance de la clientèle groupes."
           },
           {
             "src": "data/assets/powerpoint/bases-01-diaporamas/powerpoint-ex-002-scrape-resultat-9.jpg",
-            "caption": "Diapositive 9"
+            "caption": "Diapositive 9 : titre de partie « Année 2010 – Prévisions »."
           },
           {
             "src": "data/assets/powerpoint/bases-01-diaporamas/powerpoint-ex-002-scrape-resultat-10.jpg",
-            "caption": "Diapositive 10"
+            "caption": "Diapositive 10 : plan d'actions 2010 et logos animés."
           }
         ]
       },
       "section": "bases",
       "moduleSlug": "diaporamas",
       "consignes": [
-        "Ouvrez le fichier de travail dans PowerPoint : il contient les textes de chaque diapositive.",
-        "Telechargez le ZIP des visuels, decompressez-le, puis utilisez le dossier illustrations (photos et logos).",
-        "Passez dans l'affichage Masque des diapositives.",
-        "Inserez une forme avec une couleur proche du RVB 116-19-72.",
-        "Ajoutez la date du jour, les illustrations, une forme en degrade et une zone de texte avec trois adresses web cliquables.",
-        "Placez egalement le logo fourni dans le dossier illustrations sur le masque.",
-        "Appliquez le masque a l'ensemble des diapositives puis mettez en forme les pages 1 a 10.",
-        "Sur la page 3, faites entrer les etiquettes en animation apres avoir groupe les formes si besoin.",
-        "Sur les pages 6, 7 et 8, creez les graphiques si vous pouvez, puis sur la page 10 ajoutez une animation decalee sur les logos.",
-        "Verifiez chaque diapositive avec les apercus de solution et enregistrez votre travail."
+        "Fichiers de travail : téléchargez le fichier PowerPoint et le ZIP des visuels. Clic droit sur le ZIP > « Extraire tout » : vous obtenez le dossier « illustrations » (photos, logos et bandeau « la Somme »). Ouvrez le fichier PowerPoint.",
+        "Ouvrir le masque : « Affichage » > « Masque des diapositives ». Dans la colonne de gauche, cliquez sur la grande vignette tout en haut : c'est le masque principal, commun à toutes les dispositions.",
+        "Forme du titre (1) : « Insertion » > « Formes » > « Rectangle : coins arrondis », dessinez-le en haut à gauche. Clic droit > « Format de la forme » > « Remplissage » > « Couleur » > « Autres couleurs » > onglet « Personnalisées » : Rouge 116, Vert 19, Bleu 72. Clic droit > « Mettre à l'arrière-plan », puis placez la zone de titre dessus et écrivez son texte en blanc.",
+        "Date du jour (2) : « Insertion » > « Zone de texte », cliquez sous le titre, puis « Insertion » > « Date et heure » : choisissez le format « lundi 19 avril 2010 », cochez « Mettre à jour automatiquement », puis « OK ».",
+        "Photos (3) : « Insertion » > « Images » > « Cet appareil », sélectionnez photo_01, photo_02 et photo_03 dans le dossier « illustrations ». Placez-les côte à côte en haut à droite, puis « Format de l'image » > « Aligner » > « Aligner en haut ».",
+        "Bandeau dégradé (4) : dessinez un rectangle sous les photos. Clic droit > « Format de la forme » > « Remplissage » > « Remplissage dégradé », avec des tons violets.",
+        "Adresses web (5) : sur le bandeau, insérez une zone de texte avec www.somme-groupes.com – www.clevacances-somme.com – www.gites-de-france-somme.com. Sélectionnez chaque adresse, clic droit > « Lien », tapez l'adresse complète (https://…), puis « OK ».",
+        "Logo (6) : insérez l'image « pied » du dossier « illustrations » et placez-la en bas de la diapositive.",
+        "Fermer le masque : « Masque des diapositives » > « Fermer le mode Masque ». Tous les éléments apparaissent sur chaque diapositive, mais on ne peut pas les sélectionner : pour les modifier, il faut revenir dans le masque. Si une diapositive ne les affiche pas : clic droit sur la diapositive > « Format de l'arrière-plan », puis décochez « Masquer les graphiques d'arrière-plan ».",
+        "Diapositives 1 à 10 : mettez en forme le texte de chaque diapositive comme dans le résultat attendu et insérez les logos logo_01 à logo_04 là où ils apparaissent.",
+        "Diapositive 3 : créez les étiquettes de l'équipe avec des rectangles à coins arrondis. Sélectionnez-les avec Ctrl+clic > « Format de la forme » > « Grouper », puis « Animations » > « Entrée brusque » pour les faire entrer sur la diapositive.",
+        "Diapositives 6, 7 et 8 : si vous connaissez les graphiques Excel, « Insertion » > « Graphique » : une courbe pour l'évolution du chiffre d'affaires (6), un anneau pour sa répartition (7), un histogramme groupé 2008 / 2009 pour la provenance des groupes (8). Les chiffres sont sur les images du résultat. Sinon, passez cette étape.",
+        "Diapositive 10 : sélectionnez le premier logo, « Animations » > « Apparaître » ; pour les suivants, réglez « Démarrer » sur « Après la précédente » afin qu'ils apparaissent l'un après l'autre. Testez avec F5, puis enregistrez."
       ],
       "criteria": [],
       "originalConsignes": [
@@ -253,7 +259,7 @@
       "moduleName": "Navigation interactive",
       "moduleNameClean": "Navigation interactive",
       "num": 1,
-      "title": "Presentation avec boutons d'action et liens hypertexte",
+      "title": "Présentation avec boutons d'action et liens hypertexte",
       "level": 2,
       "pageUrl": "https://www.clic-formation.net/exercice-ppt-3.html",
       "workFileUrl": "data/assets/powerpoint/bases-02-navigation-interactive/powerpoint-ex-001.pptx",
@@ -262,13 +268,13 @@
       "imageEnonce": null,
       "imageResultat": "data/assets/powerpoint/bases-02-navigation-interactive/powerpoint-ex-001-image-resultat.jpg",
       "imageEnonceCaption": "Arborescence",
-      "imageResultatCaption": "Resultat attendu",
-      "description": "Creer un diaporama non lineaire avec navigation interne et boutons d'action.",
+      "imageResultatCaption": "Résultat attendu",
+      "description": "Créer un diaporama non linéaire avec navigation interne et boutons d'action.",
       "preamble": "Le fichier de travail fournit le texte brut. L'objectif est de construire une navigation logique entre 10 diapositives.",
       "instructions": [
-        "Ouvrez le fichier de travail et reperez les 10 diapositives du parcours Agence TA Voyage.",
+        "Ouvrez le fichier de travail et repérez les 10 diapositives du parcours Agence TA Voyage.",
         "Construisez les deux index de groupe : Europe gastronomique et Europe sauvage.",
-        "Ajoutez des boutons de navigation pour atteindre la diapositive suivante du groupe et revenir a son index.",
+        "Ajoutez des boutons de navigation pour atteindre la diapositive suivante du groupe et revenir à son index.",
         "Faites en sorte que seul l'index permette de remonter au choix des circuits et de changer de groupe.",
         "Travaillez les formes automatiques et les liens hypertexte pour obtenir une navigation claire et fiable.",
         "Testez tous les liens en mode diaporama, puis corrigez les impasses ou boucles de navigation."
@@ -328,9 +334,9 @@
       "section": "bases",
       "moduleSlug": "navigation-interactive",
       "consignes": [
-        "Ouvrez le fichier de travail et reperez les 10 diapositives du parcours Agence TA Voyage.",
+        "Ouvrez le fichier de travail et repérez les 10 diapositives du parcours Agence TA Voyage.",
         "Construisez les deux index de groupe : Europe gastronomique et Europe sauvage.",
-        "Ajoutez des boutons de navigation pour atteindre la diapositive suivante du groupe et revenir a son index.",
+        "Ajoutez des boutons de navigation pour atteindre la diapositive suivante du groupe et revenir à son index.",
         "Faites en sorte que seul l'index permette de remonter au choix des circuits et de changer de groupe.",
         "Travaillez les formes automatiques et les liens hypertexte pour obtenir une navigation claire et fiable.",
         "Testez tous les liens en mode diaporama, puis corrigez les impasses ou boucles de navigation."
@@ -366,21 +372,21 @@
       "pageUrl": "https://www.clic-formation.net/exercice-ppt-5.html",
       "workFileUrl": "data/assets/powerpoint/bases-03-animations-et-quiz/powerpoint-ex-001.pptx",
       "downloadUrl": "data/assets/powerpoint/bases-03-animations-et-quiz/powerpoint-ex-001-medias.zip",
-      "downloadLabel": "Telecharger les medias",
+      "downloadLabel": "Télécharger les médias",
       "imageEnonce": null,
       "imageResultat": "data/assets/powerpoint/bases-03-animations-et-quiz/powerpoint-ex-001-image-resultat.webp",
       "imageEnonceCaption": null,
-      "imageResultatCaption": "Vue du resultat",
-      "description": "Mettre en place un mini quiz avec trajectoires, messages caches, sons et lien externe.",
-      "preamble": "Chaque rectangle bleu masque une reponse. Au clic, il descend pour reveler le message, avec un son adapte. Le ZIP medias contient la photo de fond, le logo et les sons.",
+      "imageResultatCaption": "Vue du résultat",
+      "description": "Mettre en place un mini quiz avec trajectoires, messages cachés, sons et lien externe.",
+      "preamble": "Chaque rectangle bleu masque une réponse. Au clic, il descend pour révéler le message, avec un son adapté. Le ZIP médias contient la photo de fond, le logo et les sons.",
       "instructions": [
-        "Ouvrez le fichier de travail PowerPoint fourni pour demarrer le quiz.",
-        "Telechargez le ZIP des medias, decompressez-le, puis utilisez la photo du Mont Blanc, le logo et les sons.",
-        "Preparez les rectangles bleus et les messages caches dessous (non a reviser / oui bravo).",
-        "Ajoutez une animation de trajectoire pour que chaque carre descende au clic.",
-        "Associez le son d'applaudissement ou de cri selon la reponse revelee.",
-        "Ajoutez le logo avec un lien hypertexte vers la page Wikipedia du Mont Blanc.",
-        "Testez chaque reponse en mode diaporama pour verifier l'ordre des animations et la lecture des sons."
+        "Ouvrez le fichier de travail PowerPoint fourni pour démarrer le quiz.",
+        "Téléchargez le ZIP des médias, décompressez-le, puis utilisez la photo du Mont Blanc, le logo et les sons.",
+        "Préparez les rectangles bleus et les messages cachés dessous (non à réviser / oui bravo).",
+        "Ajoutez une animation de trajectoire pour que chaque carré descende au clic.",
+        "Associez le son d'applaudissement ou de cri selon la réponse révélée.",
+        "Ajoutez le logo avec un lien hypertexte vers la page Wikipédia du Mont Blanc.",
+        "Testez chaque réponse en mode diaporama pour vérifier l'ordre des animations et la lecture des sons."
       ],
       "levelLabel": "Intermediaire",
       "scrape": {
@@ -395,13 +401,13 @@
       "section": "bases",
       "moduleSlug": "animations-et-quiz",
       "consignes": [
-        "Ouvrez le fichier de travail PowerPoint fourni pour demarrer le quiz.",
-        "Telechargez le ZIP des medias, decompressez-le, puis utilisez la photo du Mont Blanc, le logo et les sons.",
-        "Preparez les rectangles bleus et les messages caches dessous (non a reviser / oui bravo).",
-        "Ajoutez une animation de trajectoire pour que chaque carre descende au clic.",
-        "Associez le son d'applaudissement ou de cri selon la reponse revelee.",
-        "Ajoutez le logo avec un lien hypertexte vers la page Wikipedia du Mont Blanc.",
-        "Testez chaque reponse en mode diaporama pour verifier l'ordre des animations et la lecture des sons."
+        "Ouvrez le fichier de travail PowerPoint fourni pour démarrer le quiz.",
+        "Téléchargez le ZIP des médias, décompressez-le, puis utilisez la photo du Mont Blanc, le logo et les sons.",
+        "Préparez les rectangles bleus et les messages cachés dessous (non à réviser / oui bravo).",
+        "Ajoutez une animation de trajectoire pour que chaque carré descende au clic.",
+        "Associez le son d'applaudissement ou de cri selon la réponse révélée.",
+        "Ajoutez le logo avec un lien hypertexte vers la page Wikipédia du Mont Blanc.",
+        "Testez chaque réponse en mode diaporama pour vérifier l'ordre des animations et la lecture des sons."
       ],
       "criteria": [],
       "originalConsignes": [
@@ -438,15 +444,15 @@
       "imageEnonce": "data/assets/powerpoint/bases-03-animations-et-quiz/powerpoint-ex-002-image-enonce.gif",
       "imageResultat": "data/assets/powerpoint/bases-03-animations-et-quiz/powerpoint-ex-002-image-resultat.gif",
       "imageEnonceCaption": "Avant clic",
-      "imageResultatCaption": "Apres clic",
-      "description": "Creer des formes de maison hors champ puis les faire s'assembler au clic.",
-      "preamble": "Aucun fichier de demarrage : creez les formes de couleur vous-meme. Au clic sur le bouton bleu, elles s'assemblent pour former la maison.",
+      "imageResultatCaption": "Après clic",
+      "description": "Créer des formes de maison hors champ puis les faire s'assembler au clic.",
+      "preamble": "Aucun fichier de démarrage : créez les formes de couleur vous-même. Au clic sur le bouton bleu, elles s'assemblent pour former la maison.",
       "instructions": [
-        "Ouvrez PowerPoint et creez une nouvelle presentation vierge.",
+        "Ouvrez PowerPoint et créez une nouvelle présentation vierge.",
         "Dessinez les formes de la maison avec les outils de formes de PowerPoint.",
-        "Placez chaque forme a l'exterieur de la diapositive avant l'animation.",
-        "Ajoutez un bouton bleu declencheur sur la diapositive.",
-        "Appliquez des animations d'entree ou de deplacement pour que la maison s'assemble au clic sur le bouton.",
+        "Placez chaque forme à l'extérieur de la diapositive avant l'animation.",
+        "Ajoutez un bouton bleu déclencheur sur la diapositive.",
+        "Appliquez des animations d'entrée ou de déplacement pour que la maison s'assemble au clic sur le bouton.",
         "Ajustez l'ordre et le timing pour obtenir un rendu lisible et fluide."
       ],
       "levelLabel": "Debutant",
@@ -465,18 +471,18 @@
         "resultImages": [
           {
             "src": "data/assets/powerpoint/bases-03-animations-et-quiz/powerpoint-ex-002-image-resultat.gif",
-            "caption": "Maison assemblee"
+            "caption": "Maison assemblée"
           }
         ]
       },
       "section": "bases",
       "moduleSlug": "animations-et-quiz",
       "consignes": [
-        "Ouvrez PowerPoint et creez une nouvelle presentation vierge.",
+        "Ouvrez PowerPoint et créez une nouvelle présentation vierge.",
         "Dessinez les formes de la maison avec les outils de formes de PowerPoint.",
-        "Placez chaque forme a l'exterieur de la diapositive avant l'animation.",
-        "Ajoutez un bouton bleu declencheur sur la diapositive.",
-        "Appliquez des animations d'entree ou de deplacement pour que la maison s'assemble au clic sur le bouton.",
+        "Placez chaque forme à l'extérieur de la diapositive avant l'animation.",
+        "Ajoutez un bouton bleu déclencheur sur la diapositive.",
+        "Appliquez des animations d'entrée ou de déplacement pour que la maison s'assemble au clic sur le bouton.",
         "Ajustez l'ordre et le timing pour obtenir un rendu lisible et fluide."
       ],
       "criteria": [],
@@ -504,27 +510,27 @@
       "moduleName": "Animations et quiz",
       "moduleNameClean": "Animations et quiz",
       "num": 3,
-      "title": "Diaporama anime avec medias et SmartArt",
+      "title": "Diaporama animé avec médias et SmartArt",
       "level": 2,
       "pageUrl": "https://www.clic-formation.net/exercice-ppt-7.html",
       "workFileUrl": "data/assets/powerpoint/bases-03-animations-et-quiz/powerpoint-ex-003.pptx",
       "downloadUrl": "data/assets/powerpoint/bases-03-animations-et-quiz/powerpoint-ex-003-medias.zip",
-      "downloadLabel": "Telecharger les medias",
+      "downloadLabel": "Télécharger les médias",
       "imageEnonce": "data/assets/powerpoint/bases-03-animations-et-quiz/powerpoint-ex-003-image-enonce.webp",
       "imageResultat": "data/assets/powerpoint/bases-03-animations-et-quiz/powerpoint-ex-003-image-resultat.webp",
-      "imageEnonceCaption": "Detail des diapositives",
-      "imageResultatCaption": "Resultat attendu",
-      "description": "Travailler les apparitions decalees, le regroupement de formes, les medias et un SmartArt final.",
-      "preamble": "Le fichier PPTX contient le texte brut. Le ZIP medias fournit les icones et la roue crantee a incorporer dans le diaporama.",
+      "imageEnonceCaption": "Détail des diapositives",
+      "imageResultatCaption": "Résultat attendu",
+      "description": "Travailler les apparitions décalées, le regroupement de formes, les médias et un SmartArt final.",
+      "preamble": "Le fichier PPTX contient le texte brut. Le ZIP médias fournit les icônes et la roue crantée à incorporer dans le diaporama.",
       "instructions": [
-        "Ouvrez le fichier de travail et reperez les 6 diapositives a mettre en forme.",
-        "Telechargez le ZIP des medias, decompressez-le, puis utilisez ces fichiers pour les icones et la roue crantee.",
-        "Diapositive 1 : placez une zone de texte en ecriture blanche.",
+        "Ouvrez le fichier de travail et repérez les 6 diapositives à mettre en forme.",
+        "Téléchargez le ZIP des médias, décompressez-le, puis utilisez ces fichiers pour les icônes et la roue crantée.",
+        "Diapositive 1 : placez une zone de texte en écriture blanche.",
         "Diapositive 2 : ajoutez un titre et 4 blocs de texte, puis faites arriver les blocs 2, 3 et 4 au clic.",
-        "Diapositive 3 : faites arriver les icones avec un decalage, puis placez-les sous leur titre respectif.",
-        "Diapositives 4 et 5 : faites apparaitre les blocs les uns apres les autres et groupez si besoin la roue crantee (formes du dossier medias).",
-        "Diapositive 6 : realisez la composition finale avec un modele SmartArt.",
-        "Testez les animations, comparez aux visuels de detail et ajustez le rythme des apparitions."
+        "Diapositive 3 : faites arriver les icônes avec un décalage, puis placez-les sous leur titre respectif.",
+        "Diapositives 4 et 5 : faites apparaître les blocs les uns après les autres et groupez si besoin la roue crantée (formes du dossier médias).",
+        "Diapositive 6 : réalisez la composition finale avec un modèle SmartArt.",
+        "Testez les animations, comparez aux visuels de détail et ajustez le rythme des apparitions."
       ],
       "levelLabel": "Intermediaire",
       "scrape": {
@@ -565,14 +571,14 @@
       "section": "bases",
       "moduleSlug": "animations-et-quiz",
       "consignes": [
-        "Ouvrez le fichier de travail et reperez les 6 diapositives a mettre en forme.",
-        "Telechargez le ZIP des medias, decompressez-le, puis utilisez ces fichiers pour les icones et la roue crantee.",
-        "Diapositive 1 : placez une zone de texte en ecriture blanche.",
+        "Ouvrez le fichier de travail et repérez les 6 diapositives à mettre en forme.",
+        "Téléchargez le ZIP des médias, décompressez-le, puis utilisez ces fichiers pour les icônes et la roue crantée.",
+        "Diapositive 1 : placez une zone de texte en écriture blanche.",
         "Diapositive 2 : ajoutez un titre et 4 blocs de texte, puis faites arriver les blocs 2, 3 et 4 au clic.",
-        "Diapositive 3 : faites arriver les icones avec un decalage, puis placez-les sous leur titre respectif.",
-        "Diapositives 4 et 5 : faites apparaitre les blocs les uns apres les autres et groupez si besoin la roue crantee (formes du dossier medias).",
-        "Diapositive 6 : realisez la composition finale avec un modele SmartArt.",
-        "Testez les animations, comparez aux visuels de detail et ajustez le rythme des apparitions."
+        "Diapositive 3 : faites arriver les icônes avec un décalage, puis placez-les sous leur titre respectif.",
+        "Diapositives 4 et 5 : faites apparaître les blocs les uns après les autres et groupez si besoin la roue crantée (formes du dossier médias).",
+        "Diapositive 6 : réalisez la composition finale avec un modèle SmartArt.",
+        "Testez les animations, comparez aux visuels de détail et ajustez le rythme des apparitions."
       ],
       "criteria": [],
       "originalConsignes": [
