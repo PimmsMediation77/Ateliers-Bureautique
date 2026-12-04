@@ -2,6 +2,23 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [1.29.0](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/word-v1.28.0...word-v1.29.0) (2026-12-04)
+
+
+### Features
+
+* **admin:** ajoute le tableau de contrôle des niveaux de difficulté ([2905d88](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/2905d88c6dd06343b371575143bf5e0c5752b84d))
+
+
+### Bug Fixes
+
+* **atelier-core:** masque la carte « Aperçu de l'exercice » quand l'exercice n'a aucune image ([f0268fe](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/f0268fe020c09e26736f14e770613ddc7ed92467))
+* **excel:** explique figer/libérer les volets dans l'exercice 3 et remet les images dans l'ordre ([792c055](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/792c05503bbeba60e4617321fb59990b26b0c166))
+* **exercices:** range les sujets ASCA Word dans Word et complète les exercices Excel ([8bb4275](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/8bb427520a643da222233275a8533b6274cb2ad1))
+* **exercices:** rétablit les accents des consignes génériques et des libellés de niveau ([ebab134](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/ebab13403ca65811525b741cf0ea3100ebb442b4))
+* **exercices:** rétablit les accents des libellés de lancement et de téléchargement ([184df58](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/184df58628ee859f307cc8971df3e5d9bb89a76c))
+* **powerpoint:** rétablit les accents et détaille l'exercice du masque des diapositives ([11dc1a9](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/11dc1a9e650c0016fc092984cff98b3e4d2bd618))
+
 ## [1.28.0](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/word-v1.27.2...word-v1.28.0) (2026-12-02)
 
 

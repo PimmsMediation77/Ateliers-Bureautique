@@ -1,7 +1,124 @@
 window.RELEASES_DATA = {
-  "version": "1.28.0",
-  "updatedAt": "2026-12-02T13:03:41.843Z",
+  "version": "1.29.0",
+  "updatedAt": "2026-12-04T14:48:53.867Z",
   "releases": [
+    {
+      "version": "1.29.0",
+      "tag": "word-v1.29.0",
+      "date": "2026-12-04",
+      "releaseType": "minor",
+      "impact": {
+        "level": "medium",
+        "rationale": "Nouvelles fonctionnalites ou changements techniques structurants."
+      },
+      "summary": "Version mineure avec nouvelles fonctionnalites et ameliorations.",
+      "elements": [
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "",
+          "description": "prepare monorepo release",
+          "breaking": false,
+          "hash": "7f39100"
+        },
+        {
+          "type": "fix",
+          "typeLabel": "Correction",
+          "scope": "exercices",
+          "description": "rétablit les accents des consignes génériques et des libellés de niveau",
+          "breaking": false,
+          "hash": "ebab134"
+        },
+        {
+          "type": "fix",
+          "typeLabel": "Correction",
+          "scope": "exercices",
+          "description": "rétablit les accents des libellés de lancement et de téléchargement",
+          "breaking": false,
+          "hash": "184df58"
+        },
+        {
+          "type": "fix",
+          "typeLabel": "Correction",
+          "scope": "atelier-core",
+          "description": "masque la carte « Aperçu de l'exercice » quand l'exercice n'a aucune image",
+          "breaking": false,
+          "hash": "f0268fe"
+        },
+        {
+          "type": "fix",
+          "typeLabel": "Correction",
+          "scope": "powerpoint",
+          "description": "rétablit les accents et détaille l'exercice du masque des diapositives",
+          "breaking": false,
+          "hash": "11dc1a9"
+        },
+        {
+          "type": "fix",
+          "typeLabel": "Correction",
+          "scope": "exercices",
+          "description": "range les sujets ASCA Word dans Word et complète les exercices Excel",
+          "breaking": false,
+          "hash": "8bb4275"
+        },
+        {
+          "type": "feat",
+          "typeLabel": "Fonctionnalite",
+          "scope": "admin",
+          "description": "ajoute le tableau de contrôle des niveaux de difficulté",
+          "breaking": false,
+          "hash": "2905d88"
+        },
+        {
+          "type": "fix",
+          "typeLabel": "Correction",
+          "scope": "excel",
+          "description": "explique figer/libérer les volets dans l'exercice 3 et remet les images dans l'ordre",
+          "breaking": false,
+          "hash": "792c055"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "1.56.0",
+          "breaking": false,
+          "hash": "a50434c"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "0.1.81",
+          "breaking": false,
+          "hash": "569c3ea"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "1.21.0",
+          "breaking": false,
+          "hash": "c4f8f41"
+        }
+      ],
+      "counts": {
+        "feat": 1,
+        "fix": 6,
+        "perf": 0,
+        "refactor": 0,
+        "docs": 0,
+        "test": 0,
+        "chore": 4,
+        "build": 0,
+        "ci": 0,
+        "style": 0,
+        "revert": 0,
+        "other": 0,
+        "breaking": 0,
+        "total": 11
+      }
+    },
     {
       "version": "1.28.0",
       "tag": "word-v1.28.0",
