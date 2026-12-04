@@ -469,8 +469,8 @@ class AtelierView {
       "Pas d'image de résultat sur la source.",
     );
     this.#renderExerciseTabs(vm.visuals.tabs || []);
-    this.#syncImagesGridLayout();
     this.#renderExtraImages(vm.visuals.extraImages || []);
+    this.#syncImagesGridLayout();
     this.imageViewer.refreshDetachedViewer();
 
     this.exercisePrevBtn.disabled = !vm.prevId;
@@ -873,6 +873,13 @@ class AtelierView {
     }
     if (visibleCards.length === 1) {
       visibleCards[0].classList.add("single-image-card");
+    }
+
+    // Aucun visuel (ni énoncé, ni résultat, ni image illustrative) : la carte « Aperçu » est masquée.
+    const previewCard = this.exerciseImagesGrid.closest(".card");
+    if (previewCard) {
+      const hasExtra = Boolean(this.exerciseExtraWrap && this.exerciseExtraWrap.style.display !== "none");
+      previewCard.style.display = visibleCards.length > 0 || hasExtra ? "" : "none";
     }
   }
 
