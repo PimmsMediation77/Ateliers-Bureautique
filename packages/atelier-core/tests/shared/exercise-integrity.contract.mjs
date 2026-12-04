@@ -105,7 +105,19 @@ function localPathExists(appRoot, relativeUrl) {
  * Toute nouvelle entrée doit être justifiée ; l'objectif est de réduire cette liste.
  */
 const KNOWN_MISSING_RESULT_VISUALS = {
-  word: new Set(["ex-126", "ex-149"]),
+  // ex-171 : la page source (codes Alt de la table des caractères) n'a aucune image.
+  word: new Set(["ex-126", "ex-149", "ex-171"]),
+  excel: new Set(),
+  powerpoint: new Set(),
+};
+
+/**
+ * Exercices dont la source ne fournit que l'énoncé (pages du sujet, annexes), sans rendu attendu.
+ * Ils doivent afficher au moins une image d'énoncé et aucune image de résultat.
+ */
+const KNOWN_ENONCE_ONLY_VISUALS = {
+  // ex-214 à ex-221 : sujets d'examen ASCA UL11 (Word), clic-formation ne publie pas de corrigé.
+  word: new Set(["ex-214", "ex-215", "ex-216", "ex-217", "ex-218", "ex-219", "ex-220", "ex-221"]),
   excel: new Set(),
   powerpoint: new Set(),
 };
@@ -124,6 +136,7 @@ export async function registerExerciseIntegrityContractTests({
   const createModel = await createConfiguredModelFactory({ appRoot, modelGlobalName });
   const model = createModel(raw);
   const knownMissing = KNOWN_MISSING_RESULT_VISUALS[appKey] || new Set();
+  const enonceOnly = KNOWN_ENONCE_ONLY_VISUALS[appKey] || new Set();
   const seenIds = new Set();
   const seenIndexes = new Set();
 
@@ -188,7 +201,14 @@ export async function registerExerciseIntegrityContractTests({
         }
       }
 
-      if (declaredEnonce.length > 0 && declaredResultat.length === 0) {
+      if (enonceOnly.has(exerciseId)) {
+        assert.ok(displayedEnonce.length > 0, "exercice « énoncé seul » sans image d'énoncé affichée");
+        assert.equal(
+          displayedResult.length,
+          0,
+          "exercice « énoncé seul » mais un rendu attendu existe : retirer de la liste",
+        );
+      } else if (declaredEnonce.length > 0 && declaredResultat.length === 0) {
         assert.ok(
           displayedResult.length > 0 || displayedEnonce.length > 0,
           "imageEnonce unique doit produire un visuel (resultat ou enonce)",
@@ -208,7 +228,9 @@ export async function registerExerciseIntegrityContractTests({
       }
 
       const hasAnyDeclaredVisual = collectDeclaredVisualUrls(rawExercise).length > 0;
-      if (!knownMissing.has(exerciseId)) {
+      if (enonceOnly.has(exerciseId)) {
+        // Vérifié plus haut : au moins une image d'énoncé, aucune image de résultat.
+      } else if (!knownMissing.has(exerciseId)) {
         assert.ok(
           displayedResult.length > 0 || hasAnyDeclaredVisual === false,
           "rendu attendu manquant alors qu'un visuel est declare",

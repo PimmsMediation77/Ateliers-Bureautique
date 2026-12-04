@@ -2,8 +2,8 @@
   "generatedAt": "2026-06-18T10:46:04.469Z",
   "source": "clic_formation_word_complet.md + live scrape",
   "totals": {
-    "exercises": 213,
-    "modules": 31
+    "exercises": 220,
+    "modules": 32
   },
   "modules": [
     {
@@ -284,6 +284,15 @@
       "sectionOrder": 3,
       "orderInSection": 32,
       "exerciseCount": 3
+    },
+    {
+      "id": "m33",
+      "name": "📝 Sujets d'examen ASCA",
+      "cleanName": "Sujets d'examen ASCA",
+      "section": "complets",
+      "sectionOrder": 3,
+      "orderInSection": 33,
+      "exerciseCount": 8
     }
   ],
   "exercises": [
@@ -8641,33 +8650,37 @@
       "moduleNameClean": "Trucs et astuces",
       "moduleSlug": "trucs-et-astuces",
       "num": 3,
-      "title": "Raccourci table des caractères",
+      "title": "Raccourcis clavier de la table des caractères",
       "pageUrl": "https://www.clic-formation.net/31-trucs/exercice-3-raccourci-table-des-caracteres.html",
       "level": 2,
       "levelLabel": "🟡 Intermédiaire ⭐⭐",
       "workFileUrl": null,
-      "imageEnonce": "data/assets/word/avance-28-trucs-et-astuces/word-ex-003-image-enonce.webp",
+      "imageEnonce": null,
       "imageResultat": null,
-      "description": "L'objectif est de découvrir comment sortir rapidement des caractères qui ne sont pas sur le clavier",
-      "consignes": [],
+      "description": "Tapez au clavier des caractères absents des touches (fractions, ©, œ, majuscules accentuées) grâce aux codes Alt.",
+      "consignes": [
+        "Nouveau document : ouvrez Word et créez un document vierge.",
+        "Pavé numérique : vérifiez que le voyant Verr Num (Num Lock) est allumé ; sinon, appuyez une fois sur la touche Verr Num.",
+        "Taper un code : maintenez la touche Alt (à gauche de la barre d'espace), tapez le code sur le pavé numérique (les chiffres à droite du clavier, pas ceux du haut), puis relâchez Alt : le caractère apparaît.",
+        "Fractions : ¾ = Alt+0190, ½ = Alt+0189, ¼ = Alt+0188.",
+        "Symboles : ‰ (pour mille) = Alt+0137, © (copyright) = Alt+0169, ® (marque déposée) = Alt+0174.",
+        "Pictogrammes : ☺ (smiley) = Alt+1, ♂ (homme) = Alt+11, ♀ (femme) = Alt+12.",
+        "Lettre œ : œ (comme dans « cœur ») = Alt+0156, Œ majuscule = Alt+0140.",
+        "E majuscules accentués : È (accent grave) = Alt+0200, É (accent aigu) = Alt+0201, Ê (accent circonflexe) = Alt+0202, Ë (tréma) = Alt+0203.",
+        "A majuscules accentués : À (accent grave) = Alt+0192, Á (accent aigu) = Alt+0193, Â (accent circonflexe) = Alt+0194.",
+        "Sans pavé numérique : sur un portable sans pavé, passez par « Insertion » > « Symbole » > « Autres symboles », choisissez le caractère puis cliquez sur « Insérer »."
+      ],
       "instructions": [
-        "Fraction trois quarts ¾ [Alt+0190].",
-        "Fraction un demi ½ [Alt+0189].",
-        "Fraction un quart ¼ [Alt+0188].",
-        "Smiley blanc ☺ [Alt+1].",
-        "Pour mille ‰ [Alt+0137].",
-        "Homme ♂ [Alt+11].",
-        "Femme ♀ [Alt+12].",
-        "Copyright © [Alt+0169].",
-        "Registered trademark ® [Alt+0174].",
-        "E dans l'oÅ“ [Alt+0156].",
-        "E accent grave È [Alt+0200].",
-        "E accent aigu É [Alt+0201].",
-        "E accent aigu Ê [Alt+0202].",
-        "E accent aigu Ë [Alt+0203].",
-        "A accent circonflexe ? [Alt+0194].",
-        "A accent aigu Á [Alt+0193].",
-        "A accent aigu À [Alt+0192]."
+        "Nouveau document : ouvrez Word et créez un document vierge.",
+        "Pavé numérique : vérifiez que le voyant Verr Num (Num Lock) est allumé ; sinon, appuyez une fois sur la touche Verr Num.",
+        "Taper un code : maintenez la touche Alt (à gauche de la barre d'espace), tapez le code sur le pavé numérique (les chiffres à droite du clavier, pas ceux du haut), puis relâchez Alt : le caractère apparaît.",
+        "Fractions : ¾ = Alt+0190, ½ = Alt+0189, ¼ = Alt+0188.",
+        "Symboles : ‰ (pour mille) = Alt+0137, © (copyright) = Alt+0169, ® (marque déposée) = Alt+0174.",
+        "Pictogrammes : ☺ (smiley) = Alt+1, ♂ (homme) = Alt+11, ♀ (femme) = Alt+12.",
+        "Lettre œ : œ (comme dans « cœur ») = Alt+0156, Œ majuscule = Alt+0140.",
+        "E majuscules accentués : È (accent grave) = Alt+0200, É (accent aigu) = Alt+0201, Ê (accent circonflexe) = Alt+0202, Ë (tréma) = Alt+0203.",
+        "A majuscules accentués : À (accent grave) = Alt+0192, Á (accent aigu) = Alt+0193, Â (accent circonflexe) = Alt+0194.",
+        "Sans pavé numérique : sur un portable sans pavé, passez par « Insertion » > « Symbole » > « Autres symboles », choisissez le caractère puis cliquez sur « Insérer »."
       ],
       "scrape": {
         "ok": true,
@@ -8676,11 +8689,9 @@
         "nextUrl": null,
         "extraImages": [],
         "enonceImages": [],
-        "resultImages": [
-          "data/assets/word/avance-28-trucs-et-astuces/word-ex-003-image-enonce.webp"
-        ]
+        "resultImages": []
       },
-      "preamble": "",
+      "preamble": "Certains caractères n'existent pas sur les touches du clavier : fractions, symbole ©, « œ », majuscules accentuées comme « É » ou « À ». Plutôt que de les chercher dans « Insertion » > « Symbole », vous pouvez les taper directement : maintenez la touche Alt enfoncée et tapez un code sur le pavé numérique. C'est très pratique pour écrire correctement « École » ou « Œuvre ».",
       "criteria": [],
       "originalConsignes": [],
       "originalInstructions": [
@@ -10741,6 +10752,720 @@
         "L'insertion d'images.",
         "L'insertion de tableau."
       ]
+    },
+    {
+      "id": "ex-214",
+      "globalIndex": 214,
+      "section": "complets",
+      "moduleId": "m33",
+      "moduleName": "📝 Sujets d'examen ASCA",
+      "moduleNameClean": "Sujets d'examen ASCA",
+      "moduleSlug": "sujets-examen-asca",
+      "num": 1,
+      "title": "Cas Wi-Tool",
+      "pageUrl": "https://www.clic-formation.net/exercices-asca-ul11-word/wi-tool.html",
+      "level": 2,
+      "levelLabel": "🟡 Intermédiaire ⭐⭐",
+      "workFileUrl": "data/assets/word/complets-33-sujets-asca/word-ex-001.docx",
+      "downloadUrl": "data/assets/word/complets-33-sujets-asca/word-ex-001-sujet.pdf",
+      "downloadLabel": "Télécharger le sujet (PDF)",
+      "imageEnonce": "data/assets/word/complets-33-sujets-asca/word-ex-001-scrape-resultat-1.gif",
+      "imageResultat": null,
+      "description": "Mettez en page l'offre de référencement de sites de la société Wi-Tool, suivie de sa grille de tarifs.",
+      "consignes": [
+        "Fichier de travail : téléchargez le fichier Word, il contient le texte à mettre en page. Téléchargez aussi le sujet PDF pour lire les consignes et les annexes.",
+        "Titres : mettez en valeur les titres entre crochets du brouillon (« Vous êtes le meilleur, montrez-le ! », « Faites référencer votre site ! », « Nos offres », « Nos engagements », « Nos tarifs ») avec une même présentation.",
+        "Mots soulignés : mettez en valeur les passages soulignés dans le brouillon (83 %, Wi-Tool.fr, « sans engagement de votre part », « en première page de Wi-Tool.fr en moins de 30 jours »).",
+        "Documents envoyés : présentez les deux documents reçus par mail (« 1 dossier détaillant… » et « 1 devis personnalisé… ») en énumération, un par ligne.",
+        "Nos offres : sous le titre « Nos offres », recopiez la liste des quatre packs de l'annexe 2 (Découverte, Conquête, Trafic, Présence) avec leur description, sous forme de liste à puces.",
+        "Nos engagements : centrez le paragraphe de « Nos engagements ».",
+        "Note de renvoi : transformez le renvoi (1) en note de bas de page (Références > Insérer une note de bas de page) pour qu'il s'affiche en bas de la page 1, en écrivant bien « Wi-Tool.fr ».",
+        "Page des tarifs : insérez un saut de page (Ctrl + Entrée) pour que « Nos tarifs », le tableau et la mention CNIL s'impriment sur la 2e page.",
+        "Tableau des tarifs : présentez le tableau à trois colonnes (missions de référencement, prix HT, prix TTC) avec une ligne de titre mise en valeur.",
+        "Vérification : affichez l'aperçu avant impression et vérifiez que l'offre tient en page 1 et les tarifs en page 2."
+      ],
+      "instructions": [
+        "Fichier de travail : téléchargez le fichier Word, il contient le texte à mettre en page. Téléchargez aussi le sujet PDF pour lire les consignes et les annexes.",
+        "Titres : mettez en valeur les titres entre crochets du brouillon (« Vous êtes le meilleur, montrez-le ! », « Faites référencer votre site ! », « Nos offres », « Nos engagements », « Nos tarifs ») avec une même présentation.",
+        "Mots soulignés : mettez en valeur les passages soulignés dans le brouillon (83 %, Wi-Tool.fr, « sans engagement de votre part », « en première page de Wi-Tool.fr en moins de 30 jours »).",
+        "Documents envoyés : présentez les deux documents reçus par mail (« 1 dossier détaillant… » et « 1 devis personnalisé… ») en énumération, un par ligne.",
+        "Nos offres : sous le titre « Nos offres », recopiez la liste des quatre packs de l'annexe 2 (Découverte, Conquête, Trafic, Présence) avec leur description, sous forme de liste à puces.",
+        "Nos engagements : centrez le paragraphe de « Nos engagements ».",
+        "Note de renvoi : transformez le renvoi (1) en note de bas de page (Références > Insérer une note de bas de page) pour qu'il s'affiche en bas de la page 1, en écrivant bien « Wi-Tool.fr ».",
+        "Page des tarifs : insérez un saut de page (Ctrl + Entrée) pour que « Nos tarifs », le tableau et la mention CNIL s'impriment sur la 2e page.",
+        "Tableau des tarifs : présentez le tableau à trois colonnes (missions de référencement, prix HT, prix TTC) avec une ligne de titre mise en valeur.",
+        "Vérification : affichez l'aperçu avant impression et vérifiez que l'offre tient en page 1 et les tarifs en page 2."
+      ],
+      "scrape": {
+        "ok": true,
+        "url": "https://www.clic-formation.net/exercices-asca-ul11-word/wi-tool.html",
+        "prevUrl": null,
+        "nextUrl": null,
+        "enonceImages": [
+          {
+            "src": "data/assets/word/complets-33-sujets-asca/word-ex-001-scrape-resultat-1.gif",
+            "caption": "Annexe 1 : exposé de la situation et brouillon annoté du texte de l'offre."
+          },
+          {
+            "src": "data/assets/word/complets-33-sujets-asca/word-ex-001-scrape-resultat-2.gif",
+            "caption": "Annexe 2 : brouillon des offres, du tableau des tarifs et du renvoi à placer en bas de page 1."
+          }
+        ],
+        "resultImages": [],
+        "extraImages": []
+      },
+      "preamble": "La société Wi-Tool, prestataire de services informatiques, a pour activité prioritaire le référencement de sites. Elle va proposer des offres d'essai, par courrier électronique, à des entreprises qui possèdent un site internet. Vous êtes chargé(e) de mettre en page le texte de présentation de l'offre (brouillon en annexe 1), suivi des tarifs (brouillon en annexe 2). Le tout forme un seul fichier, mais les tarifs doivent s'imprimer sur une 2e page ; le formulaire cité dans le texte n'est pas à présenter. Sujet d'examen ASCA prévu pour 1 heure : le sujet PDF complet (situation, travail à faire et annexes) est à télécharger.",
+      "criteria": [],
+      "originalConsignes": [
+        "Vous pouvez télécharger au format PDF, l'original du sujet ASCA pour l'imprimer. L'exercice est à faire en 1 heure. Condition complète ici.",
+        "Si vous ne faites que la mise en page, vous pouvez télécharger la version DOCX pour éviter de saisir le texte.",
+        "Exposé de la situation.",
+        "La société Wi-Tool.",
+        "prestataire de services informatiques.",
+        "a pour activité prioritaire le référencement de sites.",
+        "Des offres d'essai vont être proposées.",
+        "par courrier électronique.",
+        "à des entreprises possédant des sites internet.",
+        "Vous êtes chargé-e de mettre en page le texte de présentation de l'offre (brouillon en annexe 1) suivi des tarifs (brouillon en annexe 2).",
+        "L'ensemble du document constitue un seul fichier, puisqu'il sera diffusé par courrier électronique. Toutefois, pour permettre le contrôle de votre production, vous demanderez l'impression des tarifs sur une 2ᵉ page.",
+        "Vous respecterez les consignes de travail portées sur les documents. NB : le formulaire auquel il est fait référence dans le texte, n'est pas à présenter."
+      ],
+      "originalInstructions": [
+        "Vous pouvez télécharger au format PDF, l'original du sujet ASCA pour l'imprimer. L'exercice est à faire en 1 heure. Condition complète ici.",
+        "Si vous ne faites que la mise en page, vous pouvez télécharger la version DOCX pour éviter de saisir le texte.",
+        "Exposé de la situation.",
+        "La société Wi-Tool.",
+        "prestataire de services informatiques.",
+        "a pour activité prioritaire le référencement de sites.",
+        "Des offres d'essai vont être proposées.",
+        "par courrier électronique.",
+        "à des entreprises possédant des sites internet.",
+        "Vous êtes chargé-e de mettre en page le texte de présentation de l'offre (brouillon en annexe 1) suivi des tarifs (brouillon en annexe 2).",
+        "L'ensemble du document constitue un seul fichier, puisqu'il sera diffusé par courrier électronique. Toutefois, pour permettre le contrôle de votre production, vous demanderez l'impression des tarifs sur une 2ᵉ page.",
+        "Vous respecterez les consignes de travail portées sur les documents. NB : le formulaire auquel il est fait référence dans le texte, n'est pas à présenter."
+      ],
+      "imageEnonceCaption": null,
+      "imageResultatCaption": null,
+      "extraImages": []
+    },
+    {
+      "id": "ex-215",
+      "globalIndex": 215,
+      "section": "complets",
+      "moduleId": "m33",
+      "moduleName": "📝 Sujets d'examen ASCA",
+      "moduleNameClean": "Sujets d'examen ASCA",
+      "moduleSlug": "sujets-examen-asca",
+      "num": 2,
+      "title": "Cas Electra",
+      "pageUrl": "https://www.clic-formation.net/exercices-asca-ul11-word/electra.html",
+      "level": 2,
+      "levelLabel": "🟡 Intermédiaire ⭐⭐",
+      "workFileUrl": null,
+      "downloadUrl": "data/assets/word/complets-33-sujets-asca/word-ex-002-sujet.pdf",
+      "downloadLabel": "Télécharger le sujet (PDF)",
+      "imageEnonce": "data/assets/word/complets-33-sujets-asca/word-ex-002-image-enonce.gif",
+      "imageResultat": null,
+      "description": "Mettez en page un document de présentation avec bulletin-réponse détachable et sa lettre d'accompagnement pour la société Electra.",
+      "consignes": [
+        "Nouveau document : ouvrez Word, créez un document vierge et saisissez le texte des annexes du sujet PDF.",
+        "Titre du document : saisissez « Visa pour un achat sécurisé » en gras, puis le paragraphe d'introduction et le bandeau « Les 8 \"plus\" des appareils Electra » (le 5 est corrigé en 8) en blanc sur fond noir.",
+        "Liste des 8 plus : numérotez les huit avantages dans l'ordre corrigé à la main (dont « Technologie de pointe… » en 1, « Garantie pièces, main-d'œuvre et déplacement pendant 10 ans » en 7 et « Respect de votre facture d'électricité » en 8), avec une case cochée alignée à droite par une tabulation.",
+        "Bulletin détachable : séparez le bulletin par une ligne pointillée avec des ciseaux (symbole), titrez « Demande du guide gratuit » en gras et réduisez la taille de « (À remplir et à retourner à l'aide de l'enveloppe jointe) ».",
+        "Choix d'installation : saisissez « OUI, je souhaite recevoir… le guide » (titre du guide dans la même police que la lettre), puis les cases Convecteur, Chauffage central au gaz, Autre : préciser / Accumulateur, Chauffage central au fioul sur deux colonnes.",
+        "Coordonnées : ajoutez Nom, Prénom, Adresse (sur 2 lignes), Code postal et Ville avec des pointillés de tabulation, puis le logo texte Electra en bas.",
+        "En-tête de la lettre : respectez la disposition et la police de l'en-tête Electra (adresse à gauche, téléphone, télécopie et courriel à droite), puis « Strasbourg, le » suivi de la date du jour.",
+        "Encadré trait double : encadrez d'un trait double « Recevez GRATUITEMENT et SANS ENGAGEMENT le nouveau guide \"Voici pourquoi vous réussirez votre confort\" », titre du guide dans la même police que dans le bulletin.",
+        "Corps de la lettre : ajoutez « Permettez-moi de vous poser deux questions : », présentez les deux questions en énumération et, à l'emplacement (1), reprenez les points 1, 3, 4, 6, 7 et 8 du bulletin précédés d'une puce.",
+        "Fin de lettre : terminez par la formule de politesse, la signature (Thierry Leguen, Directeur) et « PJ : bulletin-réponse », puis vérifiez que chaque document tient sur une page A4."
+      ],
+      "instructions": [
+        "Nouveau document : ouvrez Word, créez un document vierge et saisissez le texte des annexes du sujet PDF.",
+        "Titre du document : saisissez « Visa pour un achat sécurisé » en gras, puis le paragraphe d'introduction et le bandeau « Les 8 \"plus\" des appareils Electra » (le 5 est corrigé en 8) en blanc sur fond noir.",
+        "Liste des 8 plus : numérotez les huit avantages dans l'ordre corrigé à la main (dont « Technologie de pointe… » en 1, « Garantie pièces, main-d'œuvre et déplacement pendant 10 ans » en 7 et « Respect de votre facture d'électricité » en 8), avec une case cochée alignée à droite par une tabulation.",
+        "Bulletin détachable : séparez le bulletin par une ligne pointillée avec des ciseaux (symbole), titrez « Demande du guide gratuit » en gras et réduisez la taille de « (À remplir et à retourner à l'aide de l'enveloppe jointe) ».",
+        "Choix d'installation : saisissez « OUI, je souhaite recevoir… le guide » (titre du guide dans la même police que la lettre), puis les cases Convecteur, Chauffage central au gaz, Autre : préciser / Accumulateur, Chauffage central au fioul sur deux colonnes.",
+        "Coordonnées : ajoutez Nom, Prénom, Adresse (sur 2 lignes), Code postal et Ville avec des pointillés de tabulation, puis le logo texte Electra en bas.",
+        "En-tête de la lettre : respectez la disposition et la police de l'en-tête Electra (adresse à gauche, téléphone, télécopie et courriel à droite), puis « Strasbourg, le » suivi de la date du jour.",
+        "Encadré trait double : encadrez d'un trait double « Recevez GRATUITEMENT et SANS ENGAGEMENT le nouveau guide \"Voici pourquoi vous réussirez votre confort\" », titre du guide dans la même police que dans le bulletin.",
+        "Corps de la lettre : ajoutez « Permettez-moi de vous poser deux questions : », présentez les deux questions en énumération et, à l'emplacement (1), reprenez les points 1, 3, 4, 6, 7 et 8 du bulletin précédés d'une puce.",
+        "Fin de lettre : terminez par la formule de politesse, la signature (Thierry Leguen, Directeur) et « PJ : bulletin-réponse », puis vérifiez que chaque document tient sur une page A4."
+      ],
+      "scrape": {
+        "ok": true,
+        "url": "https://www.clic-formation.net/exercices-asca-ul11-word/electra.html",
+        "prevUrl": null,
+        "nextUrl": null,
+        "enonceImages": [
+          {
+            "src": "data/assets/word/complets-33-sujets-asca/word-ex-002-image-enonce.gif",
+            "caption": "Annexes 1 et 2 : brouillons annotés du document avec bulletin-réponse et de la lettre d'accompagnement."
+          }
+        ],
+        "resultImages": [],
+        "extraImages": []
+      },
+      "preamble": "La société Electra fabrique et commercialise des appareils de chauffage électrique. Son directeur, Thierry Leguen, a préparé une information destinée à une clientèle potentielle, qui propose l'envoi d'un guide. Vous réalisez deux documents : le document présentant les caractéristiques des appareils, complété d'un bulletin-réponse détachable (annexe 1), et la lettre d'accompagnement (brouillon en annexe 2). Chaque document doit tenir sur une page A4. Sujet d'examen ASCA prévu pour 1 heure : le sujet PDF complet (situation, travail à faire et annexes) est à télécharger.",
+      "criteria": [],
+      "originalConsignes": [
+        "Vous pouvez télécharger au format PDF, l'original du sujet ASCA pour l'imprimer. L'exercice est à faire en 1 heure. Condition complète ici.",
+        "Exposé de la situation.",
+        "La société Electra fabrique et commercialise des appareils de chauffage électrique.",
+        "Le directeur.",
+        "Thierry Leguen.",
+        "a préparé une information destinée à une clientèle potentielle et proposant l'envoi d'un guide.",
+        "Il vous remet :.",
+        "✓ un document précisant les caractéristiques des appareils, complété d'un bulletin-réponse détachable (annexe 1).",
+        "✓ la lettre d'accompagnement qui sera adressée aux clients potentiels (brouillon en annexe 2).",
+        "Vous réalisez les deux documents en respectant les consignes de travail indiquées.",
+        "Chaque document doit tenir sur une page (format A4)."
+      ],
+      "originalInstructions": [
+        "Vous pouvez télécharger au format PDF, l'original du sujet ASCA pour l'imprimer. L'exercice est à faire en 1 heure. Condition complète ici.",
+        "Exposé de la situation.",
+        "La société Electra fabrique et commercialise des appareils de chauffage électrique.",
+        "Le directeur.",
+        "Thierry Leguen.",
+        "a préparé une information destinée à une clientèle potentielle et proposant l'envoi d'un guide.",
+        "Il vous remet :.",
+        "✓ un document précisant les caractéristiques des appareils, complété d'un bulletin-réponse détachable (annexe 1).",
+        "✓ la lettre d'accompagnement qui sera adressée aux clients potentiels (brouillon en annexe 2).",
+        "Vous réalisez les deux documents en respectant les consignes de travail indiquées.",
+        "Chaque document doit tenir sur une page (format A4)."
+      ],
+      "imageEnonceCaption": null,
+      "imageResultatCaption": null,
+      "extraImages": []
+    },
+    {
+      "id": "ex-216",
+      "globalIndex": 216,
+      "section": "complets",
+      "moduleId": "m33",
+      "moduleName": "📝 Sujets d'examen ASCA",
+      "moduleNameClean": "Sujets d'examen ASCA",
+      "moduleSlug": "sujets-examen-asca",
+      "num": 3,
+      "title": "Cas Cité des concerts",
+      "pageUrl": "https://www.clic-formation.net/exercices-asca-ul11-word/cas-cite-des-concerts.html",
+      "level": 2,
+      "levelLabel": "🟡 Intermédiaire ⭐⭐",
+      "workFileUrl": null,
+      "downloadUrl": "data/assets/word/complets-33-sujets-asca/word-ex-003-sujet.pdf",
+      "downloadLabel": "Télécharger le sujet (PDF)",
+      "imageEnonce": "data/assets/word/complets-33-sujets-asca/word-ex-003-image-enonce.gif",
+      "imageResultat": null,
+      "description": "Mettez en page le document des avantages et tarifs du parcours Concerts (A4) et l'imprimé de demande de programme (A5) de la Cité des Concerts et Spectacles.",
+      "consignes": [
+        "Nouveau document : ouvrez Word, créez un document vierge et saisissez le texte des annexes du sujet PDF.",
+        "Titres : saisissez « Cité des concerts et spectacles », puis encadrez le titre « PARCOURS CONCERTS ».",
+        "Texte justifié : justifiez le texte de présentation et soulignez les mots repérés dans le brouillon (simultanément, 30 % de réduction, tout au long de la saison, de votre choix).",
+        "Phrase d'accroche : ajoutez et mettez en valeur « 5 concerts minimum = 30 % de réduction », suivie de l'appel de note 1.",
+        "Pourcentages : dégagez tous les pourcentages de la liste des avantages (retrait ou tabulation) et écrivez-les en gras avec une police plus grande ; mettez en gras les mots entourés.",
+        "Revue trimestrielle : écrivez la phrase « Envoi gratuit de la revue trimestrielle Cité Concerts à votre domicile » en italique et en gras.",
+        "Tableau des tarifs : sous le titre « Tarif 2009 », insérez le tableau de l'annexe 2 (plein tarif, tarifs -20 %, -30 % et -50 % pour les tarifs A à D, en 1re et 2e catégorie).",
+        "Note de renvoi : placez « Les réductions ne s'appliquent pas au tarif de la 2e catégorie » en note de bas de page (appel 1), en taille réduite.",
+        "Imprimé A5 : sur une nouvelle section au format A5 (Mise en page > Taille), saisissez l'adresse de la Cité, le titre « Demande du programme 2009-2010 » et les deux cases (programme par courriel avec adresse e-mail, ou par courrier postal avec nom, prénom, adresse, code postal et ville).",
+        "Personne amie : ajoutez le paragraphe « Les coordonnées d'une personne amie… » et reprenez dessous le bloc « adresse postale » par un copier-coller."
+      ],
+      "instructions": [
+        "Nouveau document : ouvrez Word, créez un document vierge et saisissez le texte des annexes du sujet PDF.",
+        "Titres : saisissez « Cité des concerts et spectacles », puis encadrez le titre « PARCOURS CONCERTS ».",
+        "Texte justifié : justifiez le texte de présentation et soulignez les mots repérés dans le brouillon (simultanément, 30 % de réduction, tout au long de la saison, de votre choix).",
+        "Phrase d'accroche : ajoutez et mettez en valeur « 5 concerts minimum = 30 % de réduction », suivie de l'appel de note 1.",
+        "Pourcentages : dégagez tous les pourcentages de la liste des avantages (retrait ou tabulation) et écrivez-les en gras avec une police plus grande ; mettez en gras les mots entourés.",
+        "Revue trimestrielle : écrivez la phrase « Envoi gratuit de la revue trimestrielle Cité Concerts à votre domicile » en italique et en gras.",
+        "Tableau des tarifs : sous le titre « Tarif 2009 », insérez le tableau de l'annexe 2 (plein tarif, tarifs -20 %, -30 % et -50 % pour les tarifs A à D, en 1re et 2e catégorie).",
+        "Note de renvoi : placez « Les réductions ne s'appliquent pas au tarif de la 2e catégorie » en note de bas de page (appel 1), en taille réduite.",
+        "Imprimé A5 : sur une nouvelle section au format A5 (Mise en page > Taille), saisissez l'adresse de la Cité, le titre « Demande du programme 2009-2010 » et les deux cases (programme par courriel avec adresse e-mail, ou par courrier postal avec nom, prénom, adresse, code postal et ville).",
+        "Personne amie : ajoutez le paragraphe « Les coordonnées d'une personne amie… » et reprenez dessous le bloc « adresse postale » par un copier-coller."
+      ],
+      "scrape": {
+        "ok": true,
+        "url": "https://www.clic-formation.net/exercices-asca-ul11-word/cas-cite-des-concerts.html",
+        "prevUrl": null,
+        "nextUrl": null,
+        "enonceImages": [
+          {
+            "src": "data/assets/word/complets-33-sujets-asca/word-ex-003-image-enonce.gif",
+            "caption": "Annexes 1, 2 et 3 : brouillon annoté du parcours Concerts, tableau des tarifs et brouillon de l'imprimé."
+          }
+        ],
+        "resultImages": [],
+        "extraImages": []
+      },
+      "preamble": "La Cité des Concerts et Spectacles propose diverses formules : parcours Concerts, activités Jeunes, activités Adultes, avec différentes formules d'abonnement. Un dépliant présentant l'ensemble des programmes est en cours de réalisation. À partir des annexes 1, 2 et 3, vous présentez le document des avantages et tarifs du parcours Concerts (format A4) et l'imprimé qui permettra d'obtenir le programme 2009-2010 (format A5), en respectant les consignes de travail indiquées. Sujet d'examen ASCA prévu pour 1 heure : le sujet PDF complet (situation, travail à faire et annexes) est à télécharger.",
+      "criteria": [],
+      "originalConsignes": [
+        "le document indiquant les avantages et tarifs correspondant au parcours Concerts (format A4).",
+        "l'imprimé qui permettra d'obtenir le programme 2009-2010 (format A5)."
+      ],
+      "originalInstructions": [
+        "le document indiquant les avantages et tarifs correspondant au parcours Concerts (format A4).",
+        "l'imprimé qui permettra d'obtenir le programme 2009-2010 (format A5)."
+      ],
+      "imageEnonceCaption": null,
+      "imageResultatCaption": null,
+      "extraImages": []
+    },
+    {
+      "id": "ex-217",
+      "globalIndex": 217,
+      "section": "complets",
+      "moduleId": "m33",
+      "moduleName": "📝 Sujets d'examen ASCA",
+      "moduleNameClean": "Sujets d'examen ASCA",
+      "moduleSlug": "sujets-examen-asca",
+      "num": 4,
+      "title": "Cas Union des commerçants",
+      "pageUrl": "https://www.clic-formation.net/exercices-asca-ul11-word/cas-union-des-commercants.html",
+      "level": 2,
+      "levelLabel": "🟡 Intermédiaire ⭐⭐",
+      "workFileUrl": null,
+      "downloadUrl": "data/assets/word/complets-33-sujets-asca/word-ex-004-sujet.pdf",
+      "downloadLabel": "Télécharger le sujet (PDF)",
+      "imageEnonce": "data/assets/word/complets-33-sujets-asca/word-ex-004-image-enonce.gif",
+      "imageResultat": null,
+      "description": "Mettez en page le programme des animations de Pâques et le bulletin de participation de l'Union des Commerçants et Artisans.",
+      "consignes": [
+        "Nouveau document : ouvrez Word, créez un document vierge et saisissez le texte des annexes du sujet PDF.",
+        "Police fantaisie : utilisez pour tout le document une police fantaisie qui reste lisible, et un interligne simple pour le corps du texte.",
+        "Titre du programme : présentez « Saveurs de Pâques », « du 26 au 28 mars 2010 » et « Sur le thème du chocolat : animations et dégustations chez vos commerçants et sur le marché ».",
+        "Texte justifié : justifiez le paragraphe d'introduction.",
+        "Liste des animations : disposez les animations en énumération avec une puce choisie dans les caractères spéciaux (par exemple ☺) et mettez en valeur les textes soulignés.",
+        "Tirages au sort : conservez la mise en valeur du paragraphe « Participez également à l'un des tirages au sort… » (texte blanc sur fond noir).",
+        "Cadre lieu et horaire : encadrez « N'oubliez pas de noter ici le lieu et l'horaire du tirage… » avec les lignes « Lieu du tirage » et « Horaire retenu pour le tirage ».",
+        "Titre du bulletin : disposez « Participez aux tirages au sort pour gagner des paniers gourmands et des bons d'achat chez vos commerçants » sur 3 lignes, en caractères plus grands, dans la même police que le programme.",
+        "Liste des tirages : disposez les lieux et horaires en énumération avec des puces (horaires corrigés : 10 h, 11 h, 12 h) ; mettez la ligne « (le tirage au sort se fera à huis clos…) » en taille réduite et en italique.",
+        "Bulletin de participation : placez le paragraphe « Pour les paniers gourmands… » juste avant le cadre, mettez en valeur la date du 24 mars 2010, puis encadrez « Bulletin de participation » avec Nom, Prénom, E-mail, Téléphone et Adresse complète."
+      ],
+      "instructions": [
+        "Nouveau document : ouvrez Word, créez un document vierge et saisissez le texte des annexes du sujet PDF.",
+        "Police fantaisie : utilisez pour tout le document une police fantaisie qui reste lisible, et un interligne simple pour le corps du texte.",
+        "Titre du programme : présentez « Saveurs de Pâques », « du 26 au 28 mars 2010 » et « Sur le thème du chocolat : animations et dégustations chez vos commerçants et sur le marché ».",
+        "Texte justifié : justifiez le paragraphe d'introduction.",
+        "Liste des animations : disposez les animations en énumération avec une puce choisie dans les caractères spéciaux (par exemple ☺) et mettez en valeur les textes soulignés.",
+        "Tirages au sort : conservez la mise en valeur du paragraphe « Participez également à l'un des tirages au sort… » (texte blanc sur fond noir).",
+        "Cadre lieu et horaire : encadrez « N'oubliez pas de noter ici le lieu et l'horaire du tirage… » avec les lignes « Lieu du tirage » et « Horaire retenu pour le tirage ».",
+        "Titre du bulletin : disposez « Participez aux tirages au sort pour gagner des paniers gourmands et des bons d'achat chez vos commerçants » sur 3 lignes, en caractères plus grands, dans la même police que le programme.",
+        "Liste des tirages : disposez les lieux et horaires en énumération avec des puces (horaires corrigés : 10 h, 11 h, 12 h) ; mettez la ligne « (le tirage au sort se fera à huis clos…) » en taille réduite et en italique.",
+        "Bulletin de participation : placez le paragraphe « Pour les paniers gourmands… » juste avant le cadre, mettez en valeur la date du 24 mars 2010, puis encadrez « Bulletin de participation » avec Nom, Prénom, E-mail, Téléphone et Adresse complète."
+      ],
+      "scrape": {
+        "ok": true,
+        "url": "https://www.clic-formation.net/exercices-asca-ul11-word/cas-union-des-commercants.html",
+        "prevUrl": null,
+        "nextUrl": null,
+        "enonceImages": [
+          {
+            "src": "data/assets/word/complets-33-sujets-asca/word-ex-004-image-enonce.gif",
+            "caption": "Annexe 1 : brouillon annoté du programme « Saveurs de Pâques »."
+          },
+          {
+            "src": "data/assets/word/complets-33-sujets-asca/word-ex-004-scrape-extra-1.gif",
+            "caption": "Annexe 2 : brouillon annoté du bulletin de participation aux tirages au sort."
+          }
+        ],
+        "resultImages": [],
+        "extraImages": []
+      },
+      "preamble": "L'Union des Commerçants et Artisans (UCA) de Bourg-en-Bresse organise plusieurs fois par an des animations commerciales ; la prochaine aura lieu le week-end de Pâques. Des documents vont être déposés dans les boîtes aux lettres des habitants. À partir des annexes 1 et 2, vous présentez le programme des animations et le bulletin de participation (format A4 chacun), en utilisant les moyens graphiques à votre disposition (gras, soulignement, couleur). Sujet d'examen ASCA prévu pour 1 heure : le sujet PDF complet (situation, travail à faire et annexes) est à télécharger.",
+      "criteria": [],
+      "originalConsignes": [
+        "Vous pouvez télécharger au format PDF, l'original du sujet ASCA pour l'imprimer. L'exercice est à faire en 1 heure. Condition complète ici.",
+        "Exposé de la situation.",
+        "L'Union des Commerçants et Artisans (UCA) de la ville de Bourg-en-Bresse organise plusieurs fois par an des animations commerciales. La prochaine aura lieu au printemps prochain, à l'occasion du week-end de Pâques.",
+        "Des documents qui seront déposés dans les boîtes à lettres des habitants, sont en cours de réalisation.",
+        "En vous référant aux annexes 1 et 2, vous présentez :.",
+        "✓ le programme des animations (format A4).",
+        "✓ le bulletin de participation (format A4).",
+        "Vous réalisez les deux documents en respectant les consignes de travail indiquées.",
+        "Vous disposez de tous les moyens graphiques (gras, soulignement, couleur) pour répondre aux mises en valeur demandées.",
+        "Voir le sujet :."
+      ],
+      "originalInstructions": [
+        "Vous pouvez télécharger au format PDF, l'original du sujet ASCA pour l'imprimer. L'exercice est à faire en 1 heure. Condition complète ici.",
+        "Exposé de la situation.",
+        "L'Union des Commerçants et Artisans (UCA) de la ville de Bourg-en-Bresse organise plusieurs fois par an des animations commerciales. La prochaine aura lieu au printemps prochain, à l'occasion du week-end de Pâques.",
+        "Des documents qui seront déposés dans les boîtes à lettres des habitants, sont en cours de réalisation.",
+        "En vous référant aux annexes 1 et 2, vous présentez :.",
+        "✓ le programme des animations (format A4).",
+        "✓ le bulletin de participation (format A4).",
+        "Vous réalisez les deux documents en respectant les consignes de travail indiquées.",
+        "Vous disposez de tous les moyens graphiques (gras, soulignement, couleur) pour répondre aux mises en valeur demandées.",
+        "Voir le sujet :."
+      ],
+      "imageEnonceCaption": null,
+      "imageResultatCaption": null,
+      "extraImages": []
+    },
+    {
+      "id": "ex-218",
+      "globalIndex": 218,
+      "section": "complets",
+      "moduleId": "m33",
+      "moduleName": "📝 Sujets d'examen ASCA",
+      "moduleNameClean": "Sujets d'examen ASCA",
+      "moduleSlug": "sujets-examen-asca",
+      "num": 5,
+      "title": "Cas Novatix",
+      "pageUrl": "https://www.clic-formation.net/exercices-asca-ul11-word/cas-novatix.html",
+      "level": 2,
+      "levelLabel": "🟡 Intermédiaire ⭐⭐",
+      "workFileUrl": null,
+      "downloadUrl": "data/assets/word/complets-33-sujets-asca/word-ex-005-sujet.pdf",
+      "downloadLabel": "Télécharger le sujet (PDF)",
+      "imageEnonce": "data/assets/word/complets-33-sujets-asca/word-ex-005-image-enonce.gif",
+      "imageResultat": null,
+      "description": "Mettez en page la lettre d'information aux adhérents et le bulletin de commande de chèques-cadeau du groupe Novatix.",
+      "consignes": [
+        "Nouveau document : ouvrez Word, créez un document vierge et saisissez le texte des annexes du sujet PDF.",
+        "En-tête : présentez « NOVATIX – Chèques de Table – Chèques Cadeau » dans une police fantaisie mais lisible et, à droite, l'accroche « Les vacances approchent ! Offrez à vos salariés un complément de salaire exonéré de charges sociales ».",
+        "Destinataire et date : saisissez « À l'attention des Responsables des Ressources humaines » et « Toulouse, le » suivi de la date du jour ; utilisez un interligne simple.",
+        "Premier paragraphe : dégagez le premier paragraphe du reste du texte et mettez en valeur « Chèques de Table et Chèques Cadeau ».",
+        "Liste des prestations : présentez les prestations (personnalisation des titres, livraison sécurisée sous 48 h, listes d'émargement et étuis, outils de gestion, site internet) en énumération avec des puces.",
+        "Ordre des paragraphes : intervertissez les paragraphes « Enfin, le programme Nova Club… » et « De plus, Novatix s'engage… », puis justifiez le texte.",
+        "Signature : ajoutez « Je vous invite à prendre contact avec moi pour tout renseignement complémentaire. », « Cordialement, » et la signature de Sonia Lanoun, Attachée commerciale, Direction des Relations et Services clients.",
+        "Bulletin de commande : saisissez « Adhérent n° » (8 chiffres), la rubrique « Option de personnalisation » (message sur 2 lignes, mention « 30 caractères maximum par ligne » en italique et taille réduite) en mettant en valeur les titres de rubrique.",
+        "Tableau de commande : créez le tableau Valeur unitaire en € / Quantité / Montant total en € (10, 15, 20, 30, 50, Total), suivi des lignes « Quantité totale de chèques cadeau » et « Montant total net ».",
+        "Frais de personnalisation : créez le tableau des frais par chèque selon le montant de la commande (moins de 2 000 € : 0,25 € ; de 2 001 à 5 000 € : 0,15 € ; de 5 001 à 10 000 € : 0,10 € ; plus de 10 000 € : offerts), puis Montant total net, Frais et Montant total à payer.",
+        "Paiement : ajoutez les cases « par chèque à l'ordre de Novatix » et « par prélèvement » (mention du relevé d'identité bancaire en italique, taille réduite), puis Date, Signature et Nom du signataire."
+      ],
+      "instructions": [
+        "Nouveau document : ouvrez Word, créez un document vierge et saisissez le texte des annexes du sujet PDF.",
+        "En-tête : présentez « NOVATIX – Chèques de Table – Chèques Cadeau » dans une police fantaisie mais lisible et, à droite, l'accroche « Les vacances approchent ! Offrez à vos salariés un complément de salaire exonéré de charges sociales ».",
+        "Destinataire et date : saisissez « À l'attention des Responsables des Ressources humaines » et « Toulouse, le » suivi de la date du jour ; utilisez un interligne simple.",
+        "Premier paragraphe : dégagez le premier paragraphe du reste du texte et mettez en valeur « Chèques de Table et Chèques Cadeau ».",
+        "Liste des prestations : présentez les prestations (personnalisation des titres, livraison sécurisée sous 48 h, listes d'émargement et étuis, outils de gestion, site internet) en énumération avec des puces.",
+        "Ordre des paragraphes : intervertissez les paragraphes « Enfin, le programme Nova Club… » et « De plus, Novatix s'engage… », puis justifiez le texte.",
+        "Signature : ajoutez « Je vous invite à prendre contact avec moi pour tout renseignement complémentaire. », « Cordialement, » et la signature de Sonia Lanoun, Attachée commerciale, Direction des Relations et Services clients.",
+        "Bulletin de commande : saisissez « Adhérent n° » (8 chiffres), la rubrique « Option de personnalisation » (message sur 2 lignes, mention « 30 caractères maximum par ligne » en italique et taille réduite) en mettant en valeur les titres de rubrique.",
+        "Tableau de commande : créez le tableau Valeur unitaire en € / Quantité / Montant total en € (10, 15, 20, 30, 50, Total), suivi des lignes « Quantité totale de chèques cadeau » et « Montant total net ».",
+        "Frais de personnalisation : créez le tableau des frais par chèque selon le montant de la commande (moins de 2 000 € : 0,25 € ; de 2 001 à 5 000 € : 0,15 € ; de 5 001 à 10 000 € : 0,10 € ; plus de 10 000 € : offerts), puis Montant total net, Frais et Montant total à payer.",
+        "Paiement : ajoutez les cases « par chèque à l'ordre de Novatix » et « par prélèvement » (mention du relevé d'identité bancaire en italique, taille réduite), puis Date, Signature et Nom du signataire."
+      ],
+      "scrape": {
+        "ok": true,
+        "url": "https://www.clic-formation.net/exercices-asca-ul11-word/cas-novatix.html",
+        "prevUrl": null,
+        "nextUrl": null,
+        "enonceImages": [
+          {
+            "src": "data/assets/word/complets-33-sujets-asca/word-ex-005-image-enonce.gif",
+            "caption": "Annexe 1 : brouillon annoté de la lettre d'information aux adhérents."
+          },
+          {
+            "src": "data/assets/word/complets-33-sujets-asca/word-ex-005-scrape-extra-1.gif",
+            "caption": "Annexe 2 : brouillon manuscrit du bulletin de commande de chèques-cadeau."
+          }
+        ],
+        "resultImages": [],
+        "extraImages": []
+      },
+      "preamble": "Le groupe Novatix gère, pour un réseau d'entreprises adhérentes, la diffusion de chèques de table et de chèques-cadeau. Désormais, chaque entreprise aura un interlocuteur unique pour la gestion de son dossier. Pour en informer les adhérents, une lettre leur sera adressée avec une offre « chèques-cadeau ». À partir des annexes 1 et 2, vous présentez la lettre d'information et le bulletin de commande (format A4 chacun). Sujet d'examen ASCA prévu pour 1 heure : le sujet PDF complet (situation, travail à faire et annexes) est à télécharger.",
+      "criteria": [],
+      "originalConsignes": [
+        "Vous pouvez télécharger au format PDF, l'original du sujet ASCA pour l'imprimer. L'exercice est à faire en 1 heure. Condition complète ici.",
+        "Exposé de la situation.",
+        "Le groupe Novatix gère, pour un réseau d'entreprises adhérentes, la diffusion de chèques de table et chèques-cadeau.",
+        "Désormais, chaque entreprise aura un interlocuteur unique qui assurera la gestion de son dossier.",
+        "Afin d'informer les adhérents de cette nouvelle disposition, une lettre leur sera adressée, accompagnée d'une offre \"chèques-cadeau\".",
+        "En vous référant aux annexes 1 et 2, vous présentez :.",
+        "✓ la lettre d'information adressée aux adhérents (format A4);.",
+        "✓ le bulletin de commande de chèques-cadeau. (format A4).",
+        "Vous réalisez les deux documents en respectant les consignes de travail indiquées.",
+        "Vous disposez de tous les moyens graphiques (gras, soulignement, couleur) pour répondre aux mises en valeur demandées.",
+        "Voir le sujet:."
+      ],
+      "originalInstructions": [
+        "Vous pouvez télécharger au format PDF, l'original du sujet ASCA pour l'imprimer. L'exercice est à faire en 1 heure. Condition complète ici.",
+        "Exposé de la situation.",
+        "Le groupe Novatix gère, pour un réseau d'entreprises adhérentes, la diffusion de chèques de table et chèques-cadeau.",
+        "Désormais, chaque entreprise aura un interlocuteur unique qui assurera la gestion de son dossier.",
+        "Afin d'informer les adhérents de cette nouvelle disposition, une lettre leur sera adressée, accompagnée d'une offre \"chèques-cadeau\".",
+        "En vous référant aux annexes 1 et 2, vous présentez :.",
+        "✓ la lettre d'information adressée aux adhérents (format A4);.",
+        "✓ le bulletin de commande de chèques-cadeau. (format A4).",
+        "Vous réalisez les deux documents en respectant les consignes de travail indiquées.",
+        "Vous disposez de tous les moyens graphiques (gras, soulignement, couleur) pour répondre aux mises en valeur demandées.",
+        "Voir le sujet:."
+      ],
+      "imageEnonceCaption": null,
+      "imageResultatCaption": null,
+      "extraImages": []
+    },
+    {
+      "id": "ex-219",
+      "globalIndex": 219,
+      "section": "complets",
+      "moduleId": "m33",
+      "moduleName": "📝 Sujets d'examen ASCA",
+      "moduleNameClean": "Sujets d'examen ASCA",
+      "moduleSlug": "sujets-examen-asca",
+      "num": 6,
+      "title": "Cas Super Print",
+      "pageUrl": "https://www.clic-formation.net/exercices-asca-ul11-word/cas-super-print.html",
+      "level": 2,
+      "levelLabel": "🟡 Intermédiaire ⭐⭐",
+      "workFileUrl": "data/assets/word/complets-33-sujets-asca/word-ex-006.docx",
+      "downloadUrl": "data/assets/word/complets-33-sujets-asca/word-ex-006-sujet.pdf",
+      "downloadLabel": "Télécharger le sujet (PDF)",
+      "imageEnonce": "data/assets/word/complets-33-sujets-asca/word-ex-006-image-enonce.gif",
+      "imageResultat": null,
+      "description": "Mettez en page la lettre d'information et le bulletin de commande d'extension de garantie des photocopieurs SuperPrint.",
+      "consignes": [
+        "Fichier de travail : téléchargez le fichier Word, il contient le texte à mettre en page. Téléchargez aussi le sujet PDF pour lire les consignes et les annexes.",
+        "En-tête et date : reproduisez l'en-tête « SuperPrint France » avec des caractères sensiblement identiques, puis insérez la date.",
+        "Objet et interligne : présentez l'objet « Votre contrat Superprint Color Laser – Échéance : février 2011 » et appliquez un interligne simple.",
+        "Correction (1) : ajoutez « dorénavant » dans la phrase « En effet, si votre matériel nécessite l'intervention… ».",
+        "Niveaux de service : disposez les deux niveaux d'intervention en énumération avec des puces, supprimez « Une » et « au prix de », alignez les prix avec une tabulation et ajoutez l'appel de renvoi 1 après chaque prix.",
+        "Adresse : présentez « soit à votre partenaire ou revendeur habituel, soit directement à l'adresse suivante » en énumération, puis centrez l'adresse SuperPrint France, 75 rue Bossuet – 77100 Meaux.",
+        "Renvoi : placez « Les prix et niveaux de service indiqués sont garantis jusqu'au 30 juin 2011 » en note de bas de page, en taille réduite.",
+        "Bulletin : recopiez l'en-tête et ajoutez le titre « Bulletin de commande pour extension de garantie ».",
+        "Sous-titres : présentez « Matériel objet de la garantie », « Paiement » et « Adresse de facturation » en caractères blancs sur fond noir ou de couleur (Trame de fond).",
+        "Contenu du bulletin : saisissez le type de matériel, la date d'expiration, les options avec cases (reprenez les propositions de la lettre), le paiement à 30 jours, puis Mme/M., Nom, Prénom, Société, Adresse, Code postal, Ville, Tél., E-mail, Date et Signature."
+      ],
+      "instructions": [
+        "Fichier de travail : téléchargez le fichier Word, il contient le texte à mettre en page. Téléchargez aussi le sujet PDF pour lire les consignes et les annexes.",
+        "En-tête et date : reproduisez l'en-tête « SuperPrint France » avec des caractères sensiblement identiques, puis insérez la date.",
+        "Objet et interligne : présentez l'objet « Votre contrat Superprint Color Laser – Échéance : février 2011 » et appliquez un interligne simple.",
+        "Correction (1) : ajoutez « dorénavant » dans la phrase « En effet, si votre matériel nécessite l'intervention… ».",
+        "Niveaux de service : disposez les deux niveaux d'intervention en énumération avec des puces, supprimez « Une » et « au prix de », alignez les prix avec une tabulation et ajoutez l'appel de renvoi 1 après chaque prix.",
+        "Adresse : présentez « soit à votre partenaire ou revendeur habituel, soit directement à l'adresse suivante » en énumération, puis centrez l'adresse SuperPrint France, 75 rue Bossuet – 77100 Meaux.",
+        "Renvoi : placez « Les prix et niveaux de service indiqués sont garantis jusqu'au 30 juin 2011 » en note de bas de page, en taille réduite.",
+        "Bulletin : recopiez l'en-tête et ajoutez le titre « Bulletin de commande pour extension de garantie ».",
+        "Sous-titres : présentez « Matériel objet de la garantie », « Paiement » et « Adresse de facturation » en caractères blancs sur fond noir ou de couleur (Trame de fond).",
+        "Contenu du bulletin : saisissez le type de matériel, la date d'expiration, les options avec cases (reprenez les propositions de la lettre), le paiement à 30 jours, puis Mme/M., Nom, Prénom, Société, Adresse, Code postal, Ville, Tél., E-mail, Date et Signature."
+      ],
+      "scrape": {
+        "ok": true,
+        "url": "https://www.clic-formation.net/exercices-asca-ul11-word/cas-super-print.html",
+        "prevUrl": null,
+        "nextUrl": null,
+        "enonceImages": [
+          {
+            "src": "data/assets/word/complets-33-sujets-asca/word-ex-006-image-enonce.gif",
+            "caption": "Annexe 1 : brouillon annoté de la lettre d'information SuperPrint."
+          },
+          {
+            "src": "data/assets/word/complets-33-sujets-asca/word-ex-006-scrape-extra-1.gif",
+            "caption": "Annexe 2 : brouillon manuscrit du bulletin de commande d'extension de garantie."
+          }
+        ],
+        "resultImages": [],
+        "extraImages": []
+      },
+      "preamble": "La société SuperPrint commercialise des photocopieurs par l'intermédiaire d'un réseau de revendeurs. À la fin de la garantie légale, elle propose aux acheteurs de souscrire une extension de garantie. À partir des annexes 1 et 2, vous présentez la lettre d'information adressée aux entreprises équipées d'un matériel SuperPrint et le bulletin de commande de l'extension de garantie (format A4 chacun). Sujet d'examen ASCA prévu pour 1 heure : le sujet PDF complet (situation, travail à faire et annexes) est à télécharger.",
+      "criteria": [],
+      "originalConsignes": [
+        "Vous pouvez télécharger au format PDF, l'original du sujet ASCA pour l'imprimer. L'exercice est à faire en 1 heure. Condition complète ici.",
+        "Si vous ne faites que la mise en page, vous pouvez télécharger la version DOCX pour éviter de saisir le texte.",
+        "Exposé de la situation.",
+        "La société SuperPrint commercialise des photocopieurs par l'intermédiaire d'un réseau de revendeurs. À l'issue de la garantie légale, il est proposé aux acheteurs de souscrire une extension de garantie.",
+        "En vous référant aux annexes 1 et 2, vous présentez :.",
+        "✓ la lettre d'information adressée aux entreprises équipées d'un matériel SuperPrint (format A4) ;.",
+        "✓ le bulletin de commande pour l'extension de la garantie. (format A4).",
+        "Vous réalisez les deux documents en respectant les consignes de travail indiquées.",
+        "Vous disposez de tous les moyens graphiques (gras, soulignement, couleur) pour répondre aux mises en valeur demandées.",
+        "Voir le sujet :."
+      ],
+      "originalInstructions": [
+        "Vous pouvez télécharger au format PDF, l'original du sujet ASCA pour l'imprimer. L'exercice est à faire en 1 heure. Condition complète ici.",
+        "Si vous ne faites que la mise en page, vous pouvez télécharger la version DOCX pour éviter de saisir le texte.",
+        "Exposé de la situation.",
+        "La société SuperPrint commercialise des photocopieurs par l'intermédiaire d'un réseau de revendeurs. À l'issue de la garantie légale, il est proposé aux acheteurs de souscrire une extension de garantie.",
+        "En vous référant aux annexes 1 et 2, vous présentez :.",
+        "✓ la lettre d'information adressée aux entreprises équipées d'un matériel SuperPrint (format A4) ;.",
+        "✓ le bulletin de commande pour l'extension de la garantie. (format A4).",
+        "Vous réalisez les deux documents en respectant les consignes de travail indiquées.",
+        "Vous disposez de tous les moyens graphiques (gras, soulignement, couleur) pour répondre aux mises en valeur demandées.",
+        "Voir le sujet :."
+      ],
+      "imageEnonceCaption": null,
+      "imageResultatCaption": null,
+      "extraImages": []
+    },
+    {
+      "id": "ex-220",
+      "globalIndex": 220,
+      "section": "complets",
+      "moduleId": "m33",
+      "moduleName": "📝 Sujets d'examen ASCA",
+      "moduleNameClean": "Sujets d'examen ASCA",
+      "moduleSlug": "sujets-examen-asca",
+      "num": 7,
+      "title": "Cas Crédit Top",
+      "pageUrl": "https://www.clic-formation.net/exercices-asca-ul11-word/cas-credit-top.html",
+      "level": 2,
+      "levelLabel": "🟡 Intermédiaire ⭐⭐",
+      "workFileUrl": null,
+      "downloadUrl": "data/assets/word/complets-33-sujets-asca/word-ex-007-sujet.pdf",
+      "downloadLabel": "Télécharger le sujet (PDF)",
+      "imageEnonce": "data/assets/word/complets-33-sujets-asca/word-ex-007-image-enonce.gif",
+      "imageResultat": null,
+      "description": "Mettez en page la lettre de présentation des offres de crédit et la demande de prêt du groupe CrédiTop.",
+      "consignes": [
+        "Nouveau document : ouvrez Word, créez un document vierge et saisissez le texte des annexes du sujet PDF.",
+        "En-tête : saisissez CREDITOP et conservez la mise en page avec retrait dans la marge (agence, N° Vert, code express, adresse internet), puis « Le » suivi de la date.",
+        "Corps de la lettre : justifiez le texte, appliquez les corrections manuscrites (« Chère Madame, cher Monsieur », « 12 mois ou plus », « Vous déterminez… Vous utilisez… ») et mettez en valeur les mots soulignés (31 juillet 2011, taux privilégié, 5 000 €, 12 mois).",
+        "Tableau des offres : remplacez « indiquées sur le tableau joint » par « suivantes : » et insérez à cet endroit le tableau de l'annexe 2 (montants de 5 000 € à 12 000 € : durée, TAEG fixe, mensualité, montant total dû), avec le renvoi « Taux Annuel Effectif Global ».",
+        "Moyens de demande : présentez « par téléphone… », « par internet… » et « par courrier… » en énumération avec des puces.",
+        "Texte encadré : mettez en valeur et encadrez « Un crédit vous engage et doit être remboursé. Vérifiez vos capacités de remboursement avant de vous engager. », à l'endroit qui vous semble le mieux adapté.",
+        "Demande de prêt : conservez la mise en page de l'annexe 3 : titre « DEMANDE DE PRÊT », adresse de retour et bandeau « Offre valable jusqu'au 31 juillet 2011 » (date corrigée) en blanc sur fond noir.",
+        "Champs à remplir : alignez Mme/M., Nom, Prénom, Rue, Code postal, Ville, téléphones et date de naissance avec des tabulations à points de suite ; mettez en valeur « désire un prêt personnel d'un montant de » et « souhaite rembourser environ ».",
+        "Durées et signature : ajoutez les cases 12, 24, 48 et 60 mois, la phrase sur le contact téléphonique, Date et Signature, puis vérifiez que chaque document tient sur une page A4."
+      ],
+      "instructions": [
+        "Nouveau document : ouvrez Word, créez un document vierge et saisissez le texte des annexes du sujet PDF.",
+        "En-tête : saisissez CREDITOP et conservez la mise en page avec retrait dans la marge (agence, N° Vert, code express, adresse internet), puis « Le » suivi de la date.",
+        "Corps de la lettre : justifiez le texte, appliquez les corrections manuscrites (« Chère Madame, cher Monsieur », « 12 mois ou plus », « Vous déterminez… Vous utilisez… ») et mettez en valeur les mots soulignés (31 juillet 2011, taux privilégié, 5 000 €, 12 mois).",
+        "Tableau des offres : remplacez « indiquées sur le tableau joint » par « suivantes : » et insérez à cet endroit le tableau de l'annexe 2 (montants de 5 000 € à 12 000 € : durée, TAEG fixe, mensualité, montant total dû), avec le renvoi « Taux Annuel Effectif Global ».",
+        "Moyens de demande : présentez « par téléphone… », « par internet… » et « par courrier… » en énumération avec des puces.",
+        "Texte encadré : mettez en valeur et encadrez « Un crédit vous engage et doit être remboursé. Vérifiez vos capacités de remboursement avant de vous engager. », à l'endroit qui vous semble le mieux adapté.",
+        "Demande de prêt : conservez la mise en page de l'annexe 3 : titre « DEMANDE DE PRÊT », adresse de retour et bandeau « Offre valable jusqu'au 31 juillet 2011 » (date corrigée) en blanc sur fond noir.",
+        "Champs à remplir : alignez Mme/M., Nom, Prénom, Rue, Code postal, Ville, téléphones et date de naissance avec des tabulations à points de suite ; mettez en valeur « désire un prêt personnel d'un montant de » et « souhaite rembourser environ ».",
+        "Durées et signature : ajoutez les cases 12, 24, 48 et 60 mois, la phrase sur le contact téléphonique, Date et Signature, puis vérifiez que chaque document tient sur une page A4."
+      ],
+      "scrape": {
+        "ok": true,
+        "url": "https://www.clic-formation.net/exercices-asca-ul11-word/cas-credit-top.html",
+        "prevUrl": null,
+        "nextUrl": null,
+        "enonceImages": [
+          {
+            "src": "data/assets/word/complets-33-sujets-asca/word-ex-007-image-enonce.gif",
+            "caption": "Annexe 1 : brouillon annoté de la lettre de présentation des offres."
+          },
+          {
+            "src": "data/assets/word/complets-33-sujets-asca/word-ex-007-scrape-extra-1.gif",
+            "caption": "Annexes 2 et 3 : tableau des offres de prêt et brouillon de la demande de prêt."
+          }
+        ],
+        "resultImages": [],
+        "extraImages": []
+      },
+      "preamble": "Le groupe CrédiTop est une société financière qui propose des crédits à la consommation. Xavier Lieber, directeur Clientèle Particuliers, a décidé de relancer d'anciens clients du groupe. À partir des annexes 1, 2 et 3, vous réalisez la lettre de présentation des offres et la demande de prêt, en utilisant gras, soulignement et éventuellement couleur ; chaque document doit tenir sur une page A4. Sujet d'examen ASCA prévu pour 1 heure : le sujet PDF complet (situation, travail à faire et annexes) est à télécharger.",
+      "criteria": [],
+      "originalConsignes": [
+        "Vous pouvez télécharger au format PDF, l'original du sujet ASCA pour l'imprimer. L'exercice est à faire en 1 heure. Condition complète ici.",
+        "Expose de la Situation.",
+        "Le groupe CrediTop est une société financière qui propose des crédits à la consommation.",
+        "Xavier Lieber, Directeur Clientèle Particuliers, a décidé de faire une relance auprès d'anciens clients du groupe.",
+        "En vous référant aux annexes 1, 2 et 3, vous réalisez, en respectant les consignes de travail.",
+        "la lettre de présentation des offres ;.",
+        "la demande de prêt.",
+        "Vous utilisez tous les moyens graphiques dont vous disposez (gras, soulignement, éventuellement couleur) pour répondre aux mises en valeur demandées. Chaque document doit tenir sur un format A4.",
+        "Voir le sujet :."
+      ],
+      "originalInstructions": [
+        "Vous pouvez télécharger au format PDF, l'original du sujet ASCA pour l'imprimer. L'exercice est à faire en 1 heure. Condition complète ici.",
+        "Expose de la Situation.",
+        "Le groupe CrediTop est une société financière qui propose des crédits à la consommation.",
+        "Xavier Lieber, Directeur Clientèle Particuliers, a décidé de faire une relance auprès d'anciens clients du groupe.",
+        "En vous référant aux annexes 1, 2 et 3, vous réalisez, en respectant les consignes de travail.",
+        "la lettre de présentation des offres ;.",
+        "la demande de prêt.",
+        "Vous utilisez tous les moyens graphiques dont vous disposez (gras, soulignement, éventuellement couleur) pour répondre aux mises en valeur demandées. Chaque document doit tenir sur un format A4.",
+        "Voir le sujet :."
+      ],
+      "imageEnonceCaption": null,
+      "imageResultatCaption": null,
+      "extraImages": []
+    },
+    {
+      "id": "ex-221",
+      "globalIndex": 221,
+      "section": "complets",
+      "moduleId": "m33",
+      "moduleName": "📝 Sujets d'examen ASCA",
+      "moduleNameClean": "Sujets d'examen ASCA",
+      "moduleSlug": "sujets-examen-asca",
+      "num": 8,
+      "title": "Cas Logique Bio",
+      "pageUrl": "https://www.clic-formation.net/exercices-asca-ul11-word/cas-logique-bio.html",
+      "level": 2,
+      "levelLabel": "🟡 Intermédiaire ⭐⭐",
+      "workFileUrl": null,
+      "downloadUrl": "data/assets/word/complets-33-sujets-asca/word-ex-008-sujet.pdf",
+      "downloadLabel": "Télécharger le sujet (PDF)",
+      "imageEnonce": "data/assets/word/complets-33-sujets-asca/word-ex-008-scrape-extra-1.gif",
+      "imageResultat": null,
+      "description": "Mettez en page le courrier promotionnel des 10 ans du magasin Logique Bio et son bulletin-réponse d'abonnement.",
+      "consignes": [
+        "Nouveau document : ouvrez Word, créez un document vierge et saisissez le texte des annexes du sujet PDF.",
+        "En-tête : reproduisez à l'identique l'en-tête « Logique Bio – Z.I. Les Marais – Route de Paris – 18000 BOURGES », à 1,5 cm du haut de la feuille, puis « Le » suivi de la date de l'épreuve.",
+        "Corrections : appliquez les corrections manuscrites, par exemple « Votre magasin Logique Bio fête ses 10 ans ! » et « chaque semaine ».",
+        "Dates de l'offre : dégagez du texte et mettez en valeur, sur une seule ligne, « du 25 juin 2012 au 06 juillet 2012 inclus ».",
+        "Conditions de remise : remplacez « Le tableau ci-dessous vous précise » par « Les conditions de cette remise sont les suivantes : » et insérez le texte (2) : de 1 à 50 € : 5 % ; de 50 à 100 € : 7 % ; plus de 100 € : 10 % (tabulations ou tableau).",
+        "Quinzaine : insérez « QUINZAINE ANNIVERSAIRE ! » à l'endroit qui vous semble le mieux adapté, bien mis en valeur.",
+        "Mises en valeur : mettez en valeur les informations soulignées (Logique Bio, Les jardins authentiques, panier de légumes biologiques frais d'une valeur de 20 €), en vert si vous utilisez la couleur.",
+        "Fin du courrier : remplacez la phrase barrée par « veuillez remplir le questionnaire ci-joint », puis terminez par « À très bientôt ! » et la signature (Le Directeur, Claude Laverdure).",
+        "Bulletin-réponse : présentez le bandeau « Abonnement pour un panier hebdomadaire de légumes biologiques », puis Mme/M., Nom et prénom sur une seule ligne, N°, Voie, Code postal, Ville, Tél.",
+        "Choix de l'abonnement : ajoutez les cases à cocher, le tableau des 12 mois (J F M A M J J A S O N D) centré, et les jours de livraison (mardi, jeudi, samedi) avec leurs créneaux horaires alignés par tabulations.",
+        "Retour du bulletin : terminez par Date, Signature et « À retourner par courrier ou à déposer à : » suivi de l'en-tête recopié."
+      ],
+      "instructions": [
+        "Nouveau document : ouvrez Word, créez un document vierge et saisissez le texte des annexes du sujet PDF.",
+        "En-tête : reproduisez à l'identique l'en-tête « Logique Bio – Z.I. Les Marais – Route de Paris – 18000 BOURGES », à 1,5 cm du haut de la feuille, puis « Le » suivi de la date de l'épreuve.",
+        "Corrections : appliquez les corrections manuscrites, par exemple « Votre magasin Logique Bio fête ses 10 ans ! » et « chaque semaine ».",
+        "Dates de l'offre : dégagez du texte et mettez en valeur, sur une seule ligne, « du 25 juin 2012 au 06 juillet 2012 inclus ».",
+        "Conditions de remise : remplacez « Le tableau ci-dessous vous précise » par « Les conditions de cette remise sont les suivantes : » et insérez le texte (2) : de 1 à 50 € : 5 % ; de 50 à 100 € : 7 % ; plus de 100 € : 10 % (tabulations ou tableau).",
+        "Quinzaine : insérez « QUINZAINE ANNIVERSAIRE ! » à l'endroit qui vous semble le mieux adapté, bien mis en valeur.",
+        "Mises en valeur : mettez en valeur les informations soulignées (Logique Bio, Les jardins authentiques, panier de légumes biologiques frais d'une valeur de 20 €), en vert si vous utilisez la couleur.",
+        "Fin du courrier : remplacez la phrase barrée par « veuillez remplir le questionnaire ci-joint », puis terminez par « À très bientôt ! » et la signature (Le Directeur, Claude Laverdure).",
+        "Bulletin-réponse : présentez le bandeau « Abonnement pour un panier hebdomadaire de légumes biologiques », puis Mme/M., Nom et prénom sur une seule ligne, N°, Voie, Code postal, Ville, Tél.",
+        "Choix de l'abonnement : ajoutez les cases à cocher, le tableau des 12 mois (J F M A M J J A S O N D) centré, et les jours de livraison (mardi, jeudi, samedi) avec leurs créneaux horaires alignés par tabulations.",
+        "Retour du bulletin : terminez par Date, Signature et « À retourner par courrier ou à déposer à : » suivi de l'en-tête recopié."
+      ],
+      "scrape": {
+        "ok": true,
+        "url": "https://www.clic-formation.net/exercices-asca-ul11-word/cas-logique-bio.html",
+        "prevUrl": null,
+        "nextUrl": null,
+        "enonceImages": [
+          {
+            "src": "data/assets/word/complets-33-sujets-asca/word-ex-008-scrape-extra-1.gif",
+            "caption": "Annexe 1 : brouillon annoté du courrier aux clients."
+          },
+          {
+            "src": "data/assets/word/complets-33-sujets-asca/word-ex-008-image-enonce.gif",
+            "caption": "Annexe 2 : brouillon du bulletin-réponse d'abonnement au panier de légumes."
+          }
+        ],
+        "resultImages": [],
+        "extraImages": []
+      },
+      "preamble": "Le magasin de produits biologiques « Logique Bio » fête ses 10 ans ; le directeur organise une opération de promotion auprès de ses meilleurs clients. Chaque client titulaire de la carte de fidélité recevra un courrier annonçant les remises offertes et un nouveau service : un abonnement à un panier de légumes frais chaque semaine. À partir des annexes 1 et 2, vous réalisez le courrier et le bulletin-réponse (format A4 chacun) ; si vous utilisez la couleur, la charte graphique de Logique Bio impose le vert. Sujet d'examen ASCA prévu pour 1 heure : le sujet PDF complet (situation, travail à faire et annexes) est à télécharger.",
+      "criteria": [],
+      "originalConsignes": [
+        "Vous pouvez télécharger au format PDF, l'original du sujet ASCA pour l'imprimer. L'exercice est à faire en 1 heure. Condition complète ici.",
+        "Expose de la Situation.",
+        "Le magasin de produits biologiques « Logique Bio » fête ses 10 ans d'ouverture. A cette occasion, le directeur a décidé d'organiser une opération de promotion auprès de ses meilleurs clients.",
+        "Chaque client référencé (détenteur d'une carte de fidélité) recevra un courrier annonçant les remises offertes, ainsi qu'un nouveau service : un abonnement pour la fourniture d'un panier de légumes frais chaque semaine.",
+        "En vous référant aux annexes 1 et 2, vous réalisez, en respectant les consignes de travail :.",
+        "le courrier adressé aux clients.",
+        "le bulletin-réponse.",
+        "Vous choisissez, parmi les moyens graphiques dont vous disposez, ceux qui vous semblent les mieux adaptés pour répondre aux mises en valeur demandées (gras, soulignement, couleur).",
+        "Si vous choisissez la couleur, la couleur définie par la charte graphique de Logique Bio est le vert.",
+        "Chaque document doit tenir sur un format A4.",
+        "Voir le sujet :."
+      ],
+      "originalInstructions": [
+        "Vous pouvez télécharger au format PDF, l'original du sujet ASCA pour l'imprimer. L'exercice est à faire en 1 heure. Condition complète ici.",
+        "Expose de la Situation.",
+        "Le magasin de produits biologiques « Logique Bio » fête ses 10 ans d'ouverture. A cette occasion, le directeur a décidé d'organiser une opération de promotion auprès de ses meilleurs clients.",
+        "Chaque client référencé (détenteur d'une carte de fidélité) recevra un courrier annonçant les remises offertes, ainsi qu'un nouveau service : un abonnement pour la fourniture d'un panier de légumes frais chaque semaine.",
+        "En vous référant aux annexes 1 et 2, vous réalisez, en respectant les consignes de travail :.",
+        "le courrier adressé aux clients.",
+        "le bulletin-réponse.",
+        "Vous choisissez, parmi les moyens graphiques dont vous disposez, ceux qui vous semblent les mieux adaptés pour répondre aux mises en valeur demandées (gras, soulignement, couleur).",
+        "Si vous choisissez la couleur, la couleur définie par la charte graphique de Logique Bio est le vert.",
+        "Chaque document doit tenir sur un format A4.",
+        "Voir le sujet :."
+      ],
+      "imageEnonceCaption": null,
+      "imageResultatCaption": null,
+      "extraImages": []
     }
   ],
   "scrapeSummary": {
