@@ -234,6 +234,24 @@ export function registerSharedModelContractTests(createModel) {
     assert.match(report.lastFeedback.exerciseLabel, /Exercice 1/);
   });
 
+  test("feedback sent online is flagged remote, kept on import, reset when replaced", () => {
+    const model = createModel();
+    model.setExerciseFeedback("ex-001", { difficulty: "hard", clarity: "clear", autonomy: "assisted" });
+    const { submittedAt } = model.getExerciseFeedback("ex-001");
+
+    assert.equal(model.markFeedbackRemote("ex-001", "2000-01-01T00:00:00.000Z"), false, "avis remplacé entre-temps");
+    assert.equal(model.markFeedbackRemote("ex-001", submittedAt), true);
+    assert.equal(model.getExerciseFeedback("ex-001").remote, true);
+    assert.equal(model.markFeedbackRemote("ex-001", submittedAt), false, "déjà marqué");
+
+    const reloaded = createModel();
+    reloaded.importProgressObject(JSON.parse(model.exportProgressJson()));
+    assert.equal(reloaded.getExerciseFeedback("ex-001").remote, true);
+
+    reloaded.setExerciseFeedback("ex-001", { difficulty: "easy", clarity: "clear", autonomy: "independent" });
+    assert.equal(reloaded.getExerciseFeedback("ex-001").remote, undefined, "nouvel avis pas encore envoyé");
+  });
+
   test("level steps drive the level label and usability report counts answers", () => {
     const model = createModel();
 

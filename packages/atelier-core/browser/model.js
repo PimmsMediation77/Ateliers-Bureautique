@@ -721,6 +721,15 @@ class AtelierModel {
     return this.progress.feedback.find((entry) => entry.exerciseId === exerciseId) || null;
   }
 
+  // Marque l'avis comme envoyé au script distant, s'il n'a pas été remplacé entre-temps.
+  markFeedbackRemote(exerciseId, submittedAt) {
+    const entry = this.getExerciseFeedback(exerciseId);
+    if (!entry || entry.submittedAt !== submittedAt || entry.remote === true) return false;
+    entry.remote = true;
+    this.#saveProgress();
+    return true;
+  }
+
   getUsabilityReport() {
     const entries = Array.isArray(this.progress.feedback) ? this.progress.feedback.slice() : [];
     const empty = {
@@ -912,6 +921,8 @@ class AtelierModel {
             clarity: normalizeFeedbackValue(entry && entry.clarity, ["unclear", "medium", "clear"]),
             autonomy: normalizeFeedbackValue(entry && entry.autonomy, ["assisted", "partial", "independent"]),
             comment: normalizeFeedbackComment(entry && entry.comment),
+            // true : déjà compté par le script distant (la collecte par clé USB l'ignore).
+            ...(entry && entry.remote === true ? { remote: true } : {}),
           }))
           .filter((entry) => entry.exerciseId && entry.difficulty && entry.clarity && entry.autonomy)
         : [],

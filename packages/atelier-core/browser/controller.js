@@ -875,14 +875,30 @@ function createAtelierController(config = {}) {
     const feedback = await this.exerciseFeedbackRuntime.showModal(exerciseId, trigger);
     if (!feedback) return false;
 
+    const previousFeedback = this.model.getExerciseFeedback(exerciseId);
     this.model.setExerciseFeedback(exerciseId, feedback);
     this.model.markExerciseDone(exerciseId, true);
     this.#saveProgress();
+    this.#shareFeedback(exerciseId, previousFeedback ? { ...previousFeedback } : null);
     const exercise = this.model.getExerciseById(exerciseId);
     if (typeof this.view.showCompletionToast === "function") {
       this.view.showCompletionToast({ ...this.model.getSummary(), exerciseNum: exercise ? exercise.num : "" });
     }
     return true;
+  }
+
+  // Avis anonyme vers le script distant (tableau de contrôle des niveaux). Sans effet si
+  // cloudResume.endpoint n'est pas configuré ; un échec réseau est silencieux (l'avis reste local
+  // et pourra être recueilli par `npm run feedback:collect`).
+  #shareFeedback(exerciseId, previousFeedback) {
+    const entry = this.model.getExerciseFeedback(exerciseId);
+    if (!entry || typeof this.cloudResumeRuntime.pushFeedback !== "function") return;
+    const submittedAt = entry.submittedAt;
+    this.cloudResumeRuntime.pushFeedback(entry, previousFeedback)
+      .then((sent) => {
+        if (sent && this.model.markFeedbackRemote(exerciseId, submittedAt)) this.#saveProgress();
+      })
+      .catch(() => {});
   }
 
   #getCurrentExerciseIdFromView() {

@@ -85,3 +85,48 @@ test("saveLevels : rien n'est écrit si une modification est invalide", async ()
   assert.equal(result.ok, false);
   assert.equal(await fs.readFile(file, "utf8"), before);
 });
+
+test("buildLevelsView : additionne les avis en ligne au recueil local", async () => {
+  const root = await makeRepo();
+  await fs.writeFile(
+    path.join(root, "apps", "word", "deployment-config.json"),
+    JSON.stringify({ cloudResume: { endpoint: "https://script.example/exec" } }),
+  );
+  let calledUrl = "";
+  const fetchImpl = async (url) => {
+    calledUrl = url;
+    return {
+      ok: true,
+      json: async () => ({
+        ok: true,
+        exercises: {
+          "ex-001": { votes: 2, difficulty: { easy: 0, adapted: 0, hard: 2 }, clarity: { unclear: 0, medium: 0, clear: 2 }, autonomy: { assisted: 2, partial: 0, independent: 0 } },
+          "ex-003": { votes: 1, difficulty: { easy: 1, adapted: 0, hard: 0 }, clarity: { unclear: 0, medium: 1, clear: 0 }, autonomy: { assisted: 0, partial: 0, independent: 1 } },
+          "ex-999": { votes: -4 },
+        },
+      }),
+    };
+  };
+  const view = await buildLevelsView(root, "word", { fetchImpl });
+  assert.equal(calledUrl, "https://script.example/exec?stats=word");
+  assert.deepEqual(view.feedbackRemote, { status: "ok", message: "", votes: 3 });
+  assert.equal(view.rows.find((r) => r.id === "ex-001").feedback.votes, 7, "5 locaux + 2 en ligne");
+  assert.equal(view.rows.find((r) => r.id === "ex-003").feedback.votes, 1);
+  assert.equal(view.feedbackTotal, 8);
+});
+
+test("buildLevelsView : script distant en panne ou pas redéployé → message, avis locaux conservés", async () => {
+  const root = await makeRepo();
+  await fs.writeFile(
+    path.join(root, "apps", "word", "deployment-config.json"),
+    JSON.stringify({ cloudResume: { endpoint: "https://script.example/exec" } }),
+  );
+  const oldScript = async () => ({ ok: true, json: async () => ({ ok: false, error: "parametres-manquants" }) });
+  const view = await buildLevelsView(root, "word", { fetchImpl: oldScript });
+  assert.equal(view.feedbackRemote.status, "erreur");
+  assert.match(view.feedbackRemote.message, /parametres-manquants/);
+  assert.equal(view.feedbackTotal, 5);
+
+  const offline = async () => { throw new Error("réseau coupé"); };
+  assert.match((await buildLevelsView(root, "word", { fetchImpl: offline })).feedbackRemote.message, /réseau coupé/);
+});

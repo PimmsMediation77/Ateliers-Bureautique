@@ -10,7 +10,7 @@ Classer chaque exercice des trois ateliers sur une échelle de difficulté commu
 
 Le tableau de contrôle, dans l'admin local, met ces trois sources côte à côte, signale les écarts et permet de corriger le niveau.
 
-L'affichage du niveau aux apprenants (pastilles) est l'étape suivante : voir [Suite prévue](#suite-prévue).
+Le niveau est aussi affiché aux apprenants, sous forme de pastille : voir [Pastilles côté apprenant](#pastilles-côté-apprenant).
 
 ## Décisions
 
@@ -22,7 +22,7 @@ L'affichage du niveau aux apprenants (pastilles) est l'étape suivante : voir [S
 | Ampleur d'une proposition | Un cran au plus par rapport au niveau enregistré |
 | Avis apprenants | Pris en compte à partir de 5 avis par exercice |
 | Énoncé jugé peu clair | Signalé (alerte « Énoncé jugé peu clair »), jamais reclassé plus difficile |
-| Collecte des avis | Postes séparés et clés USB : collecte locale par script (option A), puis envoi anonyme vers l'Apps Script (option B, à venir) |
+| Collecte des avis | Postes séparés et clés USB : envoi anonyme en ligne à la fin de chaque exercice (option B) ; collecte par clé (option A) pour les avis plus anciens ou hors ligne |
 
 ## Pourquoi pas la longueur ?
 
@@ -53,7 +53,16 @@ Les motifs ont été resserrés pour éviter les faux positifs connus : « mise 
 
 À la fin d'un exercice, la fenêtre « Avant de terminer » enregistre dans la progression de l'apprenant (`ProgressionAtelier/progression-<atelier>.json`, champ `feedback`) : difficulté, clarté, autonomie et un commentaire libre.
 
-### Collecte locale (option A)
+### Envoi en ligne (option B)
+
+À la validation de l'avis, l'atelier envoie au script Google de la reprise multi-postes l'atelier, l'id d'exercice et les 3 réponses, sans nom de dossier, commentaire ni date. Le script tient un compteur par exercice ; l'admin les lit par `?stats=<atelier>` et les additionne au recueil local. Détails, stockage et limites : [cloud-resume/README.md](../cloud-resume/README.md#avis-de-fin-dexercice-anonymes).
+
+- Si l'apprenant change d'avis, l'ancien est retiré des compteurs avant d'ajouter le nouveau.
+- L'avis envoyé est marqué `remote: true` dans la progression : la collecte par clé l'ignore.
+- Hors ligne ou sans script configuré : rien n'est envoyé, l'avis reste local et sera recueilli par clé.
+- Si le script ne répond pas (ou n'a pas été redéployé), l'admin l'indique dans la synthèse et affiche les avis locaux seuls.
+
+### Collecte par clé USB (option A)
 
 ```bash
 npm run feedback:collect -- "E:\\"              # une clé USB
@@ -120,10 +129,19 @@ Sécurité : le serveur écoute uniquement sur `127.0.0.1`, vérifie l'en-tête 
 | `scripts/collect-feedback.mjs` | Collecte des avis sur un ou plusieurs dossiers |
 | `reports/avis-apprenants.json` | Recueil cumulé (créé à la première collecte) |
 
-Tests : `npm run core:test` (`tests/catalog-difficulty.test.mjs`) et `npm run admin:test`.
+Tests : `npm run core:test` (`catalog-difficulty`, `cloud-resume-code-gs`, `cloud-resume-feedback`, `view-helpers`), le contrat du modèle dans les tests de chaque atelier, et `npm run admin:test`.
+
+## Pastilles côté apprenant
+
+Pastille « ●●○○ Intermédiaire » : 4 points dont n remplis, puis le mot. La couleur n'est qu'un appui. Lecteur d'écran : « Niveau 2 sur 4 : Intermédiaire ». Aucune pastille pour un exercice sans niveau.
+
+- Liste des exercices d'un thème : à côté de « Exercice N » ; le niveau est aussi ajouté au libellé accessible de la ligne.
+- Page de l'exercice : sous le titre (`#exercise-level-badge` dans les `index.html`).
+- Pas de filtre par niveau : les exercices sont déjà rangés par progression ; à reconsidérer si le besoin apparaît.
+
+Code : `renderLevelBadge` dans `browser/view-helpers.js`, styles dans `browser/styles/exercise.css`.
 
 ## Suite prévue
 
-1. **Revue des niveaux** dans le tableau : les 3 exercices Word sans niveau, puis les alertes « Écart avec le score calculé ».
-2. **Pastilles côté apprenant** : niveau affiché dans la liste des exercices et dans l'en-tête de l'exercice (chiffre + étoiles + libellé, jamais la couleur seule), éventuellement un filtre par niveau.
-3. **Envoi anonyme des avis (option B)** : à la fin d'un exercice, l'atelier envoie `{ app, exerciseId, difficulty, clarity, autonomy }` à l'Apps Script de reprise, qui ne tient que des compteurs par exercice ; le tableau les lit en plus du recueil local.
+1. **Revue des alertes** dans le tableau (filtre « Alertes seulement ») : 29 en Word, 34 en Excel, 3 en PowerPoint au 08/12/2026. Les 3 exercices Word sans niveau ont été traités.
+2. Revoir les seuils (5 avis, indice ±0,4, 40 % « Pas clair ») quand assez d'avis auront été reçus.

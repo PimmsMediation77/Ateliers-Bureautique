@@ -82,9 +82,13 @@
     cards.push(`<div class="stat"><span class="stat-value">${missing}</span><span class="stat-label">Sans niveau</span></div>`);
     cards.push(`<div class="stat"><span class="stat-value">${alerts}</span><span class="stat-label">Exercices avec alerte</span></div>`);
     const updated = state.view.feedbackUpdatedAt
-      ? `Dernière collecte : ${new Date(state.view.feedbackUpdatedAt).toLocaleDateString("fr-FR")}`
-      : "Aucune collecte pour l'instant";
-    cards.push(`<div class="stat"><span class="stat-value">${state.view.feedbackTotal}</span><span class="stat-label">Avis recueillis sur ${withVotes} exercice(s)<br>${escapeHtml(updated)}</span></div>`);
+      ? `Dernière collecte par clé : ${new Date(state.view.feedbackUpdatedAt).toLocaleDateString("fr-FR")}`
+      : "Aucune collecte par clé";
+    const remote = state.view.feedbackRemote || { status: "absent", votes: 0, message: "" };
+    const remoteLine = remote.status === "ok"
+      ? `dont ${remote.votes} reçu(s) en ligne`
+      : `<span class="stat-warning">${escapeHtml(remote.message)}</span>`;
+    cards.push(`<div class="stat"><span class="stat-value">${state.view.feedbackTotal}</span><span class="stat-label">Avis recueillis sur ${withVotes} exercice(s)<br>${remoteLine}<br>${escapeHtml(updated)}</span></div>`);
     refs.summary.innerHTML = cards.join("");
   }
 

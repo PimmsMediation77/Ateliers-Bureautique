@@ -59,7 +59,8 @@ details.panel > summary h2 { display: inline; margin: 0; }
 .stat { border: 1px solid var(--border); border-radius: 8px; padding: 0.7rem 0.9rem; }
 .stat-value { font-size: 1.6rem; font-weight: 700; display: block; }
 .stat-label { color: var(--muted); font-size: 0.85rem; }
-.stat-bar { height: 6px; border-radius: 3px; background: var(--none-soft); margin-top: 0.5rem; overflow: hidden; }
+.stat-warning { color: var(--level-3); font-weight: 600; }
+.stat-bar {height: 6px; border-radius: 3px; background: var(--none-soft); margin-top: 0.5rem; overflow: hidden; }
 .stat-bar span { display: block; height: 100%; }
 
 /* Pastilles de niveau : chiffre + étoiles, jamais la couleur seule */

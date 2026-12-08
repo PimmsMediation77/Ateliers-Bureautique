@@ -40,6 +40,31 @@ la réponse doit être `{"ok":true,"entry":null}`.
 **Déployer** → **Gérer les déploiements** → crayon → Version : **Nouvelle version**.
 L'URL reste la même (ne pas créer un nouveau déploiement, sinon l'URL change).
 
+Vérification des avis (après la version du 08/12/2026) : ouvrir `<URL>?stats=word`,
+la réponse doit être `{"ok":true,"app":"word","exercises":{...}}`. Avec l'ancienne
+version du script, la réponse est `{"ok":false,"error":"parametres-manquants"}`.
+
+## Avis de fin d'exercice (anonymes)
+
+Le même script recueille les avis « Trop facile / Adaptée / Difficile », clarté et
+autonomie, pour le [tableau de contrôle des niveaux](../docs/FEATURE_NIVEAUX_DIFFICULTE.md).
+
+- À la validation de l'avis, l'atelier envoie `{ type: "feedback", app, exerciseId,
+  difficulty, clarity, autonomy, previous }`. **Ni nom de dossier, ni commentaire,
+  ni date.**
+- Le script ne garde qu'un compteur par exercice (`fb:<atelier>:<id>`). Si
+  l'apprenant change d'avis, l'ancien (`previous`) est retiré avant d'ajouter le
+  nouveau.
+- L'avis est marqué `remote: true` dans la progression de l'apprenant :
+  `npm run feedback:collect` (collecte par clé USB) l'ignore pour ne pas le compter
+  deux fois.
+- Lecture : `GET <URL>?stats=word`, utilisé par l'admin (`npm run admin`).
+- Taille : environ 150 octets par exercice ayant reçu un avis, soit moins de 70 Ko
+  pour les 454 exercices. La purge annuelle ne touche pas ces compteurs.
+- Limite : l'URL étant publique, quelqu'un de mal intentionné pourrait fausser les
+  compteurs. Le pire cas est une proposition de niveau erronée dans l'admin, que
+  le formateur valide de toute façon.
+
 ## Nettoyage
 
 La fonction `purgerAnciennesEntrees` supprime les entrées de plus d'un an.
@@ -69,6 +94,8 @@ recours il répond `stockage-plein` et l'atelier continue sans reprise distante.
 
 - Donnée transmise : le **nom du dossier** (souvent un prénom), l'atelier et le
   dernier exercice (numéro, titre, terminé ou non). Rien d'autre.
+- Les avis de fin d'exercice sont envoyés **séparément et sans le nom du dossier** :
+  ils ne sont rattachés à personne.
 - Lieu de stockage : propriétés du script Google, sur le compte de la structure.
 - Durée de conservation : 1 an après la dernière activité (purge mensuelle).
 - Informer les usagers : par exemple à l'oral en atelier, ou par une mention

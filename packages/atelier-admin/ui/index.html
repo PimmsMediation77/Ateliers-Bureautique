@@ -72,7 +72,7 @@
       <ul>
         <li><strong>Niveau enregistré</strong> : la décision, écrite dans <code>exercises.structured.json</code>. Le libellé est déduit du référentiel.</li>
         <li><strong>Score calculé</strong> : estimation à partir des notions repérées dans l'énoncé. La longueur n'est pas prise en compte (les exercices débutants sont les plus guidés, donc les plus longs). C'est une aide, pas une vérité : le niveau clic-formation est souvent relatif au thème.</li>
-        <li><strong>Avis apprenants</strong> : réponses « Trop facile / Adaptée / Difficile », pris en compte à partir de 5 avis. Collecte : <code>npm run feedback:collect -- &lt;dossier&gt;</code>.</li>
+        <li><strong>Avis apprenants</strong> : réponses « Trop facile / Adaptée / Difficile », pris en compte à partir de 5 avis. Ils arrivent en ligne (envoi anonyme à la fin de chaque exercice) et, pour les plus anciens, par clé : <code>npm run feedback:collect -- &lt;dossier&gt;</code>.</li>
         <li><strong>Proposé</strong> : niveau suggéré, jamais à plus d'un cran du niveau enregistré. Un énoncé jugé peu clair est signalé au lieu d'être reclassé.</li>
         <li>Après enregistrement : <code>npm run do sync</code> pour régénérer les applications, puis un commit ciblé.</li>
       </ul>

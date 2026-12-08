@@ -41,9 +41,14 @@ function fingerprint(entry) {
  * @returns {{ added: number, duplicates: number, ignored: number }}
  */
 export function mergeProgressFeedback(store, progress) {
-  const result = { added: 0, duplicates: 0, ignored: 0 };
+  const result = { added: 0, duplicates: 0, ignored: 0, remote: 0 };
   const feedback = progress && Array.isArray(progress.feedback) ? progress.feedback : [];
   for (const entry of feedback) {
+    // Déjà compté par le script distant au moment de l'avis : ne pas le compter deux fois.
+    if (entry && entry.remote === true) {
+      result.remote += 1;
+      continue;
+    }
     const app = appFromExerciseId(entry && entry.exerciseId);
     if (!app || !isValidEntry(entry) || !entry.submittedAt) {
       result.ignored += 1;

@@ -109,8 +109,11 @@ test("recueil d'avis : atelier déduit de l'id, dédoublonnage, aucune donnée p
     ],
   };
   const store = emptyFeedbackStore();
-  assert.deepEqual(mergeProgressFeedback(store, progress), { added: 2, duplicates: 0, ignored: 1 });
-  assert.deepEqual(mergeProgressFeedback(store, progress), { added: 0, duplicates: 2, ignored: 1 }, "deuxième collecte de la même clé");
+  assert.deepEqual(mergeProgressFeedback(store, progress), { added: 2, duplicates: 0, ignored: 1, remote: 0 });
+  assert.deepEqual(mergeProgressFeedback(store, progress), { added: 0, duplicates: 2, ignored: 1, remote: 0 }, "deuxième collecte de la même clé");
+
+  const sent = { feedback: [{ exerciseId: "ex-009", submittedAt: "2026-12-08T10:00:00Z", difficulty: "hard", clarity: "clear", autonomy: "assisted", remote: true }] };
+  assert.deepEqual(mergeProgressFeedback(store, sent), { added: 0, duplicates: 0, ignored: 0, remote: 1 }, "avis déjà envoyé en ligne : ignoré");
 
   const serialized = JSON.stringify(store);
   assert.ok(!serialized.includes("Fatima"), "le commentaire libre n'est pas conservé");

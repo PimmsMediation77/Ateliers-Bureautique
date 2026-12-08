@@ -8,6 +8,11 @@
  * GET  ?app=Word&dossier=Fatima      → { ok: true, entry: {...} | null }
  * POST { app, folderName, exerciseId, exerciseNum, exerciseTitle, done, updatedAt }
  *
+ * Recueille aussi, sans aucune donnée personnelle, les avis de fin d'exercice
+ * (compteurs par exercice, lus par le tableau de contrôle des niveaux) :
+ * GET  ?stats=word                    → { ok: true, app, exercises: { id: compteurs } }
+ * POST { type: "feedback", app, exerciseId, difficulty, clarity, autonomy, previous }
+ *
  * Mode d'emploi : voir README.md dans ce dossier.
  */
 
@@ -43,8 +48,103 @@ function jsonResponse_(payload) {
     .setMimeType(ContentService.MimeType.JSON);
 }
 
+// --- Avis de fin d'exercice (anonymes) -------------------------------------------------------
+// Un compteur par exercice : « fb:<atelier>:<id exercice> » → { votes, difficulty, clarity, autonomy }.
+// Aucun nom, dossier, date ni commentaire n'est reçu ni conservé.
+
+const FEEDBACK_PREFIX = "fb:";
+const FEEDBACK_VALUES = {
+  difficulty: ["easy", "adapted", "hard"],
+  clarity: ["unclear", "medium", "clear"],
+  autonomy: ["assisted", "partial", "independent"],
+};
+const EXERCISE_ID_PATTERN = /^(ex|excel-ex|powerpoint-ex)-\d{1,4}$/;
+
+function isValidAnswer_(answer) {
+  if (!answer || typeof answer !== "object") return false;
+  return Object.keys(FEEDBACK_VALUES).every(function (question) {
+    return FEEDBACK_VALUES[question].indexOf(answer[question]) !== -1;
+  });
+}
+
+function emptyFeedbackCounts_() {
+  const counts = { votes: 0 };
+  Object.keys(FEEDBACK_VALUES).forEach(function (question) {
+    counts[question] = {};
+    FEEDBACK_VALUES[question].forEach(function (value) {
+      counts[question][value] = 0;
+    });
+  });
+  return counts;
+}
+
+function applyAnswer_(counts, answer, delta) {
+  counts.votes = Math.max(0, (counts.votes || 0) + delta);
+  Object.keys(FEEDBACK_VALUES).forEach(function (question) {
+    const bucket = counts[question] || (counts[question] = {});
+    bucket[answer[question]] = Math.max(0, (bucket[answer[question]] || 0) + delta);
+  });
+}
+
+// POST { type: "feedback", app, exerciseId, difficulty, clarity, autonomy, previous: {…} | null }
+// `previous` : avis déjà envoyé pour cet exercice depuis ce poste, retiré avant d'ajouter le nouveau.
+function recordFeedback_(body) {
+  const app = normalizeKeyPart_(body.app);
+  const exerciseId = String(body.exerciseId || "").trim();
+  if (ALLOWED_APPS.indexOf(app) === -1 || !EXERCISE_ID_PATTERN.test(exerciseId) || !isValidAnswer_(body)) {
+    return jsonResponse_({ ok: false, error: "avis-invalide" });
+  }
+  const key = FEEDBACK_PREFIX + app + ":" + exerciseId;
+
+  const lock = LockService.getScriptLock();
+  lock.waitLock(10000);
+  try {
+    const props = PropertiesService.getScriptProperties();
+    let counts = emptyFeedbackCounts_();
+    try {
+      counts = JSON.parse(props.getProperty(key) || "null") || counts;
+    } catch (err) {
+      counts = emptyFeedbackCounts_();
+    }
+    if (isValidAnswer_(body.previous)) applyAnswer_(counts, body.previous, -1);
+    applyAnswer_(counts, body, 1);
+    try {
+      props.setProperty(key, JSON.stringify(counts));
+    } catch (err) {
+      purgerAnciennesEntrees();
+      try {
+        props.setProperty(key, JSON.stringify(counts));
+      } catch (retryErr) {
+        return jsonResponse_({ ok: false, error: "stockage-plein" });
+      }
+    }
+  } finally {
+    lock.releaseLock();
+  }
+  return jsonResponse_({ ok: true });
+}
+
+// GET ?stats=word → { ok, app, exercises: { "<id>": { votes, difficulty, clarity, autonomy } } }
+function readFeedbackStats_(appParam) {
+  const app = normalizeKeyPart_(appParam);
+  if (ALLOWED_APPS.indexOf(app) === -1) return jsonResponse_({ ok: false, error: "parametres-manquants" });
+  const prefix = FEEDBACK_PREFIX + app + ":";
+  const all = PropertiesService.getScriptProperties().getProperties();
+  const exercises = {};
+  Object.keys(all).forEach(function (key) {
+    if (key.indexOf(prefix) !== 0) return;
+    try {
+      exercises[key.slice(prefix.length)] = JSON.parse(all[key]);
+    } catch (err) {
+      // entrée illisible : ignorée
+    }
+  });
+  return jsonResponse_({ ok: true, app: app, exercises: exercises });
+}
+
 function doGet(e) {
   const params = (e && e.parameter) || {};
+  if (params.stats) return readFeedbackStats_(params.stats);
   const key = buildKey_(params.app, params.dossier);
   if (!key) return jsonResponse_({ ok: false, error: "parametres-manquants" });
 
@@ -68,6 +168,7 @@ function doPost(e) {
     return jsonResponse_({ ok: false, error: "json-invalide" });
   }
   if (!body || typeof body !== "object") return jsonResponse_({ ok: false, error: "json-invalide" });
+  if (body.type === "feedback") return recordFeedback_(body);
 
   const key = buildKey_(body.app, body.folderName);
   const exerciseId = cleanText_(body.exerciseId);

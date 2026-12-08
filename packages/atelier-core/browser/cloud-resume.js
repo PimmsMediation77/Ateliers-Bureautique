@@ -67,6 +67,38 @@ function createAtelierCloudResumeRuntime(config = {}) {
       });
     },
 
+    // Envoie un avis de fin d'exercice, sans aucune donnée personnelle (ni dossier, ni commentaire,
+    // ni date). `previous` : avis déjà envoyé pour cet exercice, que le script retire de ses compteurs.
+    // Résout true si la requête est partie (réponse opaque en no-cors), false sinon.
+    async pushFeedback(entry, previous) {
+      const cfg = getConfig();
+      if (!cfg || !entry || !entry.exerciseId) return false;
+      const answer = (source) => ({
+        difficulty: source.difficulty,
+        clarity: source.clarity,
+        autonomy: source.autonomy,
+      });
+      const payload = {
+        type: "feedback",
+        app: appName,
+        exerciseId: entry.exerciseId,
+        ...answer(entry),
+        previous: previous && previous.remote === true ? answer(previous) : null,
+      };
+      try {
+        await window.fetch(cfg.endpoint, {
+          method: "POST",
+          mode: "no-cors",
+          headers: { "Content-Type": "text/plain;charset=utf-8" },
+          body: JSON.stringify(payload),
+          keepalive: true,
+        });
+        return true;
+      } catch {
+        return false;
+      }
+    },
+
     // Renvoie { exercise, done } si l'état distant est plus récent que la progression locale et
     // apporte quelque chose (autre exercice, ou même exercice terminé ailleurs) ; sinon null.
     // N'applique rien : c'est au contrôleur de le faire.

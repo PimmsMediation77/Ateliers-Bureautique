@@ -60,7 +60,7 @@ if (options.help || !options.folders.length) {
 
 const store = await readFeedbackStore(STORE_PATH);
 const before = Object.keys(store.entries).length;
-const totals = { files: 0, unreadable: 0, added: 0, duplicates: 0, ignored: 0 };
+const totals = { files: 0, unreadable: 0, added: 0, duplicates: 0, ignored: 0, remote: 0 };
 
 for (const folder of options.folders) {
   const files = await findProgressFiles(path.resolve(folder));
@@ -73,6 +73,7 @@ for (const folder of options.folders) {
       totals.added += result.added;
       totals.duplicates += result.duplicates;
       totals.ignored += result.ignored;
+      totals.remote += result.remote;
     } catch {
       totals.unreadable += 1;
       console.warn(`  Illisible, ignoré : ${file}`);
@@ -85,6 +86,7 @@ console.log(`Fichiers lus        : ${totals.files - totals.unreadable} / ${total
 console.log(`Nouveaux avis       : ${totals.added}`);
 console.log(`Déjà recueillis     : ${totals.duplicates}`);
 console.log(`Avis incomplets     : ${totals.ignored}`);
+console.log(`Déjà envoyés en ligne : ${totals.remote} (comptés par le script distant)`);
 console.log(`Total dans le recueil : ${before} → ${Object.keys(store.entries).length}`);
 
 if (options.dryRun) {
