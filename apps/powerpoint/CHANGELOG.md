@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [0.1.84](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/powerpoint-v0.1.83...powerpoint-v0.1.84) (2026-12-08)
+
+
+### Features
+
+* **core:** fusionne le bandeau de secours Clic-formation dans le pied de page ([619f7e7](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/619f7e7f9b3f29fccb2cf78ba7d7473548adb7b2))
+
 ### [0.1.83](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/powerpoint-v0.1.82...powerpoint-v0.1.83) (2026-12-08)
 
 
