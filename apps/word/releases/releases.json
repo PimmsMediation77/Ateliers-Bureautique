@@ -1,7 +1,100 @@
 {
-  "version": "1.29.0",
-  "updatedAt": "2026-12-04T14:48:53.867Z",
+  "version": "1.30.0",
+  "updatedAt": "2026-12-08T14:07:29.722Z",
   "releases": [
+    {
+      "version": "1.30.0",
+      "tag": "word-v1.30.0",
+      "date": "2026-12-08",
+      "releaseType": "minor",
+      "impact": {
+        "level": "medium",
+        "rationale": "Nouvelles fonctionnalites ou changements techniques structurants."
+      },
+      "summary": "Version mineure avec nouvelles fonctionnalites et ameliorations.",
+      "elements": [
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "",
+          "description": "prepare monorepo release",
+          "breaking": false,
+          "hash": "f1c8248"
+        },
+        {
+          "type": "docs",
+          "typeLabel": "Documentation",
+          "scope": "revue",
+          "description": "ajoute la relecture des exercices à compléter du 04/12",
+          "breaking": false,
+          "hash": "a8ed0dd"
+        },
+        {
+          "type": "feat",
+          "typeLabel": "Fonctionnalite",
+          "scope": "core",
+          "description": "envoie les avis de fin d'exercice de façon anonyme",
+          "breaking": false,
+          "hash": "0484890"
+        },
+        {
+          "type": "feat",
+          "typeLabel": "Fonctionnalite",
+          "scope": "core",
+          "description": "affiche le niveau de difficulté des exercices",
+          "breaking": false,
+          "hash": "82da97c"
+        },
+        {
+          "type": "fix",
+          "typeLabel": "Correction",
+          "scope": "word",
+          "description": "attribue le niveau Débutant aux 3 exercices sans niveau",
+          "breaking": false,
+          "hash": "fc364aa"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "1.57.0",
+          "breaking": false,
+          "hash": "aee5a7f"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "0.1.82",
+          "breaking": false,
+          "hash": "eac8248"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "1.22.0",
+          "breaking": false,
+          "hash": "c18d7df"
+        }
+      ],
+      "counts": {
+        "feat": 2,
+        "fix": 1,
+        "perf": 0,
+        "refactor": 0,
+        "docs": 1,
+        "test": 0,
+        "chore": 4,
+        "build": 0,
+        "ci": 0,
+        "style": 0,
+        "revert": 0,
+        "other": 0,
+        "breaking": 0,
+        "total": 8
+      }
+    },
     {
       "version": "1.29.0",
       "tag": "word-v1.29.0",

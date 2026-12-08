@@ -2,6 +2,24 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [1.30.0](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/word-v1.29.0...word-v1.30.0) (2026-12-08)
+
+
+### Features
+
+* **core:** affiche le niveau de difficulté des exercices ([82da97c](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/82da97c3b39a9d89ad44ccfe39b94d91ba3a3f2e))
+* **core:** envoie les avis de fin d'exercice de façon anonyme ([0484890](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/0484890fd7997eba343a381d7fe4bae5ed7c1e95))
+
+
+### Bug Fixes
+
+* **word:** attribue le niveau Débutant aux 3 exercices sans niveau ([fc364aa](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/fc364aa231cb1dd8d0cfb2ecf2ce46791e80821b))
+
+
+### Documentation
+
+* **revue:** ajoute la relecture des exercices à compléter du 04/12 ([a8ed0dd](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/a8ed0ddc382165c0c01e9ed571e8b1a4d9682e95))
+
 ## [1.29.0](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/word-v1.28.0...word-v1.29.0) (2026-12-04)
 
 
