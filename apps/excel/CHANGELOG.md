@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [1.24.0](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/excel-v1.23.0...excel-v1.24.0) (2026-12-08)
+
+
+### Features
+
+* **core:** fusionne le bandeau de secours Clic-formation dans le pied de page ([619f7e7](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/619f7e7f9b3f29fccb2cf78ba7d7473548adb7b2))
+
 ## [1.23.0](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/excel-v1.22.0...excel-v1.23.0) (2026-12-08)
 
 

@@ -1,7 +1,76 @@
 window.RELEASES_DATA = {
-  "version": "1.23.0",
-  "updatedAt": "2026-12-08T14:07:38.744Z",
+  "version": "1.24.0",
+  "updatedAt": "2026-12-08T15:52:02.240Z",
   "releases": [
+    {
+      "version": "1.24.0",
+      "tag": "excel-v1.24.0",
+      "date": "2026-12-08",
+      "releaseType": "minor",
+      "impact": {
+        "level": "medium",
+        "rationale": "Nouvelles fonctionnalites ou changements techniques structurants."
+      },
+      "summary": "Version mineure avec nouvelles fonctionnalites et ameliorations.",
+      "elements": [
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "1.31.0",
+          "breaking": false,
+          "hash": "b9351c2"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "",
+          "description": "prepare monorepo release",
+          "breaking": false,
+          "hash": "85005ec"
+        },
+        {
+          "type": "feat",
+          "typeLabel": "Fonctionnalite",
+          "scope": "core",
+          "description": "fusionne le bandeau de secours Clic-formation dans le pied de page",
+          "breaking": false,
+          "hash": "619f7e7"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "1.58.0",
+          "breaking": false,
+          "hash": "5ac4236"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "0.1.83",
+          "breaking": false,
+          "hash": "575be85"
+        }
+      ],
+      "counts": {
+        "feat": 1,
+        "fix": 0,
+        "perf": 0,
+        "refactor": 0,
+        "docs": 0,
+        "test": 0,
+        "chore": 4,
+        "build": 0,
+        "ci": 0,
+        "style": 0,
+        "revert": 0,
+        "other": 0,
+        "breaking": 0,
+        "total": 5
+      }
+    },
     {
       "version": "1.23.0",
       "tag": "excel-v1.23.0",
