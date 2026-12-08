@@ -32,6 +32,11 @@ const SHARED_EXERCISE_FEEDBACK_BLOCK = {
   end: "<!-- ATELIER_SHARED_EXERCISE_FEEDBACK_MODAL:END -->",
 };
 
+const SHARED_FOOTER_BLOCK = {
+  start: "<!-- ATELIER_SHARED_FOOTER:START -->",
+  end: "<!-- ATELIER_SHARED_FOOTER:END -->",
+};
+
 const SHARED_PROGRESS_CONFLICT_BLOCK = {
   start: "<!-- ATELIER_SHARED_PROGRESS_CONFLICT_MODAL:START -->",
   end: "<!-- ATELIER_SHARED_PROGRESS_CONFLICT_MODAL:END -->",
@@ -66,55 +71,58 @@ export const CLIC_FORMATION_HOME_URLS = {
 
 const CLIC_FORMATION_FALLBACK_URL = "https://www.clic-formation.net/";
 
-// Bandeau toujours visible, en HTML + CSS en ligne : il s'affiche avant (et sans) le JavaScript de l'atelier.
-// Si l'atelier n'a pas demarre apres 10 s, ou si un script echoue, le bandeau passe en alerte.
+// Pied de page partage : sources Clic-formation + solution de secours si l'atelier est lent.
+// HTML + CSS en ligne : il s'affiche avant (et sans) le JavaScript de l'atelier.
+// Si l'atelier n'a pas demarre apres 10 s, ou si un script echoue, il passe en alerte
+// et se fixe en bas de l'ecran pour rester visible sans defilement.
 // Le runtime (view.js) remplace le lien par la page de l'exercice ouvert.
-function renderClicFallback({ appName }) {
+function renderFooter({ appName }) {
   const homeUrl = CLIC_FORMATION_HOME_URLS[appName] || CLIC_FORMATION_FALLBACK_URL;
-  const homeLabel = `Exercices ${appName} sur clic-formation.net`;
+  const homeLabel = `Accéder aux exercices ${appName} originaux sur clic-formation.net`;
   return `  <style>
-    .clic-fallback {
-      max-width: 980px;
-      margin: 0 auto 6px;
-      padding: 0 16px;
-    }
-
-    .clic-fallback-inner {
-      margin: 0;
-      padding: 3px 10px;
-      border: 1px solid #e3c98f;
-      border-left: 3px solid #c8901c;
-      border-radius: 6px;
-      background: #fff8e6;
-      color: #3d3320;
-      font-size: 0.8rem;
-      line-height: 1.3;
-    }
-
-    .clic-fallback a {
-      color: #1d4f8f;
-      font-weight: 800;
-      text-decoration: underline;
-      text-underline-offset: 3px;
+    .clic-fallback .clic-fallback-link {
       white-space: nowrap;
     }
 
-    .clic-fallback.is-alert .clic-fallback-inner {
+    .clic-fallback.is-alert {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 1000;
+      max-width: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .clic-fallback.is-alert p {
+      max-width: 980px;
+      margin: 0 auto;
       padding: 14px 18px;
-      border-color: #c0392b;
-      border-left-width: 8px;
+      border: 1px solid #c0392b;
+      border-left: 8px solid #c0392b;
+      border-radius: 8px 8px 0 0;
       background: #fdecea;
       color: #5c1d16;
       font-size: 1.05rem;
+      box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.18);
+    }
+
+    .clic-fallback.is-alert .clic-fallback-sources {
+      display: none;
+    }
+
+    .clic-fallback.is-alert a {
+      color: #1d4f8f;
     }
   </style>
-  <aside id="clic-fallback" class="clic-fallback" aria-label="Solution de secours : site Clic-formation">
-    <p class="clic-fallback-inner">
-      <strong id="clic-fallback-lead">L'atelier est lent ou ne s'affiche pas ?</strong>
-      Faites l'exercice directement sur le site Clic-formation :
-      <a id="clic-fallback-link" href="${homeUrl}" data-home-href="${homeUrl}" data-home-label="${homeLabel}" target="_blank" rel="noopener">${homeLabel}&nbsp;&#8599;</a>
+  <footer id="clic-fallback" class="app-footer clic-fallback" aria-label="Sources et solution de secours : site Clic-formation">
+    <p>
+      <span class="clic-fallback-sources">Exercices adaptés de <a href="https://www.clic-formation.net/" target="_blank" rel="noopener">Clic-formation</a>.</span>
+      <strong id="clic-fallback-lead">Problème de connexion ?</strong>
+      <a id="clic-fallback-link" class="clic-fallback-link" href="${homeUrl}" data-home-href="${homeUrl}" data-home-label="${homeLabel}" target="_blank" rel="noopener">${homeLabel}&nbsp;&#8599;</a>
     </p>
-  </aside>
+  </footer>
 
   <script>
     (function () {
@@ -173,9 +181,7 @@ function renderHeaderNav({ appName, version }) {
       const homeLink = document.querySelector(".header-home-link[data-local-href]");
       if (homeLink) homeLink.setAttribute("href", homeLink.getAttribute("data-local-href"));
     }
-  </script>
-
-${renderClicFallback({ appName })}`;
+  </script>`;
 }
 
 function renderOverviewPages() {
@@ -699,6 +705,7 @@ export async function syncAppHtml({ appRoot, appName, logger = console }) {
   next = replaceMarkedBlock(next, SHARED_HEADER_NAV_BLOCK, renderHeaderNav({ appName, version }), indexPath);
   next = replaceMarkedBlock(next, SHARED_OVERVIEW_PAGES_BLOCK, renderOverviewPages(), indexPath);
   next = replaceMarkedBlock(next, SHARED_PROGRESS_PROFILE_BLOCK, renderProgressProfile(), indexPath);
+  next = replaceMarkedBlock(next, SHARED_FOOTER_BLOCK, renderFooter({ appName }), indexPath);
   next = replaceMarkedBlock(next, SHARED_USER_SETUP_BLOCK, renderUserSetupModal(), indexPath);
   next = replaceMarkedBlock(next, SHARED_EXERCISE_FEEDBACK_BLOCK, renderExerciseFeedbackModal(), indexPath);
   next = replaceMarkedBlock(next, SHARED_PROGRESS_CONFLICT_BLOCK, renderProgressConflictModal(), indexPath);

@@ -117,14 +117,14 @@ class AtelierView {
     if (pageName !== "exercise") this.setClicFallbackExercise(null);
   }
 
-  // Bandeau de secours (index.html) : page Clic-formation de l'exercice ouvert, sinon sommaire de l'atelier.
+  // Pied de page de secours (index.html) : page Clic-formation de l'exercice ouvert, sinon sommaire de l'atelier.
   setClicFallbackExercise(exercise) {
     const link = typeof document !== "undefined" ? document.getElementById("clic-fallback-link") : null;
     if (!link) return;
     const pageUrl = exercise && exercise.pageUrl ? exercise.pageUrl : "";
     const href = pageUrl || link.getAttribute("data-home-href") || link.getAttribute("href");
     const label = pageUrl
-      ? `Exercice ${exercise.num} sur clic-formation.net`
+      ? `Accéder à l'exercice ${exercise.num} original sur clic-formation.net`
       : (link.getAttribute("data-home-label") || "Clic-formation");
     link.setAttribute("href", href);
     link.textContent = `${label} ↗`;
