@@ -46,3 +46,16 @@ test("getThemeColors est stable pour un même thème et getThemeStateLabel suit 
   assert.equal(helpers.getThemeStateLabel(30), "En cours");
   assert.equal(helpers.getThemeStateLabel(0), "À démarrer");
 });
+
+test("renderLevelBadge : points + mot + libellé accessible, rien hors référentiel", () => {
+  const html = helpers.renderLevelBadge(2);
+  assert.match(html, /data-level="2"/);
+  assert.equal((html.match(/level-badge-dot is-on/g) || []).length, 2);
+  assert.equal((html.match(/class="level-badge-dot[ "]/g) || []).length, 4);
+  assert.match(html, />Intermédiaire</);
+  assert.match(html, /aria-label="Niveau 2 sur 4 : Intermédiaire"/);
+  assert.equal(helpers.renderLevelBadge(0), "");
+  assert.equal(helpers.renderLevelBadge(5), "");
+  assert.equal(helpers.renderLevelBadge(undefined), "");
+  assert.equal(helpers.getExerciseLevelName(4), "Expert");
+});

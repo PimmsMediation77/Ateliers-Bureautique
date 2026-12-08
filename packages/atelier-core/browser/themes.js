@@ -75,6 +75,7 @@ function createAtelierThemesRuntime(config = {}) {
           id: exercise.id,
           num: exercise.num,
           title: exercise.title,
+          level: exercise.level,
           done: model.getIsDone(exercise.id),
         }));
         const done = rows.filter((row) => row.done).length;

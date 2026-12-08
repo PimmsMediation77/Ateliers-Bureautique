@@ -8,6 +8,8 @@ const {
   renderProgressRing,
   renderLevelScale,
   getThemeStateLabel,
+  getExerciseLevelName,
+  renderLevelBadge,
 } = window.AtelierViewHelpers;
 
 class AtelierView {
@@ -44,6 +46,7 @@ class AtelierView {
     this.exerciseStatusPill = document.getElementById("exercise-status-pill");
     this.exerciseTitle = document.getElementById("exercise-title");
     this.exerciseThemeLine = document.getElementById("exercise-theme-line");
+    this.exerciseLevelBadge = document.getElementById("exercise-level-badge");
     this.exerciseDescription = document.getElementById("exercise-description");
     this.exercisePreambleWrap = document.getElementById("exercise-preamble-wrap");
     this.exerciseInstructionsWrap = document.getElementById("exercise-instructions-wrap");
@@ -305,10 +308,10 @@ class AtelierView {
                         data-hover-label="${row.done ? "Refaire l'exercice" : "Lancer l'exercice"}"
                         role="button"
                         tabindex="0"
-                        aria-label="Ouvrir l'exercice ${row.num} ${escapeHtml(row.title)}"
+                        aria-label="Ouvrir l'exercice ${row.num} ${escapeHtml(row.title)}${getExerciseLevelName(row.level) ? `, niveau ${escapeHtml(getExerciseLevelName(row.level))}` : ""}"
                       >
                         <div>
-                          <p class="exercise-row-title">Exercice ${row.num}</p>
+                          <p class="exercise-row-title">Exercice ${row.num}${renderLevelBadge(row.level)}</p>
                           <p class="exercise-row-sub">${escapeHtml(row.title)}</p>
                         </div>
                         <div class="exercise-row-actions">
@@ -343,6 +346,11 @@ class AtelierView {
 
     this.exerciseTitle.textContent = frenchTypography(`Exercice ${vm.exercise.num} - ${vm.exercise.title}`);
     this.exerciseThemeLine.textContent = vm.exercise.moduleName;
+    if (this.exerciseLevelBadge) {
+      const badge = renderLevelBadge(vm.exercise.level);
+      this.exerciseLevelBadge.innerHTML = badge;
+      this.exerciseLevelBadge.hidden = !badge;
+    }
     this.setClicFallbackExercise(vm.exercise);
 
     // Fil d'ariane

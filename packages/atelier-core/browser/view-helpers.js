@@ -107,6 +107,28 @@ function renderLevelScale(levels, currentLabel) {
     .join("");
 }
 
+// Niveau de difficulté d'un exercice (référentiel commun : packages/atelier-core/catalog/levels.mjs).
+// Pastille « ●●○○ Intermédiaire » : points + mot, jamais la couleur seule.
+const EXERCISE_LEVEL_NAMES = ["Débutant", "Intermédiaire", "Avancé", "Expert"];
+
+function getExerciseLevelName(level) {
+  const n = Number(level);
+  return Number.isInteger(n) && n >= 1 && n <= EXERCISE_LEVEL_NAMES.length ? EXERCISE_LEVEL_NAMES[n - 1] : "";
+}
+
+function renderLevelBadge(level) {
+  const name = getExerciseLevelName(level);
+  if (!name) return "";
+  const n = Number(level);
+  const max = EXERCISE_LEVEL_NAMES.length;
+  const dots = Array.from({ length: max }, (_, index) => (
+    `<span class="level-badge-dot${index < n ? " is-on" : ""}"></span>`
+  )).join("");
+  const label = `Niveau ${n} sur ${max} : ${name}`;
+  return `<span class="level-badge" data-level="${n}" role="img" aria-label="${escapeHtml(frenchTypography(label))}" title="${escapeHtml(frenchTypography(label))}">`
+    + `<span class="level-badge-dots">${dots}</span><span class="level-badge-text">${escapeHtml(name)}</span></span>`;
+}
+
 function getThemeStateLabel(percent) {
   if (percent >= 100) return "Terminé";
   if (percent > 0) return "En cours";
@@ -124,5 +146,7 @@ window.AtelierViewHelpers = {
   renderProgressRing,
   renderLevelScale,
   getThemeStateLabel,
+  getExerciseLevelName,
+  renderLevelBadge,
 };
 })();
