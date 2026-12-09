@@ -876,15 +876,28 @@ function createAtelierController(config = {}) {
     if (!feedback) return false;
 
     const previousFeedback = this.model.getExerciseFeedback(exerciseId);
+    const levelBefore = this.#getLearnerLevel();
     this.model.setExerciseFeedback(exerciseId, feedback);
     this.model.markExerciseDone(exerciseId, true);
     this.#saveProgress();
     this.#shareFeedback(exerciseId, previousFeedback ? { ...previousFeedback } : null);
     const exercise = this.model.getExerciseById(exerciseId);
     if (typeof this.view.showCompletionToast === "function") {
-      this.view.showCompletionToast({ ...this.model.getSummary(), exerciseNum: exercise ? exercise.num : "" });
+      const learnerLevel = this.#getLearnerLevel();
+      const before = levelBefore && levelBefore.validated ? levelBefore.validated.level : 0;
+      const after = learnerLevel && learnerLevel.validated ? learnerLevel.validated : null;
+      this.view.showCompletionToast({
+        ...this.model.getSummary(),
+        exerciseNum: exercise ? exercise.num : "",
+        learnerLevel,
+        levelUp: after && after.level > before ? after : null,
+      });
     }
     return true;
+  }
+
+  #getLearnerLevel() {
+    return typeof this.model.getLearnerLevel === "function" ? this.model.getLearnerLevel() : null;
   }
 
   // Avis anonyme vers le script distant (tableau de contrôle des niveaux). Sans effet si

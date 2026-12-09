@@ -129,6 +129,33 @@ function renderLevelBadge(level) {
     + `<span class="level-badge-dots">${dots}</span><span class="level-badge-text">${escapeHtml(name)}</span></span>`;
 }
 
+// Niveau de l'apprenant (model.getLearnerLevel) : ce qu'il reste à faire pour valider un niveau.
+function plural(count, word) {
+  return `${count} ${word}${count > 1 ? "s" : ""}`;
+}
+
+function getLearnerLevelMissing(row) {
+  if (!row) return "";
+  const name = getExerciseLevelName(row.level);
+  const missingDone = Math.max(0, row.goal - row.done);
+  const missingAutonomy = Math.max(0, row.autonomyNeeded - row.autonomous);
+  // Un avis déjà donné ne change plus : il manque assez d'exercices en autonomie, ceux-ci suffisent.
+  if (missingAutonomy && missingAutonomy >= missingDone) {
+    return `encore ${plural(missingAutonomy, "exercice")} de niveau ${name} à faire en autonomie`;
+  }
+  if (!missingDone) return "";
+  const autonomyPart = missingAutonomy ? `, dont ${missingAutonomy} en autonomie` : "";
+  return `encore ${plural(missingDone, "exercice")} de niveau ${name} à terminer${autonomyPart}`;
+}
+
+// Ligne courte : « Intermédiaire : 7 / 10 pour valider le niveau ».
+function formatLearnerLevelProgress(row) {
+  if (!row) return "";
+  const name = getExerciseLevelName(row.level);
+  if (row.done < row.goal) return `${name} : ${row.done} / ${row.goal} pour valider le niveau`;
+  return `${name} : ${getLearnerLevelMissing(row)} pour valider le niveau`;
+}
+
 function getThemeStateLabel(percent) {
   if (percent >= 100) return "Terminé";
   if (percent > 0) return "En cours";
@@ -148,5 +175,7 @@ window.AtelierViewHelpers = {
   getThemeStateLabel,
   getExerciseLevelName,
   renderLevelBadge,
+  getLearnerLevelMissing,
+  formatLearnerLevelProgress,
 };
 })();

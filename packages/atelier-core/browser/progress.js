@@ -20,6 +20,7 @@ function createAtelierProgressRuntime(config = {}) {
       view.renderProgress({
         ...summary,
         levels: typeof model.getLevelSteps === "function" ? model.getLevelSteps() : [],
+        learnerLevel: typeof model.getLearnerLevel === "function" ? model.getLearnerLevel() : null,
         themeRows,
         curveSeries,
         usabilityReport,

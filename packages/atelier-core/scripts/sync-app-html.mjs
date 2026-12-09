@@ -210,6 +210,7 @@ function renderOverviewPages() {
           <h3 id="home-progress-title" class="progress-overview-title">Palier : <span id="home-progress-level">Démarrage</span></h3>
           <ol id="home-level-scale" class="level-scale" aria-label="Paliers de progression"></ol>
           <p id="home-progress-line" class="home-progress-line"></p>
+          <p id="home-learner-level" class="learner-level-line" hidden></p>
           <a id="home-progress-link" class="btn btn-soft has-icon home-progress-link" data-icon="&#128202;" href="#progress">Voir mes progrès</a>
         </div>
       </article>
@@ -262,6 +263,17 @@ function renderProgressProfile() {
             <p id="progress-stat-completed" class="home-progress-line"></p>
           </div>
         </div>
+      </article>
+
+      <article id="learner-level-card" class="card learner-level-card" aria-labelledby="learner-level-title" hidden>
+        <h2 id="learner-level-title">Mon niveau</h2>
+        <p id="learner-level-headline" class="learner-level-headline"></p>
+        <p id="learner-level-next" class="muted"></p>
+        <ul id="learner-level-list" class="learner-level-list"></ul>
+        <details class="learner-level-rule">
+          <summary>Comment est calculé mon niveau ?</summary>
+          <p id="learner-level-rule-text"></p>
+        </details>
       </article>
 
       <article class="card">

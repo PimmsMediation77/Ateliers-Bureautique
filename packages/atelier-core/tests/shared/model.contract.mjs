@@ -270,6 +270,55 @@ export function registerSharedModelContractTests(createModel) {
     assert.deepEqual(counts.difficulty, { easy: 0, adapted: 1, hard: 1 });
   });
 
+  test("learner level validates levels in order, with a share done in autonomy", () => {
+    const makeExercise = (id, level, num) => ({
+      id, globalIndex: num, moduleId: "m1", moduleNameClean: "Saisir du texte", num, title: id, instructions: ["Etape"], level,
+    });
+    const exercises = [
+      ...Array.from({ length: 12 }, (_, i) => makeExercise(`deb-${i}`, 1, i + 1)),
+      makeExercise("int-0", 2, 13),
+      makeExercise("int-1", 2, 14),
+      ...Array.from({ length: 3 }, (_, i) => makeExercise(`exp-${i}`, 4, 15 + i)),
+    ];
+    const model = createModel({ modules: createBaseDataset().modules, exercises });
+    const finish = (id, autonomy) => {
+      model.setExerciseFeedback(id, { difficulty: "adapted", clarity: "clear", autonomy });
+      model.markExerciseDone(id, true);
+    };
+    const plain = () => JSON.parse(JSON.stringify(model.getLearnerLevel()));
+
+    let result = plain();
+    assert.deepEqual(result.rows.map((row) => row.level), [1, 2, 4], "niveau sans exercice ignoré");
+    assert.equal(result.validated, null);
+    assert.equal(result.current.level, 1);
+    assert.equal(result.rows[1].goal, 2, "seuil plafonné au nombre d'exercices du niveau");
+
+    // Expert rempli d'avance : reste « à venir » tant que les niveaux précédents ne sont pas validés.
+    ["exp-0", "exp-1", "exp-2"].forEach((id) => finish(id, "independent"));
+    for (let i = 0; i < 10; i += 1) finish(`deb-${i}`, "partial");
+    result = plain();
+    assert.equal(result.validated, null, "10 % en autonomie exigés en Débutant");
+    assert.deepEqual(
+      { done: result.rows[0].done, autonomous: result.rows[0].autonomous, autonomyNeeded: result.rows[0].autonomyNeeded },
+      { done: 10, autonomous: 0, autonomyNeeded: 1 },
+    );
+    assert.equal(result.rows[2].status, "upcoming");
+
+    finish("deb-10", "independent");
+    finish("deb-11", "assisted");
+    result = plain();
+    assert.equal(result.rows[0].autonomyNeeded, 1, "part calculée sur le seuil : un exercice de plus ne fait pas perdre le niveau");
+    assert.equal(result.validated.level, 1);
+    assert.equal(result.current.level, 2);
+
+    finish("int-0", "independent");
+    finish("int-1", "assisted");
+    result = plain();
+    assert.equal(result.rows[1].autonomyNeeded, 1, "30 % de 2 arrondi au-dessus");
+    assert.equal(result.validated.level, 4);
+    assert.equal(result.current, null);
+  });
+
   test("theme progress rows expose done count and affinity", () => {
     const model = createModel();
     model.markExerciseDone("ex-001", true);

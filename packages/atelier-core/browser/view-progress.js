@@ -1,6 +1,9 @@
 (() => {
 // Page « Mes progrès » (anneau, paliers, thèmes, courbe, ressenti) et notification de fin d'exercice.
-const { SVG_NS, escapeHtml, frenchTypography, shortDate, formatProgressLine, renderProgressRing, renderLevelScale } = window.AtelierViewHelpers;
+const {
+  SVG_NS, escapeHtml, frenchTypography, shortDate, formatProgressLine, renderProgressRing, renderLevelScale,
+  getExerciseLevelName, getLearnerLevelMissing, formatLearnerLevelProgress,
+} = window.AtelierViewHelpers;
 
 function createAtelierProgressView(config = {}) {
   const documentRef = config.documentRef || document;
@@ -15,6 +18,11 @@ function createAtelierProgressView(config = {}) {
     progressThemeList: byId("progress-theme-list"),
     progressUsabilitySummary: byId("progress-usability-summary"),
     progressUsabilityList: byId("progress-usability-list"),
+    learnerLevelCard: byId("learner-level-card"),
+    learnerLevelHeadline: byId("learner-level-headline"),
+    learnerLevelNext: byId("learner-level-next"),
+    learnerLevelList: byId("learner-level-list"),
+    learnerLevelRuleText: byId("learner-level-rule-text"),
   };
   const state = { toast: null, toastTimer: null };
 
@@ -23,6 +31,7 @@ function createAtelierProgressView(config = {}) {
     if (refs.progressLevel) refs.progressLevel.textContent = vm.level;
     if (refs.progressRing) refs.progressRing.innerHTML = renderProgressRing(vm.percent);
     if (refs.progressLevelScale) refs.progressLevelScale.innerHTML = renderLevelScale(vm.levels, vm.level);
+    renderLearnerLevel(vm.learnerLevel);
     renderThemeProgress(vm.themeRows);
     if (refs.progressCurve) renderCurve(vm.curveSeries);
     renderUsabilityReport(vm.usabilityReport);
@@ -50,6 +59,59 @@ function createAtelierProgressView(config = {}) {
           </li>`;
       })
       .join("");
+  }
+
+  // « Mon niveau » : niveau validé, ce qu'il reste pour le suivant, une ligne par niveau.
+  function renderLearnerLevel(learnerLevel) {
+    if (!refs.learnerLevelCard) return;
+    const rows = learnerLevel && Array.isArray(learnerLevel.rows) ? learnerLevel.rows : [];
+    refs.learnerLevelCard.hidden = !rows.length;
+    if (!rows.length) return;
+
+    const { validated, current } = learnerLevel;
+    if (refs.learnerLevelHeadline) {
+      refs.learnerLevelHeadline.textContent = validated
+        ? `${getExerciseLevelName(validated.level)} validé`
+        : "Aucun niveau validé pour l'instant";
+      refs.learnerLevelHeadline.dataset.level = validated ? String(validated.level) : "0";
+    }
+    if (refs.learnerLevelNext) {
+      refs.learnerLevelNext.textContent = frenchTypography(current
+        ? `${validated ? "Prochain niveau" : "Premier niveau"} : ${getExerciseLevelName(current.level)}, ${getLearnerLevelMissing(current)}.`
+        : "Bravo, vous avez validé tous les niveaux de l'atelier !");
+    }
+
+    if (refs.learnerLevelList) {
+      const statusLabels = { validated: "Validé ✓", current: "En cours", upcoming: "À venir" };
+      refs.learnerLevelList.innerHTML = rows
+        .map((row) => {
+          const name = getExerciseLevelName(row.level);
+          const percent = row.goal ? Math.round((Math.min(row.done, row.goal) / row.goal) * 100) : 0;
+          const autonomyOk = row.autonomous >= row.autonomyNeeded;
+          const detail = `${row.done} terminé${row.done > 1 ? "s" : ""} sur ${row.total} · en autonomie : ${row.autonomous} (${row.autonomyNeeded} requis)${autonomyOk ? " ✓" : ""}`;
+          const label = `${name}, ${statusLabels[row.status]} : ${Math.min(row.done, row.goal)} exercices sur ${row.goal}, ${detail}`;
+          return `
+          <li class="learner-level-row is-${row.status}" data-level="${row.level}" aria-label="${escapeHtml(frenchTypography(label))}">
+            <span class="learner-level-name" aria-hidden="true"><strong>${escapeHtml(name)}</strong><span>${statusLabels[row.status]}</span></span>
+            <span class="learner-level-progress" aria-hidden="true">
+              <span class="learner-level-bar"><span style="width:${percent}%"></span></span>
+              <span class="learner-level-detail">${escapeHtml(frenchTypography(detail))}</span>
+            </span>
+            <strong class="learner-level-count" aria-hidden="true">${Math.min(row.done, row.goal)} / ${row.goal}</strong>
+          </li>`;
+        })
+        .join("");
+    }
+
+    if (refs.learnerLevelRuleText) {
+      const goals = rows.map((row) => `${row.goal} en ${getExerciseLevelName(row.level)}`).join(", ");
+      const shares = rows.map((row) => `${row.autonomyPercent} % en ${getExerciseLevelName(row.level)}`).join(", ");
+      refs.learnerLevelRuleText.textContent = frenchTypography(
+        `Un niveau est validé quand vous avez terminé assez d'exercices de ce niveau (${goals}), `
+        + `dont une partie faite « En autonomie » (${shares}), selon votre réponse à la question de fin d'exercice. `
+        + "Les niveaux se valident dans l'ordre. La pastille ●●○○ de chaque exercice indique son niveau.",
+      );
+    }
   }
 
   // « Mon ressenti » : réponses du QCM de fin d'exercice, formulées pour l'apprenant.
@@ -117,12 +179,26 @@ function createAtelierProgressView(config = {}) {
       documentRef.body.appendChild(toast);
       state.toast = toast;
     }
-    const title = vm.exerciseNum ? `Exercice ${vm.exerciseNum} terminé` : "Exercice terminé";
+    const exerciseTitle = vm.exerciseNum ? `Exercice ${vm.exerciseNum} terminé` : "Exercice terminé";
+    const learnerLevel = vm.learnerLevel || null;
+    const levelUp = vm.levelUp || null;
+    let title = exerciseTitle;
+    let line = `Palier : ${vm.level} · ${vm.percent} % de l'atelier`;
+    if (levelUp) {
+      title = `Bravo, niveau ${getExerciseLevelName(levelUp.level)} validé !`;
+      const next = learnerLevel && learnerLevel.current;
+      line = next
+        ? `${exerciseTitle}. Vous pouvez essayer les exercices de niveau ${getExerciseLevelName(next.level)}.`
+        : `${exerciseTitle}. Vous avez validé tous les niveaux.`;
+    } else if (learnerLevel && learnerLevel.current) {
+      line = formatLearnerLevelProgress(learnerLevel.current);
+    }
+    state.toast.classList.toggle("is-level-up", Boolean(levelUp));
     state.toast.innerHTML = `
-      <span class="completion-toast-icon" aria-hidden="true">✓</span>
+      <span class="completion-toast-icon" aria-hidden="true">${levelUp ? "★" : "✓"}</span>
       <span class="completion-toast-text">
         <strong>${escapeHtml(title)}</strong>
-        <span>${escapeHtml(frenchTypography(`Palier : ${vm.level} · ${vm.percent} % de l'atelier`))}</span>
+        <span>${escapeHtml(frenchTypography(line))}</span>
       </span>
       <a class="completion-toast-link" href="#progress">📊 Voir mes progrès</a>
       <button class="completion-toast-close" type="button" aria-label="Fermer la notification">×</button>`;

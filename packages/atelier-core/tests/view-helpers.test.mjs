@@ -59,3 +59,14 @@ test("renderLevelBadge : points + mot + libellé accessible, rien hors référen
   assert.equal(helpers.renderLevelBadge(undefined), "");
   assert.equal(helpers.getExerciseLevelName(4), "Expert");
 });
+
+test("niveau de l'apprenant : ce qu'il reste à faire pour valider le niveau", () => {
+  const row = (done, autonomous, autonomyNeeded) => ({ level: 2, goal: 10, done, autonomous, autonomyNeeded });
+  assert.equal(helpers.getLearnerLevelMissing(row(6, 3, 3)), "encore 4 exercices de niveau Intermédiaire à terminer");
+  assert.equal(helpers.getLearnerLevelMissing(row(6, 1, 3)), "encore 4 exercices de niveau Intermédiaire à terminer, dont 2 en autonomie");
+  assert.equal(helpers.getLearnerLevelMissing(row(9, 0, 3)), "encore 3 exercices de niveau Intermédiaire à faire en autonomie");
+  assert.equal(helpers.getLearnerLevelMissing(row(10, 2, 3)), "encore 1 exercice de niveau Intermédiaire à faire en autonomie");
+  assert.equal(helpers.formatLearnerLevelProgress(row(7, 3, 3)), "Intermédiaire : 7 / 10 pour valider le niveau");
+  assert.equal(helpers.formatLearnerLevelProgress(row(10, 2, 3)), "Intermédiaire : encore 1 exercice de niveau Intermédiaire à faire en autonomie pour valider le niveau");
+  assert.equal(helpers.formatLearnerLevelProgress(null), "");
+});

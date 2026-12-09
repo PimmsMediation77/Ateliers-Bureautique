@@ -818,6 +818,7 @@ export async function registerControllerSessionContractTests({
       level: "Demarrage",
       streak: 0,
       levels: [],
+      learnerLevel: null,
       themeRows: [],
       curveSeries: [{ day: "2026-06-24", value: 0 }],
       usabilityReport: null,
@@ -869,6 +870,7 @@ export async function registerControllerSessionContractTests({
       exerciseLabel: "Exercice 2",
       headline: "Exercice 2",
       levels: [{ label: "Debut", min: 0 }, { label: "Intermediaire", min: 30 }],
+      learnerLevel: null,
       theme: {
         name: "Theme 1",
         position: 2,

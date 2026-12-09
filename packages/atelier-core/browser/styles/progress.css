@@ -257,6 +257,135 @@
   to { opacity: 1; transform: none; }
 }
 
+/* Niveau de l'apprenant (« Mon niveau ») : couleurs des pastilles de niveau (exercise.css). */
+.learner-level-row,
+.learner-level-headline {
+  --level-color: #2f7d4f;
+}
+
+.learner-level-row[data-level="2"],
+.learner-level-headline[data-level="2"] { --level-color: #9a6b00; }
+.learner-level-row[data-level="3"],
+.learner-level-headline[data-level="3"] { --level-color: #b4541a; }
+.learner-level-row[data-level="4"],
+.learner-level-headline[data-level="4"] { --level-color: #b42828; }
+.learner-level-headline[data-level="0"] { --level-color: var(--muted); }
+
+.learner-level-headline {
+  margin: 0;
+  color: var(--level-color);
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+
+.learner-level-list {
+  display: grid;
+  gap: 8px;
+  margin: 12px 0;
+  padding: 0;
+  list-style: none;
+}
+
+.learner-level-row {
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--panel);
+}
+
+.learner-level-row.is-current {
+  border-color: #e3cf9f;
+  background: #fffcf5;
+}
+
+.learner-level-name {
+  display: grid;
+}
+
+.learner-level-name strong {
+  color: var(--level-color);
+}
+
+.learner-level-name span,
+.learner-level-detail {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.learner-level-progress {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+}
+
+.learner-level-bar {
+  display: block;
+  height: 10px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: #ebe6de;
+}
+
+.learner-level-bar span {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  background: var(--level-color);
+}
+
+.learner-level-count {
+  white-space: nowrap;
+}
+
+.learner-level-rule summary {
+  color: var(--accent);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.learner-level-rule p {
+  margin: 8px 0 0;
+  color: var(--muted);
+}
+
+.learner-level-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 6px;
+  margin: 0;
+}
+
+.learner-level-line[hidden] {
+  display: none;
+}
+
+.learner-level-line-label {
+  font-weight: 700;
+}
+
+.learner-level-line-next {
+  flex-basis: 100%;
+  color: var(--muted);
+}
+
+.learner-level-line-next:empty {
+  display: none;
+}
+
+.completion-toast.is-level-up {
+  border-left-color: #9a6b00;
+  background: #fffcf5;
+}
+
+.completion-toast.is-level-up .completion-toast-icon {
+  background: #9a6b00;
+}
+
 @media (max-width: 640px) {
   .progress-overview-card.home-progress-card,
   .progress-overview {
@@ -274,6 +403,15 @@
   }
 
   .progress-theme-bar {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+
+  .learner-level-row {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  .learner-level-progress {
     grid-column: 1 / -1;
     grid-row: 2;
   }

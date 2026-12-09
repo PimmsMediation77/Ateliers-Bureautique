@@ -136,6 +136,7 @@ function createAtelierHomeRuntime(config = {}) {
         exerciseLabel,
         headline,
         levels: typeof model.getLevelSteps === "function" ? model.getLevelSteps() : [],
+        learnerLevel: typeof model.getLearnerLevel === "function" ? model.getLearnerLevel() : null,
         theme: buildThemeTrail(model, resumeExercise, state),
       });
     },

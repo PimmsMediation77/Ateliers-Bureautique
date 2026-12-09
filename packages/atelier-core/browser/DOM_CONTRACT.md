@@ -87,10 +87,16 @@ Ce document liste les éléments HTML minimaux attendus par le runtime partagé 
 - `home-progress-level`
 - `home-level-scale`
 - `home-progress-line`
+- `home-learner-level`
 - `progress-ring`
 - `progress-level-scale`
 - `progress-stat-level`
 - `progress-stat-completed`
+- `learner-level-card`
+- `learner-level-headline`
+- `learner-level-next`
+- `learner-level-list`
+- `learner-level-rule-text`
 - `progress-theme-list`
 - `progress-curve`
 - `header-user-progress-btn`

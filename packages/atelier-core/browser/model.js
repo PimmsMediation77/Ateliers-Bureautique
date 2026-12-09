@@ -852,6 +852,60 @@ class AtelierModel {
     return reached[reached.length - 1].label;
   }
 
+  // Niveau de l'apprenant, par niveau de difficulté des exercices (1 Débutant … 4 Expert).
+  // `goal` = exercices terminés requis ; `autonomyPercent` = part d'entre eux faite « En autonomie ».
+  // Voir docs/FEATURE_NIVEAU_APPRENANT.md.
+  getLearnerLevelRules() {
+    return [
+      { level: 1, goal: 10, autonomyPercent: 10 },
+      { level: 2, goal: 10, autonomyPercent: 30 },
+      { level: 3, goal: 8, autonomyPercent: 50 },
+      { level: 4, goal: 3, autonomyPercent: 50 },
+    ];
+  }
+
+  // Les niveaux se valident dans l'ordre. Un niveau sans exercice dans l'atelier est ignoré ;
+  // le seuil est plafonné au nombre d'exercices du niveau (PowerPoint en a peu).
+  getLearnerLevel() {
+    const doneSet = new Set(this.progress.completedIds);
+    let open = true;
+    const rows = this.getLearnerLevelRules()
+      .map((rule) => {
+        const list = this.exercises.filter((ex) => ex.level === rule.level);
+        if (!list.length) return null;
+        const doneList = list.filter((ex) => doneSet.has(ex.id));
+        const done = doneList.length;
+        const goal = Math.min(rule.goal, list.length);
+        const autonomous = doneList.filter((ex) => {
+          const feedback = this.getExerciseFeedback(ex.id);
+          return Boolean(feedback && feedback.autonomy === "independent");
+        }).length;
+        // Part calculée sur le seuil, pas sur les exercices terminés : un exercice de plus fait avec de
+        // l'aide ne doit pas faire perdre un niveau validé. Calcul en entiers (0,3 × 10 = 3,0000000000000004).
+        const autonomyNeeded = Math.ceil((rule.autonomyPercent * goal) / 100);
+        const met = done >= goal && autonomous >= autonomyNeeded;
+        const status = met && open ? "validated" : open ? "current" : "upcoming";
+        if (status !== "validated") open = false;
+        return {
+          level: rule.level,
+          total: list.length,
+          goal,
+          done,
+          autonomous,
+          autonomyNeeded,
+          autonomyPercent: rule.autonomyPercent,
+          status,
+        };
+      })
+      .filter(Boolean);
+    const validatedRows = rows.filter((row) => row.status === "validated");
+    return {
+      rows,
+      validated: validatedRows.length ? validatedRows[validatedRows.length - 1] : null,
+      current: rows.find((row) => row.status === "current") || null,
+    };
+  }
+
   getThemeProgressRows() {
     const doneSet = new Set(this.progress.completedIds);
     return this.themes.map((theme) => {

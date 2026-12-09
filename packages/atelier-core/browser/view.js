@@ -10,6 +10,7 @@ const {
   getThemeStateLabel,
   getExerciseLevelName,
   renderLevelBadge,
+  formatLearnerLevelProgress,
 } = window.AtelierViewHelpers;
 
 class AtelierView {
@@ -37,6 +38,7 @@ class AtelierView {
     this.homeProgressRing = document.getElementById("home-progress-ring");
     this.homeProgressLevel = document.getElementById("home-progress-level");
     this.homeLevelScale = document.getElementById("home-level-scale");
+    this.homeLearnerLevel = document.getElementById("home-learner-level");
 
     this.themesAffinityList = document.getElementById("themes-affinity-list");
     this.affinityTitle = document.getElementById("affinity-title");
@@ -218,6 +220,7 @@ class AtelierView {
     if (this.homeProgressRing) this.homeProgressRing.innerHTML = renderProgressRing(vm.percent);
     if (this.homeProgressLevel) this.homeProgressLevel.textContent = vm.level || "";
     if (this.homeLevelScale) this.homeLevelScale.innerHTML = renderLevelScale(vm.levels, vm.level);
+    this.#renderHomeLearnerLevel(vm.learnerLevel);
 
     const theme = vm.theme;
     this.homeTrailWrap.hidden = !theme;
@@ -898,6 +901,18 @@ class AtelierView {
   }
 
   // Page « Mes progrès » et notification de fin d'exercice : voir view-progress.js.
+  // Ligne « Mon niveau » de l'accueil : pastille du niveau validé, sinon le niveau en cours.
+  #renderHomeLearnerLevel(learnerLevel) {
+    if (!this.homeLearnerLevel) return;
+    const rows = learnerLevel && Array.isArray(learnerLevel.rows) ? learnerLevel.rows : [];
+    this.homeLearnerLevel.hidden = !rows.length;
+    if (!rows.length) return;
+    const { validated, current } = learnerLevel;
+    const badge = validated ? ` ${renderLevelBadge(validated.level)}` : " aucun niveau validé";
+    const next = current ? escapeHtml(frenchTypography(formatLearnerLevelProgress(current))) : "";
+    this.homeLearnerLevel.innerHTML = `<span class="learner-level-line-label">Mon niveau :</span>${badge}<span class="learner-level-line-next">${next}</span>`;
+  }
+
   renderProgress(vm) {
     this.progressView.render(vm);
   }
