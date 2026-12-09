@@ -612,7 +612,8 @@ function renderExerciseFeedbackModal() {
   <div id="exercise-feedback-modal" class="image-modal" style="display:none;" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Questionnaire de fin d'exercice">
     <div class="modal-content user-setup-content save-reminder-content">
       <h2 id="exercise-feedback-title" style="margin-top:0;">Avant de terminer</h2>
-      <section class="exercise-feedback-section exercise-feedback-section-tips">
+      <p id="exercise-feedback-step-indicator" class="exercise-feedback-step-indicator">&Eacute;tape 1 sur 2</p>
+      <section id="exercise-feedback-step-save" class="exercise-feedback-section exercise-feedback-section-tips">
         <div class="exercise-feedback-section-head">
           <p class="exercise-feedback-eyebrow">Pensez &agrave; enregistrer votre travail</p>
         </div>
@@ -627,6 +628,7 @@ function renderExerciseFeedbackModal() {
       <form id="exercise-feedback-form" class="exercise-feedback-section exercise-feedback-form" style="display:grid;gap:12px;">
         <div class="exercise-feedback-section-head">
           <p class="exercise-feedback-eyebrow">Dites-nous comment cela s&apos;est pass&eacute;</p>
+          <p class="exercise-feedback-purpose muted">Vos r&eacute;ponses nous aident &agrave; ajuster le niveau des exercices et &agrave; rendre les consignes plus claires.</p>
         </div>
         <fieldset class="feedback-toggle-group" id="exercise-feedback-difficulty-group">
           <legend class="field">Difficult&eacute; ressentie</legend>
@@ -661,7 +663,9 @@ function renderExerciseFeedbackModal() {
       </form>
       <div style="margin-top:16px;display:flex;gap:10px;justify-content:flex-end;">
         <button id="exercise-feedback-cancel-btn" class="btn btn-soft" type="button">Annuler</button>
-        <button id="exercise-feedback-continue-btn" class="btn has-icon" data-icon="&#10003;" type="button">Terminer l'exercice</button>
+        <button id="exercise-feedback-back-btn" class="btn btn-soft" type="button" style="display:none;">Retour</button>
+        <button id="exercise-feedback-next-btn" class="btn has-icon" data-icon="&#10003;" type="button">C'est bon</button>
+        <button id="exercise-feedback-continue-btn" class="btn has-icon" data-icon="&#10003;" type="button" style="display:none;">Valider</button>
       </div>
     </div>
   </div>`;

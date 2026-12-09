@@ -108,10 +108,39 @@ function createAtelierExerciseFeedbackRuntime(config = {}) {
       if (refs.comment) refs.comment.value = existing && existing.comment ? existing.comment : "";
       if (refs.status) refs.status.textContent = "";
 
+      // Deux étapes : 1) rappel d'enregistrement (« C'est bon »), 2) questionnaire (« Valider »).
+      const stepIndicatorEl = refs.root.querySelector("#exercise-feedback-step-indicator");
+      const saveSectionEl = refs.root.querySelector("#exercise-feedback-step-save");
+      const nextBtn = refs.root.querySelector("#exercise-feedback-next-btn");
+      const backBtn = refs.root.querySelector("#exercise-feedback-back-btn");
+      const hasSteps = Boolean(saveSectionEl && nextBtn);
+      const setDisplay = (el, visible, visibleValue = "") => {
+        if (el) el.style.display = visible ? visibleValue : "none";
+      };
+      const showStep = (step) => {
+        if (!hasSteps) return;
+        const isSaveStep = step === 1;
+        if (stepIndicatorEl) stepIndicatorEl.textContent = `Étape ${step} sur 2`;
+        setDisplay(saveSectionEl, isSaveStep);
+        setDisplay(refs.form, !isSaveStep, "grid");
+        setDisplay(refs.cancelBtn, isSaveStep);
+        setDisplay(nextBtn, isSaveStep);
+        setDisplay(backBtn, !isSaveStep);
+        setDisplay(refs.continueBtn, !isSaveStep);
+        if (isSaveStep) {
+          nextBtn.focus();
+        } else {
+          const firstOption = Array.from(refs.difficulty || []).find((input) => input instanceof HTMLElement);
+          if (firstOption) firstOption.focus();
+        }
+      };
+
       const close = (result) => {
         refs.root.style.display = "none";
         refs.root.setAttribute("aria-hidden", "true");
         if (refs.cancelBtn) refs.cancelBtn.onclick = null;
+        if (nextBtn) nextBtn.onclick = null;
+        if (backBtn) backBtn.onclick = null;
         refs.continueBtn.onclick = null;
         windowRef.removeEventListener("keydown", onKeydown);
         resolve(result);
@@ -139,6 +168,8 @@ function createAtelierExerciseFeedbackRuntime(config = {}) {
       };
 
       if (refs.cancelBtn) refs.cancelBtn.onclick = () => close(null);
+      if (nextBtn) nextBtn.onclick = () => showStep(2);
+      if (backBtn) backBtn.onclick = () => showStep(1);
       refs.continueBtn.onclick = submit;
       refs.form.onsubmit = (event) => {
         event.preventDefault();
@@ -147,8 +178,12 @@ function createAtelierExerciseFeedbackRuntime(config = {}) {
       windowRef.addEventListener("keydown", onKeydown);
       refs.root.style.display = "flex";
       refs.root.setAttribute("aria-hidden", "false");
-      const firstDifficultyOption = Array.from(refs.difficulty || []).find((input) => input instanceof HTMLElement);
-      if (firstDifficultyOption) firstDifficultyOption.focus();
+      if (hasSteps) {
+        showStep(1);
+      } else {
+        const firstDifficultyOption = Array.from(refs.difficulty || []).find((input) => input instanceof HTMLElement);
+        if (firstDifficultyOption) firstDifficultyOption.focus();
+      }
     });
   }
 

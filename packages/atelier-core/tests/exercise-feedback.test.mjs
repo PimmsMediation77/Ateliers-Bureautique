@@ -32,9 +32,17 @@ function radios(values) {
   return values.map((value) => Object.assign(new FakeEl(), { value, checked: false }));
 }
 
-function createRuntime(existingFeedback = null) {
+const STEP_IDS = [
+  "#exercise-feedback-step-indicator",
+  "#exercise-feedback-step-save",
+  "#exercise-feedback-next-btn",
+  "#exercise-feedback-back-btn",
+];
+
+function createRuntime(existingFeedback = null, { withSteps = false } = {}) {
   const root = new FakeEl("exercise-feedback-modal");
-  for (const id of ["#exercise-feedback-title", "#exercise-feedback-save-steps", "#exercise-feedback-user-folder", "#exercise-feedback-file-name"]) {
+  const ids = ["#exercise-feedback-title", "#exercise-feedback-save-steps", "#exercise-feedback-user-folder", "#exercise-feedback-file-name"];
+  for (const id of withSteps ? [...ids, ...STEP_IDS] : ids) {
     root.children[id] = new FakeEl(id);
   }
   const refs = {
@@ -102,6 +110,40 @@ test("la fenêtre de ressenti reprend le ressenti existant et renvoie null si on
   assert.equal(refs.comment.value, "ok");
   refs.cancelBtn.onclick();
   assert.equal(await pending, null);
+});
+
+test("la fenêtre de fin d'exercice passe du rappel d'enregistrement au questionnaire en 2 étapes", async () => {
+  const { runtime, refs } = createRuntime(null, { withSteps: true });
+  const el = (id) => refs.root.children[id];
+  const pending = runtime.showModal("ex-003", "button");
+
+  // Étape 1 : rappel d'enregistrement seul, bouton « C'est bon ».
+  assert.equal(el("#exercise-feedback-step-indicator").textContent, "Étape 1 sur 2");
+  assert.equal(el("#exercise-feedback-step-save").style.display, "");
+  assert.equal(refs.form.style.display, "none");
+  assert.equal(refs.continueBtn.style.display, "none");
+  assert.equal(el("#exercise-feedback-next-btn").style.display, "");
+
+  // Étape 2 : questionnaire, bouton « Valider ».
+  el("#exercise-feedback-next-btn").onclick();
+  assert.equal(el("#exercise-feedback-step-indicator").textContent, "Étape 2 sur 2");
+  assert.equal(el("#exercise-feedback-step-save").style.display, "none");
+  assert.equal(refs.form.style.display, "grid");
+  assert.equal(refs.continueBtn.style.display, "");
+  assert.equal(el("#exercise-feedback-next-btn").style.display, "none");
+  assert.equal(refs.cancelBtn.style.display, "none");
+
+  // Retour possible vers l'étape 1.
+  el("#exercise-feedback-back-btn").onclick();
+  assert.equal(el("#exercise-feedback-step-save").style.display, "");
+  assert.equal(refs.form.style.display, "none");
+
+  el("#exercise-feedback-next-btn").onclick();
+  refs.difficulty[1].checked = true;
+  refs.clarity[1].checked = true;
+  refs.autonomy[2].checked = true;
+  refs.continueBtn.onclick();
+  assert.deepEqual({ ...(await pending) }, { difficulty: "adapted", clarity: "medium", autonomy: "help", comment: "" });
 });
 
 test("le rapport d'utilisabilité liste la synthèse et les exercices à surveiller", () => {
