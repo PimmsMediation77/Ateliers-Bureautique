@@ -1015,6 +1015,8 @@ export async function registerControllerSessionContractTests({
 
     assert.equal(harness.view.shownPage, "exercise");
     assert.deepEqual(JSON.parse(JSON.stringify(harness.view.renderedExerciseVm)), {
+      affinityId: "aff-1",
+      affinityLabel: "",
       exercise: {
         id: "ex-001",
         moduleId: "theme-1",
