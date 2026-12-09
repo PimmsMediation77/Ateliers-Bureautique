@@ -355,10 +355,16 @@ class AtelierView {
 
     // Fil d'ariane
     if (this.exerciseBreadcrumb) {
-      const aff = vm.affinityLabel
-        ? `<span class="breadcrumb-link" data-action="open-affinity" data-affinity-id="${escapeHtml(vm.affinityId || "")}">${escapeHtml(vm.affinityLabel)}</span><span class="breadcrumb-sep">&#10095;</span>`
+      // Vrais liens : le fil d'Ariane est hors des conteneurs écoutés par ui-events.
+      const affinityId = encodeURIComponent(vm.affinityId || "");
+      const themeId = encodeURIComponent(vm.exercise.moduleId || "");
+      const aff = vm.affinityLabel && affinityId
+        ? `<a class="breadcrumb-link" href="#affinity/${escapeHtml(affinityId)}">${escapeHtml(vm.affinityLabel)}</a><span class="breadcrumb-sep">&#10095;</span>`
         : "";
-      const theme = `<span class="breadcrumb-link" data-action="open-theme" data-affinity-id="${escapeHtml(vm.affinityId || "")}" data-theme-id="${escapeHtml(vm.exercise.moduleId)}">${escapeHtml(vm.exercise.moduleName)}</span><span class="breadcrumb-sep">&#10095;</span>`;
+      const themeLabel = escapeHtml(vm.exercise.moduleName);
+      const theme = affinityId && themeId
+        ? `<a class="breadcrumb-link" href="#affinity/${escapeHtml(affinityId)}/${escapeHtml(themeId)}">${themeLabel}</a><span class="breadcrumb-sep">&#10095;</span>`
+        : `<span class="breadcrumb-current">${themeLabel}</span><span class="breadcrumb-sep">&#10095;</span>`;
       const home = `<a class="breadcrumb-link" href="#home">Accueil</a><span class="breadcrumb-sep">&#10095;</span>`;
       this.exerciseBreadcrumb.innerHTML = `${home}${aff}${theme}<span class="breadcrumb-current">Exercice ${vm.exercise.num}</span>`;
     }
