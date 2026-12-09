@@ -2,6 +2,25 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [1.32.0](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/word-v1.31.0...word-v1.32.0) (2026-12-09)
+
+
+### Features
+
+* **atelier-core:** modal « Avant de terminer » en 2 étapes (enregistrement puis avis) ([fbec0fa](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/fbec0fa8f0030d1035feaaa2744c7da9aa6d9cae))
+* **atelier-core:** niveau de l'apprenant selon la difficulté des exercices réussis ([70a08dc](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/70a08dccdb8b96c275aaa83c94bfb5b89e8ae106))
+
+
+### Bug Fixes
+
+* **atelier-core:** fil d'Ariane de l'exercice avec la catégorie et le thème ouvert ([3165a6d](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/3165a6d14ee80b12437c1e93c320ccb75ebc5456))
+* **atelier-core:** liens actifs dans le fil d'Ariane de l'exercice ([14c4849](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/14c48495794e28e953772e80d847a18013f4f9a5))
+
+
+### Tests
+
+* **atelier-core:** vue de l'exercice avec la catégorie du fil d'Ariane ([d2ee2f0](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/d2ee2f040e9dcf6df2780bf7b2d167ee049d3570))
+
 ## [1.31.0](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/word-v1.30.0...word-v1.31.0) (2026-12-08)
 
 

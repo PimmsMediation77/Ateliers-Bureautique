@@ -1,7 +1,108 @@
 {
-  "version": "1.31.0",
-  "updatedAt": "2026-12-08T15:51:52.337Z",
+  "version": "1.32.0",
+  "updatedAt": "2026-12-09T11:56:53.168Z",
   "releases": [
+    {
+      "version": "1.32.0",
+      "tag": "word-v1.32.0",
+      "date": "2026-12-09",
+      "releaseType": "minor",
+      "impact": {
+        "level": "medium",
+        "rationale": "Nouvelles fonctionnalites ou changements techniques structurants."
+      },
+      "summary": "Version mineure avec nouvelles fonctionnalites et ameliorations.",
+      "elements": [
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "",
+          "description": "prepare monorepo release",
+          "breaking": false,
+          "hash": "fe4324a"
+        },
+        {
+          "type": "test",
+          "typeLabel": "Test",
+          "scope": "atelier-core",
+          "description": "vue de l'exercice avec la catégorie du fil d'Ariane",
+          "breaking": false,
+          "hash": "d2ee2f0"
+        },
+        {
+          "type": "feat",
+          "typeLabel": "Fonctionnalite",
+          "scope": "atelier-core",
+          "description": "niveau de l'apprenant selon la difficulté des exercices réussis",
+          "breaking": false,
+          "hash": "70a08dc"
+        },
+        {
+          "type": "fix",
+          "typeLabel": "Correction",
+          "scope": "atelier-core",
+          "description": "liens actifs dans le fil d'Ariane de l'exercice",
+          "breaking": false,
+          "hash": "14c4849"
+        },
+        {
+          "type": "fix",
+          "typeLabel": "Correction",
+          "scope": "atelier-core",
+          "description": "fil d'Ariane de l'exercice avec la catégorie et le thème ouvert",
+          "breaking": false,
+          "hash": "3165a6d"
+        },
+        {
+          "type": "feat",
+          "typeLabel": "Fonctionnalite",
+          "scope": "atelier-core",
+          "description": "modal « Avant de terminer » en 2 étapes (enregistrement puis avis)",
+          "breaking": false,
+          "hash": "fbec0fa"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "1.59.0",
+          "breaking": false,
+          "hash": "ea316d3"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "0.1.84",
+          "breaking": false,
+          "hash": "523ab95"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "1.24.0",
+          "breaking": false,
+          "hash": "4611b24"
+        }
+      ],
+      "counts": {
+        "feat": 2,
+        "fix": 2,
+        "perf": 0,
+        "refactor": 0,
+        "docs": 0,
+        "test": 1,
+        "chore": 4,
+        "build": 0,
+        "ci": 0,
+        "style": 0,
+        "revert": 0,
+        "other": 0,
+        "breaking": 0,
+        "total": 9
+      }
+    },
     {
       "version": "1.31.0",
       "tag": "word-v1.31.0",
