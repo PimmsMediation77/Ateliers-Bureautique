@@ -348,6 +348,15 @@ function createAtelierUiEventsRuntime(config = {}) {
           return;
         }
 
+        if (action === "open-theme") {
+          // Fil d'Ariane d'un exercice : toujours ouvrir le bloc du thème.
+          const themeId = actionEl.getAttribute("data-theme-id");
+          const affinityId = actionEl.getAttribute("data-affinity-id") || getCurrentAffinityId();
+          if (!themeId || !affinityId) return;
+          setHash(`#affinity/${affinityId}/${themeId}`);
+          return;
+        }
+
         const id = actionEl.getAttribute("data-id");
         if (!id) return;
 

@@ -103,7 +103,11 @@ function createAtelierExerciseRuntime(config = {}) {
 
       const visuals = model.getVisualsForExercise(exercise);
       const { prevId, nextId } = model.getNeighbors(exercise.id);
+      const theme = model.getThemeById ? model.getThemeById(exercise.moduleId) : null;
+      const affinity = theme && model.getThemeAffinity ? model.getThemeAffinity(theme) : null;
       view.renderExercise({
+        affinityId: (affinity && affinity.id) || currentAffinityId || "",
+        affinityLabel: (affinity && affinity.label) || "",
         exercise: {
           ...exercise,
           preamble: resolvePlaceholders(stepsVm.preamble),
