@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generatedAt": "2026-12-09T11:56:42.731Z",
-    "checked": 425,
+    "generatedAt": "2026-12-16T11:53:18.080Z",
+    "checked": 424,
     "failures": 0,
     "warnings": 0,
     "allowRemote": false,
@@ -6323,21 +6323,6 @@
         "packagedExists": true,
         "dataPath": "apps/powerpoint/data/assets/powerpoint/bases-02-navigation-interactive/powerpoint-ex-001.pptx",
         "packagedPath": "apps/powerpoint/app/data/assets/powerpoint/bases-02-navigation-interactive/powerpoint-ex-001.pptx"
-      }
-    },
-    {
-      "app": "powerpoint",
-      "exerciseId": "powerpoint-ex-005",
-      "slot": "workFileUrl",
-      "url": "data/assets/powerpoint/bases-03-animations-et-quiz/powerpoint-ex-001.pptx",
-      "kind": "local",
-      "ok": true,
-      "details": {
-        "ok": true,
-        "dataExists": true,
-        "packagedExists": true,
-        "dataPath": "apps/powerpoint/data/assets/powerpoint/bases-03-animations-et-quiz/powerpoint-ex-001.pptx",
-        "packagedPath": "apps/powerpoint/app/data/assets/powerpoint/bases-03-animations-et-quiz/powerpoint-ex-001.pptx"
       }
     },
     {
