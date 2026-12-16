@@ -52,6 +52,7 @@
       "preamble": "Aucun fichier de travail à télécharger : partez d'une présentation PowerPoint vierge. Le modèle de référence est un PDF non modifiable ; ses aperçus (toutes les diapositives) sont dans le bloc Résultat attendu. Les visuels à insérer sont disponibles en ZIP.",
       "instructions": [
         "Ouvrez PowerPoint et créez une nouvelle présentation vierge (Fichier > Nouveau).",
+        "Zones de texte existantes : si la diapositive contient des zones « Cliquez pour ajouter… » dont vous n'avez pas besoin, supprimez-les. Pour chacune, placez la souris sur le bord de la zone (le pointeur devient une flèche à quatre pointes), cliquez, puis appuyez sur la touche « Suppr » du clavier (ou clic droit > « Couper »). Faites de même sur chaque nouvelle diapositive.",
         "Consultez le modèle de référence (PDF / aperçus) dans le bloc Résultat attendu pour reproduire la structure et la mise en forme.",
         "Téléchargez le ZIP des visuels, décompressez-le, puis utilisez ces images pour les insertions demandées.",
         "Diapositive 1 : insérez une image simple et ajustez sa taille pour obtenir un rendu propre.",
@@ -91,6 +92,7 @@
       "moduleSlug": "diaporamas",
       "consignes": [
         "Ouvrez PowerPoint et créez une nouvelle présentation vierge (Fichier > Nouveau).",
+        "Zones de texte existantes : si la diapositive contient des zones « Cliquez pour ajouter… » dont vous n'avez pas besoin, supprimez-les. Pour chacune, placez la souris sur le bord de la zone (le pointeur devient une flèche à quatre pointes), cliquez, puis appuyez sur la touche « Suppr » du clavier (ou clic droit > « Couper »). Faites de même sur chaque nouvelle diapositive.",
         "Consultez le modèle de référence (PDF / aperçus) dans le bloc Résultat attendu pour reproduire la structure et la mise en forme.",
         "Téléchargez le ZIP des visuels, décompressez-le, puis utilisez ces images pour les insertions demandées.",
         "Diapositive 1 : insérez une image simple et ajustez sa taille pour obtenir un rendu propre.",
@@ -142,7 +144,8 @@
       "instructions": [
         "Fichiers de travail : téléchargez le fichier PowerPoint et le ZIP des visuels. Clic droit sur le ZIP > « Extraire tout » : vous obtenez le dossier « illustrations » (photos, logos et bandeau « la Somme »). Ouvrez le fichier PowerPoint.",
         "Ouvrir le masque : « Affichage » > « Masque des diapositives ». Dans la colonne de gauche, cliquez sur la grande vignette tout en haut : c'est le masque principal, commun à toutes les dispositions.",
-        "Forme du titre (1) : « Insertion » > « Formes » > « Rectangle : coins arrondis », dessinez-le en haut à gauche. Clic droit > « Format de la forme » > « Remplissage » > « Couleur » > « Autres couleurs » > onglet « Personnalisées » : Rouge 116, Vert 19, Bleu 72. Clic droit > « Mettre à l'arrière-plan », puis placez la zone de titre dessus et écrivez son texte en blanc.",
+        "Zones de texte existantes : sur le masque, supprimez les zones déjà présentes (titre, texte, date, pied de page, numéro). Pour chacune, placez la souris sur le bord de la zone (le pointeur devient une flèche à quatre pointes), cliquez, puis appuyez sur la touche « Suppr » du clavier (ou clic droit > « Couper »). Ne supprimez pas les textes des 10 diapositives : vous en aurez besoin.",
+        "Forme du titre (1) : « Insertion » > « Formes » > « Rectangle : coins arrondis », dessinez-le en haut à gauche. Clic droit > « Format de la forme » > « Remplissage » > « Couleur » > « Autres couleurs » > onglet « Personnalisées » : Rouge 116, Vert 19, Bleu 72. Clic droit > « Mettre à l'arrière-plan », puis « Insertion » > « Zone de texte » : cliquez sur le rectangle et écrivez « Rapport d'activités » en blanc.",
         "Date du jour (2) : « Insertion » > « Zone de texte », cliquez sous le titre, puis « Insertion » > « Date et heure » : choisissez le format « lundi 19 avril 2010 », cochez « Mettre à jour automatiquement », puis « OK ».",
         "Photos (3) : « Insertion » > « Images » > « Cet appareil », sélectionnez photo_01, photo_02 et photo_03 dans le dossier « illustrations ». Placez-les côte à côte en haut à droite, puis « Format de l'image » > « Aligner » > « Aligner en haut ».",
         "Bandeau dégradé (4) : dessinez un rectangle sous les photos. Clic droit > « Format de la forme » > « Remplissage » > « Remplissage dégradé », avec des tons violets.",
@@ -215,7 +218,8 @@
       "consignes": [
         "Fichiers de travail : téléchargez le fichier PowerPoint et le ZIP des visuels. Clic droit sur le ZIP > « Extraire tout » : vous obtenez le dossier « illustrations » (photos, logos et bandeau « la Somme »). Ouvrez le fichier PowerPoint.",
         "Ouvrir le masque : « Affichage » > « Masque des diapositives ». Dans la colonne de gauche, cliquez sur la grande vignette tout en haut : c'est le masque principal, commun à toutes les dispositions.",
-        "Forme du titre (1) : « Insertion » > « Formes » > « Rectangle : coins arrondis », dessinez-le en haut à gauche. Clic droit > « Format de la forme » > « Remplissage » > « Couleur » > « Autres couleurs » > onglet « Personnalisées » : Rouge 116, Vert 19, Bleu 72. Clic droit > « Mettre à l'arrière-plan », puis placez la zone de titre dessus et écrivez son texte en blanc.",
+        "Zones de texte existantes : sur le masque, supprimez les zones déjà présentes (titre, texte, date, pied de page, numéro). Pour chacune, placez la souris sur le bord de la zone (le pointeur devient une flèche à quatre pointes), cliquez, puis appuyez sur la touche « Suppr » du clavier (ou clic droit > « Couper »). Ne supprimez pas les textes des 10 diapositives : vous en aurez besoin.",
+        "Forme du titre (1) : « Insertion » > « Formes » > « Rectangle : coins arrondis », dessinez-le en haut à gauche. Clic droit > « Format de la forme » > « Remplissage » > « Couleur » > « Autres couleurs » > onglet « Personnalisées » : Rouge 116, Vert 19, Bleu 72. Clic droit > « Mettre à l'arrière-plan », puis « Insertion » > « Zone de texte » : cliquez sur le rectangle et écrivez « Rapport d'activités » en blanc.",
         "Date du jour (2) : « Insertion » > « Zone de texte », cliquez sous le titre, puis « Insertion » > « Date et heure » : choisissez le format « lundi 19 avril 2010 », cochez « Mettre à jour automatiquement », puis « OK ».",
         "Photos (3) : « Insertion » > « Images » > « Cet appareil », sélectionnez photo_01, photo_02 et photo_03 dans le dossier « illustrations ». Placez-les côte à côte en haut à droite, puis « Format de l'image » > « Aligner » > « Aligner en haut ».",
         "Bandeau dégradé (4) : dessinez un rectangle sous les photos. Clic droit > « Format de la forme » > « Remplissage » > « Remplissage dégradé », avec des tons violets.",
@@ -267,6 +271,7 @@
       "preamble": "Aucun fichier à télécharger : partez d'une présentation vierge. PowerPoint ouvre une petite feuille Excel pour les valeurs du graphique : il suffit de taper du texte et des nombres dans les cases, sans aucune formule. Le logo visible sur le résultat attendu n'est pas à reproduire.",
       "instructions": [
         "Nouvelle présentation : ouvrez PowerPoint et créez une présentation vierge.",
+        "Zones de texte existantes : gardez la zone du titre et supprimez celle du sous-titre, s'il y en a une. Pour cela, placez la souris sur le bord de la zone (le pointeur devient une flèche à quatre pointes), cliquez, puis appuyez sur la touche « Suppr » du clavier (ou clic droit > « Couper »).",
         "Disposition : « Accueil » > « Disposition » > « Titre seul ».",
         "Titre : saisissez « Quels types de déchets sont collectés ? » et mettez-le en gras.",
         "Graphique : « Insertion » > « Graphique » > « Secteurs », puis « OK ». Un graphique d'exemple apparaît, avec une petite feuille Excel au-dessus.",
@@ -296,6 +301,7 @@
       "moduleSlug": "diaporamas",
       "consignes": [
         "Nouvelle présentation : ouvrez PowerPoint et créez une présentation vierge.",
+        "Zones de texte existantes : gardez la zone du titre et supprimez celle du sous-titre, s'il y en a une. Pour cela, placez la souris sur le bord de la zone (le pointeur devient une flèche à quatre pointes), cliquez, puis appuyez sur la touche « Suppr » du clavier (ou clic droit > « Couper »).",
         "Disposition : « Accueil » > « Disposition » > « Titre seul ».",
         "Titre : saisissez « Quels types de déchets sont collectés ? » et mettez-le en gras.",
         "Graphique : « Insertion » > « Graphique » > « Secteurs », puis « OK ». Un graphique d'exemple apparaît, avec une petite feuille Excel au-dessus.",
@@ -514,6 +520,7 @@
       "preamble": "Aucun fichier de démarrage : créez les formes de couleur vous-même. Au clic sur le bouton bleu, elles s'assemblent pour former la maison.",
       "instructions": [
         "Ouvrez PowerPoint et créez une nouvelle présentation vierge.",
+        "Zones de texte existantes : si la diapositive contient des zones « Cliquez pour ajouter… », supprimez-les. Pour chacune, placez la souris sur le bord de la zone (le pointeur devient une flèche à quatre pointes), cliquez, puis appuyez sur la touche « Suppr » du clavier (ou clic droit > « Couper »).",
         "Dessinez les formes de la maison avec les outils de formes de PowerPoint.",
         "Placez chaque forme à l'extérieur de la diapositive avant l'animation.",
         "Ajoutez un bouton bleu déclencheur sur la diapositive.",
@@ -544,6 +551,7 @@
       "moduleSlug": "animations-et-quiz",
       "consignes": [
         "Ouvrez PowerPoint et créez une nouvelle présentation vierge.",
+        "Zones de texte existantes : si la diapositive contient des zones « Cliquez pour ajouter… », supprimez-les. Pour chacune, placez la souris sur le bord de la zone (le pointeur devient une flèche à quatre pointes), cliquez, puis appuyez sur la touche « Suppr » du clavier (ou clic droit > « Couper »).",
         "Dessinez les formes de la maison avec les outils de formes de PowerPoint.",
         "Placez chaque forme à l'extérieur de la diapositive avant l'animation.",
         "Ajoutez un bouton bleu déclencheur sur la diapositive.",
