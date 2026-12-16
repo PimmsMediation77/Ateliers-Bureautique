@@ -18,10 +18,10 @@ Date: 2026-10-09
 | --- | --- | --- | --- |
 | `powerpoint-ex-001` | exercice-ppt-1 | PPT vierge (pas de fichier de travail) ; modèle PDF/aperçus en résultat ; `visuels.zip` | OK (corrigé 2026-10-09) |
 | `powerpoint-ex-002` | exercice-ppt-2 | modèle PPTX + `visuels.zip` | OK |
-| `powerpoint-ex-003` | exercice-ppt-3 | modèle PPTX seul | OK |
-| `powerpoint-ex-005` | exercice-ppt-5 | modèle PPTX + `medias.zip` | OK |
+| `powerpoint-ex-003` | exercice-ppt-3 | version de départ PPTX sans liens ni boutons | OK (révisé 2026-12-16) |
+| `powerpoint-ex-005` | exercice-ppt-5 | présentation vierge + `medias.zip` | OK (révisé 2026-12-16) |
 | `powerpoint-ex-006` | exercice-ppt-6 | création depuis zéro (lien source = Solution) | OK (`docxUrl` retiré) |
-| `powerpoint-ex-007` | exercice-ppt-7 | modèle PPTX + `medias.zip` | OK |
+| `powerpoint-ex-007` | exercice-ppt-7 | version de départ PPTX sans animations, icônes, roue ni SmartArt + `medias.zip` | OK (révisé 2026-12-16) |
 | `powerpoint-ex-008` | exercice-ppt-1 (diapositive 4) | création depuis zéro, valeurs fournies dans les étapes | OK (ajouté 2026-12-16) |
 
 ## Corrections 2026-10-09
@@ -36,3 +36,5 @@ Date: 2026-10-09
 - `powerpoint-ex-001` : le graphique (diapositive 4 de la source), trop difficile pour un débutant, est retiré ; le tableau devient la diapositive 4.
 - `powerpoint-ex-008` : nouvel exercice 3 du module Diaporamas, consacré à ce graphique en secteurs (niveau 2).
 - `powerpoint-ex-002` : les graphiques facultatifs (diapositives 6 à 8) renvoient vers l'exercice 3.
+- `powerpoint-ex-003`, `005` et `007` : les fichiers de travail contenaient le travail terminé. Les versions de départ de 003 et 007 sont préparées à partir des fichiers de l'app ; le fichier de 005 est retiré. Les anciens fichiers restent dans l'historique Git.
+- Étapes détaillées (menus, textes à saisir) pour `001`, `003`, `005`, `006` et `007`.
