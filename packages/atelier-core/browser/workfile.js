@@ -10,6 +10,12 @@ function createAtelierWorkFileRuntime(config = {}) {
     ? config.getCurrentExerciseIdFromView
     : () => "";
 
+  // Seul un fichier Office s'ouvre directement dans l'application : un ZIP, un PDF ou une image
+  // ne doit pas afficher « Ouvrez le document… » ni devenir le « Fichier attendu ».
+  function isOfficeFileName(fileName) {
+    return /\.(docx?|docm|xlsx?|xlsm|pptx?|pptm|csv)$/i.test(String(fileName || ""));
+  }
+
   function buildWorkFileProfileKey() {
     const userSession = getUserSession();
     if (!userSession || !userSession.initials) return "USER";
@@ -43,7 +49,7 @@ function createAtelierWorkFileRuntime(config = {}) {
 
     const fileName = selectedFile && selectedFile.fileName
       ? selectedFile.fileName
-      : entry && entry.fileName ? entry.fileName : "";
+      : entry && isOfficeFileName(entry.fileName) ? entry.fileName : "";
 
     view.setExerciseWorkFileState({
       pickerSupported: filePickerSupported,
@@ -161,9 +167,13 @@ function createAtelierWorkFileRuntime(config = {}) {
     if (!exerciseId || !href) return;
 
     const fileName = getDownloadFileNameFromLink(linkEl);
+    if (!isOfficeFileName(fileName)) {
+      await refreshExerciseWorkFileState(exerciseId);
+      return;
+    }
     await storage.setSavedExerciseDownload(buildWorkFileProfileKey(), exerciseId, fileName, href);
     await refreshExerciseWorkFileState(exerciseId, {
-      statusText: `Téléchargement lancé. Ouvrez le document dans ${officeAppName}, cliquez sur « Activer la modification », enregistrez ${fileName} dans votre dossier utilisateur, puis cliquez sur « Sélectionner mon fichier ».`,
+      statusText: `Téléchargement lancé. Ouvrez le document dans ${officeAppName}, cliquez sur « Activer la modification », puis enregistrez ${fileName} dans votre dossier utilisateur.`,
     });
   }
 

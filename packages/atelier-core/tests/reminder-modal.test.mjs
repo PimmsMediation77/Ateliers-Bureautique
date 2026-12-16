@@ -79,3 +79,16 @@ test("le rappel de téléchargement renvoie false si on annule", async () => {
   refs.cancelBtn.onclick();
   assert.equal(await pending, false);
 });
+
+test("le rappel de téléchargement adapte la dernière étape au type de fichier", () => {
+  const stepsFor = (fileName) => {
+    const { runtime, root } = createRuntime("PowerPoint");
+    runtime.showDownloadReminder(fileName);
+    return root.children[".save-reminder-steps"].innerHTML;
+  };
+  assert.match(stepsFor("ex-002.pptx"), /Ouvrez ensuite le fichier dans PowerPoint/);
+  assert.match(stepsFor("ex-001-archive.zip"), /Extraire tout/);
+  for (const fileName of ["ex-001-archive.zip", "sujet.pdf", "carte.png"]) {
+    assert.doesNotMatch(stepsFor(fileName), /Ouvrez ensuite le fichier dans/);
+  }
+});

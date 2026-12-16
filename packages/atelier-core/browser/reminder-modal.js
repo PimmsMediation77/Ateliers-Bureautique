@@ -109,6 +109,15 @@ function createAtelierReminderModalRuntime(config = {}) {
           `;
   }
 
+  // Dernière étape selon le fichier : un ZIP se décompresse, un PDF ou une image n'a pas de suite.
+  function renderAfterDownloadStep(fileName) {
+    if (/\.zip$/i.test(fileName)) {
+      return "<li>Décompressez ensuite ce fichier ZIP : clic droit dessus, puis <strong>Extraire tout</strong>.</li>";
+    }
+    if (/\.(pdf|jpe?g|png|gif|webp|svg)$/i.test(fileName)) return "";
+    return `<li>Ouvrez ensuite le fichier dans ${officeAppName}.</li>`;
+  }
+
   async function showDownloadReminderModal(downloadFileName) {
     return new Promise((resolve) => {
       const modal = modalRefs.root;
@@ -133,7 +142,7 @@ function createAtelierReminderModalRuntime(config = {}) {
           <li>Le t\u00e9l\u00e9chargement va d\u00e9marrer apr\u00e8s ce message.</li>
           <li>Dans la fen\u00eatre d'enregistrement, choisissez votre dossier utilisateur : <code id="save-reminder-user-folder"></code>.</li>
           <li>Conservez ou retrouvez le fichier <code id="save-reminder-file-name"></code>.</li>
-          <li>Ouvrez ensuite le fichier dans ${officeAppName}.</li>
+          ${renderAfterDownloadStep(cleanFileName)}
         `,
         continueLabel: "T\u00e9l\u00e9charger",
       });
