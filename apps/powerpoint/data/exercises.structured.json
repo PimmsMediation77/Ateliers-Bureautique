@@ -51,15 +51,18 @@
       "description": "Construire un diaporama de 4 diapositives avec images, WordArt et tableau.",
       "preamble": "Aucun fichier de travail à télécharger : partez d'une présentation PowerPoint vierge. Le modèle de référence est un PDF non modifiable ; ses aperçus (toutes les diapositives) sont dans le bloc Résultat attendu. Les visuels à insérer sont disponibles en ZIP.",
       "instructions": [
-        "Ouvrez PowerPoint et créez une nouvelle présentation vierge (Fichier > Nouveau).",
+        "Nouvelle présentation : ouvrez PowerPoint et créez une présentation vierge.",
         "Zones de texte existantes : si la diapositive contient des zones « Cliquez pour ajouter… » dont vous n'avez pas besoin, supprimez-les. Pour chacune, placez la souris sur le bord de la zone (le pointeur devient une flèche à quatre pointes), cliquez, puis appuyez sur la touche « Suppr » du clavier (ou clic droit > « Couper »). Faites de même sur chaque nouvelle diapositive.",
-        "Consultez le modèle de référence (PDF / aperçus) dans le bloc Résultat attendu pour reproduire la structure et la mise en forme.",
-        "Téléchargez le ZIP des visuels, décompressez-le, puis utilisez ces images pour les insertions demandées.",
-        "Diapositive 1 : insérez une image simple et ajustez sa taille pour obtenir un rendu propre.",
-        "Diapositive 2 : créez un titre en WordArt et une zone de texte avec une liste à puces.",
-        "Diapositive 3 : ajoutez un titre avec fond de couleur, plusieurs images et une flèche. Alignez les images du haut par le bas.",
-        "Diapositive 4 : appliquez une police originale au titre puis construisez un tableau avec alternance de couleurs sur les lignes.",
-        "Comparez votre diaporama aux aperçus du Résultat attendu puis enregistrez avant de marquer l'exercice comme terminé."
+        "Visuels : téléchargez le ZIP, puis clic droit dessus > « Extraire tout ». Vous obtenez le dossier « visuels ».",
+        "Diapositive 1 : « Insertion » > « Zone de texte », écrivez « Protéger l'environnement / C'est notre nature » sur deux lignes. Ajoutez une bordure en tirets avec « Format de la forme » > « Contour » > « Tirets ». Puis « Insertion » > « Images » > « Cet appareil » : insérez « terre » et réduisez-la en tirant sur un coin.",
+        "Logo : insérez l'image « logo » en haut à droite. Copiez-la (Ctrl+C) pour la coller (Ctrl+V) sur chaque diapositive suivante.",
+        "Diapositive 2 : « Accueil » > « Nouvelle diapositive ». « Insertion » > « WordArt » : choisissez un style et écrivez « La pollution ». Ajoutez une zone de texte, recopiez les deux phrases du résultat attendu, puis sélectionnez-les et cliquez sur « Accueil » > « Puces ».",
+        "Diapositive 3, titre : sur une nouvelle diapositive, « Insertion » > « Formes » : dessinez un rectangle bleu et écrivez dedans « Comment sont triés les déchets ? ».",
+        "Diapositive 3, images : insérez « corbeille-papier », « corbeille-bouteille », « ampoule » et « poubelle » en haut, « camion-benne » et « usine » en bas. Sélectionnez les quatre images du haut avec Ctrl+clic, puis « Format de l'image » > « Aligner » > « Aligner en bas ».",
+        "Diapositive 3, flèches : « Insertion » > « Formes ». Tracez une flèche fine de chaque image du haut vers le camion, puis une flèche épaisse du camion vers l'usine.",
+        "Diapositive 4 : sur une nouvelle diapositive, écrivez « Quelques solutions … » dans une zone de texte et choisissez une police originale. Puis « Insertion » > « Tableau » : 2 colonnes et 4 lignes. Recopiez les textes du résultat attendu et numérotez les lignes de 1 à 4.",
+        "Couleurs du tableau : cliquez dans le tableau, puis « Création de tableau ». Décochez « Ligne d'en-tête », laissez « Lignes à bandes » coché et choisissez un style gris : une ligne sur deux est plus foncée.",
+        "Enregistrement : comparez vos 4 diapositives au résultat attendu, puis enregistrez."
       ],
       "levelLabel": "🟢 Débutant ⭐",
       "scrape": {
@@ -91,15 +94,18 @@
       "section": "bases",
       "moduleSlug": "diaporamas",
       "consignes": [
-        "Ouvrez PowerPoint et créez une nouvelle présentation vierge (Fichier > Nouveau).",
+        "Nouvelle présentation : ouvrez PowerPoint et créez une présentation vierge.",
         "Zones de texte existantes : si la diapositive contient des zones « Cliquez pour ajouter… » dont vous n'avez pas besoin, supprimez-les. Pour chacune, placez la souris sur le bord de la zone (le pointeur devient une flèche à quatre pointes), cliquez, puis appuyez sur la touche « Suppr » du clavier (ou clic droit > « Couper »). Faites de même sur chaque nouvelle diapositive.",
-        "Consultez le modèle de référence (PDF / aperçus) dans le bloc Résultat attendu pour reproduire la structure et la mise en forme.",
-        "Téléchargez le ZIP des visuels, décompressez-le, puis utilisez ces images pour les insertions demandées.",
-        "Diapositive 1 : insérez une image simple et ajustez sa taille pour obtenir un rendu propre.",
-        "Diapositive 2 : créez un titre en WordArt et une zone de texte avec une liste à puces.",
-        "Diapositive 3 : ajoutez un titre avec fond de couleur, plusieurs images et une flèche. Alignez les images du haut par le bas.",
-        "Diapositive 4 : appliquez une police originale au titre puis construisez un tableau avec alternance de couleurs sur les lignes.",
-        "Comparez votre diaporama aux aperçus du Résultat attendu puis enregistrez avant de marquer l'exercice comme terminé."
+        "Visuels : téléchargez le ZIP, puis clic droit dessus > « Extraire tout ». Vous obtenez le dossier « visuels ».",
+        "Diapositive 1 : « Insertion » > « Zone de texte », écrivez « Protéger l'environnement / C'est notre nature » sur deux lignes. Ajoutez une bordure en tirets avec « Format de la forme » > « Contour » > « Tirets ». Puis « Insertion » > « Images » > « Cet appareil » : insérez « terre » et réduisez-la en tirant sur un coin.",
+        "Logo : insérez l'image « logo » en haut à droite. Copiez-la (Ctrl+C) pour la coller (Ctrl+V) sur chaque diapositive suivante.",
+        "Diapositive 2 : « Accueil » > « Nouvelle diapositive ». « Insertion » > « WordArt » : choisissez un style et écrivez « La pollution ». Ajoutez une zone de texte, recopiez les deux phrases du résultat attendu, puis sélectionnez-les et cliquez sur « Accueil » > « Puces ».",
+        "Diapositive 3, titre : sur une nouvelle diapositive, « Insertion » > « Formes » : dessinez un rectangle bleu et écrivez dedans « Comment sont triés les déchets ? ».",
+        "Diapositive 3, images : insérez « corbeille-papier », « corbeille-bouteille », « ampoule » et « poubelle » en haut, « camion-benne » et « usine » en bas. Sélectionnez les quatre images du haut avec Ctrl+clic, puis « Format de l'image » > « Aligner » > « Aligner en bas ».",
+        "Diapositive 3, flèches : « Insertion » > « Formes ». Tracez une flèche fine de chaque image du haut vers le camion, puis une flèche épaisse du camion vers l'usine.",
+        "Diapositive 4 : sur une nouvelle diapositive, écrivez « Quelques solutions … » dans une zone de texte et choisissez une police originale. Puis « Insertion » > « Tableau » : 2 colonnes et 4 lignes. Recopiez les textes du résultat attendu et numérotez les lignes de 1 à 4.",
+        "Couleurs du tableau : cliquez dans le tableau, puis « Création de tableau ». Décochez « Ligne d'en-tête », laissez « Lignes à bandes » coché et choisissez un style gris : une ligne sur deux est plus foncée.",
+        "Enregistrement : comparez vos 4 diapositives au résultat attendu, puis enregistrez."
       ],
       "criteria": [],
       "originalConsignes": [
@@ -519,13 +525,18 @@
       "description": "Créer des formes de maison hors champ puis les faire s'assembler au clic.",
       "preamble": "Aucun fichier de démarrage : créez les formes de couleur vous-même. Au clic sur le bouton bleu, elles s'assemblent pour former la maison.",
       "instructions": [
-        "Ouvrez PowerPoint et créez une nouvelle présentation vierge.",
+        "Nouvelle présentation : ouvrez PowerPoint et créez une présentation vierge.",
         "Zones de texte existantes : si la diapositive contient des zones « Cliquez pour ajouter… », supprimez-les. Pour chacune, placez la souris sur le bord de la zone (le pointeur devient une flèche à quatre pointes), cliquez, puis appuyez sur la touche « Suppr » du clavier (ou clic droit > « Couper »).",
-        "Dessinez les formes de la maison avec les outils de formes de PowerPoint.",
-        "Placez chaque forme à l'extérieur de la diapositive avant l'animation.",
-        "Ajoutez un bouton bleu déclencheur sur la diapositive.",
-        "Appliquez des animations d'entrée ou de déplacement pour que la maison s'assemble au clic sur le bouton.",
-        "Ajustez l'ordre et le timing pour obtenir un rendu lisible et fluide."
+        "Bouton bleu : « Insertion » > « Formes » > « Rectangle : coins arrondis ». Dessinez-le en haut à droite et écrivez dedans « Créer la maison en cliquant ici ».",
+        "Formes de la maison : avec « Insertion » > « Formes », dessinez un grand rectangle bleu (les murs), un triangle rouge (le toit) et deux petits rectangles jaunes (la porte et la cheminée). Pour la couleur : « Format de la forme » > « Remplissage ».",
+        "Essai : assemblez la maison au centre pour vérifier les tailles. Clic droit sur la cheminée > « Mettre à l'arrière-plan », pour qu'elle passe derrière le toit. Clic droit sur la porte > « Mettre au premier plan ».",
+        "Hors de la diapositive : réduisez le zoom en bas à droite de l'écran (environ 50 %). Faites glisser les quatre formes de la maison dans la zone grise, autour de la diapositive. Le bouton bleu reste en place.",
+        "Trajectoire des murs : cliquez sur le rectangle bleu, puis « Animations » > « Ajouter une animation » > « Trajectoires » > « Lignes ». Un trait apparaît : faites glisser son point rouge (l'arrivée) à la place des murs, au centre de la diapositive.",
+        "Autres trajectoires : recommencez avec le toit, la porte, puis la cheminée.",
+        "Déclencheur : cliquez sur « Animations » > « Volet Animation ». Dans ce volet, sélectionnez les quatre animations avec Ctrl+clic, puis « Déclencheur » > « Sur clic de » et choisissez le nom du bouton bleu (il commence par « Rectangle : coins arrondis »).",
+        "Enchaînement : dans le volet, sélectionnez la 2e, la 3e et la 4e animation, puis réglez « Démarrer » sur « Après la précédente ». Un seul clic suffit alors à construire toute la maison.",
+        "Test : appuyez sur F5, puis cliquez sur le bouton bleu. Échap pour revenir. Si une forme arrive mal placée, déplacez son point rouge.",
+        "Enregistrement : comparez avec le résultat attendu, puis enregistrez."
       ],
       "levelLabel": "🟢 Débutant ⭐",
       "scrape": {
@@ -550,13 +561,18 @@
       "section": "bases",
       "moduleSlug": "animations-et-quiz",
       "consignes": [
-        "Ouvrez PowerPoint et créez une nouvelle présentation vierge.",
+        "Nouvelle présentation : ouvrez PowerPoint et créez une présentation vierge.",
         "Zones de texte existantes : si la diapositive contient des zones « Cliquez pour ajouter… », supprimez-les. Pour chacune, placez la souris sur le bord de la zone (le pointeur devient une flèche à quatre pointes), cliquez, puis appuyez sur la touche « Suppr » du clavier (ou clic droit > « Couper »).",
-        "Dessinez les formes de la maison avec les outils de formes de PowerPoint.",
-        "Placez chaque forme à l'extérieur de la diapositive avant l'animation.",
-        "Ajoutez un bouton bleu déclencheur sur la diapositive.",
-        "Appliquez des animations d'entrée ou de déplacement pour que la maison s'assemble au clic sur le bouton.",
-        "Ajustez l'ordre et le timing pour obtenir un rendu lisible et fluide."
+        "Bouton bleu : « Insertion » > « Formes » > « Rectangle : coins arrondis ». Dessinez-le en haut à droite et écrivez dedans « Créer la maison en cliquant ici ».",
+        "Formes de la maison : avec « Insertion » > « Formes », dessinez un grand rectangle bleu (les murs), un triangle rouge (le toit) et deux petits rectangles jaunes (la porte et la cheminée). Pour la couleur : « Format de la forme » > « Remplissage ».",
+        "Essai : assemblez la maison au centre pour vérifier les tailles. Clic droit sur la cheminée > « Mettre à l'arrière-plan », pour qu'elle passe derrière le toit. Clic droit sur la porte > « Mettre au premier plan ».",
+        "Hors de la diapositive : réduisez le zoom en bas à droite de l'écran (environ 50 %). Faites glisser les quatre formes de la maison dans la zone grise, autour de la diapositive. Le bouton bleu reste en place.",
+        "Trajectoire des murs : cliquez sur le rectangle bleu, puis « Animations » > « Ajouter une animation » > « Trajectoires » > « Lignes ». Un trait apparaît : faites glisser son point rouge (l'arrivée) à la place des murs, au centre de la diapositive.",
+        "Autres trajectoires : recommencez avec le toit, la porte, puis la cheminée.",
+        "Déclencheur : cliquez sur « Animations » > « Volet Animation ». Dans ce volet, sélectionnez les quatre animations avec Ctrl+clic, puis « Déclencheur » > « Sur clic de » et choisissez le nom du bouton bleu (il commence par « Rectangle : coins arrondis »).",
+        "Enchaînement : dans le volet, sélectionnez la 2e, la 3e et la 4e animation, puis réglez « Démarrer » sur « Après la précédente ». Un seul clic suffit alors à construire toute la maison.",
+        "Test : appuyez sur F5, puis cliquez sur le bouton bleu. Échap pour revenir. Si une forme arrive mal placée, déplacez son point rouge.",
+        "Enregistrement : comparez avec le résultat attendu, puis enregistrez."
       ],
       "criteria": [],
       "originalConsignes": [
