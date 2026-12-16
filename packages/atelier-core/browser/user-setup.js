@@ -139,7 +139,7 @@ function createAtelierUserSetupRuntime(config = {}) {
           // La fenêtre du navigateur rouvre le dernier dossier choisi (Documents/<autre utilisateur>).
           return [
             "1. Cliquez sur le bouton ci-dessous : la fenêtre s'ouvre peut-être dans le dossier d'une autre personne.",
-            "2. Dans « Documents », ouvrez le dossier à votre prénom (première fois : créez-le avec « Nouveau dossier »).",
+            "2. Dans « Documents », ouvrez le dossier à vos initiales, par exemple « AD » pour Alice Dupont (première fois : créez-le avec « Nouveau dossier »).",
             "3. Une fois dans ce dossier, cliquez sur « Sélectionner un dossier ».",
           ].join("\n");
         };
