@@ -22,6 +22,7 @@ Date: 2026-10-09
 | `powerpoint-ex-005` | exercice-ppt-5 | modèle PPTX + `medias.zip` | OK |
 | `powerpoint-ex-006` | exercice-ppt-6 | création depuis zéro (lien source = Solution) | OK (`docxUrl` retiré) |
 | `powerpoint-ex-007` | exercice-ppt-7 | modèle PPTX + `medias.zip` | OK |
+| `powerpoint-ex-008` | exercice-ppt-1 (diapositive 4) | création depuis zéro, valeurs fournies dans les étapes | OK (ajouté 2026-12-16) |
 
 ## Corrections 2026-10-09
 
@@ -29,3 +30,9 @@ Date: 2026-10-09
 - Alignement des consignes sur les assets réels (décompresser avant usage).
 - `powerpoint-ex-006` : retrait du fichier de travail (solution source, pas démarrage).
 - `powerpoint-ex-001` : retrait du fichier de travail PPT (`docxUrl`) ; modèle = PDF/aperçus non modifiables tous dans **Résultat attendu** ; point de départ vide ; démarrage sur présentation vierge.
+
+## Évolution 2026-12-16
+
+- `powerpoint-ex-001` : le graphique (diapositive 4 de la source), trop difficile pour un débutant, est retiré ; le tableau devient la diapositive 4.
+- `powerpoint-ex-008` : nouvel exercice 3 du module Diaporamas, consacré à ce graphique en secteurs (niveau 2).
+- `powerpoint-ex-002` : les graphiques facultatifs (diapositives 6 à 8) renvoient vers l'exercice 3.

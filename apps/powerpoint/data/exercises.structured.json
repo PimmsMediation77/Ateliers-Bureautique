@@ -9,7 +9,7 @@
       "section": "bases",
       "sectionOrder": 1,
       "orderInSection": 1,
-      "exerciseCount": 2
+      "exerciseCount": 3
     },
     {
       "id": "bases-navigation",
@@ -48,7 +48,7 @@
       "imageResultat": "data/assets/powerpoint/bases-01-diaporamas/powerpoint-ex-001-image-resultat.jpg",
       "imageEnonceCaption": "Point de départ",
       "imageResultatCaption": "Résultat attendu",
-      "description": "Construire un diaporama de 5 diapositives avec images, WordArt, tableau et graphique simple.",
+      "description": "Construire un diaporama de 4 diapositives avec images, WordArt et tableau.",
       "preamble": "Aucun fichier de travail à télécharger : partez d'une présentation PowerPoint vierge. Le modèle de référence est un PDF non modifiable ; ses aperçus (toutes les diapositives) sont dans le bloc Résultat attendu. Les visuels à insérer sont disponibles en ZIP.",
       "instructions": [
         "Ouvrez PowerPoint et créez une nouvelle présentation vierge (Fichier > Nouveau).",
@@ -57,8 +57,7 @@
         "Diapositive 1 : insérez une image simple et ajustez sa taille pour obtenir un rendu propre.",
         "Diapositive 2 : créez un titre en WordArt et une zone de texte avec une liste à puces.",
         "Diapositive 3 : ajoutez un titre avec fond de couleur, plusieurs images et une flèche. Alignez les images du haut par le bas.",
-        "Diapositive 4 : réalisez le graphique simple si vous avez quelques notions Excel, sinon passez à la suite.",
-        "Diapositive 5 : appliquez une police originale au titre puis construisez un tableau avec alternance de couleurs sur les lignes.",
+        "Diapositive 4 : appliquez une police originale au titre puis construisez un tableau avec alternance de couleurs sur les lignes.",
         "Comparez votre diaporama aux aperçus du Résultat attendu puis enregistrez avant de marquer l'exercice comme terminé."
       ],
       "levelLabel": "🟢 Débutant ⭐",
@@ -83,12 +82,8 @@
             "caption": "Diapositive 3"
           },
           {
-            "src": "data/assets/powerpoint/bases-01-diaporamas/powerpoint-ex-001-scrape-resultat-3.jpg",
-            "caption": "Diapositive 4"
-          },
-          {
             "src": "data/assets/powerpoint/bases-01-diaporamas/powerpoint-ex-001-scrape-resultat-4.jpg",
-            "caption": "Diapositive 5"
+            "caption": "Diapositive 4"
           }
         ]
       },
@@ -101,8 +96,7 @@
         "Diapositive 1 : insérez une image simple et ajustez sa taille pour obtenir un rendu propre.",
         "Diapositive 2 : créez un titre en WordArt et une zone de texte avec une liste à puces.",
         "Diapositive 3 : ajoutez un titre avec fond de couleur, plusieurs images et une flèche. Alignez les images du haut par le bas.",
-        "Diapositive 4 : réalisez le graphique simple si vous avez quelques notions Excel, sinon passez à la suite.",
-        "Diapositive 5 : appliquez une police originale au titre puis construisez un tableau avec alternance de couleurs sur les lignes.",
+        "Diapositive 4 : appliquez une police originale au titre puis construisez un tableau avec alternance de couleurs sur les lignes.",
         "Comparez votre diaporama aux aperçus du Résultat attendu puis enregistrez avant de marquer l'exercice comme terminé."
       ],
       "criteria": [],
@@ -157,7 +151,7 @@
         "Fermer le masque : « Masque des diapositives » > « Fermer le mode Masque ». Tous les éléments apparaissent sur chaque diapositive, mais on ne peut pas les sélectionner : pour les modifier, il faut revenir dans le masque. Si une diapositive ne les affiche pas : clic droit sur la diapositive > « Format de l'arrière-plan », puis décochez « Masquer les graphiques d'arrière-plan ».",
         "Diapositives 1 à 10 : mettez en forme le texte de chaque diapositive comme dans le résultat attendu et insérez les logos logo_01 à logo_04 là où ils apparaissent.",
         "Diapositive 3 : créez les étiquettes de l'équipe avec des rectangles à coins arrondis. Sélectionnez-les avec Ctrl+clic > « Format de la forme » > « Grouper », puis « Animations » > « Entrée brusque » pour les faire entrer sur la diapositive.",
-        "Diapositives 6, 7 et 8 : si vous connaissez les graphiques Excel, « Insertion » > « Graphique » : une courbe pour l'évolution du chiffre d'affaires (6), un anneau pour sa répartition (7), un histogramme groupé 2008 / 2009 pour la provenance des groupes (8). Les chiffres sont sur les images du résultat. Sinon, passez cette étape.",
+        "Diapositives 6, 7 et 8 : si vous connaissez les graphiques Excel, « Insertion » > « Graphique » : une courbe pour l'évolution du chiffre d'affaires (6), un anneau pour sa répartition (7), un histogramme groupé 2008 / 2009 pour la provenance des groupes (8). Les chiffres sont sur les images du résultat. Sinon, passez cette étape : l'exercice 3 vous apprendra à créer un graphique.",
         "Diapositive 10 : sélectionnez le premier logo, « Animations » > « Apparaître » ; pour les suivants, réglez « Démarrer » sur « Après la précédente » afin qu'ils apparaissent l'un après l'autre. Testez avec F5, puis enregistrez."
       ],
       "levelLabel": "🟡 Intermédiaire ⭐⭐",
@@ -230,7 +224,7 @@
         "Fermer le masque : « Masque des diapositives » > « Fermer le mode Masque ». Tous les éléments apparaissent sur chaque diapositive, mais on ne peut pas les sélectionner : pour les modifier, il faut revenir dans le masque. Si une diapositive ne les affiche pas : clic droit sur la diapositive > « Format de l'arrière-plan », puis décochez « Masquer les graphiques d'arrière-plan ».",
         "Diapositives 1 à 10 : mettez en forme le texte de chaque diapositive comme dans le résultat attendu et insérez les logos logo_01 à logo_04 là où ils apparaissent.",
         "Diapositive 3 : créez les étiquettes de l'équipe avec des rectangles à coins arrondis. Sélectionnez-les avec Ctrl+clic > « Format de la forme » > « Grouper », puis « Animations » > « Entrée brusque » pour les faire entrer sur la diapositive.",
-        "Diapositives 6, 7 et 8 : si vous connaissez les graphiques Excel, « Insertion » > « Graphique » : une courbe pour l'évolution du chiffre d'affaires (6), un anneau pour sa répartition (7), un histogramme groupé 2008 / 2009 pour la provenance des groupes (8). Les chiffres sont sur les images du résultat. Sinon, passez cette étape.",
+        "Diapositives 6, 7 et 8 : si vous connaissez les graphiques Excel, « Insertion » > « Graphique » : une courbe pour l'évolution du chiffre d'affaires (6), un anneau pour sa répartition (7), un histogramme groupé 2008 / 2009 pour la provenance des groupes (8). Les chiffres sont sur les images du résultat. Sinon, passez cette étape : l'exercice 3 vous apprendra à créer un graphique.",
         "Diapositive 10 : sélectionnez le premier logo, « Animations » > « Apparaître » ; pour les suivants, réglez « Démarrer » sur « Après la précédente » afin qu'ils apparaissent l'un après l'autre. Testez avec F5, puis enregistrez."
       ],
       "criteria": [],
@@ -253,8 +247,79 @@
       "extraDownloadUrls": []
     },
     {
-      "id": "powerpoint-ex-003",
+      "id": "powerpoint-ex-008",
       "globalIndex": 3,
+      "moduleId": "bases-diaporamas",
+      "moduleName": "Diaporamas",
+      "moduleNameClean": "Diaporamas",
+      "num": 3,
+      "title": "Insérer un graphique en secteurs",
+      "level": 2,
+      "pageUrl": "https://www.clic-formation.net/exercice-ppt-1.html",
+      "workFileUrl": null,
+      "downloadUrl": null,
+      "downloadLabel": null,
+      "imageEnonce": null,
+      "imageResultat": "data/assets/powerpoint/bases-01-diaporamas/powerpoint-ex-003-image-resultat.jpg",
+      "imageEnonceCaption": null,
+      "imageResultatCaption": "Résultat attendu",
+      "description": "Créer une diapositive avec un graphique en secteurs (camembert), à partir de valeurs fournies.",
+      "preamble": "Aucun fichier à télécharger : partez d'une présentation vierge. PowerPoint ouvre une petite feuille Excel pour les valeurs du graphique : il suffit de taper du texte et des nombres dans les cases, sans aucune formule. Le logo visible sur le résultat attendu n'est pas à reproduire.",
+      "instructions": [
+        "Nouvelle présentation : ouvrez PowerPoint et créez une présentation vierge.",
+        "Disposition : « Accueil » > « Disposition » > « Titre seul ».",
+        "Titre : saisissez « Quels types de déchets sont collectés ? » et mettez-le en gras.",
+        "Graphique : « Insertion » > « Graphique » > « Secteurs », puis « OK ». Un graphique d'exemple apparaît, avec une petite feuille Excel au-dessus.",
+        "Données : dans la petite feuille, remplacez les exemples. Tapez les noms dans la colonne A et les nombres dans la colonne B, à partir de la ligne 2 :\nPapier carton → 26\nDéchets verts → 11\nTextile → 24\nPlastique → 18\nDéchets ménagers → 16\nDéchets toxiques → 5",
+        "Vérification : le graphique doit avoir 6 parts. S'il en manque, tirez le coin en bas à droite du cadre bleu de la feuille jusqu'à la ligne 7. Fermez ensuite la petite feuille avec la croix.",
+        "Titre du graphique : cliquez sur le graphique, puis sur le bouton « + » à sa droite, et décochez « Titre du graphique » (la diapositive a déjà un titre).",
+        "Pourcentages : bouton « + » > flèche à droite de « Étiquettes de données » > « Autres options ». Cochez « Pourcentage », décochez « Valeur », puis choisissez la position « Bord extérieur ».",
+        "Légende : bouton « + » > flèche à droite de « Légende » > « Droite ». Cliquez sur la légende, puis « Format » > « Contour de forme » > noir.",
+        "Enregistrement : comparez votre diapositive au résultat attendu, puis enregistrez."
+      ],
+      "levelLabel": "🟡 Intermédiaire ⭐⭐",
+      "scrape": {
+        "ok": true,
+        "url": "https://www.clic-formation.net/exercice-ppt-1.html",
+        "prevUrl": null,
+        "nextUrl": null,
+        "extraImages": [],
+        "enonceImages": [],
+        "resultImages": [
+          {
+            "src": "data/assets/powerpoint/bases-01-diaporamas/powerpoint-ex-003-image-resultat.jpg",
+            "caption": "Graphique en secteurs avec pourcentages et légende encadrée."
+          }
+        ]
+      },
+      "section": "bases",
+      "moduleSlug": "diaporamas",
+      "consignes": [
+        "Nouvelle présentation : ouvrez PowerPoint et créez une présentation vierge.",
+        "Disposition : « Accueil » > « Disposition » > « Titre seul ».",
+        "Titre : saisissez « Quels types de déchets sont collectés ? » et mettez-le en gras.",
+        "Graphique : « Insertion » > « Graphique » > « Secteurs », puis « OK ». Un graphique d'exemple apparaît, avec une petite feuille Excel au-dessus.",
+        "Données : dans la petite feuille, remplacez les exemples. Tapez les noms dans la colonne A et les nombres dans la colonne B, à partir de la ligne 2 :\nPapier carton → 26\nDéchets verts → 11\nTextile → 24\nPlastique → 18\nDéchets ménagers → 16\nDéchets toxiques → 5",
+        "Vérification : le graphique doit avoir 6 parts. S'il en manque, tirez le coin en bas à droite du cadre bleu de la feuille jusqu'à la ligne 7. Fermez ensuite la petite feuille avec la croix.",
+        "Titre du graphique : cliquez sur le graphique, puis sur le bouton « + » à sa droite, et décochez « Titre du graphique » (la diapositive a déjà un titre).",
+        "Pourcentages : bouton « + » > flèche à droite de « Étiquettes de données » > « Autres options ». Cochez « Pourcentage », décochez « Valeur », puis choisissez la position « Bord extérieur ».",
+        "Légende : bouton « + » > flèche à droite de « Légende » > « Droite ». Cliquez sur la légende, puis « Format » > « Contour de forme » > noir.",
+        "Enregistrement : comparez votre diapositive au résultat attendu, puis enregistrez."
+      ],
+      "criteria": [],
+      "originalConsignes": [
+        "Diapositive 4 : si vous avez quelques notions Excel, vous pouvez réaliser ce graphique simple, sinon on passe."
+      ],
+      "originalInstructions": [
+        "Réaliser un graphique simple si possible."
+      ],
+      "paragraphMode": false,
+      "extraImages": [],
+      "extraDownloadUrls": []
+    },
+    {
+      "id": "powerpoint-ex-003",
+      "globalIndex": 4,
       "moduleId": "bases-navigation",
       "moduleName": "Navigation interactive",
       "moduleNameClean": "Navigation interactive",
@@ -362,7 +427,7 @@
     },
     {
       "id": "powerpoint-ex-005",
-      "globalIndex": 4,
+      "globalIndex": 5,
       "moduleId": "bases-animations",
       "moduleName": "Animations et quiz",
       "moduleNameClean": "Animations et quiz",
@@ -430,7 +495,7 @@
     },
     {
       "id": "powerpoint-ex-006",
-      "globalIndex": 5,
+      "globalIndex": 6,
       "moduleId": "bases-animations",
       "moduleName": "Animations et quiz",
       "moduleNameClean": "Animations et quiz",
@@ -505,7 +570,7 @@
     },
     {
       "id": "powerpoint-ex-007",
-      "globalIndex": 6,
+      "globalIndex": 7,
       "moduleId": "bases-animations",
       "moduleName": "Animations et quiz",
       "moduleNameClean": "Animations et quiz",
@@ -601,7 +666,7 @@
     }
   ],
   "totals": {
-    "exercises": 6,
+    "exercises": 7,
     "modules": 3
   },
   "schema": {
