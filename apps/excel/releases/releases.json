@@ -1,7 +1,132 @@
 {
-  "version": "1.25.0",
-  "updatedAt": "2026-12-09T11:57:00.588Z",
+  "version": "1.26.0",
+  "updatedAt": "2026-12-16T11:53:41.293Z",
   "releases": [
+    {
+      "version": "1.26.0",
+      "tag": "excel-v1.26.0",
+      "date": "2026-12-16",
+      "releaseType": "minor",
+      "impact": {
+        "level": "medium",
+        "rationale": "Nouvelles fonctionnalites ou changements techniques structurants."
+      },
+      "summary": "Version mineure avec nouvelles fonctionnalites et ameliorations.",
+      "elements": [
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "1.33.0",
+          "breaking": false,
+          "hash": "33364f9"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "",
+          "description": "prepare monorepo release",
+          "breaking": false,
+          "hash": "ff9f50c"
+        },
+        {
+          "type": "fix",
+          "typeLabel": "Correction",
+          "scope": "exercices",
+          "description": "fournit de vrais points de départ pour la navigation, le quiz et le SmartArt",
+          "breaking": false,
+          "hash": "e5da80b"
+        },
+        {
+          "type": "fix",
+          "typeLabel": "Correction",
+          "scope": "exercices",
+          "description": "précise le groupe « Texte » pour insérer la date dans l'exercice du masque",
+          "breaking": false,
+          "hash": "3dd203e"
+        },
+        {
+          "type": "fix",
+          "typeLabel": "Correction",
+          "scope": "exercices",
+          "description": "détaille les étapes de la maison et du diaporama simple",
+          "breaking": false,
+          "hash": "46820c6"
+        },
+        {
+          "type": "docs",
+          "typeLabel": "Documentation",
+          "scope": "consignes",
+          "description": "définit la révision des exercices avec l'app pour référence",
+          "breaking": false,
+          "hash": "58fb2c3"
+        },
+        {
+          "type": "fix",
+          "typeLabel": "Correction",
+          "scope": "exercices",
+          "description": "explique comment supprimer les zones de texte existantes dans PowerPoint",
+          "breaking": false,
+          "hash": "1c47bd4"
+        },
+        {
+          "type": "feat",
+          "typeLabel": "Fonctionnalite",
+          "scope": "exercices",
+          "description": "crée un exercice PowerPoint dédié au graphique en secteurs",
+          "breaking": false,
+          "hash": "6138708"
+        },
+        {
+          "type": "fix",
+          "typeLabel": "Correction",
+          "scope": "exercices",
+          "description": "adapte les consignes de téléchargement au type de fichier",
+          "breaking": false,
+          "hash": "19a53b1"
+        },
+        {
+          "type": "fix",
+          "typeLabel": "Correction",
+          "scope": "profil",
+          "description": "demande un dossier aux initiales et non au prénom",
+          "breaking": false,
+          "hash": "6f25ba8"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "1.60.0",
+          "breaking": false,
+          "hash": "c733656"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "0.1.85",
+          "breaking": false,
+          "hash": "8788470"
+        }
+      ],
+      "counts": {
+        "feat": 1,
+        "fix": 6,
+        "perf": 0,
+        "refactor": 0,
+        "docs": 1,
+        "test": 0,
+        "chore": 4,
+        "build": 0,
+        "ci": 0,
+        "style": 0,
+        "revert": 0,
+        "other": 0,
+        "breaking": 0,
+        "total": 12
+      }
+    },
     {
       "version": "1.25.0",
       "tag": "excel-v1.25.0",

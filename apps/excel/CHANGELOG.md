@@ -2,6 +2,28 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [1.26.0](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/excel-v1.25.0...excel-v1.26.0) (2026-12-16)
+
+
+### Features
+
+* **exercices:** crée un exercice PowerPoint dédié au graphique en secteurs ([6138708](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/61387088965f528f6528a39061b921a628f2acc0))
+
+
+### Bug Fixes
+
+* **exercices:** adapte les consignes de téléchargement au type de fichier ([19a53b1](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/19a53b1da18732c67daebaef51a083e542576e70))
+* **exercices:** détaille les étapes de la maison et du diaporama simple ([46820c6](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/46820c641fcc73b9f18e90dc688b8cae34335cd0))
+* **exercices:** explique comment supprimer les zones de texte existantes dans PowerPoint ([1c47bd4](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/1c47bd4759000a51de105364cffc79a9603dcb09))
+* **exercices:** fournit de vrais points de départ pour la navigation, le quiz et le SmartArt ([e5da80b](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/e5da80b1af50766ed111116884b12614c64653db))
+* **exercices:** précise le groupe « Texte » pour insérer la date dans l'exercice du masque ([3dd203e](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/3dd203ea394d8ee93981d09313983b12f3171db9))
+* **profil:** demande un dossier aux initiales et non au prénom ([6f25ba8](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/6f25ba8092af20db56e286bdbcf2b65f2231735d))
+
+
+### Documentation
+
+* **consignes:** définit la révision des exercices avec l'app pour référence ([58fb2c3](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/58fb2c35ccc230283d2b8a95d529c13a05a472ff))
+
 ## [1.25.0](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/excel-v1.24.0...excel-v1.25.0) (2026-12-09)
 
 
