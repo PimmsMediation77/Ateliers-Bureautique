@@ -3037,12 +3037,30 @@
       "workFileUrl": "data/assets/word/bases-09-zone-de-texte/word-ex-005.docx",
       "imageEnonce": "data/assets/word/bases-09-zone-de-texte/word-ex-005-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-09-zone-de-texte/word-ex-005-image-enonce.jpg",
-      "description": "Téléchargez les éléments texte et images ci-contre",
-      "consignes": [],
+      "description": "Présentez un texte sur le Mont-Blanc dans une zone de texte transparente, posée sur une photo en pleine page.",
+      "consignes": [
+        "Zone de texte : ouvrez le document, sélectionnez tout le texte (Ctrl + A), puis « Insertion » > « Zone de texte » > « Dessiner une zone de texte ».",
+        "Image : cliquez en dehors de la zone de texte, puis « Insertion » > « Images » et choisissez la photo téléchargée.",
+        "Habillage : cliquez sur l'image, puis « Format de l'image » > « Habillage » > « Derrière le texte ».",
+        "Taille : dans « Format de l'image », saisissez une hauteur de 29,7 cm ; la largeur s'ajuste seule et l'image dépasse un peu de la page, c'est normal.",
+        "Position : « Format de l'image » > « Position » > « Autres options de disposition ». Horizontal : « Alignement », « Centré » par rapport à « Page ». Vertical : « Alignement », « Haut » par rapport à « Page ».",
+        "Remplissage : cliquez sur le bord de la zone de texte, puis « Format de forme » > « Remplissage » > « Aucun remplissage ».",
+        "Contour : « Format de forme » > « Contour » > blanc.",
+        "Texte : sélectionnez le texte de la zone, mettez-le en blanc, puis justifiez-le (Ctrl + J).",
+        "Placement : élargissez la zone de texte et placez-la sur le bas de la photo, comme sur le modèle.",
+        "Titre de la photo : « MONT-BLANC Mario Colonel » est déjà sur l'image. Ajoutez ou supprimez des lignes vides entre le 2e et le 3e paragraphe pour qu'il reste lisible."
+      ],
       "instructions": [
-        "Fond de page : placez l'image en fond de page.",
-        "Zone de texte : police et contour de la zone en blanc.",
-        "Texte : justifiez-le dans la zone et laissez la place pour le titre \"Mont Blanc Mario Colonel\"."
+        "Zone de texte : ouvrez le document, sélectionnez tout le texte (Ctrl + A), puis « Insertion » > « Zone de texte » > « Dessiner une zone de texte ».",
+        "Image : cliquez en dehors de la zone de texte, puis « Insertion » > « Images » et choisissez la photo téléchargée.",
+        "Habillage : cliquez sur l'image, puis « Format de l'image » > « Habillage » > « Derrière le texte ».",
+        "Taille : dans « Format de l'image », saisissez une hauteur de 29,7 cm ; la largeur s'ajuste seule et l'image dépasse un peu de la page, c'est normal.",
+        "Position : « Format de l'image » > « Position » > « Autres options de disposition ». Horizontal : « Alignement », « Centré » par rapport à « Page ». Vertical : « Alignement », « Haut » par rapport à « Page ».",
+        "Remplissage : cliquez sur le bord de la zone de texte, puis « Format de forme » > « Remplissage » > « Aucun remplissage ».",
+        "Contour : « Format de forme » > « Contour » > blanc.",
+        "Texte : sélectionnez le texte de la zone, mettez-le en blanc, puis justifiez-le (Ctrl + J).",
+        "Placement : élargissez la zone de texte et placez-la sur le bas de la photo, comme sur le modèle.",
+        "Titre de la photo : « MONT-BLANC Mario Colonel » est déjà sur l'image. Ajoutez ou supprimez des lignes vides entre le 2e et le 3e paragraphe pour qu'il reste lisible."
       ],
       "scrape": {
         "ok": true,
