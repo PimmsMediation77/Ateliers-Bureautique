@@ -842,20 +842,28 @@
       "imageResultat": "data/assets/word/bases-03-saisir-du-texte/word-ex-006-image-resultat.jpg",
       "description": "",
       "consignes": [
-        "Titre de spectacle : \"Times New Roman\", 18, centré.",
-        "Compagnie : \"Cambria\", 12, bleu, aligné à gauche.",
-        "Durée : \"Times New Roman\", 12, italique, souligné, ombré, aligné à gauche.",
-        "Artiste : \"Times New Roman\", 12, gras, aligné à gauche.",
-        "Date : \"Times New Roman\", 12, souligné, aligné à droite.",
-        "Résumé : \"Arial\", 10, centré, gras."
+        "Premier spectacle seulement : faites toutes les mises en forme sur le 1er bloc, de « LE VELO THEATRE » à « … la chute ; ». Ne touchez pas encore aux 3 autres spectacles.",
+        "Titre : sélectionnez « LE VELO THEATRE », puis « Accueil » : police « Times New Roman », taille 18, « Centrer ».",
+        "Compagnie : sélectionnez « APPEL D'AIR », puis « Accueil » : police « Cambria », taille 12, « Couleur de police » bleu, « Aligner à gauche ».",
+        "Durée : sélectionnez « Durée : 1 h15 min », puis « Times New Roman », 12, « Italique », « Souligné », « Effets de texte » > « Ombre », « Aligner à gauche ».",
+        "Artistes : sélectionnez « Tania Castaing. Charlot Lemoine », puis « Times New Roman », 12, « Gras », « Aligner à gauche ».",
+        "Date : sélectionnez « Jeudi 26 novembre à 15 h », puis « Times New Roman », 12, « Souligné », « Aligner à droite ».",
+        "Résumé : sélectionnez les 2 lignes « Un homme, isolé… la chute ; », puis « Arial », 10, « Gras », « Centrer ».",
+        "Pinceau : cliquez dans « LE VELO THEATRE », puis double-cliquez sur « Accueil » > « Reproduire la mise en forme » (le pinceau). Le double-clic le garde actif.",
+        "Autres titres : avec le pinceau, faites glisser sur « THEATRE DU LAMPARO », « THEATRE DU GALLION » et « LA COMPAGNIE ALAIN SIMON », puis appuyez sur « Échap ».",
+        "Lignes suivantes : refaites ces 2 étapes pour la compagnie, la durée, les artistes, la date et le résumé : cliquez dans la ligne du 1er spectacle, double-cliquez sur le pinceau, glissez sur les 3 lignes correspondantes, puis « Échap »."
       ],
       "instructions": [
-        "Titre de spectacle : \"Times New Roman\", 18, centré.",
-        "Compagnie : \"Cambria\", 12, bleu, aligné à gauche.",
-        "Durée : \"Times New Roman\", 12, italique, souligné, ombré, aligné à gauche.",
-        "Artiste : \"Times New Roman\", 12, gras, aligné à gauche.",
-        "Date : \"Times New Roman\", 12, souligné, aligné à droite.",
-        "Résumé : \"Arial\", 10, centré, gras."
+        "Premier spectacle seulement : faites toutes les mises en forme sur le 1er bloc, de « LE VELO THEATRE » à « … la chute ; ». Ne touchez pas encore aux 3 autres spectacles.",
+        "Titre : sélectionnez « LE VELO THEATRE », puis « Accueil » : police « Times New Roman », taille 18, « Centrer ».",
+        "Compagnie : sélectionnez « APPEL D'AIR », puis « Accueil » : police « Cambria », taille 12, « Couleur de police » bleu, « Aligner à gauche ».",
+        "Durée : sélectionnez « Durée : 1 h15 min », puis « Times New Roman », 12, « Italique », « Souligné », « Effets de texte » > « Ombre », « Aligner à gauche ».",
+        "Artistes : sélectionnez « Tania Castaing. Charlot Lemoine », puis « Times New Roman », 12, « Gras », « Aligner à gauche ».",
+        "Date : sélectionnez « Jeudi 26 novembre à 15 h », puis « Times New Roman », 12, « Souligné », « Aligner à droite ».",
+        "Résumé : sélectionnez les 2 lignes « Un homme, isolé… la chute ; », puis « Arial », 10, « Gras », « Centrer ».",
+        "Pinceau : cliquez dans « LE VELO THEATRE », puis double-cliquez sur « Accueil » > « Reproduire la mise en forme » (le pinceau). Le double-clic le garde actif.",
+        "Autres titres : avec le pinceau, faites glisser sur « THEATRE DU LAMPARO », « THEATRE DU GALLION » et « LA COMPAGNIE ALAIN SIMON », puis appuyez sur « Échap ».",
+        "Lignes suivantes : refaites ces 2 étapes pour la compagnie, la durée, les artistes, la date et le résumé : cliquez dans la ligne du 1er spectacle, double-cliquez sur le pinceau, glissez sur les 3 lignes correspondantes, puis « Échap »."
       ],
       "scrape": {
         "ok": true,
@@ -874,7 +882,7 @@
       "criteria": [
         "Aligner chaque paragraphe à gauche, au centre ou à droite selon son rôle (titre, date, résumé).",
         "Combiner police, taille, couleur et styles (gras, italique, souligné, ombré) sur une même ligne.",
-        "Reproduire la même mise en forme sur chaque spectacle, par exemple avec le pinceau de reproduction de mise en forme."
+        "Mettre en forme un seul bloc, puis reproduire sa mise en forme sur les autres avec le pinceau."
       ],
       "originalConsignes": [
         "Titre de spectacle : \"Times New Roman\", 18, centré.",
@@ -3134,11 +3142,36 @@
       "workFileUrl": "data/assets/word/bases-09-zone-de-texte/word-ex-006.docx",
       "imageEnonce": "data/assets/word/bases-09-zone-de-texte/word-ex-006-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-09-zone-de-texte/word-ex-006-image-enonce.jpg",
-      "description": "",
-      "consignes": [],
+      "description": "Composez l'affiche d'une exposition avec un titre WordArt et trois zones de texte prédéfinies.",
+      "consignes": [
+        "Nouvelle page : ouvrez le document, appuyez sur Ctrl + Fin pour aller à la fin du texte, puis sur Ctrl + Entrée. Une page vide s'ajoute : les zones y seront créées.",
+        "Zone de gauche : sur la nouvelle page, « Insertion » > « Zone de texte » > « Encadré Facette (gauche) ».",
+        "Titre de la zone : cliquez sur « [Titre de l'encadré] » et saisissez « Note d'information ».",
+        "Texte de gauche : en page 1, sélectionnez les deux premiers paragraphes (de « Le comité » à « d'artistes. ») et coupez-les (Ctrl + X). Cliquez sur le texte d'exemple de l'encadré, puis collez (Ctrl + V).",
+        "Zone bleue : cliquez sur la page 2 en dehors de l'encadré, puis « Insertion » > « Zone de texte » > « Citation Ion (foncé) ».",
+        "Texte bleu : coupez les trois paragraphes de « La stratégie » à « lycées). », cliquez sur le texte d'exemple de la zone bleue, puis collez.",
+        "Source : cliquez sur « [Citez votre source ici.] », puis sur l'étiquette qui apparaît au-dessus pour sélectionner tout le bloc, et appuyez sur « Suppr ».",
+        "Zone rouge : cliquez sur la page 2 en dehors des zones, « Insertion » > « Zone de texte » > « Citation Rétrospective ». Coupez le paragraphe « Le Musée d'Art… », cliquez sur le texte d'exemple de la zone rouge, puis collez.",
+        "Taille du texte : cliquez dans la zone bleue, sélectionnez tout son texte (Ctrl + A) et choisissez la taille 12 dans « Accueil ». Faites de même dans la zone rouge.",
+        "Rotation : cliquez sur le bord de la zone bleue, puis « Format de forme » > « Rotation » > « Autres options de rotation » et saisissez 8°. Faites de même pour la zone rouge avec 340°.",
+        "Placement : faites glisser la zone bleue à droite, sous l'emplacement du titre, puis la zone rouge sur le bas de la zone bleue, comme sur le modèle.",
+        "WordArt : cliquez sur la page 2 en dehors des zones, « Insertion » > « WordArt », choisissez un style, saisissez « TAG & GRAFFITI » et placez-le en haut à droite.",
+        "Page vide : « Accueil » > « Afficher tout » (¶). Appuyez sur Ctrl + Origine, puis sur « Suppr » jusqu'à ce que le « Saut de page » disparaisse : les zones remontent en page 1. Cliquez de nouveau sur ¶ pour masquer les marques."
+      ],
       "instructions": [
-        "On remarquera que les zones de droite se superposent.",
-        "Dans Word des dernières versions, la zone de texte s'appelle \"Encadré facette gauche\"."
+        "Nouvelle page : ouvrez le document, appuyez sur Ctrl + Fin pour aller à la fin du texte, puis sur Ctrl + Entrée. Une page vide s'ajoute : les zones y seront créées.",
+        "Zone de gauche : sur la nouvelle page, « Insertion » > « Zone de texte » > « Encadré Facette (gauche) ».",
+        "Titre de la zone : cliquez sur « [Titre de l'encadré] » et saisissez « Note d'information ».",
+        "Texte de gauche : en page 1, sélectionnez les deux premiers paragraphes (de « Le comité » à « d'artistes. ») et coupez-les (Ctrl + X). Cliquez sur le texte d'exemple de l'encadré, puis collez (Ctrl + V).",
+        "Zone bleue : cliquez sur la page 2 en dehors de l'encadré, puis « Insertion » > « Zone de texte » > « Citation Ion (foncé) ».",
+        "Texte bleu : coupez les trois paragraphes de « La stratégie » à « lycées). », cliquez sur le texte d'exemple de la zone bleue, puis collez.",
+        "Source : cliquez sur « [Citez votre source ici.] », puis sur l'étiquette qui apparaît au-dessus pour sélectionner tout le bloc, et appuyez sur « Suppr ».",
+        "Zone rouge : cliquez sur la page 2 en dehors des zones, « Insertion » > « Zone de texte » > « Citation Rétrospective ». Coupez le paragraphe « Le Musée d'Art… », cliquez sur le texte d'exemple de la zone rouge, puis collez.",
+        "Taille du texte : cliquez dans la zone bleue, sélectionnez tout son texte (Ctrl + A) et choisissez la taille 12 dans « Accueil ». Faites de même dans la zone rouge.",
+        "Rotation : cliquez sur le bord de la zone bleue, puis « Format de forme » > « Rotation » > « Autres options de rotation » et saisissez 8°. Faites de même pour la zone rouge avec 340°.",
+        "Placement : faites glisser la zone bleue à droite, sous l'emplacement du titre, puis la zone rouge sur le bas de la zone bleue, comme sur le modèle.",
+        "WordArt : cliquez sur la page 2 en dehors des zones, « Insertion » > « WordArt », choisissez un style, saisissez « TAG & GRAFFITI » et placez-le en haut à droite.",
+        "Page vide : « Accueil » > « Afficher tout » (¶). Appuyez sur Ctrl + Origine, puis sur « Suppr » jusqu'à ce que le « Saut de page » disparaisse : les zones remontent en page 1. Cliquez de nouveau sur ¶ pour masquer les marques."
       ],
       "scrape": {
         "ok": true,
@@ -3151,8 +3184,13 @@
           "data/assets/word/bases-09-zone-de-texte/word-ex-006-image-enonce.jpg"
         ]
       },
-      "preamble": "Le texte ci-dessous est découpé en trois parties, elles correspondent à trois zones de textes à incorporer automatiquement dans un document Word, à partir du menu : \"zone de texte\".",
-      "criteria": [],
+      "preamble": "Le texte du document est découpé en trois parties : chacune va dans une zone de texte, sur une nouvelle page.",
+      "criteria": [
+        "Ajouter une nouvelle page, puis supprimer une page vide.",
+        "Insérer des zones de texte prédéfinies et y déplacer du texte par couper-coller.",
+        "Faire pivoter et superposer des zones de texte.",
+        "Insérer un titre WordArt."
+      ],
       "originalConsignes": [],
       "originalInstructions": [
         "Le texte ci-dessous est découpé en trois parties, elles correspondent à trois zones de textes à incorporer automatiquement dans un document Word, à partir du menu : \"zone de texte\".",
