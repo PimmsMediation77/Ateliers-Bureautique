@@ -1,7 +1,116 @@
 window.RELEASES_DATA = {
-  "version": "0.1.86",
-  "updatedAt": "2026-12-16T11:53:51.375Z",
+  "version": "0.1.87",
+  "updatedAt": "2026-12-18T15:01:06.643Z",
   "releases": [
+    {
+      "version": "0.1.87",
+      "tag": "powerpoint-v0.1.87",
+      "date": "2026-12-18",
+      "releaseType": "patch",
+      "impact": {
+        "level": "low",
+        "rationale": "Corrections ciblees, documentation ou maintenance."
+      },
+      "summary": "Version corrective orientee stabilite.",
+      "elements": [
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "1.26.1",
+          "breaking": false,
+          "hash": "473a2fc"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "1.33.1",
+          "breaking": false,
+          "hash": "e108635"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "",
+          "description": "prepare monorepo release",
+          "breaking": false,
+          "hash": "0ac9d1d"
+        },
+        {
+          "type": "fix",
+          "typeLabel": "Correction",
+          "scope": "word",
+          "description": "mettre en évidence la phrase à copier de l'exercice 010",
+          "breaking": false,
+          "hash": "f5d2555"
+        },
+        {
+          "type": "docs",
+          "typeLabel": "Documentation",
+          "scope": "atelier-core",
+          "description": "fiche de la progression par niveau dans un thème",
+          "breaking": false,
+          "hash": "ac41dab"
+        },
+        {
+          "type": "fix",
+          "typeLabel": "Correction",
+          "scope": "exercices",
+          "description": "corriger 21 niveaux de difficulté en Word et Excel",
+          "breaking": false,
+          "hash": "9ca3ec7"
+        },
+        {
+          "type": "fix",
+          "typeLabel": "Correction",
+          "scope": "word",
+          "description": "guider pas à pas l'affiche en zones de texte de l'exercice 056",
+          "breaking": false,
+          "hash": "ab686ed"
+        },
+        {
+          "type": "fix",
+          "typeLabel": "Correction",
+          "scope": "word",
+          "description": "guider pas à pas les encadrés prédéfinis des exercices 052 et 054",
+          "breaking": false,
+          "hash": "bd5d058"
+        },
+        {
+          "type": "fix",
+          "typeLabel": "Correction",
+          "scope": "word",
+          "description": "détailler les étapes de l'exercice 055 (zone de texte sur photo)",
+          "breaking": false,
+          "hash": "200a186"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "1.61.0",
+          "breaking": false,
+          "hash": "4947f56"
+        }
+      ],
+      "counts": {
+        "feat": 0,
+        "fix": 5,
+        "perf": 0,
+        "refactor": 0,
+        "docs": 1,
+        "test": 0,
+        "chore": 4,
+        "build": 0,
+        "ci": 0,
+        "style": 0,
+        "revert": 0,
+        "other": 0,
+        "breaking": 0,
+        "total": 10
+      }
+    },
     {
       "version": "0.1.86",
       "tag": "powerpoint-v0.1.86",
