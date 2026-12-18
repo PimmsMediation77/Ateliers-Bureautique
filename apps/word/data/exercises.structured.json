@@ -2900,10 +2900,24 @@
       "workFileUrl": "data/assets/word/bases-09-zone-de-texte/word-ex-002.docx",
       "imageEnonce": "data/assets/word/bases-09-zone-de-texte/word-ex-002-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-09-zone-de-texte/word-ex-002-image-enonce.jpg",
-      "description": "",
-      "consignes": [],
+      "description": "Présentez un texte sur le Mont-Blanc dans une zone de texte prédéfinie : « Encadré à bandes ».",
+      "consignes": [
+        "Texte : ouvrez le document, sélectionnez tout le texte (Ctrl + A), puis coupez-le (Ctrl + X). La page devient vide, c'est normal.",
+        "Encadré : « Insertion » > « Zone de texte », faites défiler la liste, puis cliquez sur « Encadré à bandes ».",
+        "Titre : cliquez sur « [Titre de l'encadré] » et saisissez « Mont-Blanc ».",
+        "Contenu : cliquez sur le texte d'exemple situé sous le titre, puis collez votre texte (Ctrl + V). La fin du texte est coupée pour l'instant.",
+        "Largeur : cliquez sur le bord extérieur de l'encadré pour le sélectionner en entier, puis « Format de forme » > « Taille » et saisissez une largeur de 14 cm. Tout le texte devient visible.",
+        "Justification : sélectionnez le texte collé, sans le titre, puis justifiez-le (Ctrl + J).",
+        "Vérification : comparez avec le modèle. Les couleurs peuvent varier selon la version de Word."
+      ],
       "instructions": [
-        "Encadré mosaïque : mettez le texte en forme rapidement avec la zone de texte prédéfinie \"Encadré mosaïque\" (disponible à partir de Word 2007)."
+        "Texte : ouvrez le document, sélectionnez tout le texte (Ctrl + A), puis coupez-le (Ctrl + X). La page devient vide, c'est normal.",
+        "Encadré : « Insertion » > « Zone de texte », faites défiler la liste, puis cliquez sur « Encadré à bandes ».",
+        "Titre : cliquez sur « [Titre de l'encadré] » et saisissez « Mont-Blanc ».",
+        "Contenu : cliquez sur le texte d'exemple situé sous le titre, puis collez votre texte (Ctrl + V). La fin du texte est coupée pour l'instant.",
+        "Largeur : cliquez sur le bord extérieur de l'encadré pour le sélectionner en entier, puis « Format de forme » > « Taille » et saisissez une largeur de 14 cm. Tout le texte devient visible.",
+        "Justification : sélectionnez le texte collé, sans le titre, puis justifiez-le (Ctrl + J).",
+        "Vérification : comparez avec le modèle. Les couleurs peuvent varier selon la version de Word."
       ],
       "scrape": {
         "ok": true,
@@ -2919,7 +2933,8 @@
       "preamble": "",
       "criteria": [
         "Insérer une zone de texte prédéfinie depuis la galerie Zone de texte.",
-        "Remplacer le texte d'exemple d'une zone prédéfinie par son propre texte."
+        "Remplacer le titre et le texte d'exemple par son propre contenu.",
+        "Élargir une zone de texte pour afficher tout son contenu."
       ],
       "originalConsignes": [],
       "originalInstructions": [
@@ -2993,10 +3008,24 @@
       "workFileUrl": "data/assets/word/bases-09-zone-de-texte/word-ex-004.docx",
       "imageEnonce": "data/assets/word/bases-09-zone-de-texte/word-ex-004-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-09-zone-de-texte/word-ex-004-image-enonce.jpg",
-      "description": "",
-      "consignes": [],
+      "description": "Présentez un texte sur le Mont-Blanc dans une zone de texte prédéfinie : « Encadré Rétrospective ».",
+      "consignes": [
+        "Texte : ouvrez le document, sélectionnez tout le texte (Ctrl + A), puis coupez-le (Ctrl + X). La page devient vide, c'est normal.",
+        "Encadré : « Insertion » > « Zone de texte », faites défiler la liste, puis cliquez sur « Encadré Rétrospective ».",
+        "Titre : cliquez sur « [Titre de l'encadré] » et saisissez « Mont-Blanc ».",
+        "Contenu : cliquez sur le texte d'exemple situé sous le titre, puis collez votre texte (Ctrl + V). La fin du texte est coupée pour l'instant.",
+        "Largeur : cliquez sur le bord de l'encadré, puis « Format de forme » > « Taille » et saisissez une largeur de 14 cm. Tout le texte devient visible.",
+        "Justification : sélectionnez le texte collé, sans le titre, puis justifiez-le (Ctrl + J).",
+        "Vérification : comparez avec le modèle. Les couleurs peuvent varier selon la version de Word."
+      ],
       "instructions": [
-        "Encadré rétrospective : présentez le texte à l'aide de la zone de texte prédéfinie \"Encadré rétrospective\"."
+        "Texte : ouvrez le document, sélectionnez tout le texte (Ctrl + A), puis coupez-le (Ctrl + X). La page devient vide, c'est normal.",
+        "Encadré : « Insertion » > « Zone de texte », faites défiler la liste, puis cliquez sur « Encadré Rétrospective ».",
+        "Titre : cliquez sur « [Titre de l'encadré] » et saisissez « Mont-Blanc ».",
+        "Contenu : cliquez sur le texte d'exemple situé sous le titre, puis collez votre texte (Ctrl + V). La fin du texte est coupée pour l'instant.",
+        "Largeur : cliquez sur le bord de l'encadré, puis « Format de forme » > « Taille » et saisissez une largeur de 14 cm. Tout le texte devient visible.",
+        "Justification : sélectionnez le texte collé, sans le titre, puis justifiez-le (Ctrl + J).",
+        "Vérification : comparez avec le modèle. Les couleurs peuvent varier selon la version de Word."
       ],
       "scrape": {
         "ok": true,
@@ -3012,7 +3041,8 @@
       "preamble": "",
       "criteria": [
         "Insérer une zone de texte prédéfinie depuis la galerie Zone de texte.",
-        "Déplacer le texte du document dans une zone prédéfinie."
+        "Remplacer le titre et le texte d'exemple par son propre contenu.",
+        "Élargir une zone de texte pour afficher tout son contenu."
       ],
       "originalConsignes": [],
       "originalInstructions": [
