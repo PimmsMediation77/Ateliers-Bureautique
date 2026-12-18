@@ -2,6 +2,22 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [1.33.1](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/word-v1.33.0...word-v1.33.1) (2026-12-18)
+
+
+### Bug Fixes
+
+* **exercices:** corriger 21 niveaux de difficulté en Word et Excel ([9ca3ec7](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/9ca3ec75f8543c590e26736a7852c85f5ac3a4b5))
+* **word:** détailler les étapes de l'exercice 055 (zone de texte sur photo) ([200a186](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/200a1869816ad7bb35a8cb6f174c3342d09947a4))
+* **word:** guider pas à pas l'affiche en zones de texte de l'exercice 056 ([ab686ed](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/ab686ed636d7d95a2dc859910f37322eb1912cbc))
+* **word:** guider pas à pas les encadrés prédéfinis des exercices 052 et 054 ([bd5d058](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/bd5d0584a2a14096b19d1015ddc0b84b12fe837a))
+* **word:** mettre en évidence la phrase à copier de l'exercice 010 ([f5d2555](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/f5d2555a4972e684a969456da54bddd50303f71c))
+
+
+### Documentation
+
+* **atelier-core:** fiche de la progression par niveau dans un thème ([ac41dab](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/ac41dabdcdea90a0035623df80f5d93b1c58d297))
+
 ## [1.33.0](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/word-v1.32.0...word-v1.33.0) (2026-12-16)
 
 
