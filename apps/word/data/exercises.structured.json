@@ -771,7 +771,6 @@
       "id": "ex-010",
       "globalIndex": 10,
       "section": "bases",
-      "paragraphMode": true,
       "moduleId": "m3",
       "moduleName": "✍️ Saisir du texte",
       "moduleNameClean": "Saisir du texte",
@@ -785,15 +784,23 @@
       "imageEnonce": "data/assets/word/bases-03-saisir-du-texte/word-ex-005-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-03-saisir-du-texte/word-ex-005-image-enonce.jpg",
       "description": "Reproduisez la phrase modèle et appliquez le surlignage demandé.",
-      "consignes": [],
+      "consignes": [
+        "Nouveau document : ouvrez Word et créez un document vierge.",
+        "Copier-coller ce texte dans Word : sélectionnez la phrase ci-dessous, « Ctrl + C », puis cliquez dans le document Word et « Ctrl + V ». Vous pouvez aussi la taper une seule fois.\nLe raccourci clavier pour enregistrer rapidement est ctrl+s",
+        "4 phrases : dans Word, sélectionnez la phrase et « Ctrl + C ». Allez en fin de ligne, « Entrée », puis « Ctrl + V ». Recommencez pour obtenir 4 phrases identiques, une par ligne.",
+        "Texte 1 : sélectionnez la 1re phrase, puis « Accueil » : police « Arial », taille 12, « Couleur de surbrillance du texte » (flèche) > bleu clair.",
+        "Texte 2 : 2e phrase, police « Comic Sans MS », taille 16, « Gras », surbrillance gris.",
+        "Texte 3 : 3e phrase, police « Verdana », taille 20, « Italique », « Couleur de police » vert, surbrillance jaune.",
+        "Texte 4 : 4e phrase, police « Times New Roman », taille 26, « Couleur de police » blanc, surbrillance violet."
+      ],
       "instructions": [
-        "Ouvrez Word depuis le menu Démarrer ou la barre de recherche Windows : tapez \"Word\", cliquez sur l'application Microsoft Word, puis choisissez \"Document vierge\" pour commencer.",
-        "« Le raccourci clavier pour enregistrer rapidement est ctrl+s »",
-        "Et surlignez en fonction des consignes",
-        "Texte 1: \"Arial\", taille : 12, surligné : bleu clair.",
-        "Texte 2: \"Comic Sans MS\", taille : 16, gras, surligné : gris.",
-        "Texte 3: \"Verdana\", taille : 20, italique, couleur : vert, surligné : jaune.",
-        "Texte 4: \"Times New Roman\", taille : 26, couleur : blanc, surligné : violet."
+        "Nouveau document : ouvrez Word et créez un document vierge.",
+        "Copier-coller ce texte dans Word : sélectionnez la phrase ci-dessous, « Ctrl + C », puis cliquez dans le document Word et « Ctrl + V ». Vous pouvez aussi la taper une seule fois.\nLe raccourci clavier pour enregistrer rapidement est ctrl+s",
+        "4 phrases : dans Word, sélectionnez la phrase et « Ctrl + C ». Allez en fin de ligne, « Entrée », puis « Ctrl + V ». Recommencez pour obtenir 4 phrases identiques, une par ligne.",
+        "Texte 1 : sélectionnez la 1re phrase, puis « Accueil » : police « Arial », taille 12, « Couleur de surbrillance du texte » (flèche) > bleu clair.",
+        "Texte 2 : 2e phrase, police « Comic Sans MS », taille 16, « Gras », surbrillance gris.",
+        "Texte 3 : 3e phrase, police « Verdana », taille 20, « Italique », « Couleur de police » vert, surbrillance jaune.",
+        "Texte 4 : 4e phrase, police « Times New Roman », taille 26, « Couleur de police » blanc, surbrillance violet."
       ],
       "scrape": {
         "ok": true,
@@ -806,7 +813,7 @@
           "data/assets/word/bases-03-saisir-du-texte/word-ex-005-image-enonce.jpg"
         ]
       },
-      "preamble": "Reproduire la ligne ci-dessous en utilisant la fonction copier-coller pour cette phrase",
+      "preamble": "Mettez la phrase une seule fois dans Word : les 3 autres s'obtiennent par copier-coller, sans la retaper.",
       "criteria": [
         "Reproduire une phrase plusieurs fois avec le copier-coller au lieu de la ressaisir.",
         "Appliquer une police, une taille et un style (gras, italique) différents à chaque ligne.",
