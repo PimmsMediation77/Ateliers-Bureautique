@@ -1,7 +1,76 @@
 window.RELEASES_DATA = {
-  "version": "0.1.89",
-  "updatedAt": "2026-12-21T13:14:57.792Z",
+  "version": "0.1.90",
+  "updatedAt": "2026-12-21T14:06:36.971Z",
   "releases": [
+    {
+      "version": "0.1.90",
+      "tag": "powerpoint-v0.1.90",
+      "date": "2026-12-21",
+      "releaseType": "patch",
+      "impact": {
+        "level": "medium",
+        "rationale": "Nouvelles fonctionnalites ou changements techniques structurants."
+      },
+      "summary": "Version de maintenance.",
+      "elements": [
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "1.29.0",
+          "breaking": false,
+          "hash": "95ec89a"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "1.36.0",
+          "breaking": false,
+          "hash": "e15e8c7"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "",
+          "description": "prepare monorepo release",
+          "breaking": false,
+          "hash": "a381e6d"
+        },
+        {
+          "type": "feat",
+          "typeLabel": "Fonctionnalite",
+          "scope": "admin",
+          "description": "dernière connexion et inactivité après 3 semaines",
+          "breaking": false,
+          "hash": "bad3563"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "1.64.0",
+          "breaking": false,
+          "hash": "53c4dc0"
+        }
+      ],
+      "counts": {
+        "feat": 1,
+        "fix": 0,
+        "perf": 0,
+        "refactor": 0,
+        "docs": 0,
+        "test": 0,
+        "chore": 4,
+        "build": 0,
+        "ci": 0,
+        "style": 0,
+        "revert": 0,
+        "other": 0,
+        "breaking": 0,
+        "total": 5
+      }
+    },
     {
       "version": "0.1.89",
       "tag": "powerpoint-v0.1.89",
