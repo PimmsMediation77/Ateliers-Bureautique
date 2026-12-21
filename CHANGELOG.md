@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [1.65.1](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/bureautique-v1.65.0...bureautique-v1.65.1) (2026-12-21)
+
+
+### Bug Fixes
+
+* **excel:** clarifie les étapes de l'exercice excel-ex-133 (évolution du CA) ([28814a3](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/28814a3756561ed422d30b6a04522b5e6ee10c83))
+* **excel:** simplifie la règle « Suspension » de l'exercice 132 et détaille les étapes ([0b21d00](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/0b21d000554bfe393e8dfffaea067438bd920e11))
+
 ## [1.65.0](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/bureautique-v1.64.0...bureautique-v1.65.0) (2026-12-21)
 
 
