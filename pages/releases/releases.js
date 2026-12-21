@@ -1,7 +1,92 @@
 window.RELEASES_DATA = {
-  "version": "1.61.1",
-  "updatedAt": "2026-12-18T15:01:12.936Z",
+  "version": "1.62.0",
+  "updatedAt": "2026-12-21T11:29:11.681Z",
   "releases": [
+    {
+      "version": "1.62.0",
+      "tag": "bureautique-v1.62.0",
+      "date": "2026-12-21",
+      "releaseType": "minor",
+      "impact": {
+        "level": "medium",
+        "rationale": "Nouvelles fonctionnalites ou changements techniques structurants."
+      },
+      "summary": "Version mineure avec nouvelles fonctionnalites et ameliorations.",
+      "elements": [
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "0.1.88",
+          "breaking": false,
+          "hash": "b6c1420"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "1.27.0",
+          "breaking": false,
+          "hash": "5cc7804"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "1.34.0",
+          "breaking": false,
+          "hash": "e3f2b59"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "",
+          "description": "prepare monorepo release",
+          "breaking": false,
+          "hash": "e6340b5"
+        },
+        {
+          "type": "feat",
+          "typeLabel": "Fonctionnalite",
+          "scope": "admin",
+          "description": "bilan et historique envoyés à l'ouverture du dossier",
+          "breaking": false,
+          "hash": "c3ff9e9"
+        },
+        {
+          "type": "feat",
+          "typeLabel": "Fonctionnalite",
+          "scope": "admin",
+          "description": "réglage du mot de passe par une fonction du script",
+          "breaking": false,
+          "hash": "abaf718"
+        },
+        {
+          "type": "feat",
+          "typeLabel": "Fonctionnalite",
+          "scope": "admin",
+          "description": "tableau de bord anonyme protégé par mot de passe",
+          "breaking": false,
+          "hash": "6794c7f"
+        }
+      ],
+      "counts": {
+        "feat": 3,
+        "fix": 0,
+        "perf": 0,
+        "refactor": 0,
+        "docs": 0,
+        "test": 0,
+        "chore": 4,
+        "build": 0,
+        "ci": 0,
+        "style": 0,
+        "revert": 0,
+        "other": 0,
+        "breaking": 0,
+        "total": 7
+      }
+    },
     {
       "version": "1.61.1",
       "tag": "bureautique-v1.61.1",

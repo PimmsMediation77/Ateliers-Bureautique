@@ -2,6 +2,15 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [1.62.0](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/bureautique-v1.61.1...bureautique-v1.62.0) (2026-12-21)
+
+
+### Features
+
+* **admin:** bilan et historique envoyés à l'ouverture du dossier ([c3ff9e9](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/c3ff9e991c3fef20c00d3043551178eee9a03cfe))
+* **admin:** réglage du mot de passe par une fonction du script ([abaf718](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/abaf718c03528406f31ac22e26d8cb9aca1e7be2))
+* **admin:** tableau de bord anonyme protégé par mot de passe ([6794c7f](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/6794c7f0b085a7a36ec22dbb3ac5834903d122d6))
+
 ### [1.61.1](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/bureautique-v1.61.0...bureautique-v1.61.1) (2026-12-18)
 
 
