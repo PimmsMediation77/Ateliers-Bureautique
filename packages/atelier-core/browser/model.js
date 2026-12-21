@@ -906,6 +906,39 @@ class AtelierModel {
     };
   }
 
+  // Résumé envoyé au tableau de bord /admin (anonymisé côté script : aucun nom ni commentaire ici).
+  // Voir packages/atelier-core/docs/FEATURE_TABLEAU_DE_BORD.md.
+  getDashboardStats() {
+    const learnerLevel = this.getLearnerLevel();
+    const autonomy = { independent: 0, partial: 0, assisted: 0 };
+    const doneSet = new Set(this.progress.completedIds);
+    for (const entry of Array.isArray(this.progress.feedback) ? this.progress.feedback : []) {
+      if (doneSet.has(entry.exerciseId) && entry.autonomy in autonomy) autonomy[entry.autonomy] += 1;
+    }
+    const positiveDays = [...new Set(this.progress.history.filter((h) => h.delta > 0).map((h) => h.date))].sort();
+    const current = learnerLevel.current;
+    return {
+      completed: this.progress.completedIds.length,
+      total: this.exercises.length,
+      validatedLevel: learnerLevel.validated ? learnerLevel.validated.level : 0,
+      currentLevel: current
+        ? {
+          level: current.level,
+          done: current.done,
+          goal: current.goal,
+          autonomous: current.autonomous,
+          autonomyNeeded: current.autonomyNeeded,
+        }
+        : null,
+      autonomy,
+      firstActivity: positiveDays[0] || "",
+      activeDays: positiveDays.length,
+      themes: this.getThemeProgressRows()
+        .filter((row) => row.total > 0)
+        .map((row) => ({ name: row.name, done: row.done, total: row.total })),
+    };
+  }
+
   getThemeProgressRows() {
     const doneSet = new Set(this.progress.completedIds);
     return this.themes.map((theme) => {

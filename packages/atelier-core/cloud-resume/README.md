@@ -65,9 +65,46 @@ autonomie, pour le [tableau de contrôle des niveaux](../docs/FEATURE_NIVEAUX_DI
   compteurs. Le pire cas est une proposition de niveau erronée dans l'admin, que
   le formateur valide de toute façon.
 
+## Tableau de bord `/admin` (anonyme)
+
+Page `…/Ateliers-Bureautique/admin/`, protégée par mot de passe. Détail :
+[FEATURE_TABLEAU_DE_BORD.md](../docs/FEATURE_TABLEAU_DE_BORD.md).
+
+- À chaque sauvegarde, l'atelier ajoute au message de reprise un **bilan** (exercices faits,
+  niveau validé et en cours, avis d'autonomie, jours de pratique, progression par thème) et la
+  liste des **exercices terminés depuis le dernier envoi** (avec leur niveau et l'avis, sans
+  commentaire).
+- Le script range ces données dans une **feuille Google** sous un **code** (par exemple
+  `7F3A-9C21`) : une empreinte du nom de dossier calculée avec un sel secret (propriété
+  `PSEUDO_SALT`, créée automatiquement). La feuille et la page `/admin` ne contiennent
+  jamais de nom.
+- La reprise sur un autre poste continue d'utiliser le nom du dossier, comme avant.
+
+### Mise en service (une fois)
+
+1. Remplacer `Code.gs` par la nouvelle version, enregistrer.
+2. Choisir la fonction `installerTableauDeBord` puis **Exécuter**. Google demande
+   l'autorisation d'accéder à Google Sheets : l'accepter. Le journal d'exécution donne
+   l'adresse de la feuille « Ateliers - tableau de bord (anonyme) », créée dans le Drive.
+3. **Paramètres du projet** → **Propriétés du script** → **Ajouter** :
+   `ADMIN_PASSWORD` = le mot de passe choisi (à changer ici quand on veut).
+4. **Déployer** → **Gérer les déploiements** → crayon → Version : **Nouvelle version**.
+   L'adresse reste la même.
+5. Publier les ateliers (le nouvel envoi part de `cloud-resume.js`).
+
+Vérification : ouvrir `/admin/`, saisir le mot de passe. « Mot de passe incorrect » ou le
+tableau s'affiche : le script est à jour. « Le script Google n'est pas à jour » : l'étape 4
+manque.
+
+- Après **10 mots de passe faux**, la lecture est bloquée 15 minutes (pour tout le monde).
+- Ne jamais modifier ni supprimer `PSEUDO_SALT` : tous les codes changeraient.
+- Un poste où le dossier a moins d'exercices (nouveau poste) ne fait pas reculer le bilan :
+  le script garde le plus grand nombre d'exercices faits.
+
 ## Nettoyage
 
-La fonction `purgerAnciennesEntrees` supprime les entrées de plus d'un an.
+La fonction `purgerAnciennesEntrees` supprime les entrées de plus d'un an, y compris les
+lignes de la feuille du tableau de bord.
 
 À faire **une fois** après l'installation : dans l'éditeur Apps Script, choisir
 la fonction `installerPurgeMensuelle` puis **Exécuter**. Elle programme la purge
@@ -92,8 +129,12 @@ recours il répond `stockage-plein` et l'atelier continue sans reprise distante.
 
 ## Données personnelles (RGPD)
 
-- Donnée transmise : le **nom du dossier** (souvent un prénom), l'atelier et le
-  dernier exercice (numéro, titre, terminé ou non). Rien d'autre.
+- Donnée transmise : le **nom du dossier** (souvent un prénom), l'atelier, le
+  dernier exercice (numéro, titre, terminé ou non) et le bilan de progression du tableau
+  de bord (voir plus haut). Aucun commentaire libre.
+- Le nom du dossier n'est conservé que pour la reprise (propriétés du script). Le bilan est
+  rangé dans la feuille sous un code : c'est une **pseudonymisation** (le script, qui a le
+  sel, pourrait refaire le lien), pas un anonymat complet.
 - Les avis de fin d'exercice sont envoyés **séparément et sans le nom du dossier** :
   ils ne sont rattachés à personne.
 - Lieu de stockage : propriétés du script Google, sur le compte de la structure.

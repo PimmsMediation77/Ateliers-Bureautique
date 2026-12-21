@@ -10,6 +10,28 @@ function createAtelierCloudResumeRuntime(config = {}) {
 
   // Dernier état « dossier|exercice|terminé » connu du script distant (évite les envois en double).
   let signature = "";
+  // Exercices terminés déjà signalés au tableau de bord : seuls les nouveaux vont dans le journal.
+  let reportedCompleted = new Set();
+
+  function getCompletedIds() {
+    return model.progress && Array.isArray(model.progress.completedIds) ? model.progress.completedIds : [];
+  }
+
+  // Exercices terminés depuis le dernier envoi, avec le niveau de l'exercice et l'avis (sans commentaire).
+  function takeNewlyCompleted() {
+    const fresh = getCompletedIds().filter((id) => !reportedCompleted.has(id));
+    fresh.forEach((id) => reportedCompleted.add(id));
+    return fresh.map((id) => {
+      const exercise = typeof model.getExerciseById === "function" ? model.getExerciseById(id) : null;
+      const feedback = typeof model.getExerciseFeedback === "function" ? model.getExerciseFeedback(id) : null;
+      return {
+        exerciseId: id,
+        level: exercise && Number(exercise.level) > 0 ? Number(exercise.level) : 0,
+        autonomy: feedback ? feedback.autonomy || "" : "",
+        difficulty: feedback ? feedback.difficulty || "" : "",
+      };
+    });
+  }
 
   function getConfig() {
     const deploymentConfig = getDeploymentConfig();
@@ -37,6 +59,7 @@ function createAtelierCloudResumeRuntime(config = {}) {
     // L'état courant sert de référence : seuls les changements ultérieurs sont envoyés.
     markSynced(session) {
       signature = buildSignature(session);
+      reportedCompleted = new Set(getCompletedIds());
     },
 
     push(session) {
@@ -47,6 +70,7 @@ function createAtelierCloudResumeRuntime(config = {}) {
       signature = nextSignature;
 
       const exercise = model.getLastExercise();
+      const completedNow = takeNewlyCompleted();
       const payload = {
         app: appName,
         folderName: getFolderName(session),
@@ -54,6 +78,9 @@ function createAtelierCloudResumeRuntime(config = {}) {
         exerciseNum: String(exercise.num ?? ""),
         exerciseTitle: String(exercise.title || ""),
         done: model.getIsDone(exercise.id),
+        // Tableau de bord /admin : le script remplace le nom du dossier par un code avant de les ranger.
+        stats: typeof model.getDashboardStats === "function" ? model.getDashboardStats() : null,
+        completedNow,
       };
       // text/plain + no-cors : requête simple, sans pré-vérification CORS (non gérée par Apps Script).
       window.fetch(cfg.endpoint, {
@@ -64,6 +91,7 @@ function createAtelierCloudResumeRuntime(config = {}) {
         keepalive: true,
       }).catch(() => {
         if (signature === nextSignature) signature = "";
+        completedNow.forEach((item) => reportedCompleted.delete(item.exerciseId));
       });
     },
 

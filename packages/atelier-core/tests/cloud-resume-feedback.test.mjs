@@ -8,7 +8,7 @@ import { fileURLToPath } from "node:url";
 const here = path.dirname(fileURLToPath(import.meta.url));
 const source = await fs.readFile(path.join(here, "..", "browser", "cloud-resume.js"), "utf8");
 
-function createRuntime({ endpoint = "https://script.example/exec", fetchImpl } = {}) {
+function createRuntime({ endpoint = "https://script.example/exec", fetchImpl, model = {} } = {}) {
   const calls = [];
   const window = {
     fetch: fetchImpl || (async (url, options) => {
@@ -20,7 +20,7 @@ function createRuntime({ endpoint = "https://script.example/exec", fetchImpl } =
   vm.createContext(context);
   vm.runInContext(source, context);
   const runtime = window.createAtelierCloudResumeRuntime({
-    model: {},
+    model,
     appName: "Word",
     getDeploymentConfig: () => ({ cloudResume: { endpoint } }),
   });
@@ -69,4 +69,34 @@ test("pushFeedback : rien sans script configuré, false en cas d'erreur réseau"
 
   const offline = createRuntime({ fetchImpl: async () => { throw new Error("hors ligne"); } });
   assert.equal(await offline.runtime.pushFeedback(entry, null), false);
+});
+
+test("push : bilan et exercices terminés depuis le dernier envoi, sans commentaire", async () => {
+  const exercises = { "ex-001": { id: "ex-001", num: 1, title: "Un", level: 1 }, "ex-002": { id: "ex-002", num: 2, title: "Deux", level: 2 } };
+  const progress = { completedIds: ["ex-001"] };
+  let last = exercises["ex-001"];
+  const model = {
+    progress,
+    getLastExercise: () => last,
+    getIsDone: (id) => progress.completedIds.includes(id),
+    getExerciseById: (id) => exercises[id],
+    getExerciseFeedback: (id) => ({ exerciseId: id, autonomy: "partial", difficulty: "hard", comment: "Camille" }),
+    getDashboardStats: () => ({ completed: progress.completedIds.length, total: 2 }),
+  };
+  const { runtime, calls } = createRuntime({ model });
+  const session = { rootHandle: { name: "Camille" } };
+  runtime.markSynced(session);
+
+  progress.completedIds.push("ex-002");
+  last = exercises["ex-002"];
+  runtime.push(session);
+  await Promise.resolve();
+  const body = JSON.parse(calls[0].options.body);
+  assert.deepEqual(body.stats, { completed: 2, total: 2 });
+  assert.deepEqual(body.completedNow, [{ exerciseId: "ex-002", level: 2, autonomy: "partial", difficulty: "hard" }]);
+  assert.ok(!JSON.stringify(body.completedNow).includes("Camille"));
+
+  last = exercises["ex-001"];
+  runtime.push(session);
+  assert.deepEqual(JSON.parse(calls[1].options.body).completedNow, [], "exercice déjà signalé non renvoyé");
 });

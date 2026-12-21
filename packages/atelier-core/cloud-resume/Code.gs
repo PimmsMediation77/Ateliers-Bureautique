@@ -3,10 +3,15 @@
  *
  * Mémorise, pour chaque atelier (Word, Excel, PowerPoint) et chaque nom de
  * dossier utilisateur, le dernier exercice ouvert ou terminé.
- * Les données sont stockées dans les propriétés du script (aucune feuille).
+ * Ces données de reprise sont stockées dans les propriétés du script.
  *
  * GET  ?app=Word&dossier=Fatima      → { ok: true, entry: {...} | null }
- * POST { app, folderName, exerciseId, exerciseNum, exerciseTitle, done, updatedAt }
+ * POST { app, folderName, exerciseId, exerciseNum, exerciseTitle, done, stats, completedNow }
+ *
+ * Tableau de bord /admin (anonymisé) : `stats` et `completedNow` sont rangés dans une feuille
+ * Google sous un code (empreinte salée du nom de dossier), jamais sous le nom. Lecture protégée
+ * par mot de passe :
+ * POST { type: "dashboard", password } → { ok: true, users: [...], journal: [...] }
  *
  * Recueille aussi, sans aucune donnée personnelle, les avis de fin d'exercice
  * (compteurs par exercice, lus par le tableau de contrôle des niveaux) :
@@ -169,6 +174,7 @@ function doPost(e) {
   }
   if (!body || typeof body !== "object") return jsonResponse_({ ok: false, error: "json-invalide" });
   if (body.type === "feedback") return recordFeedback_(body);
+  if (body.type === "dashboard") return jsonResponse_(readDashboard_(body));
 
   const key = buildKey_(body.app, body.folderName);
   const exerciseId = cleanText_(body.exerciseId);
@@ -199,10 +205,319 @@ function doPost(e) {
         return jsonResponse_({ ok: false, error: "stockage-plein" });
       }
     }
+    // Tableau de bord : un échec (feuille absente, quota) ne doit jamais bloquer la reprise.
+    try {
+      recordDashboard_(entry.app, entry.folderName, body.stats, body.completedNow);
+    } catch (err) {
+      Logger.log("Tableau de bord : " + err);
+    }
   } finally {
     lock.releaseLock();
   }
   return jsonResponse_({ ok: true });
+}
+
+// --- Tableau de bord /admin (anonymisé) ------------------------------------------------------
+// La feuille ne contient jamais de nom : chaque usager y est un code « 7F3A-9C21 », empreinte du nom
+// de dossier avec un sel secret (propriété PSEUDO_SALT, créée automatiquement). Sans le sel, on ne
+// peut pas retrouver un prénom en essayant des noms. Le même dossier garde le même code partout.
+
+const SHEET_ID_PROP = "TABLEAU_SHEET_ID";
+const SALT_PROP = "PSEUDO_SALT";
+const PASSWORD_PROP = "ADMIN_PASSWORD";
+const SNAPSHOT_SHEET = "Usagers";
+const JOURNAL_SHEET = "Journal";
+const SNAPSHOT_HEADERS = ["Code", "Atelier", "Mise à jour", "Exercices faits", "Total", "Niveau validé", "Détails"];
+const JOURNAL_HEADERS = ["Date", "Code", "Atelier", "Exercice", "Niveau de l'exercice", "Autonomie", "Difficulté"];
+const MAX_ADMIN_FAILURES = 10;
+const ADMIN_LOCK_SECONDS = 900;
+const MAX_COMPLETED_PER_PUSH = 50;
+
+// À appeler sous verrou (le sel est créé au premier usage).
+function pseudonym_(folderName) {
+  const folderKey = normalizeKeyPart_(folderName);
+  if (!folderKey) return "";
+  const props = PropertiesService.getScriptProperties();
+  let salt = props.getProperty(SALT_PROP);
+  if (!salt) {
+    salt = Utilities.getUuid();
+    props.setProperty(SALT_PROP, salt);
+  }
+  const digest = Utilities.computeDigest(
+    Utilities.DigestAlgorithm.SHA_256,
+    salt + ":" + folderKey,
+    Utilities.Charset.UTF_8
+  );
+  const hex = digest.slice(0, 4).map(function (byte) {
+    return ("0" + ((byte + 256) % 256).toString(16)).slice(-2);
+  }).join("").toUpperCase();
+  return hex.slice(0, 4) + "-" + hex.slice(4);
+}
+
+function clampInt_(value, max) {
+  const number = Math.floor(Number(value) || 0);
+  return Math.max(0, Math.min(max, number));
+}
+
+function oneOf_(value, allowed) {
+  return allowed.indexOf(value) !== -1 ? value : "";
+}
+
+function sanitizeStats_(stats) {
+  if (!stats || typeof stats !== "object") return null;
+  const current = stats.currentLevel && typeof stats.currentLevel === "object" ? stats.currentLevel : null;
+  const autonomy = stats.autonomy && typeof stats.autonomy === "object" ? stats.autonomy : {};
+  return {
+    completed: clampInt_(stats.completed, 5000),
+    total: clampInt_(stats.total, 5000),
+    validatedLevel: clampInt_(stats.validatedLevel, 4),
+    currentLevel: current
+      ? {
+        level: clampInt_(current.level, 4),
+        done: clampInt_(current.done, 5000),
+        goal: clampInt_(current.goal, 5000),
+        autonomous: clampInt_(current.autonomous, 5000),
+        autonomyNeeded: clampInt_(current.autonomyNeeded, 5000),
+      }
+      : null,
+    autonomy: {
+      independent: clampInt_(autonomy.independent, 5000),
+      partial: clampInt_(autonomy.partial, 5000),
+      assisted: clampInt_(autonomy.assisted, 5000),
+    },
+    firstActivity: /^\d{4}-\d{2}-\d{2}$/.test(String(stats.firstActivity || "")) ? stats.firstActivity : "",
+    activeDays: clampInt_(stats.activeDays, 5000),
+    themes: (Array.isArray(stats.themes) ? stats.themes.slice(0, 60) : []).map(function (theme) {
+      return {
+        name: cleanText_(theme && theme.name).slice(0, 80),
+        done: clampInt_(theme && theme.done, 5000),
+        total: clampInt_(theme && theme.total, 5000),
+      };
+    }),
+  };
+}
+
+function sanitizeCompleted_(list) {
+  if (!Array.isArray(list)) return [];
+  return list.slice(0, MAX_COMPLETED_PER_PUSH).filter(function (item) {
+    return item && EXERCISE_ID_PATTERN.test(String(item.exerciseId || ""));
+  }).map(function (item) {
+    return {
+      exerciseId: String(item.exerciseId),
+      level: clampInt_(item.level, 4),
+      autonomy: oneOf_(item.autonomy, FEEDBACK_VALUES.autonomy),
+      difficulty: oneOf_(item.difficulty, FEEDBACK_VALUES.difficulty),
+    };
+  });
+}
+
+function getDashboardSheets_() {
+  const id = PropertiesService.getScriptProperties().getProperty(SHEET_ID_PROP);
+  if (!id) return null;
+  const spreadsheet = SpreadsheetApp.openById(id);
+  const snapshot = spreadsheet.getSheetByName(SNAPSHOT_SHEET);
+  const journal = spreadsheet.getSheetByName(JOURNAL_SHEET);
+  return snapshot && journal ? { snapshot: snapshot, journal: journal } : null;
+}
+
+// Les cellules sont au format texte (voir installerTableauDeBord) ; une date convertie par
+// Sheets est remise au format ISO.
+function cellText_(value) {
+  if (value instanceof Date) return value.toISOString();
+  return String(value == null ? "" : value);
+}
+
+// À appeler sous verrou.
+function recordDashboard_(app, folderName, rawStats, rawCompleted) {
+  const appKey = normalizeKeyPart_(app);
+  const stats = sanitizeStats_(rawStats);
+  const completed = sanitizeCompleted_(rawCompleted);
+  if (!stats && !completed.length) return;
+  const sheets = getDashboardSheets_();
+  if (!sheets) return;
+  const code = pseudonym_(folderName);
+  if (!code || ALLOWED_APPS.indexOf(appKey) === -1) return;
+  const now = new Date().toISOString();
+
+  if (completed.length) {
+    const rows = completed.map(function (item) {
+      return [now, code, appKey, item.exerciseId, item.level || "", item.autonomy, item.difficulty];
+    });
+    sheets.journal.getRange(sheets.journal.getLastRow() + 1, 1, rows.length, JOURNAL_HEADERS.length).setValues(rows);
+  }
+
+  if (!stats) return;
+  const sheet = sheets.snapshot;
+  const lastRow = sheet.getLastRow();
+  const keys = lastRow > 1 ? sheet.getRange(2, 1, lastRow - 1, 4).getValues() : [];
+  let rowIndex = -1;
+  for (let i = 0; i < keys.length; i += 1) {
+    if (cellText_(keys[i][0]) === code && cellText_(keys[i][1]) === appKey) {
+      rowIndex = i + 2;
+      break;
+    }
+  }
+  // Un poste avec moins d'exercices (nouveau poste, dossier vide) ne fait pas reculer le bilan :
+  // seule la date d'activité est mise à jour.
+  if (rowIndex > 0 && stats.completed < (Number(keys[rowIndex - 2][3]) || 0)) {
+    sheet.getRange(rowIndex, 3).setValue(now);
+    return;
+  }
+  const row = [code, appKey, now, stats.completed, stats.total, stats.validatedLevel, JSON.stringify(stats)];
+  if (rowIndex > 0) {
+    sheet.getRange(rowIndex, 1, 1, row.length).setValues([row]);
+  } else {
+    sheet.getRange(lastRow + 1, 1, 1, row.length).setValues([row]);
+  }
+}
+
+function checkAdminPassword_(password) {
+  const cache = CacheService.getScriptCache();
+  const failures = Number(cache.get("admin-fails")) || 0;
+  if (failures >= MAX_ADMIN_FAILURES) return "trop-d-essais";
+  const expected = PropertiesService.getScriptProperties().getProperty(PASSWORD_PROP);
+  if (!expected) return "mot-de-passe-non-configure";
+  if (String(password || "") !== expected) {
+    cache.put("admin-fails", String(failures + 1), ADMIN_LOCK_SECONDS);
+    return "mot-de-passe-incorrect";
+  }
+  return "";
+}
+
+// POST { type: "dashboard", password } → usagers (codes) par atelier + journal des exercices terminés.
+function readDashboard_(body) {
+  const error = checkAdminPassword_(body.password);
+  if (error) return { ok: false, error: error };
+
+  const lock = LockService.getScriptLock();
+  lock.waitLock(10000);
+  try {
+    const users = {};
+    const ensureApp = function (code, app) {
+      const user = users[code] || (users[code] = { code: code, apps: {} });
+      return user.apps[app] || (user.apps[app] = { lastActivity: "", lastExercise: null, stats: null });
+    };
+    const touch = function (target, date) {
+      if (date && date > target.lastActivity) target.lastActivity = date;
+    };
+
+    // Reprise : dernier exercice de chaque dossier (le nom est remplacé par son code).
+    const all = PropertiesService.getScriptProperties().getProperties();
+    Object.keys(all).forEach(function (key) {
+      if (key.indexOf(KEY_PREFIX) !== 0) return;
+      const parts = key.slice(KEY_PREFIX.length).split(":");
+      if (parts.length !== 2 || ALLOWED_APPS.indexOf(parts[0]) === -1) return;
+      let entry = null;
+      try {
+        entry = JSON.parse(all[key]);
+      } catch (err) {
+        return;
+      }
+      const target = ensureApp(pseudonym_(parts[1]), parts[0]);
+      target.lastExercise = {
+        id: cleanText_(entry.exerciseId),
+        num: cleanText_(entry.exerciseNum),
+        title: cleanText_(entry.exerciseTitle),
+        done: entry.done === true,
+      };
+      touch(target, cleanText_(entry.updatedAt));
+    });
+
+    const journal = [];
+    const sheets = getDashboardSheets_();
+    if (sheets) {
+      const snapshotRows = sheets.snapshot.getLastRow() > 1
+        ? sheets.snapshot.getRange(2, 1, sheets.snapshot.getLastRow() - 1, SNAPSHOT_HEADERS.length).getValues()
+        : [];
+      snapshotRows.forEach(function (row) {
+        const app = cellText_(row[1]);
+        if (!row[0] || ALLOWED_APPS.indexOf(app) === -1) return;
+        const target = ensureApp(cellText_(row[0]), app);
+        try {
+          target.stats = JSON.parse(cellText_(row[6]));
+        } catch (err) {
+          target.stats = null;
+        }
+        touch(target, cellText_(row[2]));
+      });
+      const journalRows = sheets.journal.getLastRow() > 1
+        ? sheets.journal.getRange(2, 1, sheets.journal.getLastRow() - 1, JOURNAL_HEADERS.length).getValues()
+        : [];
+      journalRows.forEach(function (row) {
+        journal.push({
+          date: cellText_(row[0]),
+          code: cellText_(row[1]),
+          app: cellText_(row[2]),
+          exerciseId: cellText_(row[3]),
+          level: Number(row[4]) || 0,
+          autonomy: cellText_(row[5]),
+          difficulty: cellText_(row[6]),
+        });
+      });
+    }
+
+    return {
+      ok: true,
+      generatedAt: new Date().toISOString(),
+      sheetConfigured: Boolean(sheets),
+      users: Object.keys(users).map(function (code) { return users[code]; }),
+      journal: journal,
+    };
+  } finally {
+    lock.releaseLock();
+  }
+}
+
+/**
+ * À lancer UNE fois à la main depuis l'éditeur Apps Script : crée la feuille Google du tableau de
+ * bord (dans le Drive du compte qui exécute) et mémorise son identifiant. Relancer ne crée pas de
+ * doublon. Le mot de passe se règle à part : propriété ADMIN_PASSWORD (voir README.md).
+ */
+function installerTableauDeBord() {
+  const props = PropertiesService.getScriptProperties();
+  const existingId = props.getProperty(SHEET_ID_PROP);
+  if (existingId) {
+    try {
+      Logger.log("Feuille déjà installée : " + SpreadsheetApp.openById(existingId).getUrl());
+      return;
+    } catch (err) {
+      Logger.log("Feuille introuvable, création d'une nouvelle.");
+    }
+  }
+  const spreadsheet = SpreadsheetApp.create("Ateliers - tableau de bord (anonyme)");
+  const snapshot = spreadsheet.getSheets()[0].setName(SNAPSHOT_SHEET);
+  snapshot.getRange("A:C").setNumberFormat("@");
+  snapshot.getRange(1, 1, 1, SNAPSHOT_HEADERS.length).setValues([SNAPSHOT_HEADERS]);
+  snapshot.setFrozenRows(1);
+  const journal = spreadsheet.insertSheet(JOURNAL_SHEET);
+  journal.getRange("A:D").setNumberFormat("@");
+  journal.getRange(1, 1, 1, JOURNAL_HEADERS.length).setValues([JOURNAL_HEADERS]);
+  journal.setFrozenRows(1);
+  props.setProperty(SHEET_ID_PROP, spreadsheet.getId());
+  if (!props.getProperty(PASSWORD_PROP)) {
+    Logger.log("À faire : ajouter la propriété ADMIN_PASSWORD (Paramètres du projet > Propriétés du script).");
+  }
+  Logger.log("Feuille créée : " + spreadsheet.getUrl());
+}
+
+// Supprime du tableau de bord les lignes plus anciennes que la limite (journal trié par date).
+function purgeDashboard_(limitIso) {
+  const sheets = getDashboardSheets_();
+  if (!sheets) return 0;
+  let removed = 0;
+  [sheets.snapshot, sheets.journal].forEach(function (sheet) {
+    const dateColumn = sheet === sheets.snapshot ? 3 : 1;
+    const lastRow = sheet.getLastRow();
+    if (lastRow < 2) return;
+    const dates = sheet.getRange(2, dateColumn, lastRow - 1, 1).getValues();
+    for (let i = dates.length - 1; i >= 0; i -= 1) {
+      if (cellText_(dates[i][0]) < limitIso) {
+        sheet.deleteRow(i + 2);
+        removed += 1;
+      }
+    }
+  });
+  return removed;
 }
 
 /**
@@ -243,5 +558,10 @@ function purgerAnciennesEntrees() {
       removed += 1;
     }
   });
+  try {
+    removed += purgeDashboard_(new Date(limit).toISOString());
+  } catch (err) {
+    Logger.log("Purge du tableau de bord impossible : " + err);
+  }
   Logger.log(removed + " entree(s) supprimee(s).");
 }

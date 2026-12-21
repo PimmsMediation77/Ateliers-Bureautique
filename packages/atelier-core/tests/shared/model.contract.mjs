@@ -319,6 +319,24 @@ export function registerSharedModelContractTests(createModel) {
     assert.equal(result.current, null);
   });
 
+  test("dashboard stats summarise progress without personal data", () => {
+    const model = createModel();
+    model.setExerciseFeedback("ex-001", { difficulty: "hard", clarity: "clear", autonomy: "independent", comment: "Camille" });
+    model.markExerciseDone("ex-001", true);
+    model.setExerciseFeedback("ex-003", { difficulty: "adapted", clarity: "clear", autonomy: "assisted" });
+    model.markExerciseDone("ex-003", true);
+    const stats = JSON.parse(JSON.stringify(model.getDashboardStats()));
+
+    assert.equal(stats.completed, 2);
+    assert.equal(stats.total, 3);
+    assert.deepEqual(stats.autonomy, { independent: 1, partial: 0, assisted: 1 });
+    assert.equal(stats.activeDays, 1);
+    assert.match(stats.firstActivity, /^\d{4}-\d{2}-\d{2}$/);
+    assert.deepEqual(stats.themes.map((row) => [row.done, row.total]), [[1, 2], [1, 1]]);
+    assert.equal(typeof stats.validatedLevel, "number");
+    assert.ok(!JSON.stringify(stats).includes("Camille"), "aucun commentaire envoyé");
+  });
+
   test("theme progress rows expose done count and affinity", () => {
     const model = createModel();
     model.markExerciseDone("ex-001", true);
