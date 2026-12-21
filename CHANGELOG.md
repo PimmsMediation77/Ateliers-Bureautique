@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [1.63.0](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/bureautique-v1.62.0...bureautique-v1.63.0) (2026-12-21)
+
+
+### Features
+
+* **admin:** résumé visuel par atelier et tableau des usagers plus lisible ([522cbcb](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/522cbcb534641463b35c03a69414d3b08daea59f))
+
 ## [1.62.0](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/bureautique-v1.61.1...bureautique-v1.62.0) (2026-12-21)
 
 
