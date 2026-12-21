@@ -45,7 +45,7 @@ const data = {
   ],
 };
 
-test("une ligne par usager et par atelier, avec inactivité au-delà de 30 jours", () => {
+test("une ligne par usager et par atelier, inactif au-delà de 3 semaines sans connexion", () => {
   const rows = D.buildRows(data, { now: NOW });
   assert.equal(rows.length, 3);
   const word = rows.find((row) => row.code === "AAAA-0001" && row.app === "word");
@@ -54,6 +54,10 @@ test("une ligne par usager et par atelier, avec inactivité au-delà de 30 jours
   assert.equal(rows.find((row) => row.app === "excel").inactive, true);
   assert.equal(rows.find((row) => row.code === "BBBB-0002").hasStats, false);
   assert.equal(D.buildRows(data, { app: "excel", now: NOW }).length, 1);
+  assert.equal(D.INACTIVE_DAYS, 21);
+  const edge = (days) => D.buildRows({ users: [{ code: "C", apps: { word: { lastActivity: daysAgo(days) } } }] }, { now: NOW })[0].inactive;
+  assert.equal(edge(20), false, "20 jours : encore actif");
+  assert.equal(edge(22), true, "plus de 3 semaines : inactif");
 });
 
 test("chiffres clés de la période", () => {

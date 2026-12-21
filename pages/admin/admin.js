@@ -185,7 +185,7 @@ function renderTiles(summary, days) {
       value: summary.autonomyShare == null ? "—" : `${summary.autonomyShare} %`,
       label: `Faits en autonomie (${period})`,
     },
-    { value: summary.inactiveUsers, label: "Inactifs depuis plus de 30 jours", warn: summary.inactiveUsers > 0, view: "inactive" },
+    { value: summary.inactiveUsers, label: "Sans connexion depuis plus de 3 semaines", warn: summary.inactiveUsers > 0, view: "inactive" },
   ];
   $("tiles").replaceChildren(...tiles.map((tile) => {
     const node = el(tile.view ? "button" : "div", `tile${tile.warn ? " tile-warn" : ""}${tile.view ? " tile-link" : ""}`);
@@ -363,7 +363,7 @@ function renderThemeBars(host, themes) {
 
 function renderUsers(rows) {
   const query = $("search").value.trim().toUpperCase();
-  // Onglets : un usager est inactif s'il n'a travaillé dans aucun atelier depuis 30 jours.
+  // Onglets : un usager est inactif s'il ne s'est connecté à aucun atelier depuis 3 semaines.
   // La recherche par code porte sur tous les usagers, quel que soit l'onglet.
   const inactive = D.inactiveCodes(rows);
   const allCodes = new Set(rows.map((row) => row.code));
@@ -403,7 +403,7 @@ function renderUsers(rows) {
           `${D.LEVEL_NAMES[current.level] || `Niveau ${current.level}`} ${current.done}/${current.goal} · ${current.autonomous}/${current.autonomyNeeded} autonomie`);
     const days = D.daysSince(row.lastActivity);
     const activity = el("div", "activity");
-    activity.append(el("span", "", relativeDays(days)));
+    activity.append(el("span", "activity-date", row.lastActivity ? formatDate(row.lastActivity) : "—"), el("span", "activity-ago", relativeDays(days)));
     if (row.inactive) activity.append(el("span", "badge-inactive", "Inactif"));
     activity.title = formatDate(row.lastActivity, true);
     const lastCell = cell("small last-exercise", lastExercise);
@@ -436,7 +436,7 @@ function renderUsers(rows) {
   body.replaceChildren(...lines);
   const shownUsers = new Set(visible.map((row) => row.code)).size;
   const scope = query ? "trouvé" + (shownUsers > 1 ? "s" : "") + " dans tous les usagers" : VIEW_LABELS[state.view];
-  $("users-count").textContent = `${shownUsers} usager${shownUsers > 1 ? "s" : ""} ${scope}, ${visible.length} ligne${visible.length > 1 ? "s" : ""} (une par atelier suivi). Inactif : aucune activité depuis ${D.INACTIVE_DAYS} jours. Cliquez sur une ligne pour le détail par thème.`.replace(/  +/g, " ");
+  $("users-count").textContent = `${shownUsers} usager${shownUsers > 1 ? "s" : ""} ${scope}, ${visible.length} ligne${visible.length > 1 ? "s" : ""} (une par atelier suivi). Inactif : aucune connexion depuis 3 semaines (${D.INACTIVE_DAYS} jours). Cliquez sur une ligne pour le détail par thème.`.replace(/  +/g, " ");
   document.querySelectorAll("[data-sort]").forEach((button) => {
     const active = button.dataset.sort === state.sort.key;
     button.closest("th").setAttribute("aria-sort", active ? (state.sort.dir > 0 ? "ascending" : "descending") : "none");

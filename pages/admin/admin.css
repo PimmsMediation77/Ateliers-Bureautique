@@ -662,6 +662,12 @@ table.users th button {
   letter-spacing: inherit;
 }
 
+table.users th button.has-hint {
+  text-decoration: underline dotted;
+  text-underline-offset: 3px;
+  cursor: help;
+}
+
 table.users th[aria-sort="ascending"] button::after {
   content: " ▲";
 }
@@ -769,10 +775,19 @@ table.users tr.detail td {
 
 .activity {
   display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 6px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 3px;
   white-space: nowrap;
+}
+
+.activity-date {
+  font-variant-numeric: tabular-nums;
+}
+
+.activity-ago {
+  color: var(--muted);
+  font-size: 0.8rem;
 }
 
 .badge-inactive {

@@ -5,7 +5,8 @@
 const APPS = ["word", "excel", "powerpoint"];
 const APP_LABELS = { word: "Word", excel: "Excel", powerpoint: "PowerPoint" };
 const LEVEL_NAMES = ["Aucun niveau validé", "Débutant", "Intermédiaire", "Avancé", "Expert"];
-const INACTIVE_DAYS = 30;
+// Inactif : aucune connexion (ouverture d'atelier ou exercice) depuis 3 semaines.
+const INACTIVE_DAYS = 21;
 const DAY_MS = 24 * 60 * 60 * 1000;
 
 function toTime(iso) {
@@ -57,7 +58,7 @@ function journalInPeriod(journal, { app = "all", days = 30, now = Date.now() } =
     .filter((item) => matchesApp(item.app, app) && toTime(item.date) >= since && toTime(item.date) <= now);
 }
 
-// Usagers inactifs : aucune activité depuis INACTIVE_DAYS jours dans aucun des ateliers affichés.
+// Usagers inactifs : aucune connexion depuis INACTIVE_DAYS jours dans aucun des ateliers affichés.
 // Un usager actif dans un atelier reste « actif » même si une autre ligne porte le badge Inactif.
 function inactiveCodes(rows) {
   const active = new Set(rows.filter((row) => !row.inactive).map((row) => row.code));

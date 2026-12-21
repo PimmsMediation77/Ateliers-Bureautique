@@ -71,9 +71,13 @@ cartes à coins de 8 px, logos Office.
 - Une carte par atelier : chiffres, exercices terminés par semaine, répartition des niveaux validés.
 - Exercices terminés par semaine (barres, info-bulle, tableau des données), répartition par niveau
   validé et par nombre d'exercices faits.
+- Colonne « Dernière connexion » : date et « il y a N j » de la dernière ouverture de l'atelier ou
+  du dernier exercice (avant la 1.62, seul le dernier exercice ouvert était connu).
+- Colonne « Jours de pratique » : nombre de jours différents où au moins un exercice a été terminé,
+  depuis le début (info-bulle sur l’en-tête).
 - Tableau des usagers (une ligne par usager et par atelier), onglets **Actifs** (par défaut),
-  **Inactifs** et **Tous**. Un usager est inactif s'il n'a travaillé dans **aucun** atelier depuis
-  30 jours ; le badge « Inactif » d'une ligne vaut pour cet atelier seulement. La recherche par code
+  **Inactifs** et **Tous**. Un usager est inactif s'il ne s'est connecté à **aucun** atelier depuis
+  3 semaines (21 jours) ; le badge « Inactif » d'une ligne vaut pour cet atelier seulement. La recherche par code
   porte sur tous les usagers. Tri, détail par thème au clic.
 
 ## Fichiers
