@@ -18,7 +18,8 @@ reste prévu avec le serveur local.
 - Adresse : `https://pimmsmediation77.github.io/Ateliers-Bureautique/admin/`
   (aperçu local : `npm run pages:preview`, puis `/Ateliers-Bureautique/admin/`).
 - La page est publique, mais **vide sans mot de passe** : les données ne sont envoyées que par le
-  script Google, qui vérifie le mot de passe (propriété `ADMIN_PASSWORD`).
+  script Google, qui vérifie le mot de passe (propriété `ADMIN_PASSWORD`, réglée par la fonction
+  `reglerMotDePasseAdmin`).
 - Le mot de passe est gardé le temps de l'onglet (`sessionStorage`), jamais dans le dépôt.
 - Après 10 essais faux, la lecture est bloquée 15 minutes.
 - Page non indexée par les moteurs de recherche (`noindex`).

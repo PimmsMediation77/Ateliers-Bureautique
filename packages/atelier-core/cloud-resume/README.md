@@ -86,8 +86,11 @@ Page `…/Ateliers-Bureautique/admin/`, protégée par mot de passe. Détail :
 2. Choisir la fonction `installerTableauDeBord` puis **Exécuter**. Google demande
    l'autorisation d'accéder à Google Sheets : l'accepter. Le journal d'exécution donne
    l'adresse de la feuille « Ateliers - tableau de bord (anonyme) », créée dans le Drive.
-3. **Paramètres du projet** → **Propriétés du script** → **Ajouter** :
-   `ADMIN_PASSWORD` = le mot de passe choisi (à changer ici quand on veut).
+3. Régler le mot de passe (au-delà de 50 propriétés, la liste de l'éditeur est en lecture
+   seule) : en haut de la fonction `reglerMotDePasseAdmin`, écrire le mot de passe dans
+   `const NOUVEAU_MOT_DE_PASSE = "…";` (8 caractères minimum), enregistrer, choisir
+   `reglerMotDePasseAdmin` puis **Exécuter**. Remettre ensuite `""` et enregistrer **avant**
+   de déployer. Même méthode pour changer de mot de passe.
 4. **Déployer** → **Gérer les déploiements** → crayon → Version : **Nouvelle version**.
    L'adresse reste la même.
 5. Publier les ateliers (le nouvel envoi part de `cloud-resume.js`).

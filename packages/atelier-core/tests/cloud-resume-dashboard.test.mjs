@@ -41,7 +41,7 @@ function createSheet(name) {
   return sheet;
 }
 
-function loadScript({ withSheet = true, password = "secret" } = {}) {
+function loadScript({ withSheet = true, password = "secret", code = source } = {}) {
   const store = new Map();
   const props = {
     getProperty: (key) => (store.has(key) ? store.get(key) : null),
@@ -62,7 +62,11 @@ function loadScript({ withSheet = true, password = "secret" } = {}) {
     PropertiesService: { getScriptProperties: () => props },
     LockService: { getScriptLock: () => ({ waitLock() {}, releaseLock() {} }) },
     CacheService: {
-      getScriptCache: () => ({ get: (key) => cache.get(key) ?? null, put: (key, value) => cache.set(key, value) }),
+      getScriptCache: () => ({
+        get: (key) => cache.get(key) ?? null,
+        put: (key, value) => cache.set(key, value),
+        remove: (key) => cache.delete(key),
+      }),
     },
     ContentService: {
       MimeType: { JSON: "json" },
@@ -80,7 +84,7 @@ function loadScript({ withSheet = true, password = "secret" } = {}) {
     ScriptApp: { getProjectTriggers: () => [] },
   };
   vm.createContext(context);
-  vm.runInContext(source, context);
+  vm.runInContext(code, context);
   if (withSheet) context.installerTableauDeBord();
   if (password) store.set("ADMIN_PASSWORD", password);
   const post = (body) => JSON.parse(context.doPost({ postData: { contents: JSON.stringify(body) } }).text);
@@ -206,4 +210,17 @@ test("purge annuelle : lignes anciennes du tableau de bord supprimées", () => {
   assert.equal(sheet("Usagers").rows.length, 1);
   assert.equal(sheet("Journal").rows.length, 2);
   assert.equal(sheet("Journal").rows[1][3], "ex-002");
+});
+
+test("reglerMotDePasseAdmin : enregistre le mot de passe et lève le blocage", () => {
+  const vide = loadScript({ password: "" });
+  vide.context.reglerMotDePasseAdmin();
+  assert.equal(vide.store.has("ADMIN_PASSWORD"), false, "constante vide : rien ne change");
+
+  const code = source.replace('const NOUVEAU_MOT_DE_PASSE = "";', 'const NOUVEAU_MOT_DE_PASSE = "Pimms-2026!";');
+  const { store, post, context } = loadScript({ password: "", code });
+  for (let i = 0; i < 10; i += 1) post({ type: "dashboard", password: "faux" });
+  context.reglerMotDePasseAdmin();
+  assert.equal(store.get("ADMIN_PASSWORD"), "Pimms-2026!");
+  assert.equal(post({ type: "dashboard", password: "Pimms-2026!" }).ok, true);
 });

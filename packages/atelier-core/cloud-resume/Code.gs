@@ -371,6 +371,26 @@ function recordDashboard_(app, folderName, rawStats, rawCompleted) {
   }
 }
 
+/**
+ * Réglage du mot de passe de /admin (la liste des propriétés de l'éditeur est en lecture seule
+ * au-delà de 50 propriétés) :
+ * 1. écrire le mot de passe entre les guillemets de NOUVEAU_MOT_DE_PASSE, enregistrer ;
+ * 2. choisir la fonction `reglerMotDePasseAdmin`, Exécuter ;
+ * 3. remettre "" entre les guillemets et enregistrer AVANT de déployer.
+ */
+const NOUVEAU_MOT_DE_PASSE = "";
+
+function reglerMotDePasseAdmin() {
+  const password = String(NOUVEAU_MOT_DE_PASSE || "");
+  if (password.length < 8) {
+    Logger.log("Mot de passe absent ou trop court (8 caractères minimum) : rien n'a changé.");
+    return;
+  }
+  PropertiesService.getScriptProperties().setProperty(PASSWORD_PROP, password);
+  CacheService.getScriptCache().remove("admin-fails");
+  Logger.log("Mot de passe enregistré. Remettez maintenant NOUVEAU_MOT_DE_PASSE = \"\" et enregistrez.");
+}
+
 function checkAdminPassword_(password) {
   const cache = CacheService.getScriptCache();
   const failures = Number(cache.get("admin-fails")) || 0;
@@ -495,7 +515,7 @@ function installerTableauDeBord() {
   journal.setFrozenRows(1);
   props.setProperty(SHEET_ID_PROP, spreadsheet.getId());
   if (!props.getProperty(PASSWORD_PROP)) {
-    Logger.log("À faire : ajouter la propriété ADMIN_PASSWORD (Paramètres du projet > Propriétés du script).");
+    Logger.log("À faire : régler le mot de passe avec la fonction reglerMotDePasseAdmin (voir son commentaire).");
   }
   Logger.log("Feuille créée : " + spreadsheet.getUrl());
 }
