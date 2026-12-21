@@ -1,7 +1,92 @@
 window.RELEASES_DATA = {
-  "version": "1.33.1",
-  "updatedAt": "2026-12-18T15:00:50.919Z",
+  "version": "1.34.0",
+  "updatedAt": "2026-12-21T11:28:43.029Z",
   "releases": [
+    {
+      "version": "1.34.0",
+      "tag": "word-v1.34.0",
+      "date": "2026-12-21",
+      "releaseType": "minor",
+      "impact": {
+        "level": "medium",
+        "rationale": "Nouvelles fonctionnalites ou changements techniques structurants."
+      },
+      "summary": "Version mineure avec nouvelles fonctionnalites et ameliorations.",
+      "elements": [
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "",
+          "description": "prepare monorepo release",
+          "breaking": false,
+          "hash": "e6340b5"
+        },
+        {
+          "type": "feat",
+          "typeLabel": "Fonctionnalite",
+          "scope": "admin",
+          "description": "bilan et historique envoyés à l'ouverture du dossier",
+          "breaking": false,
+          "hash": "c3ff9e9"
+        },
+        {
+          "type": "feat",
+          "typeLabel": "Fonctionnalite",
+          "scope": "admin",
+          "description": "réglage du mot de passe par une fonction du script",
+          "breaking": false,
+          "hash": "abaf718"
+        },
+        {
+          "type": "feat",
+          "typeLabel": "Fonctionnalite",
+          "scope": "admin",
+          "description": "tableau de bord anonyme protégé par mot de passe",
+          "breaking": false,
+          "hash": "6794c7f"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "1.61.1",
+          "breaking": false,
+          "hash": "dfea8e3"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "0.1.87",
+          "breaking": false,
+          "hash": "7cd0cff"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "1.26.1",
+          "breaking": false,
+          "hash": "473a2fc"
+        }
+      ],
+      "counts": {
+        "feat": 3,
+        "fix": 0,
+        "perf": 0,
+        "refactor": 0,
+        "docs": 0,
+        "test": 0,
+        "chore": 4,
+        "build": 0,
+        "ci": 0,
+        "style": 0,
+        "revert": 0,
+        "other": 0,
+        "breaking": 0,
+        "total": 7
+      }
+    },
     {
       "version": "1.33.1",
       "tag": "word-v1.33.1",
