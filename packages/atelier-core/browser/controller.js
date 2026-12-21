@@ -792,7 +792,14 @@ function createAtelierController(config = {}) {
     // L'état chargé sert de référence : seuls les changements ultérieurs sont envoyés.
     this.cloudResumeRuntime.markSynced(session);
     // En arrière-plan : ne retarde pas l'affichage si le réseau est lent ou absent.
-    this.#pullCloudResume(session, this.alternateProgressRuntime.extractUpdatedAt(loaded)).catch(() => {});
+    // Puis bilan du tableau de bord /admin (après la reprise, qui peut cocher un exercice).
+    this.#pullCloudResume(session, this.alternateProgressRuntime.extractUpdatedAt(loaded))
+      .catch(() => {})
+      .then(() => {
+        if (this.userSession === session && typeof this.cloudResumeRuntime.pushSnapshot === "function") {
+          this.cloudResumeRuntime.pushSnapshot(session).catch(() => {});
+        }
+      });
   }
 
   // Reprise depuis n'importe quel poste : applique l'exercice trouvé par cloud-resume.js.

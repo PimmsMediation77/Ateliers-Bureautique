@@ -100,3 +100,21 @@ test("push : bilan et exercices terminés depuis le dernier envoi, sans commenta
   runtime.push(session);
   assert.deepEqual(JSON.parse(calls[1].options.body).completedNow, [], "exercice déjà signalé non renvoyé");
 });
+
+test("pushSnapshot : bilan et historique, sans requête si le script n'est pas configuré", async () => {
+  const model = {
+    getDashboardStats: () => ({ completed: 1, total: 2 }),
+    getCompletionHistory: () => [{ exerciseId: "ex-001", date: "2026-11-02", level: 1, autonomy: "", difficulty: "" }],
+  };
+  const { runtime, calls } = createRuntime({ model });
+  assert.equal(await runtime.pushSnapshot({ rootHandle: { name: "Camille" } }), true);
+  const body = JSON.parse(calls[0].options.body);
+  assert.equal(body.type, "snapshot");
+  assert.equal(body.folderName, "Camille");
+  assert.equal(body.history.length, 1);
+  assert.equal(body.exerciseId, undefined, "la reprise n'est pas modifiée");
+
+  const none = createRuntime({ endpoint: "", model });
+  assert.equal(await none.runtime.pushSnapshot({ rootHandle: { name: "Camille" } }), false);
+  assert.equal(none.calls.length, 0);
+});

@@ -939,6 +939,26 @@ class AtelierModel {
     };
   }
 
+  // Exercices terminés avec leur jour (dernière validation), leur niveau et l'avis, sans commentaire :
+  // rattrapage de l'historique dans le journal du tableau de bord /admin.
+  getCompletionHistory() {
+    const dates = new Map();
+    for (const h of this.progress.history) {
+      if (h.delta > 0) dates.set(h.exerciseId, h.date);
+    }
+    return this.progress.completedIds.map((exerciseId) => {
+      const exercise = this.getExerciseById(exerciseId);
+      const feedback = this.getExerciseFeedback(exerciseId);
+      return {
+        exerciseId,
+        date: dates.get(exerciseId) || "",
+        level: exercise && Number(exercise.level) > 0 ? Number(exercise.level) : 0,
+        autonomy: feedback ? feedback.autonomy || "" : "",
+        difficulty: feedback ? feedback.difficulty || "" : "",
+      };
+    });
+  }
+
   getThemeProgressRows() {
     const doneSet = new Set(this.progress.completedIds);
     return this.themes.map((theme) => {

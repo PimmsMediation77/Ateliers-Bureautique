@@ -335,6 +335,14 @@ export function registerSharedModelContractTests(createModel) {
     assert.deepEqual(stats.themes.map((row) => [row.done, row.total]), [[1, 2], [1, 1]]);
     assert.equal(typeof stats.validatedLevel, "number");
     assert.ok(!JSON.stringify(stats).includes("Camille"), "aucun commentaire envoyé");
+
+    const history = JSON.parse(JSON.stringify(model.getCompletionHistory()));
+    assert.deepEqual(history.map((item) => [item.exerciseId, item.autonomy, item.difficulty]), [
+      ["ex-001", "independent", "hard"],
+      ["ex-003", "assisted", "adapted"],
+    ]);
+    assert.match(history[0].date, /^\d{4}-\d{2}-\d{2}$/);
+    assert.ok(!JSON.stringify(history).includes("Camille"), "aucun commentaire dans l'historique");
   });
 
   test("theme progress rows expose done count and affinity", () => {

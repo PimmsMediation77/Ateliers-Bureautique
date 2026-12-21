@@ -95,6 +95,34 @@ function createAtelierCloudResumeRuntime(config = {}) {
       });
     },
 
+    // À l'ouverture d'un dossier : bilan du tableau de bord et historique des exercices terminés
+    // (rattrapage ; le script ignore ceux déjà connus). Ne touche pas à la reprise du dernier
+    // exercice, pour ne pas écraser un état plus récent venu d'un autre poste.
+    // Résout true si la requête est partie, false sinon.
+    async pushSnapshot(session) {
+      const cfg = getConfig();
+      const folderName = getFolderName(session);
+      if (!cfg || !folderName || typeof model.getDashboardStats !== "function") return false;
+      const payload = {
+        type: "snapshot",
+        app: appName,
+        folderName,
+        stats: model.getDashboardStats(),
+        history: typeof model.getCompletionHistory === "function" ? model.getCompletionHistory() : [],
+      };
+      try {
+        await window.fetch(cfg.endpoint, {
+          method: "POST",
+          mode: "no-cors",
+          headers: { "Content-Type": "text/plain;charset=utf-8" },
+          body: JSON.stringify(payload),
+        });
+        return true;
+      } catch {
+        return false;
+      }
+    },
+
     // Envoie un avis de fin d'exercice, sans aucune donnée personnelle (ni dossier, ni commentaire,
     // ni date). `previous` : avis déjà envoyé pour cet exercice, que le script retire de ses compteurs.
     // Résout true si la requête est partie (réponse opaque en no-cors), false sinon.

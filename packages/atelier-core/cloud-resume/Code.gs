@@ -12,6 +12,8 @@
  * Google sous un code (empreinte salée du nom de dossier), jamais sous le nom. Lecture protégée
  * par mot de passe :
  * POST { type: "dashboard", password } → { ok: true, users: [...], journal: [...] }
+ * À l'ouverture d'un dossier, bilan et rattrapage de l'historique (sans toucher à la reprise) :
+ * POST { type: "snapshot", app, folderName, stats, history }
  *
  * Recueille aussi, sans aucune donnée personnelle, les avis de fin d'exercice
  * (compteurs par exercice, lus par le tableau de contrôle des niveaux) :
@@ -175,6 +177,7 @@ function doPost(e) {
   if (!body || typeof body !== "object") return jsonResponse_({ ok: false, error: "json-invalide" });
   if (body.type === "feedback") return recordFeedback_(body);
   if (body.type === "dashboard") return jsonResponse_(readDashboard_(body));
+  if (body.type === "snapshot") return recordSnapshot_(body);
 
   const key = buildKey_(body.app, body.folderName);
   const exerciseId = cleanText_(body.exerciseId);
@@ -232,6 +235,7 @@ const JOURNAL_HEADERS = ["Date", "Code", "Atelier", "Exercice", "Niveau de l'exe
 const MAX_ADMIN_FAILURES = 10;
 const ADMIN_LOCK_SECONDS = 900;
 const MAX_COMPLETED_PER_PUSH = 50;
+const MAX_HISTORY_PER_PUSH = 1000;
 
 // À appeler sous verrou (le sel est créé au premier usage).
 function pseudonym_(folderName) {
@@ -327,11 +331,60 @@ function cellText_(value) {
   return String(value == null ? "" : value);
 }
 
+// Historique envoyé à l'ouverture d'un dossier : exercices terminés avec leur jour.
+function sanitizeHistory_(list) {
+  if (!Array.isArray(list)) return [];
+  return list.slice(0, MAX_HISTORY_PER_PUSH).filter(function (item) {
+    return item
+      && EXERCISE_ID_PATTERN.test(String(item.exerciseId || ""))
+      && /^\d{4}-\d{2}-\d{2}$/.test(String(item.date || ""));
+  }).map(function (item) {
+    return {
+      exerciseId: String(item.exerciseId),
+      date: String(item.date),
+      level: clampInt_(item.level, 4),
+      autonomy: oneOf_(item.autonomy, FEEDBACK_VALUES.autonomy),
+      difficulty: oneOf_(item.difficulty, FEEDBACK_VALUES.difficulty),
+    };
+  });
+}
+
+// Exercices déjà présents dans le journal pour ce code et cet atelier.
+function journalExerciseIds_(journal, code, appKey) {
+  const known = {};
+  const lastRow = journal.getLastRow();
+  if (lastRow < 2) return known;
+  journal.getRange(2, 2, lastRow - 1, 3).getValues().forEach(function (row) {
+    if (cellText_(row[0]) === code && cellText_(row[1]) === appKey) known[cellText_(row[2])] = true;
+  });
+  return known;
+}
+
+// POST { type: "snapshot", app, folderName, stats, history } : envoyé à l'ouverture d'un dossier.
+// Ne modifie pas la reprise du dernier exercice.
+function recordSnapshot_(body) {
+  if (!buildKey_(body.app, body.folderName)) return jsonResponse_({ ok: false, error: "parametres-manquants" });
+  const lock = LockService.getScriptLock();
+  lock.waitLock(10000);
+  try {
+    recordDashboard_(body.app, body.folderName, body.stats, [], body.history);
+  } catch (err) {
+    Logger.log("Tableau de bord : " + err);
+  } finally {
+    lock.releaseLock();
+  }
+  return jsonResponse_({ ok: true });
+}
+
 // À appeler sous verrou.
-function recordDashboard_(app, folderName, rawStats, rawCompleted) {
+// `rawHistory` : rattrapage du journal. N'est relu que si le dossier compte plus d'exercices terminés
+// que lors du dernier rattrapage (`backfilledCount`), et seuls les exercices absents du journal sont
+// ajoutés : pas de doublon quand l'usager rouvre son dossier ou change de poste.
+function recordDashboard_(app, folderName, rawStats, rawCompleted, rawHistory) {
   const appKey = normalizeKeyPart_(app);
   const stats = sanitizeStats_(rawStats);
   const completed = sanitizeCompleted_(rawCompleted);
+  const history = stats ? sanitizeHistory_(rawHistory) : [];
   if (!stats && !completed.length) return;
   const sheets = getDashboardSheets_();
   if (!sheets) return;
@@ -349,7 +402,7 @@ function recordDashboard_(app, folderName, rawStats, rawCompleted) {
   if (!stats) return;
   const sheet = sheets.snapshot;
   const lastRow = sheet.getLastRow();
-  const keys = lastRow > 1 ? sheet.getRange(2, 1, lastRow - 1, 4).getValues() : [];
+  const keys = lastRow > 1 ? sheet.getRange(2, 1, lastRow - 1, SNAPSHOT_HEADERS.length).getValues() : [];
   let rowIndex = -1;
   for (let i = 0; i < keys.length; i += 1) {
     if (cellText_(keys[i][0]) === code && cellText_(keys[i][1]) === appKey) {
@@ -357,12 +410,38 @@ function recordDashboard_(app, folderName, rawStats, rawCompleted) {
       break;
     }
   }
+  let previous = null;
+  if (rowIndex > 0) {
+    try {
+      previous = JSON.parse(cellText_(keys[rowIndex - 2][6]));
+    } catch (err) {
+      previous = null;
+    }
+  }
+  let backfilledCount = previous && Number(previous.backfilledCount) > 0 ? Number(previous.backfilledCount) : 0;
+
+  if (history.length > backfilledCount) {
+    const known = journalExerciseIds_(sheets.journal, code, appKey);
+    const rows = history.filter(function (item) {
+      return !known[item.exerciseId];
+    }).map(function (item) {
+      return [item.date + "T12:00:00.000Z", code, appKey, item.exerciseId, item.level || "", item.autonomy, item.difficulty];
+    });
+    if (rows.length) {
+      sheets.journal.getRange(sheets.journal.getLastRow() + 1, 1, rows.length, JOURNAL_HEADERS.length).setValues(rows);
+    }
+    backfilledCount = history.length;
+  }
+
   // Un poste avec moins d'exercices (nouveau poste, dossier vide) ne fait pas reculer le bilan :
-  // seule la date d'activité est mise à jour.
-  if (rowIndex > 0 && stats.completed < (Number(keys[rowIndex - 2][3]) || 0)) {
+  // seules la date d'activité et la marque de rattrapage sont mises à jour.
+  if (rowIndex > 0 && previous && stats.completed < (Number(keys[rowIndex - 2][3]) || 0)) {
+    previous.backfilledCount = backfilledCount;
     sheet.getRange(rowIndex, 3).setValue(now);
+    sheet.getRange(rowIndex, 7).setValue(JSON.stringify(previous));
     return;
   }
+  stats.backfilledCount = backfilledCount;
   const row = [code, appKey, now, stats.completed, stats.total, stats.validatedLevel, JSON.stringify(stats)];
   if (rowIndex > 0) {
     sheet.getRange(rowIndex, 1, 1, row.length).setValues([row]);

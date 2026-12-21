@@ -31,6 +31,7 @@ reste prévu avec le serveur local.
 | Dernier exercice et date | reprise multi-postes (existant) | propriétés du script, sous le **nom** du dossier |
 | Bilan : exercices faits / total, niveau validé, niveau en cours, avis d'autonomie, jours de pratique, première activité, progression par thème | `model.getDashboardStats()` | feuille Google, onglet « Usagers », sous un **code** |
 | Exercices terminés (date, exercice, niveau, autonomie, difficulté ressentie) | `cloud-resume.js`, exercices terminés depuis le dernier envoi | feuille Google, onglet « Journal », sous un **code** |
+| Historique (rattrapage) : exercices terminés avant la mise en ligne, avec leur jour | `model.getCompletionHistory()`, envoyé à l'ouverture du dossier | onglet « Journal », midi UTC du jour |
 
 - Le code (par exemple `7F3A-9C21`) est l'empreinte SHA-256 du nom de dossier normalisé, avec un
   sel secret propre au script (`PSEUDO_SALT`). Même dossier = même code dans les trois ateliers.
@@ -38,6 +39,17 @@ reste prévu avec le serveur local.
   reprise.
 - Aucun commentaire libre n'est envoyé.
 - Conservation : 1 an (purge mensuelle existante).
+
+### Ouverture d'un dossier
+
+Après la reprise, l'atelier envoie `{ type: "snapshot", stats, history }` :
+
+- le bilan est mis à jour sans attendre un exercice terminé ;
+- l'historique local rattrape le journal. Le script ne le relit que si le dossier compte plus
+  d'exercices terminés que lors du dernier rattrapage (`backfilledCount` dans « Détails »), et
+  n'ajoute que les exercices absents du journal pour ce code et cet atelier ;
+- la reprise du dernier exercice n'est pas modifiée (un poste en retard n'écrase pas l'état venu
+  d'un autre poste).
 
 ### Changement de poste
 
@@ -71,8 +83,10 @@ Mise en service : [cloud-resume/README.md](../cloud-resume/README.md#tableau-de-
 
 ## Limites
 
-- Les usagers n'ont un bilan complet qu'à partir de leur prochain exercice après la mise en ligne.
-  Avant, seul leur dernier exercice apparaît.
+- Les usagers n'ont un bilan et un historique qu'à partir de leur prochaine ouverture d'atelier après
+  la mise en ligne. Avant, seul leur dernier exercice apparaît.
+- L'historique local ne garde que le jour d'un exercice terminé (dernière validation s'il a été
+  décoché puis recoché).
 - Deux dossiers de même nom partagent le même code (comme pour la reprise).
 - Pseudonymisation, pas anonymat : le script, qui détient le sel, pourrait refaire le lien avec un
   nom de dossier connu. Les personnes qui ouvrent `/admin` n'y ont pas accès.

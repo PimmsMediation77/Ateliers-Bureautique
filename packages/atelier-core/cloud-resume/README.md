@@ -78,6 +78,8 @@ Page `…/Ateliers-Bureautique/admin/`, protégée par mot de passe. Détail :
   `7F3A-9C21`) : une empreinte du nom de dossier calculée avec un sel secret (propriété
   `PSEUDO_SALT`, créée automatiquement). La feuille et la page `/admin` ne contiennent
   jamais de nom.
+- À l'ouverture d'un dossier, l'atelier envoie aussi son bilan et l'historique de ses exercices
+  terminés (rattrapage, sans doublon) ; cet envoi ne modifie pas la reprise.
 - La reprise sur un autre poste continue d'utiliser le nom du dossier, comme avant.
 
 ### Mise en service (une fois)

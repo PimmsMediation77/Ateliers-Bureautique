@@ -224,3 +224,37 @@ test("reglerMotDePasseAdmin : enregistre le mot de passe et lève le blocage", (
   assert.equal(store.get("ADMIN_PASSWORD"), "Pimms-2026!");
   assert.equal(post({ type: "dashboard", password: "Pimms-2026!" }).ok, true);
 });
+
+test("ouverture d'un dossier : bilan et historique rattrapé une seule fois, sans toucher à la reprise", () => {
+  const { post, get, sheet } = loadScript();
+  post({ app: "Word", folderName: "Camille", exerciseId: "ex-009", done: false });
+  // Exercice terminé après la mise en ligne : déjà dans le journal.
+  post({ app: "Word", folderName: "Camille", exerciseId: "ex-003", done: true, stats: stats(3),
+    completedNow: [{ exerciseId: "ex-003", level: 1, autonomy: "partial", difficulty: "adapted" }] });
+
+  const history = [
+    { exerciseId: "ex-001", date: "2026-11-02", level: 1, autonomy: "independent", difficulty: "easy", comment: "Camille" },
+    { exerciseId: "ex-002", date: "2026-11-09", level: 1, autonomy: "assisted", difficulty: "hard" },
+    { exerciseId: "ex-003", date: "2026-12-21", level: 1, autonomy: "partial", difficulty: "adapted" },
+    { exerciseId: "ex-004", date: "", level: 1 },
+  ];
+  assert.deepEqual(post({ type: "snapshot", app: "Word", folderName: "Camille", stats: stats(4), history }), { ok: true });
+  const journal = sheet("Journal").rows.slice(1);
+  assert.deepEqual(journal.map((row) => row[3]), ["ex-003", "ex-001", "ex-002"], "ex-003 déjà connu, ex-004 sans date ignoré");
+  assert.equal(journal[1][0], "2026-11-02T12:00:00.000Z");
+  assert.ok(!JSON.stringify(journal).includes("Camille"));
+  assert.equal(get({ app: "Word", dossier: "Camille" }).entry.exerciseId, "ex-003", "reprise inchangée");
+  assert.equal(sheet("Usagers").rows[1][3], 4);
+
+  // Réouverture : rien de plus. Poste avec moins d'exercices : bilan conservé, pas de doublon.
+  post({ type: "snapshot", app: "Word", folderName: "Camille", stats: stats(4), history });
+  post({ type: "snapshot", app: "Word", folderName: "camille", stats: stats(1), history: history.slice(0, 1) });
+  assert.equal(sheet("Journal").rows.length, 4);
+  assert.equal(sheet("Usagers").rows[1][3], 4);
+
+  // Autre poste avec un exercice de plus : seul le nouveau est ajouté.
+  const more = [...history, { exerciseId: "ex-010", date: "2026-12-01", level: 2, autonomy: "", difficulty: "" }];
+  post({ type: "snapshot", app: "Word", folderName: "Camille", stats: stats(5), history: more });
+  assert.deepEqual(sheet("Journal").rows.slice(1).map((row) => row[3]), ["ex-003", "ex-001", "ex-002", "ex-010"]);
+  assert.equal(JSON.parse(sheet("Usagers").rows[1][6]).backfilledCount, 4);
+});
