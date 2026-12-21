@@ -1,7 +1,76 @@
 window.RELEASES_DATA = {
-  "version": "1.35.0",
-  "updatedAt": "2026-12-21T13:14:37.884Z",
+  "version": "1.36.0",
+  "updatedAt": "2026-12-21T14:06:18.243Z",
   "releases": [
+    {
+      "version": "1.36.0",
+      "tag": "word-v1.36.0",
+      "date": "2026-12-21",
+      "releaseType": "minor",
+      "impact": {
+        "level": "medium",
+        "rationale": "Nouvelles fonctionnalites ou changements techniques structurants."
+      },
+      "summary": "Version mineure avec nouvelles fonctionnalites et ameliorations.",
+      "elements": [
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "",
+          "description": "prepare monorepo release",
+          "breaking": false,
+          "hash": "a381e6d"
+        },
+        {
+          "type": "feat",
+          "typeLabel": "Fonctionnalite",
+          "scope": "admin",
+          "description": "dernière connexion et inactivité après 3 semaines",
+          "breaking": false,
+          "hash": "bad3563"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "1.64.0",
+          "breaking": false,
+          "hash": "53c4dc0"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "0.1.89",
+          "breaking": false,
+          "hash": "1bbdff2"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "1.28.0",
+          "breaking": false,
+          "hash": "e8387a6"
+        }
+      ],
+      "counts": {
+        "feat": 1,
+        "fix": 0,
+        "perf": 0,
+        "refactor": 0,
+        "docs": 0,
+        "test": 0,
+        "chore": 4,
+        "build": 0,
+        "ci": 0,
+        "style": 0,
+        "revert": 0,
+        "other": 0,
+        "breaking": 0,
+        "total": 5
+      }
+    },
     {
       "version": "1.35.0",
       "tag": "word-v1.35.0",
