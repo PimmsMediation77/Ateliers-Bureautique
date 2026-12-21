@@ -1,7 +1,76 @@
 window.RELEASES_DATA = {
-  "version": "1.29.0",
-  "updatedAt": "2026-12-21T14:06:27.673Z",
+  "version": "1.29.1",
+  "updatedAt": "2026-12-21T16:03:40.110Z",
   "releases": [
+    {
+      "version": "1.29.1",
+      "tag": "excel-v1.29.1",
+      "date": "2026-12-21",
+      "releaseType": "patch",
+      "impact": {
+        "level": "low",
+        "rationale": "Corrections ciblees, documentation ou maintenance."
+      },
+      "summary": "Version corrective orientee stabilite.",
+      "elements": [
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "",
+          "description": "prepare monorepo release",
+          "breaking": false,
+          "hash": "f0299b7"
+        },
+        {
+          "type": "fix",
+          "typeLabel": "Correction",
+          "scope": "excel",
+          "description": "simplifie la règle « Suspension » de l'exercice 132 et détaille les étapes",
+          "breaking": false,
+          "hash": "0b21d00"
+        },
+        {
+          "type": "fix",
+          "typeLabel": "Correction",
+          "scope": "excel",
+          "description": "clarifie les étapes de l'exercice excel-ex-133 (évolution du CA)",
+          "breaking": false,
+          "hash": "28814a3"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "1.65.0",
+          "breaking": false,
+          "hash": "1e2e3e0"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "0.1.90",
+          "breaking": false,
+          "hash": "68409b7"
+        }
+      ],
+      "counts": {
+        "feat": 0,
+        "fix": 2,
+        "perf": 0,
+        "refactor": 0,
+        "docs": 0,
+        "test": 0,
+        "chore": 3,
+        "build": 0,
+        "ci": 0,
+        "style": 0,
+        "revert": 0,
+        "other": 0,
+        "breaking": 0,
+        "total": 5
+      }
+    },
     {
       "version": "1.29.0",
       "tag": "excel-v1.29.0",
