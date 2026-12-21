@@ -1,7 +1,76 @@
 window.RELEASES_DATA = {
-  "version": "1.63.0",
-  "updatedAt": "2026-12-21T13:07:08.317Z",
+  "version": "1.64.0",
+  "updatedAt": "2026-12-21T13:15:06.582Z",
   "releases": [
+    {
+      "version": "1.64.0",
+      "tag": "bureautique-v1.64.0",
+      "date": "2026-12-21",
+      "releaseType": "minor",
+      "impact": {
+        "level": "medium",
+        "rationale": "Nouvelles fonctionnalites ou changements techniques structurants."
+      },
+      "summary": "Version mineure avec nouvelles fonctionnalites et ameliorations.",
+      "elements": [
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "0.1.89",
+          "breaking": false,
+          "hash": "1bbdff2"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "1.28.0",
+          "breaking": false,
+          "hash": "e8387a6"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "1.35.0",
+          "breaking": false,
+          "hash": "6124ddc"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "",
+          "description": "prepare monorepo release",
+          "breaking": false,
+          "hash": "61b64e8"
+        },
+        {
+          "type": "feat",
+          "typeLabel": "Fonctionnalite",
+          "scope": "admin",
+          "description": "identité de l'accueil, version du site et onglets Actifs / Inactifs",
+          "breaking": false,
+          "hash": "77d7e4a"
+        }
+      ],
+      "counts": {
+        "feat": 1,
+        "fix": 0,
+        "perf": 0,
+        "refactor": 0,
+        "docs": 0,
+        "test": 0,
+        "chore": 4,
+        "build": 0,
+        "ci": 0,
+        "style": 0,
+        "revert": 0,
+        "other": 0,
+        "breaking": 0,
+        "total": 5
+      }
+    },
     {
       "version": "1.63.0",
       "tag": "bureautique-v1.63.0",
