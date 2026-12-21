@@ -137,6 +137,9 @@ function renderWeeklyChart(series) {
     }
   });
   host.replaceChildren(chart);
+  if (!series.some((item) => item.value)) {
+    host.append(el("p", "chart-empty", "Aucun exercice terminé sur la période. Les données arrivent quand les usagers ouvrent leur atelier."));
+  }
 
   const table = $("weekly-table");
   const head = el("tr");
@@ -168,29 +171,132 @@ function renderHBars(hostId, items) {
 function renderTiles(summary, days) {
   const period = days === 365 ? "12 mois" : days === 90 ? "3 mois" : "30 jours";
   const tiles = [
-    { value: summary.activeUsers, label: `usagers actifs (${period})`, note: `${summary.users} au total` },
-    { value: summary.newcomers, label: `nouveaux usagers (${period})` },
-    { value: summary.completed, label: `exercices terminés (${period})` },
+    { value: summary.activeUsers, label: `Usagers actifs (${period})`, note: `${summary.users} au total` },
+    { value: summary.newcomers, label: `Nouveaux usagers (${period})`, delta: summary.newcomers - summary.previousNewcomers },
+    { value: summary.completed, label: `Exercices terminés (${period})`, delta: summary.completed - summary.previousCompleted },
     {
       value: summary.autonomyShare == null ? "—" : `${summary.autonomyShare} %`,
-      label: `faits en autonomie (${period})`,
+      label: `Faits en autonomie (${period})`,
     },
-    { value: summary.inactiveUsers, label: "inactifs depuis plus de 30 jours" },
+    { value: summary.inactiveUsers, label: "Inactifs depuis plus de 30 jours", warn: summary.inactiveUsers > 0 },
   ];
   $("tiles").replaceChildren(...tiles.map((tile) => {
-    const node = el("div", "tile");
-    node.append(el("strong", "", String(tile.value)), el("span", "", tile.label));
-    if (tile.note) node.append(el("span", "muted small", tile.note));
+    const node = el("div", `tile${tile.warn ? " tile-warn" : ""}`);
+    node.append(el("span", "tile-label", tile.label), el("strong", "tile-value", String(tile.value)));
+    if (tile.delta != null) {
+      const sign = tile.delta > 0 ? "▲ +" : tile.delta < 0 ? "▼ " : "= ";
+      const delta = el("span", `tile-delta ${tile.delta > 0 ? "up" : tile.delta < 0 ? "down" : "flat"}`,
+        `${sign}${tile.delta === 0 ? "" : tile.delta} vs période précédente`);
+      node.append(delta);
+    } else if (tile.note) {
+      node.append(el("span", "tile-note", tile.note));
+    }
     return node;
   }));
 }
 
-function currentLevelText(row) {
-  const current = row.currentLevel;
-  if (!row.hasStats) return "—";
-  if (!current) return "Tous validés";
-  const name = D.LEVEL_NAMES[current.level] || `Niveau ${current.level}`;
-  return `${name} : ${current.done}/${current.goal}, ${current.autonomous}/${current.autonomyNeeded} en autonomie`;
+// Petit histogramme par semaine, à la couleur de l'atelier (même info-bulle que le grand graphique).
+function sparkBars(series, label) {
+  const width = 260;
+  const height = 56;
+  const max = Math.max(...series.map((item) => item.value), 1);
+  const step = width / series.length;
+  const barW = Math.max(2, Math.min(14, step - 2));
+  const chart = svg("svg", { viewBox: `0 0 ${width} ${height}`, role: "img", "aria-label": label, class: "spark", preserveAspectRatio: "none" });
+  chart.append(svg("line", { x1: 0, x2: width, y1: height - 0.5, y2: height - 0.5, class: "axis" }));
+  series.forEach((item, index) => {
+    const barH = (height - 4) * (item.value / max);
+    const x = step * index + (step - barW) / 2;
+    const group = svg("g", { class: "bar" });
+    group.append(svg("rect", { x: step * index, y: 0, width: step, height, class: "hit" }));
+    if (barH > 0) group.append(svg("path", { d: barPath(x, height - barH, barW, barH, 2), class: "mark" }));
+    bindTooltip(group, `${item.value} exercice${item.value > 1 ? "s" : ""}`, `semaine du ${item.label}`);
+    chart.append(group);
+  });
+  return chart;
+}
+
+// Barre empilée des niveaux validés (du plus clair, aucun niveau, au plus foncé, Expert), avec légende.
+function levelStack(levels) {
+  const total = levels.reduce((sum, item) => sum + item.value, 0);
+  const wrap = el("div", "level-stack");
+  const bar = el("div", "level-stack-bar");
+  if (!total) bar.classList.add("empty");
+  levels.forEach((item) => {
+    if (!item.value) return;
+    const part = el("span", `seg seg-${item.level}`);
+    part.style.flexGrow = String(item.value);
+    bindTooltip(part, `${item.value} usager${item.value > 1 ? "s" : ""}`, item.level ? item.name : "aucun niveau validé");
+    bar.append(part);
+  });
+  const legend = el("ul", "level-legend");
+  levels.forEach((item) => {
+    const entry = el("li");
+    entry.append(el("span", `key seg-${item.level}`), el("span", "", `${item.level ? item.name : "Aucun"} ${item.value}`));
+    legend.append(entry);
+  });
+  wrap.append(bar, legend);
+  return wrap;
+}
+
+function renderAppSummary(summaries, { allRows, journal, weeks, now }) {
+  $("app-summary").replaceChildren(...summaries.map((item) => {
+    const card = el("div", `app-card app-${item.app}`);
+    const head = el("div", "app-card-head");
+    head.append(el("h3", "", item.label));
+    const figures = el("div", "app-figures");
+    [
+      [item.activeUsers, "actifs"],
+      [item.completed, "exercices"],
+      [item.autonomyShare == null ? "—" : `${item.autonomyShare} %`, "en autonomie"],
+    ].forEach(([value, label]) => {
+      const figure = el("div", "app-figure");
+      figure.append(el("strong", "", String(value)), el("span", "", label));
+      figures.append(figure);
+    });
+    const appRows = allRows.filter((row) => row.app === item.app);
+    card.append(
+      head,
+      figures,
+      el("p", "app-caption", "Exercices terminés par semaine"),
+      sparkBars(D.weeklySeries(journal, { app: item.app, weeks, now }), `${item.label} : exercices terminés par semaine`),
+      el("p", "app-caption", `Niveau validé (${item.users} usager${item.users > 1 ? "s" : ""})`),
+      levelStack(D.levelDistribution(appRows)),
+    );
+    return card;
+  }));
+}
+
+// --- Petits éléments du tableau des usagers -------------------------------------------------------
+
+function appChip(row) {
+  return el("span", `app-chip app-${row.app}`, row.appLabel);
+}
+
+function miniBar(done, total, text) {
+  const wrap = el("div", "mini");
+  const track = el("div", "mini-track");
+  const fill = el("div", "mini-fill");
+  fill.style.width = `${total ? Math.min(100, (done / total) * 100) : 0}%`;
+  track.append(fill);
+  wrap.append(el("span", "mini-text", text), track);
+  return wrap;
+}
+
+function levelPill(level) {
+  const pill = el("span", `level-pill level-${level}`);
+  const dots = el("span", "level-dots");
+  dots.setAttribute("aria-hidden", "true");
+  dots.textContent = level > 0 ? "●".repeat(level) + "○".repeat(4 - level) : "○○○○";
+  pill.append(dots, el("span", "", level > 0 ? D.LEVEL_NAMES[level] : "Aucun"));
+  return pill;
+}
+
+function relativeDays(days) {
+  if (days == null) return "—";
+  if (days === 0) return "aujourd'hui";
+  if (days === 1) return "hier";
+  return `il y a ${days} j`;
 }
 
 function compareRows(a, b) {
@@ -244,24 +350,42 @@ function renderUsers(rows) {
   const lines = [];
   visible.forEach((row) => {
     const key = `${row.code}|${row.app}`;
-    const tr = el("tr", row.inactive ? "inactive" : "");
+    const tr = el("tr", `row-${row.app}${row.inactive ? " inactive" : ""}`);
     tr.tabIndex = 0;
     tr.setAttribute("aria-expanded", String(state.openCode === key));
-    const codeCell = el("td", "code", row.code);
     const lastExercise = row.lastExercise
       ? `Ex. ${row.lastExercise.num} - ${row.lastExercise.title}${row.lastExercise.done ? " (terminé)" : ""}`
       : "—";
-    const level = row.hasStats ? D.LEVEL_NAMES[row.validatedLevel] || "—" : "—";
+    const cell = (className, content) => {
+      const td = el("td", className);
+      if (content instanceof Node) td.append(content);
+      else td.textContent = content;
+      return td;
+    };
+    const current = row.currentLevel;
+    const currentCell = !row.hasStats
+      ? "—"
+      : !current
+        ? "Tous validés"
+        : miniBar(current.done, current.goal,
+          `${D.LEVEL_NAMES[current.level] || `Niveau ${current.level}`} ${current.done}/${current.goal} · ${current.autonomous}/${current.autonomyNeeded} autonomie`);
+    const days = D.daysSince(row.lastActivity);
+    const activity = el("div", "activity");
+    activity.append(el("span", "", relativeDays(days)));
+    if (row.inactive) activity.append(el("span", "badge-inactive", "Inactif"));
+    activity.title = formatDate(row.lastActivity, true);
+    const lastCell = cell("small last-exercise", lastExercise);
+    lastCell.title = lastExercise;
     tr.append(
-      codeCell,
-      el("td", "", row.appLabel),
-      el("td", "num", row.hasStats ? `${row.completed}/${row.total}` : "—"),
-      el("td", "", level),
-      el("td", "small", currentLevelText(row)),
-      el("td", "num", row.autonomyShare == null ? "—" : `${row.autonomyShare} %`),
-      el("td", "num", row.hasStats ? String(row.activeDays) : "—"),
-      el("td", "small", lastExercise),
-      el("td", "", `${formatDate(row.lastActivity)}${row.inactive ? " · inactif" : ""}`),
+      cell("code", row.code),
+      cell("", appChip(row)),
+      cell("", row.hasStats ? miniBar(row.completed, row.total, `${row.completed}/${row.total}`) : "—"),
+      cell("", row.hasStats ? levelPill(row.validatedLevel) : "—"),
+      cell("small", currentCell),
+      cell("num", row.autonomyShare == null ? "—" : `${row.autonomyShare} %`),
+      cell("num", row.hasStats ? String(row.activeDays) : "—"),
+      lastCell,
+      cell("", activity),
     );
     const toggle = () => {
       state.openCode = state.openCode === key ? "" : key;
@@ -293,6 +417,8 @@ function render() {
   const rows = D.buildRows(state.data, { app, now });
   const weeks = days === 365 ? 52 : days === 90 ? 13 : 5;
   renderTiles(D.summarize(rows, state.data.journal, { app, days, now }), days);
+  const allRows = D.buildRows(state.data, { now });
+  renderAppSummary(D.appSummaries(allRows, state.data.journal, { days, now }), { allRows, journal: state.data.journal, weeks, now });
   renderWeeklyChart(D.weeklySeries(state.data.journal, { app, weeks, now }));
   renderHBars("level-chart", D.levelDistribution(rows));
   renderHBars("bucket-chart", D.progressBuckets(rows));

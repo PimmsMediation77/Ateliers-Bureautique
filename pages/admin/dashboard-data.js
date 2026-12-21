@@ -75,7 +75,12 @@ function summarize(rows, journal, { app = "all", days = 30, now = Date.now() } =
   (Array.isArray(journal) ? journal : [])
     .filter((item) => matchesApp(item.app, app))
     .forEach((item) => remember(item.code, toTime(item.date)));
-  const newcomers = [...firstSeen.values()].filter((time) => time >= since).length;
+  const newcomers = [...firstSeen.values()].filter((time) => time >= since && time <= now).length;
+  // Période précédente de même durée, pour comparer (les usagers actifs ne sont pas comparables :
+  // seule la dernière activité de chacun est connue).
+  const previousSince = since - days * DAY_MS;
+  const previousNewcomers = [...firstSeen.values()].filter((time) => time >= previousSince && time < since).length;
+  const previousCompleted = journalInPeriod(journal, { app, days, now: since - 1 }).length;
 
   const answered = inPeriod.filter((item) => item.autonomy);
   const autonomous = answered.filter((item) => item.autonomy === "independent").length;
@@ -84,7 +89,9 @@ function summarize(rows, journal, { app = "all", days = 30, now = Date.now() } =
     users: new Set(rows.map((row) => row.code)).size,
     activeUsers: active.size,
     newcomers,
+    previousNewcomers,
     completed: inPeriod.length,
+    previousCompleted,
     autonomyShare: answered.length ? Math.round((autonomous / answered.length) * 100) : null,
     inactiveUsers: new Set(rows.filter((row) => row.inactive).map((row) => row.code)).size,
   };
@@ -145,6 +152,30 @@ function progressBuckets(rows) {
   return buckets;
 }
 
+// Résumé par atelier (tous ateliers confondus dans `rows`), pour comparer Word, Excel et PowerPoint.
+function appSummaries(rows, journal, { days = 30, now = Date.now() } = {}) {
+  return APPS.map((app) => {
+    const appRows = rows.filter((row) => row.app === app);
+    const summary = summarize(appRows, journal, { app, days, now });
+    const withStats = appRows.filter((row) => row.hasStats);
+    const levelled = withStats.filter((row) => row.validatedLevel > 0).length;
+    return {
+      app,
+      label: APP_LABELS[app],
+      users: summary.users,
+      activeUsers: summary.activeUsers,
+      completed: summary.completed,
+      autonomyShare: summary.autonomyShare,
+      levelledShare: withStats.length ? Math.round((levelled / withStats.length) * 100) : null,
+    };
+  });
+}
+
+function daysSince(iso, now = Date.now()) {
+  const time = toTime(iso);
+  return time ? Math.max(0, Math.floor((now - time) / DAY_MS)) : null;
+}
+
 window.AtelierDashboard = {
   APPS,
   APP_LABELS,
@@ -156,5 +187,7 @@ window.AtelierDashboard = {
   weeklySeries,
   levelDistribution,
   progressBuckets,
+  appSummaries,
+  daysSince,
 };
 })();

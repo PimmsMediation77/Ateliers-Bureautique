@@ -1,15 +1,26 @@
-.viz-root {
+/* Tableau de bord /admin : couleurs des ateliers, résumé visuel par atelier, graphiques. */
+
+:root {
   color-scheme: light;
   --ink: #19212a;
   --muted: #5d6673;
   --line: #d9dee6;
   --grid: #eceff3;
-  --paper: #f7f4ef;
+  --paper: #f5f3ee;
   --panel: #ffffff;
   --accent: #217a4b;
+  --accent-soft: #e7f3ec;
   --series-1: #257de0;
   --series-1-hover: #4a95e8;
   --empty: #eef1f5;
+  --word: #285aa8;
+  --excel: #217a4b;
+  --powerpoint: #c43e1c;
+  --warn-ink: #8a4b00;
+  --warn-bg: #fff4e0;
+  --warn-line: #f0c27a;
+  --radius: 14px;
+  --shadow: 0 1px 2px rgba(25, 33, 42, 0.05), 0 6px 18px rgba(25, 33, 42, 0.05);
 }
 
 * {
@@ -18,15 +29,15 @@
 
 body {
   margin: 0;
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "Segoe UI", Arial, Helvetica, sans-serif;
   color: var(--ink);
   background: var(--paper);
 }
 
 main {
-  width: min(1200px, calc(100% - 32px));
+  width: min(1240px, calc(100% - 32px));
   margin: 0 auto;
-  padding: 32px 0 48px;
+  padding: 28px 0 48px;
 }
 
 [hidden] {
@@ -34,13 +45,14 @@ main {
 }
 
 h1 {
-  margin: 4px 0 8px;
-  font-size: clamp(1.8rem, 3vw, 2.6rem);
+  margin: 2px 0 6px;
+  font-size: clamp(1.7rem, 3vw, 2.4rem);
+  letter-spacing: -0.01em;
 }
 
 h2 {
   margin: 0 0 12px;
-  font-size: 1.15rem;
+  font-size: 1.08rem;
 }
 
 h2.spaced {
@@ -58,6 +70,7 @@ a {
 
 .eyebrow {
   font-weight: 700;
+  font-size: 0.92rem;
 }
 
 .lead,
@@ -66,8 +79,10 @@ a {
 }
 
 .small {
-  font-size: 0.88rem;
+  font-size: 0.86rem;
 }
+
+/* --- En-tête ------------------------------------------------------------------------------------ */
 
 .page-header {
   display: flex;
@@ -75,7 +90,7 @@ a {
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 16px;
-  margin-bottom: 24px;
+  margin-bottom: 22px;
 }
 
 .header-actions {
@@ -88,10 +103,17 @@ a {
 .panel {
   background: var(--panel);
   border: 1px solid var(--line);
-  border-radius: 14px;
+  border-radius: var(--radius);
   padding: 20px;
   margin-bottom: 20px;
+  box-shadow: var(--shadow);
 }
+
+.panel > p.small {
+  margin: -6px 0 12px;
+}
+
+/* --- Connexion ---------------------------------------------------------------------------------- */
 
 .login {
   max-width: 460px;
@@ -117,6 +139,13 @@ select {
   border-radius: 8px;
   background: #fff;
   color: var(--ink);
+}
+
+input:focus-visible,
+select:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--series-1);
+  outline-offset: 2px;
 }
 
 .login-row input {
@@ -150,6 +179,8 @@ select {
   min-height: 1.5em;
 }
 
+/* --- Filtres et avis ---------------------------------------------------------------------------- */
+
 .filters {
   display: flex;
   flex-wrap: wrap;
@@ -167,14 +198,16 @@ select {
 .notice {
   margin-bottom: 16px;
   padding: 12px 16px;
-  border: 1px solid #e3c77a;
+  border: 1px solid var(--warn-line);
   border-radius: 10px;
-  background: #fff8e3;
+  background: var(--warn-bg);
 }
+
+/* --- Chiffres clés ------------------------------------------------------------------------------ */
 
 .tiles {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
   gap: 12px;
   margin-bottom: 20px;
 }
@@ -182,17 +215,206 @@ select {
 .tile {
   display: flex;
   flex-direction: column;
-  gap: 4px;
-  padding: 16px;
+  gap: 6px;
+  padding: 16px 18px;
   background: var(--panel);
   border: 1px solid var(--line);
-  border-radius: 14px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
 }
 
-.tile strong {
-  font-size: 2rem;
-  line-height: 1.1;
+.tile-label {
+  color: var(--muted);
+  font-size: 0.88rem;
+  font-weight: 600;
 }
+
+.tile-value {
+  font-size: 2.1rem;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.tile-note,
+.tile-delta {
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.tile-delta.up {
+  color: #1d6b40;
+}
+
+.tile-delta.down {
+  color: #a12c1a;
+}
+
+.tile-warn {
+  border-color: var(--warn-line);
+  background: var(--warn-bg);
+}
+
+.tile-warn .tile-value {
+  color: var(--warn-ink);
+}
+
+/* --- Résumé par atelier ------------------------------------------------------------------------- */
+
+.app-summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.app-card {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--app-color, var(--line));
+  border-radius: var(--radius);
+  padding: 14px 18px;
+  box-shadow: var(--shadow);
+}
+
+.app-card h3 {
+  margin: 0 0 10px;
+  font-size: 1.05rem;
+  color: var(--app-color);
+}
+
+.app-figures {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.app-figure {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.app-figure strong {
+  font-size: 1.5rem;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+
+.app-figure span,
+.app-caption {
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.app-caption {
+  margin: 8px 0 4px;
+  font-weight: 600;
+}
+
+.spark {
+  display: block;
+  width: 100%;
+  height: 56px;
+}
+
+.spark .axis {
+  stroke: var(--line);
+}
+
+.spark .hit {
+  fill: transparent;
+}
+
+.spark .mark {
+  fill: var(--app-color);
+}
+
+.spark .bar:hover .mark,
+.spark .bar:focus .mark {
+  fill: color-mix(in srgb, var(--app-color) 75%, white);
+}
+
+.spark .bar:focus {
+  outline: none;
+}
+
+.level-stack-bar {
+  display: flex;
+  gap: 2px;
+  height: 14px;
+  border-radius: 4px;
+  overflow: hidden;
+  background: var(--empty);
+}
+
+.level-stack-bar .seg {
+  min-width: 4px;
+}
+
+.level-stack-bar .seg:focus {
+  outline: 2px solid var(--ink);
+  outline-offset: -2px;
+}
+
+/* Une seule teinte par atelier, du plus clair (aucun niveau) au plus foncé (Expert). */
+.seg-0 {
+  background: color-mix(in srgb, var(--app-color) 12%, white);
+}
+
+.seg-1 {
+  background: color-mix(in srgb, var(--app-color) 35%, white);
+}
+
+.seg-2 {
+  background: color-mix(in srgb, var(--app-color) 58%, white);
+}
+
+.seg-3 {
+  background: color-mix(in srgb, var(--app-color) 80%, white);
+}
+
+.seg-4 {
+  background: color-mix(in srgb, var(--app-color) 100%, black 15%);
+}
+
+.level-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+.level-legend li {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.level-legend .key {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  border: 1px solid color-mix(in srgb, var(--app-color) 30%, white);
+}
+
+.app-word {
+  --app-color: var(--word);
+}
+
+.app-excel {
+  --app-color: var(--excel);
+}
+
+.app-powerpoint {
+  --app-color: var(--powerpoint);
+}
+
+/* --- Graphiques --------------------------------------------------------------------------------- */
 
 .grid {
   display: grid;
@@ -204,6 +426,10 @@ select {
   .grid {
     grid-template-columns: 1fr;
   }
+}
+
+.chart {
+  position: relative;
 }
 
 .chart svg {
@@ -247,6 +473,18 @@ select {
 .chart .bar:focus .hit {
   stroke: var(--ink);
   stroke-width: 1;
+}
+
+.chart-empty {
+  position: absolute;
+  inset: 30% 12% auto;
+  padding: 10px 14px;
+  border: 1px dashed var(--line);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.92);
+  color: var(--muted);
+  text-align: center;
+  font-size: 0.9rem;
 }
 
 .data-table {
@@ -304,6 +542,8 @@ select {
   font-variant-numeric: tabular-nums;
 }
 
+/* --- Tableau des usagers ------------------------------------------------------------------------ */
+
 .table-head {
   display: flex;
   justify-content: space-between;
@@ -337,15 +577,25 @@ select {
 table.users {
   width: 100%;
   border-collapse: collapse;
-  font-size: 0.93rem;
+  font-size: 0.92rem;
 }
 
 table.users th,
 table.users td {
-  padding: 8px 10px;
+  padding: 10px 10px;
   border-bottom: 1px solid var(--grid);
   text-align: left;
-  vertical-align: top;
+  vertical-align: middle;
+}
+
+table.users thead th {
+  position: sticky;
+  top: 0;
+  background: var(--panel);
+  border-bottom: 2px solid var(--line);
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
 }
 
 table.users th button {
@@ -357,6 +607,8 @@ table.users th button {
   color: var(--ink);
   cursor: pointer;
   text-align: inherit;
+  text-transform: inherit;
+  letter-spacing: inherit;
 }
 
 table.users th[aria-sort="ascending"] button::after {
@@ -382,8 +634,8 @@ table.users tbody tr:not(.detail):focus {
   outline: none;
 }
 
-table.users tr.inactive td {
-  color: var(--muted);
+table.users tbody tr[aria-expanded="true"] {
+  background: #eef4fb;
 }
 
 table.users td.code {
@@ -392,9 +644,97 @@ table.users td.code {
   white-space: nowrap;
 }
 
+table.users td.last-exercise {
+  max-width: 240px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
 table.users tr.detail td {
   background: #fafbfc;
-  padding: 12px 16px 16px;
+  padding: 14px 18px 18px;
+}
+
+.app-chip {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--app-color) 35%, white);
+  background: color-mix(in srgb, var(--app-color) 10%, white);
+  color: var(--app-color);
+  font-size: 0.82rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.mini {
+  display: grid;
+  gap: 4px;
+  min-width: 110px;
+}
+
+.mini-text {
+  font-size: 0.84rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.mini-track {
+  height: 6px;
+  border-radius: 3px;
+  background: var(--empty);
+  overflow: hidden;
+}
+
+.mini-fill {
+  height: 100%;
+  border-radius: 3px;
+  background: var(--series-1);
+}
+
+.level-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 2px 9px 2px 7px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: #17543a;
+  font-size: 0.84rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.level-pill.level-0 {
+  background: var(--empty);
+  color: var(--muted);
+}
+
+.level-dots {
+  letter-spacing: 1px;
+  font-size: 0.7rem;
+}
+
+.activity {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  white-space: nowrap;
+}
+
+.badge-inactive {
+  padding: 1px 7px;
+  border-radius: 999px;
+  border: 1px solid var(--warn-line);
+  background: var(--warn-bg);
+  color: var(--warn-ink);
+  font-size: 0.76rem;
+  font-weight: 700;
+}
+
+table.users tr.inactive td.code {
+  color: var(--muted);
 }
 
 .themes {
@@ -421,6 +761,34 @@ table.users tr.detail td {
   color: #cfd6de;
 }
 
-.panel > p.small {
-  margin: -4px 0 10px;
+/* Bandeau aux couleurs des ateliers, liseré de couleur sur les lignes du tableau. */
+
+.page-header {
+  padding-bottom: 16px;
+  border-bottom: 4px solid transparent;
+  border-image: linear-gradient(90deg, var(--word) 0 33%, var(--excel) 33% 66%, var(--powerpoint) 66% 100%) 1;
+}
+
+.tile {
+  border-left: 4px solid var(--accent);
+}
+
+.tile-warn {
+  border-left-color: var(--warn-line);
+}
+
+table.users tbody tr:not(.detail) td:first-child {
+  box-shadow: inset 4px 0 0 var(--row-app, transparent);
+}
+
+table.users tbody tr.row-word {
+  --row-app: var(--word);
+}
+
+table.users tbody tr.row-excel {
+  --row-app: var(--excel);
+}
+
+table.users tbody tr.row-powerpoint {
+  --row-app: var(--powerpoint);
 }
