@@ -57,6 +57,13 @@ function journalInPeriod(journal, { app = "all", days = 30, now = Date.now() } =
     .filter((item) => matchesApp(item.app, app) && toTime(item.date) >= since && toTime(item.date) <= now);
 }
 
+// Usagers inactifs : aucune activité depuis INACTIVE_DAYS jours dans aucun des ateliers affichés.
+// Un usager actif dans un atelier reste « actif » même si une autre ligne porte le badge Inactif.
+function inactiveCodes(rows) {
+  const active = new Set(rows.filter((row) => !row.inactive).map((row) => row.code));
+  return new Set(rows.map((row) => row.code).filter((code) => !active.has(code)));
+}
+
 // Chiffres clés de la période.
 function summarize(rows, journal, { app = "all", days = 30, now = Date.now() } = {}) {
   const since = now - days * DAY_MS;
@@ -93,7 +100,7 @@ function summarize(rows, journal, { app = "all", days = 30, now = Date.now() } =
     completed: inPeriod.length,
     previousCompleted,
     autonomyShare: answered.length ? Math.round((autonomous / answered.length) * 100) : null,
-    inactiveUsers: new Set(rows.filter((row) => row.inactive).map((row) => row.code)).size,
+    inactiveUsers: inactiveCodes(rows).size,
   };
 }
 
@@ -182,6 +189,7 @@ window.AtelierDashboard = {
   LEVEL_NAMES,
   INACTIVE_DAYS,
   buildRows,
+  inactiveCodes,
   journalInPeriod,
   summarize,
   weeklySeries,

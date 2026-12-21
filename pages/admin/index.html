@@ -11,7 +11,12 @@
   <main class="viz-root">
     <header class="page-header">
       <div>
-        <p class="eyebrow"><a href="../">Ateliers Bureautique</a></p>
+        <div class="hero-title-row">
+          <a class="brand" href="../">Ateliers Bureautique</a>
+          <a class="version-chip" href="../releases/" title="Voir l'historique des versions (rubrique « admin » pour le tableau de bord)" aria-label="Version du site : ouvrir l'historique des versions">
+            <span id="global-version-value">v…</span>
+          </a>
+        </div>
         <h1>Tableau de bord</h1>
         <p class="lead">Données anonymes : chaque usager apparaît sous un code, jamais sous son nom.</p>
       </div>
@@ -86,8 +91,12 @@
         <div class="table-head">
           <h2>Usagers</h2>
           <div class="table-tools">
-            <input type="search" id="search" placeholder="Rechercher un code" aria-label="Rechercher un code">
-            <label class="check"><input type="checkbox" id="only-inactive"> Inactifs depuis plus de 30 jours</label>
+            <div class="view-tabs" role="tablist" aria-label="Usagers affichés">
+              <button type="button" role="tab" data-view="active" aria-selected="true">Actifs <span class="count" id="count-active">0</span></button>
+              <button type="button" role="tab" data-view="inactive" aria-selected="false">Inactifs <span class="count" id="count-inactive">0</span></button>
+              <button type="button" role="tab" data-view="all" aria-selected="false">Tous <span class="count" id="count-all">0</span></button>
+            </div>
+            <input type="search" id="search" placeholder="Rechercher un code" aria-label="Rechercher un code (dans tous les usagers)">
           </div>
         </div>
         <div class="table-scroll">

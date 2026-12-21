@@ -13,7 +13,14 @@ const ERRORS = {
 };
 
 const $ = (id) => document.getElementById(id);
-const state = { data: null, sort: { key: "lastActivity", dir: -1 }, openCode: "" };
+const state = { data: null, sort: { key: "lastActivity", dir: -1 }, openCode: "", view: "active" };
+// Mêmes logos que la page d'accueil.
+const APP_LOGOS = {
+  word: "https://commons.wikimedia.org/wiki/Special:FilePath/Microsoft%20Office%20Word%20%282025%E2%80%93present%29.svg",
+  excel: "https://commons.wikimedia.org/wiki/Special:FilePath/Microsoft%20Office%20Excel%20%282025%E2%80%93present%29.svg",
+  powerpoint: "https://commons.wikimedia.org/wiki/Special:FilePath/Microsoft%20Office%20PowerPoint%20%282025%E2%80%93present%29.svg",
+};
+const VIEW_LABELS = { active: "actifs", inactive: "inactifs", all: "" };
 
 function el(tag, className, text) {
   const node = document.createElement(tag);
@@ -178,10 +185,21 @@ function renderTiles(summary, days) {
       value: summary.autonomyShare == null ? "—" : `${summary.autonomyShare} %`,
       label: `Faits en autonomie (${period})`,
     },
-    { value: summary.inactiveUsers, label: "Inactifs depuis plus de 30 jours", warn: summary.inactiveUsers > 0 },
+    { value: summary.inactiveUsers, label: "Inactifs depuis plus de 30 jours", warn: summary.inactiveUsers > 0, view: "inactive" },
   ];
   $("tiles").replaceChildren(...tiles.map((tile) => {
-    const node = el("div", `tile${tile.warn ? " tile-warn" : ""}`);
+    const node = el(tile.view ? "button" : "div", `tile${tile.warn ? " tile-warn" : ""}${tile.view ? " tile-link" : ""}`);
+    if (tile.view) {
+      node.type = "button";
+      node.title = "Voir la liste des usagers inactifs";
+      node.addEventListener("click", () => {
+        state.view = tile.view;
+        state.openCode = "";
+        $("search").value = "";
+        render();
+        $("users-table").scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    }
     node.append(el("span", "tile-label", tile.label), el("strong", "tile-value", String(tile.value)));
     if (tile.delta != null) {
       const sign = tile.delta > 0 ? "▲ +" : tile.delta < 0 ? "▼ " : "= ";
@@ -243,7 +261,10 @@ function renderAppSummary(summaries, { allRows, journal, weeks, now }) {
   $("app-summary").replaceChildren(...summaries.map((item) => {
     const card = el("div", `app-card app-${item.app}`);
     const head = el("div", "app-card-head");
-    head.append(el("h3", "", item.label));
+    const logo = el("img");
+    logo.src = APP_LOGOS[item.app];
+    logo.alt = "";
+    head.append(logo, el("h3", "", item.label));
     const figures = el("div", "app-figures");
     [
       [item.activeUsers, "actifs"],
@@ -342,9 +363,20 @@ function renderThemeBars(host, themes) {
 
 function renderUsers(rows) {
   const query = $("search").value.trim().toUpperCase();
-  const onlyInactive = $("only-inactive").checked;
+  // Onglets : un usager est inactif s'il n'a travaillé dans aucun atelier depuis 30 jours.
+  // La recherche par code porte sur tous les usagers, quel que soit l'onglet.
+  const inactive = D.inactiveCodes(rows);
+  const allCodes = new Set(rows.map((row) => row.code));
+  $("count-active").textContent = String(allCodes.size - inactive.size);
+  $("count-inactive").textContent = String(inactive.size);
+  $("count-all").textContent = String(allCodes.size);
+  document.querySelectorAll("[data-view]").forEach((tab) => {
+    tab.setAttribute("aria-selected", String(tab.dataset.view === state.view));
+  });
+  const inView = (row) => state.view === "all"
+    || (state.view === "inactive" ? inactive.has(row.code) : !inactive.has(row.code));
   const visible = rows
-    .filter((row) => (!query || row.code.includes(query)) && (!onlyInactive || row.inactive))
+    .filter((row) => (query ? row.code.includes(query) : inView(row)))
     .sort(compareRows);
   const body = $("users-table").querySelector("tbody");
   const lines = [];
@@ -402,7 +434,9 @@ function renderUsers(rows) {
     if (state.openCode === key) lines.push(detailRow(row));
   });
   body.replaceChildren(...lines);
-  $("users-count").textContent = `${visible.length} ligne${visible.length > 1 ? "s" : ""} (un usager peut suivre plusieurs ateliers). Cliquez sur une ligne pour voir le détail par thème.`;
+  const shownUsers = new Set(visible.map((row) => row.code)).size;
+  const scope = query ? "trouvé" + (shownUsers > 1 ? "s" : "") + " dans tous les usagers" : VIEW_LABELS[state.view];
+  $("users-count").textContent = `${shownUsers} usager${shownUsers > 1 ? "s" : ""} ${scope}, ${visible.length} ligne${visible.length > 1 ? "s" : ""} (une par atelier suivi). Inactif : aucune activité depuis ${D.INACTIVE_DAYS} jours. Cliquez sur une ligne pour le détail par thème.`.replace(/  +/g, " ");
   document.querySelectorAll("[data-sort]").forEach((button) => {
     const active = button.dataset.sort === state.sort.key;
     button.closest("th").setAttribute("aria-sort", active ? (state.sort.dir > 0 ? "ascending" : "descending") : "none");
@@ -426,6 +460,20 @@ function render() {
   $("sheet-notice").hidden = state.data.sheetConfigured !== false;
   $("generated-at").textContent = `Données du ${formatDate(state.data.generatedAt, true)}`;
 }
+
+// --- Version du site (comme la page d'accueil) ---------------------------------------------------
+
+async function loadVersion() {
+  try {
+    const response = await fetch("../releases/releases.json", { cache: "no-store" });
+    const data = await response.json();
+    if (data && data.version) $("global-version-value").textContent = `v${data.version}`;
+  } catch {
+    $("global-version-value").textContent = "v?";
+  }
+}
+
+loadVersion();
 
 // --- Connexion ------------------------------------------------------------------------------------
 
@@ -471,7 +519,13 @@ $("refresh").addEventListener("click", () => {
 });
 ["filter-app", "filter-days"].forEach((id) => $(id).addEventListener("change", render));
 $("search").addEventListener("input", render);
-$("only-inactive").addEventListener("change", render);
+document.querySelectorAll("[data-view]").forEach((tab) => {
+  tab.addEventListener("click", () => {
+    state.view = tab.dataset.view;
+    state.openCode = "";
+    render();
+  });
+});
 document.querySelectorAll("[data-sort]").forEach((button) => {
   button.addEventListener("click", () => {
     const key = button.dataset.sort;

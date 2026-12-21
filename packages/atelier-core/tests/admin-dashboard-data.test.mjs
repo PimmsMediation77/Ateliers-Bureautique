@@ -64,7 +64,8 @@ test("chiffres clés de la période", () => {
   assert.equal(month.completed, 2);
   assert.equal(month.autonomyShare, 50);
   assert.equal(month.newcomers, 0, "première activité le 01/10 (Excel)");
-  assert.equal(month.inactiveUsers, 2, "un usager compte comme inactif s'il l'est dans au moins un atelier");
+  assert.equal(month.inactiveUsers, 1, "AAAA reste actif (Word récent) malgré Excel inactif ; BBBB est inactif");
+  assert.deepEqual([...D.inactiveCodes(rows)], ["BBBB-0002"]);
 
   const wordRows = D.buildRows(data, { app: "word", now: NOW });
   const wordMonth = D.summarize(wordRows, data.journal, { app: "word", days: 30, now: NOW });

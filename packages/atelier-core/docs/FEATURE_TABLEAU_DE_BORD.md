@@ -61,13 +61,20 @@ Après la reprise, l'atelier envoie `{ type: "snapshot", stats, history }` :
 
 ## Écran
 
+Identité de la page d'accueil : titre « Ateliers Bureautique » avec la pastille de version du site
+(lue dans `releases/releases.json`, lien vers l'historique, rubrique `admin`), Arial, fond crème,
+cartes à coins de 8 px, logos Office.
+
 - Filtres : atelier, période (30 jours, 3 mois, 12 mois).
-- Chiffres clés : usagers actifs, nouveaux usagers, exercices terminés, part en autonomie, inactifs
-  depuis plus de 30 jours.
-- Exercices terminés par semaine (barres, info-bulle, tableau des données).
-- Répartition par niveau validé et par nombre d'exercices faits.
-- Tableau des usagers (une ligne par usager et par atelier) : tri, recherche par code, filtre
-  « inactifs », détail par thème au clic.
+- Chiffres clés : usagers actifs, nouveaux usagers et exercices terminés (comparés à la période
+  précédente), part en autonomie, inactifs (cliquable : ouvre l'onglet « Inactifs »).
+- Une carte par atelier : chiffres, exercices terminés par semaine, répartition des niveaux validés.
+- Exercices terminés par semaine (barres, info-bulle, tableau des données), répartition par niveau
+  validé et par nombre d'exercices faits.
+- Tableau des usagers (une ligne par usager et par atelier), onglets **Actifs** (par défaut),
+  **Inactifs** et **Tous**. Un usager est inactif s'il n'a travaillé dans **aucun** atelier depuis
+  30 jours ; le badge « Inactif » d'une ligne vaut pour cet atelier seulement. La recherche par code
+  porte sur tous les usagers. Tri, détail par thème au clic.
 
 ## Fichiers
 
