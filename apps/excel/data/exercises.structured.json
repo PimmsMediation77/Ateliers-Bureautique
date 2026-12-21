@@ -9240,12 +9240,20 @@
       "description": "Exercice 7",
       "preamble": "",
       "instructions": [
-        "Exemple 1.",
-        "B4 : B13 : Dans cette zone, tous les produits en double dans la liste doivent sortir en Jaune avec le fond de cellule bleu.",
-        "C4 : C13 : Dans cette zone, ce qui est supérieur ou égal à 50 doit être repéré par un rond vert, le reste par un triangle orange. Les icônes sont issues des jeux d'icônes Excel ou libre Office.",
-        "Exemple 2.",
-        "B18 : B27 : Dans cette zone, le produit \"suspension\" ayant une quantité supérieure à 50 doivent présenter un fond de cellule Jaune.",
-        "C18 : C27 : Dans cette zone, les 50% des valeurs les plus hautes doivent présenter un fond de cellule Orange."
+        "Produits du 1er exemple : sélectionnez la plage B4:B13.",
+        "Produits en double : « Accueil » > « Mise en forme conditionnelle » > « Règles de mise en surbrillance des cellules » > « Valeurs en double ». Laissez « En double », puis, dans la liste des formats, choisissez « Format personnalisé ».",
+        "Jaune sur fond bleu : onglet « Police », choisissez la couleur Jaune ; onglet « Remplissage », choisissez un bleu clair. Cliquez sur OK, puis encore sur OK. Pot, Barquette et Coupe, présents une seule fois, restent sans couleur.",
+        "Quantités du 1er exemple : sélectionnez la plage C4:C13.",
+        "Jeu d'icônes : « Accueil » > « Mise en forme conditionnelle » > « Jeux d'icônes » > « Autres règles ».",
+        "Style d'icône : dans la liste « Style d'icône », choisissez « 3 formes » (rond vert, triangle jaune, losange rouge).",
+        "Rond vert : sur la 1re ligne, choisissez « >= », le type « Nombre » et saisissez la valeur 50.",
+        "Triangle : sur la 2e ligne, choisissez « >= », le type « Nombre » et saisissez la valeur 0, puis cliquez sur OK. Les quantités de 50 ou plus ont un rond vert, les autres un triangle.",
+        "Produits du 2e exemple : sélectionnez la plage B18:B27.",
+        "Produit Suspension : « Accueil » > « Mise en forme conditionnelle » > « Règles de mise en surbrillance des cellules » > « Texte qui contient ». Saisissez Suspension.",
+        "Fond jaune : dans la liste des formats, choisissez « Format personnalisé », onglet « Remplissage », couleur Jaune, puis cliquez sur OK et encore sur OK. Les 3 cellules Suspension sont en jaune.",
+        "Quantités du 2e exemple : sélectionnez la plage C18:C27.",
+        "50 % les plus élevés : « Accueil » > « Mise en forme conditionnelle » > « Règles des valeurs plus/moins élevées » > « 10 % les plus élevés ». Remplacez 10 par 50.",
+        "Fond orange : dans la liste des formats, choisissez « Format personnalisé », onglet « Remplissage », couleur Orange, puis cliquez sur OK et encore sur OK. Les 5 plus grandes quantités (75, 200, 80, 100 et 50) sont en orange."
       ],
       "levelLabel": "🟠 Avancé ⭐⭐⭐",
       "scrape": {
@@ -9264,12 +9272,20 @@
       "section": "avance",
       "moduleSlug": "mise-en-forme-conditionnelle",
       "consignes": [
-        "Exemple 1.",
-        "B4 : B13 : Dans cette zone, tous les produits en double dans la liste doivent sortir en Jaune avec le fond de cellule bleu.",
-        "C4 : C13 : Dans cette zone, ce qui est supérieur ou égal à 50 doit être repéré par un rond vert, le reste par un triangle orange. Les icônes sont issues des jeux d'icônes Excel ou libre Office.",
-        "Exemple 2.",
-        "B18 : B27 : Dans cette zone, le produit \"suspension\" ayant une quantité supérieure à 50 doivent présenter un fond de cellule Jaune.",
-        "C18 : C27 : Dans cette zone, les 50% des valeurs les plus hautes doivent présenter un fond de cellule Orange."
+        "Produits du 1er exemple : sélectionnez la plage B4:B13.",
+        "Produits en double : « Accueil » > « Mise en forme conditionnelle » > « Règles de mise en surbrillance des cellules » > « Valeurs en double ». Laissez « En double », puis, dans la liste des formats, choisissez « Format personnalisé ».",
+        "Jaune sur fond bleu : onglet « Police », choisissez la couleur Jaune ; onglet « Remplissage », choisissez un bleu clair. Cliquez sur OK, puis encore sur OK. Pot, Barquette et Coupe, présents une seule fois, restent sans couleur.",
+        "Quantités du 1er exemple : sélectionnez la plage C4:C13.",
+        "Jeu d'icônes : « Accueil » > « Mise en forme conditionnelle » > « Jeux d'icônes » > « Autres règles ».",
+        "Style d'icône : dans la liste « Style d'icône », choisissez « 3 formes » (rond vert, triangle jaune, losange rouge).",
+        "Rond vert : sur la 1re ligne, choisissez « >= », le type « Nombre » et saisissez la valeur 50.",
+        "Triangle : sur la 2e ligne, choisissez « >= », le type « Nombre » et saisissez la valeur 0, puis cliquez sur OK. Les quantités de 50 ou plus ont un rond vert, les autres un triangle.",
+        "Produits du 2e exemple : sélectionnez la plage B18:B27.",
+        "Produit Suspension : « Accueil » > « Mise en forme conditionnelle » > « Règles de mise en surbrillance des cellules » > « Texte qui contient ». Saisissez Suspension.",
+        "Fond jaune : dans la liste des formats, choisissez « Format personnalisé », onglet « Remplissage », couleur Jaune, puis cliquez sur OK et encore sur OK. Les 3 cellules Suspension sont en jaune.",
+        "Quantités du 2e exemple : sélectionnez la plage C18:C27.",
+        "50 % les plus élevés : « Accueil » > « Mise en forme conditionnelle » > « Règles des valeurs plus/moins élevées » > « 10 % les plus élevés ». Remplacez 10 par 50.",
+        "Fond orange : dans la liste des formats, choisissez « Format personnalisé », onglet « Remplissage », couleur Orange, puis cliquez sur OK et encore sur OK. Les 5 plus grandes quantités (75, 200, 80, 100 et 50) sont en orange."
       ],
       "criteria": [],
       "originalConsignes": [
