@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [0.1.89](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/powerpoint-v0.1.88...powerpoint-v0.1.89) (2026-12-21)
+
+
+### Features
+
+* **admin:** identité de l'accueil, version du site et onglets Actifs / Inactifs ([77d7e4a](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/77d7e4a94988b40a1bbda5902bc7a4c1d335f103))
+* **admin:** résumé visuel par atelier et tableau des usagers plus lisible ([522cbcb](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/522cbcb534641463b35c03a69414d3b08daea59f))
+
 ### [0.1.88](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/powerpoint-v0.1.87...powerpoint-v0.1.88) (2026-12-21)
 
 
