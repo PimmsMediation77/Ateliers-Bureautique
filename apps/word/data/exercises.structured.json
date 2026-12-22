@@ -8589,18 +8589,28 @@
       "workFileUrl": "data/assets/word/avance-26-lier-le-document/word-ex-004.docx",
       "imageEnonce": "data/assets/word/avance-26-lier-le-document/word-ex-004-image-enonce.webp",
       "imageResultat": "data/assets/word/avance-26-lier-le-document/word-ex-004-scrape-extra-1.webp",
-      "description": "Réalisez un devis dans Word dont le tableau, lié à Excel, calcule automatiquement les montants.",
+      "description": "But : préparer un devis type dont les montants se calculent tout seuls. Le tableau est fait dans Excel, puis collé dans la lettre Word comme objet Excel : un double-clic dessus permet de changer une quantité ou un prix, et les totaux se recalculent.",
       "consignes": [
-        "Reproduire le devis sous Excel.",
-        "Reproduire le document Word comme dans le résultat attendu ci-dessous.",
-        "Insérer la sélection du tableau depuis Excel dans le Word.",
-        "Devis Excel, les cellules bleues nécessitent un calcul."
+        "Fichier de travail : téléchargez la lettre et ouvrez-la dans Word. L'en-tête, le client, le titre du devis et les signatures sont déjà saisis : il manque le tableau du devis.",
+        "Tableau dans Excel : ouvrez Excel et créez un classeur vierge. Reproduisez le tableau de l'image de l'énoncé (A1:D19) : titres, désignations, quantités et prix unitaires. Laissez vides les cellules bleues : elles seront calculées.",
+        "Total de chaque ligne : en D3, tapez =B3*C3 puis « Entrée ». Copiez D3 (« Ctrl + C ») et collez-la en D4, D7, D8, D9 et D12 (« Ctrl + V »).",
+        "Totaux et acompte : en D13, tapez =SOMME(D3:D12) ; en D14, =D13*5,5% ; en D15, =D13+D14 ; en B18, =D15*15%. Vous devez obtenir 7 688,00 €, 422,84 €, 8 110,84 € et 1 216,63 €.",
+        "Mise en forme : sélectionnez C3:D15 et B18, puis « Accueil » > « Format de nombre » > « Monétaire ». Mettez en gras et sur fond gris les lignes 1, 2, 6 et 11, et en bleu clair les cellules calculées. Ajoutez les bordures, puis enregistrez le classeur sous Devis 30215.",
+        "Copier : sélectionnez A1:D19 et appuyez sur « Ctrl + C ».",
+        "Coller dans Word : dans la lettre, cliquez sur la ligne vide sous « située Rue des Gargantuas… », puis « Accueil » > flèche sous « Coller » > « Collage spécial ». Choisissez « Feuille Microsoft Excel Objet », puis « OK » (1re image du résultat).",
+        "Modifier le devis : double-cliquez sur le tableau : les menus d'Excel s'affichent dans Word (2e image du résultat). Remplacez 24 par 16 en B12 : les totaux changent. Remettez 24, puis cliquez à côté du tableau pour revenir à Word.",
+        "Enregistrement : enregistrez la lettre."
       ],
       "instructions": [
-        "Reproduire le devis sous Excel.",
-        "Reproduire le document Word comme dans le résultat attendu ci-dessous.",
-        "Insérer la sélection du tableau depuis Excel dans le Word.",
-        "Devis Excel, les cellules bleues nécessitent un calcul."
+        "Fichier de travail : téléchargez la lettre et ouvrez-la dans Word. L'en-tête, le client, le titre du devis et les signatures sont déjà saisis : il manque le tableau du devis.",
+        "Tableau dans Excel : ouvrez Excel et créez un classeur vierge. Reproduisez le tableau de l'image de l'énoncé (A1:D19) : titres, désignations, quantités et prix unitaires. Laissez vides les cellules bleues : elles seront calculées.",
+        "Total de chaque ligne : en D3, tapez =B3*C3 puis « Entrée ». Copiez D3 (« Ctrl + C ») et collez-la en D4, D7, D8, D9 et D12 (« Ctrl + V »).",
+        "Totaux et acompte : en D13, tapez =SOMME(D3:D12) ; en D14, =D13*5,5% ; en D15, =D13+D14 ; en B18, =D15*15%. Vous devez obtenir 7 688,00 €, 422,84 €, 8 110,84 € et 1 216,63 €.",
+        "Mise en forme : sélectionnez C3:D15 et B18, puis « Accueil » > « Format de nombre » > « Monétaire ». Mettez en gras et sur fond gris les lignes 1, 2, 6 et 11, et en bleu clair les cellules calculées. Ajoutez les bordures, puis enregistrez le classeur sous Devis 30215.",
+        "Copier : sélectionnez A1:D19 et appuyez sur « Ctrl + C ».",
+        "Coller dans Word : dans la lettre, cliquez sur la ligne vide sous « située Rue des Gargantuas… », puis « Accueil » > flèche sous « Coller » > « Collage spécial ». Choisissez « Feuille Microsoft Excel Objet », puis « OK » (1re image du résultat).",
+        "Modifier le devis : double-cliquez sur le tableau : les menus d'Excel s'affichent dans Word (2e image du résultat). Remplacez 24 par 16 en B12 : les totaux changent. Remettez 24, puis cliquez à côté du tableau pour revenir à Word.",
+        "Enregistrement : enregistrez la lettre."
       ],
       "scrape": {
         "ok": true,
@@ -8615,12 +8625,22 @@
           "data/assets/word/avance-26-lier-le-document/word-ex-004-image-enonce.webp"
         ],
         "resultImages": [
-          "data/assets/word/avance-26-lier-le-document/word-ex-004-scrape-extra-1.webp",
-          "data/assets/word/avance-26-lier-le-document/word-ex-004-scrape-extra-2.webp"
+          {
+            "src": "data/assets/word/avance-26-lier-le-document/word-ex-004-scrape-extra-1.webp",
+            "caption": "Le devis dans Word"
+          },
+          {
+            "src": "data/assets/word/avance-26-lier-le-document/word-ex-004-scrape-extra-2.webp",
+            "caption": "Après un double-clic sur le tableau"
+          }
         ]
       },
-      "preamble": "L'objectif de l'exercice est de réaliser un devis type avec une feuille Excel pour automatiser le calcul.",
-      "criteria": [],
+      "preamble": "",
+      "criteria": [
+        "Calculer des montants dans Excel",
+        "Coller un tableau Excel dans Word comme objet Excel",
+        "Modifier un objet Excel depuis Word"
+      ],
       "originalConsignes": [],
       "originalInstructions": [
         "Le document de travail est à télécharger ci-contre.",
