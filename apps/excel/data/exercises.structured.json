@@ -10553,7 +10553,7 @@
       "moduleName": "Nommer une cellule",
       "moduleNameClean": "Nommer une cellule",
       "num": 1,
-      "title": ": Nommer une cellule ou une plage de cellules (Nommer une cellule 1)",
+      "title": "Nommer une cellule ou une plage de cellules",
       "level": 2,
       "pageUrl": "https://www.clic-formation.net/nommer-une-plage-de-celulle/exercice-1-nommer-une-cellule.html",
       "workFileUrl": "data/assets/excel/avance-08-nommer-une-cellule/excel-ex-001.xlsx",
@@ -10563,13 +10563,16 @@
       "imageResultat": "data/assets/excel/avance-08-nommer-une-cellule/excel-ex-001-image-resultat.jpg",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Donnez un nom à des plages de cellules pour les retrouver et les utiliser plus facilement.",
+      "description": "Donnez un nom à chaque ligne de ventes (geneve, lausanne…), puis utilisez ces noms dans les formules : =SOMME(geneve) se lit plus facilement que =SOMME(B2:M2).",
       "preamble": "",
       "instructions": [
-        "B2:M2 \"geneve\".",
-        "B3:M3 \"lausanne\".",
-        "B4:M4 \"fribourg\".",
-        "B5:M5 \"martigny\"."
+        "Fichier de travail : téléchargez le fichier de travail et ouvrez-le dans Excel. Il contient les ventes mensuelles de 4 filiales (B2:M5).",
+        "Noms existants : « Formules » > « Gestionnaire de noms ». Le fichier contient déjà quatre noms en erreur (#REF!) : sélectionnez-les, cliquez sur « Supprimer », puis « Fermer ».",
+        "Nommer les plages : sélectionnez B2:M2, cliquez dans la « Zone Nom » (à gauche de la barre de formule), tapez geneve et appuyez sur Entrée. De même : B3:M3 → lausanne, B4:M4 → fribourg, B5:M5 → martigny.",
+        "Contrôle : cliquez sur la flèche de la « Zone Nom » : les 4 noms s'affichent. Choisissez-en un : Excel sélectionne la plage correspondante.",
+        "Total de l'année : en N2, tapez =SOMME(geneve). De même, en N3 =SOMME(lausanne), en N4 =SOMME(fribourg) et en N5 =SOMME(martigny).",
+        "Total de la région : en B6, tapez =geneve+lausanne+fribourg+martigny. Excel 365 remplit B6:M6 d'un coup ; avec une version plus ancienne, recopiez la formule jusqu'en M6.",
+        "Vérification : N2 affiche 1889 et B6 affiche 1046. Comparez avec l'image de résultat."
       ],
       "levelLabel": "🟡 Intermédiaire ⭐⭐",
       "scrape": {
@@ -10588,12 +10591,19 @@
       "section": "avance",
       "moduleSlug": "nommer-une-cellule",
       "consignes": [
-        "B2:M2 \"geneve\".",
-        "B3:M3 \"lausanne\".",
-        "B4:M4 \"fribourg\".",
-        "B5:M5 \"martigny\"."
+        "Fichier de travail : téléchargez le fichier de travail et ouvrez-le dans Excel. Il contient les ventes mensuelles de 4 filiales (B2:M5).",
+        "Noms existants : « Formules » > « Gestionnaire de noms ». Le fichier contient déjà quatre noms en erreur (#REF!) : sélectionnez-les, cliquez sur « Supprimer », puis « Fermer ».",
+        "Nommer les plages : sélectionnez B2:M2, cliquez dans la « Zone Nom » (à gauche de la barre de formule), tapez geneve et appuyez sur Entrée. De même : B3:M3 → lausanne, B4:M4 → fribourg, B5:M5 → martigny.",
+        "Contrôle : cliquez sur la flèche de la « Zone Nom » : les 4 noms s'affichent. Choisissez-en un : Excel sélectionne la plage correspondante.",
+        "Total de l'année : en N2, tapez =SOMME(geneve). De même, en N3 =SOMME(lausanne), en N4 =SOMME(fribourg) et en N5 =SOMME(martigny).",
+        "Total de la région : en B6, tapez =geneve+lausanne+fribourg+martigny. Excel 365 remplit B6:M6 d'un coup ; avec une version plus ancienne, recopiez la formule jusqu'en M6.",
+        "Vérification : N2 affiche 1889 et B6 affiche 1046. Comparez avec l'image de résultat."
       ],
-      "criteria": [],
+      "criteria": [
+        "Nommer une plage avec la Zone Nom.",
+        "Supprimer un nom en erreur dans le Gestionnaire de noms.",
+        "Utiliser des noms dans les formules."
+      ],
       "originalConsignes": [
         "B2:M2 \"geneve\".",
         "B3:M3 \"lausanne\".",
