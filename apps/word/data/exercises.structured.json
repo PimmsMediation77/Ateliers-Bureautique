@@ -10627,16 +10627,30 @@
       "workFileUrl": "data/assets/word/complets-31-niveau-3-intermediaire/word-ex-008.docx",
       "imageEnonce": "data/assets/word/complets-31-niveau-3-intermediaire/word-ex-008-image-enonce.jpg",
       "imageResultat": "data/assets/word/complets-31-niveau-3-intermediaire/word-ex-008-image-resultat.jpg",
-      "description": "Réalisez un document de 3 pages avec une banderole dessinée, des styles, des listes à puces et un pied de page.",
-      "consignes": [],
+      "description": "Réalisez un document de 3 pages avec une banderole dessinée, une image, un tableau, des styles de titres, des listes à puces et un pied de page.",
+      "consignes": [
+        "Fichiers : téléchargez le fichier de travail et le ZIP (bouton « Télécharger l'image et la police »), décompressez-le, puis ouvrez le fichier dans Word.",
+        "Police : double-cliquez sur « SF Comic Script Shaded.ttf », puis « Installer », et redémarrez Word. Si l'installation est bloquée, prenez une police fantaisie déjà présente.",
+        "Banderole : « Insertion » > « Formes » > « Étoiles et bannières » > « Vague ». Tracez-la en haut de la page 1, colorez-la en orange (« Format de forme » > « Remplissage »), puis clic droit > « Ajouter du texte » : « 1er Grand prix de caisse à roulettes », dans la police fantaisie.",
+        "Caisse à roulettes : insérez l'image base_caisse_savon_standard.jpg, habillage « Carré », et placez-la sous la banderole.",
+        "Adresse : le pied de page doit contenir l'adresse du Centre socioculturel Louis Braille. Coupez-la (« Ctrl + X ») depuis le texte, puis « Insertion » > « Pied de page » > « Vide » et collez-la, centrée et en gris. Supprimez les autres copies de l'adresse dans le texte.",
+        "Tableau : sous « FICHE DE PARTICIPATION », sélectionnez les lignes de la fiche, puis « Insertion » > « Tableau » > « Convertir le texte en tableau » en 2 colonnes, comme sur l'image (STRUCTURE / POUR LES ÉQUIPES).",
+        "Pages : placez le curseur devant « DEROULEMENT ET REGLEMENT », puis « Insertion » > « Saut de page ». Faites de même devant « Les essais libres ».",
+        "Styles de titres : appliquez « Accueil » > « Styles » > « Titre 1 » aux titres numérotés (« 1 DATE ET HEURES » à « 7 - CARACTERISTIQUES… ») et « Titre 2 » aux sous-titres (« Les essais libres », « Les épreuves »).",
+        "Puces : sélectionnez les listes, puis « Accueil » > « Puces » (flèche) et choisissez la puce ❖. Pour une sous-liste, appuyez sur « Tab » en début de ligne.",
+        "Vérification : vérifiez que le document fait 3 pages et comparez-le avec les images de résultat, puis enregistrez."
+      ],
       "instructions": [
-        "les sauts de pages.",
-        "le pied de page.",
-        "les listes à puces.",
-        "l'utilisation des styles avec la définition de deux niveaux.",
-        "les outils dessins de Word.",
-        "Ce document est à mettre en place sur 3 pages.",
-        "Mettre en place les sauts de pages, le pied de page, les listes à puces, l'utilisation des styles pour les catégories du règlement avec la définition de deux niveaux..."
+        "Fichiers : téléchargez le fichier de travail et le ZIP (bouton « Télécharger l'image et la police »), décompressez-le, puis ouvrez le fichier dans Word.",
+        "Police : double-cliquez sur « SF Comic Script Shaded.ttf », puis « Installer », et redémarrez Word. Si l'installation est bloquée, prenez une police fantaisie déjà présente.",
+        "Banderole : « Insertion » > « Formes » > « Étoiles et bannières » > « Vague ». Tracez-la en haut de la page 1, colorez-la en orange (« Format de forme » > « Remplissage »), puis clic droit > « Ajouter du texte » : « 1er Grand prix de caisse à roulettes », dans la police fantaisie.",
+        "Caisse à roulettes : insérez l'image base_caisse_savon_standard.jpg, habillage « Carré », et placez-la sous la banderole.",
+        "Adresse : le pied de page doit contenir l'adresse du Centre socioculturel Louis Braille. Coupez-la (« Ctrl + X ») depuis le texte, puis « Insertion » > « Pied de page » > « Vide » et collez-la, centrée et en gris. Supprimez les autres copies de l'adresse dans le texte.",
+        "Tableau : sous « FICHE DE PARTICIPATION », sélectionnez les lignes de la fiche, puis « Insertion » > « Tableau » > « Convertir le texte en tableau » en 2 colonnes, comme sur l'image (STRUCTURE / POUR LES ÉQUIPES).",
+        "Pages : placez le curseur devant « DEROULEMENT ET REGLEMENT », puis « Insertion » > « Saut de page ». Faites de même devant « Les essais libres ».",
+        "Styles de titres : appliquez « Accueil » > « Styles » > « Titre 1 » aux titres numérotés (« 1 DATE ET HEURES » à « 7 - CARACTERISTIQUES… ») et « Titre 2 » aux sous-titres (« Les essais libres », « Les épreuves »).",
+        "Puces : sélectionnez les listes, puis « Accueil » > « Puces » (flèche) et choisissez la puce ❖. Pour une sous-liste, appuyez sur « Tab » en début de ligne.",
+        "Vérification : vérifiez que le document fait 3 pages et comparez-le avec les images de résultat, puis enregistrez."
       ],
       "scrape": {
         "ok": true,
@@ -10651,8 +10665,14 @@
           "data/assets/word/complets-31-niveau-3-intermediaire/word-ex-008-scrape-resultat-3.jpg"
         ]
       },
-      "preamble": "La banderole est à réaliser avec les outils dessins de Word, la caisse à roulette est à télécharger ci-dessous et à placer sous la banderole.",
-      "criteria": [],
+      "preamble": "",
+      "criteria": [
+        "Dessiner une forme et y ajouter du texte.",
+        "Convertir un texte en tableau.",
+        "Insérer des sauts de page.",
+        "Appliquer des styles de titres.",
+        "Créer une liste à puces à plusieurs niveaux et un pied de page."
+      ],
       "originalConsignes": [],
       "originalInstructions": [
         "les sauts de pages.",
@@ -10663,7 +10683,9 @@
         "Ce document est à mettre en place sur 3 pages.",
         "Mettre en place les sauts de pages, le pied de page, les listes à puces, l'utilisation des styles pour les catégories du règlement avec la définition de deux niveaux...",
         "La banderole est à réaliser avec les outils dessins de Word, la caisse à roulette est à télécharger ci-dessous et à placer sous la banderole."
-      ]
+      ],
+      "downloadUrl": "data/assets/word/complets-31-niveau-3-intermediaire/word-ex-008-annexe-1.zip",
+      "downloadLabel": "Télécharger l'image et la police"
     },
     {
       "id": "ex-205",
