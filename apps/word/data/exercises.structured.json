@@ -8637,20 +8637,30 @@
       "workFileUrl": "data/assets/word/avance-27-champs-et-formulaire/word-ex-003.docx",
       "imageEnonce": null,
       "imageResultat": "data/assets/word/avance-27-champs-et-formulaire/word-ex-003-image-enonce.webp",
-      "description": "Vous réalisez le questionnaire suivant avec l'outil d'insertion des contrôles de l'onglet développeur, vous utilisez les bons contrôles:",
-      "consignes": [],
+      "description": "Transformez un questionnaire sur le massif du Caroux en formulaire Word, avec les contrôles de l'onglet « Développeur » : sélecteur de date, cases à cocher et champs de texte.",
+      "consignes": [
+        "Fichiers de travail : téléchargez le questionnaire et la photo, puis ouvrez le questionnaire dans Word. Chaque indication entre parenthèses désigne le contrôle à mettre à sa place.",
+        "Onglet Développeur : s'il n'est pas affiché, « Fichier » > « Options » > « Personnaliser le ruban », cochez « Développeur » dans la liste de droite, puis « OK ».",
+        "Date : sélectionnez « (sélecteur de date) », puis « Développeur » > « Contrôles » > « Contrôle du contenu sélecteur de date ». Dans « Propriétés », choisissez le format « jeudi 22 juin 2023 ».",
+        "Photo : « Insertion » > « Images » > « Cet appareil », choisissez la photo du cairn. « Habillage du texte » > « Carré », puis placez-la à gauche des trois sommets.",
+        "Cases à cocher : remplacez chaque « (case à cocher) » par « Développeur » > « Contrôles » > « Contrôle du contenu case à cocher ». Effacez aussi la parenthèse de la question (« case à cocher avec un smiley… »).",
+        "Coche en smiley : cliquez sur une case, puis « Propriétés » > « Symbole Activé » > « Modifier ». Police « Wingdings », caractère 74 (☺), puis « OK ». Faites de même pour les deux autres cases.",
+        "Gorges et portail : sous ces deux questions, remplacez « (champ texte simple) » par « Développeur » > « Contrôles » > « Contrôle du contenu de texte brut ».",
+        "Activités sportives : sous la dernière question, insérez aussi un contrôle de texte brut. Dans « Propriétés », cochez « Autoriser les retours chariot (plusieurs paragraphes) ».",
+        "Protection : « Développeur » > « Restreindre la modification ». Cochez « Autoriser uniquement ce type de modifications », choisissez « Remplissage de formulaires », puis « Oui, activer la protection ».",
+        "Test : remplissez le formulaire comme sur le résultat attendu (date, Mont Caroux, Gorges du Cazalou, Portail de la Ramandure, activités), puis enregistrez."
+      ],
       "instructions": [
-        "Vous réalisez le questionnaire suivant avec l'outil d'insertion des contrôles de l'onglet développeur, vous utilisez les bons contrôles : .",
-        "Date du questionnaire (sélecteur de date).",
-        "Le sommet de l’Espinouse (case à cocher).",
-        "Le sommet du Mont Caroux (case à cocher).",
-        "Le sommet du Mont Marcou (case à cocher).",
-        "Quel est le nom des Gorges qui ne se trouvent PAS dans le Massif du Caroux : .",
-        "(champ texte simple).",
-        "Quel portail n’existe pas dans le massif du Caroux Espinouse.",
-        "Décrivez en quelques lignes les activités sportives que vous avez eues l’occasion de pratiquer dans le massif du Caroux.",
-        "Résultat attendu : .",
-        "Solution."
+        "Fichiers de travail : téléchargez le questionnaire et la photo, puis ouvrez le questionnaire dans Word. Chaque indication entre parenthèses désigne le contrôle à mettre à sa place.",
+        "Onglet Développeur : s'il n'est pas affiché, « Fichier » > « Options » > « Personnaliser le ruban », cochez « Développeur » dans la liste de droite, puis « OK ».",
+        "Date : sélectionnez « (sélecteur de date) », puis « Développeur » > « Contrôles » > « Contrôle du contenu sélecteur de date ». Dans « Propriétés », choisissez le format « jeudi 22 juin 2023 ».",
+        "Photo : « Insertion » > « Images » > « Cet appareil », choisissez la photo du cairn. « Habillage du texte » > « Carré », puis placez-la à gauche des trois sommets.",
+        "Cases à cocher : remplacez chaque « (case à cocher) » par « Développeur » > « Contrôles » > « Contrôle du contenu case à cocher ». Effacez aussi la parenthèse de la question (« case à cocher avec un smiley… »).",
+        "Coche en smiley : cliquez sur une case, puis « Propriétés » > « Symbole Activé » > « Modifier ». Police « Wingdings », caractère 74 (☺), puis « OK ». Faites de même pour les deux autres cases.",
+        "Gorges et portail : sous ces deux questions, remplacez « (champ texte simple) » par « Développeur » > « Contrôles » > « Contrôle du contenu de texte brut ».",
+        "Activités sportives : sous la dernière question, insérez aussi un contrôle de texte brut. Dans « Propriétés », cochez « Autoriser les retours chariot (plusieurs paragraphes) ».",
+        "Protection : « Développeur » > « Restreindre la modification ». Cochez « Autoriser uniquement ce type de modifications », choisissez « Remplissage de formulaires », puis « Oui, activer la protection ».",
+        "Test : remplissez le formulaire comme sur le résultat attendu (date, Mont Caroux, Gorges du Cazalou, Portail de la Ramandure, activités), puis enregistrez."
       ],
       "scrape": {
         "ok": true,
@@ -8663,8 +8673,12 @@
           "data/assets/word/avance-27-champs-et-formulaire/word-ex-003-image-enonce.webp"
         ]
       },
-      "preamble": "La photo ci-contre représente (Cochez la bonne réponse) (case à cocher avec un smiley sourire pour symboliser la coche (voir ci-dessous le résultat).",
-      "criteria": [],
+      "preamble": "",
+      "criteria": [
+        "Choisir le contrôle de contenu adapté à chaque réponse attendue.",
+        "Personnaliser un contrôle (format de date, symbole de case à cocher, plusieurs paragraphes).",
+        "Protéger un document pour n'autoriser que le remplissage du formulaire."
+      ],
       "originalConsignes": [],
       "originalInstructions": [
         "Vous réalisez le questionnaire suivant avec l'outil d'insertion des contrôles de l'onglet développeur, vous utilisez les bons contrôles : .",
@@ -8679,7 +8693,9 @@
         "Décrivez en quelques lignes les activités sportives que vous avez eues l’occasion de pratiquer dans le massif du Caroux.",
         "Résultat attendu : .",
         "Solution."
-      ]
+      ],
+      "downloadUrl": "data/assets/word/avance-27-champs-et-formulaire/word-ex-003-annexe-1.jpg",
+      "downloadLabel": "Télécharger la photo"
     },
     {
       "id": "ex-169",
