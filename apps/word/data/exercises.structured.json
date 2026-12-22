@@ -11114,13 +11114,28 @@
       "workFileUrl": "data/assets/word/complets-32-niveau-4-expert/word-ex-003.docx",
       "imageEnonce": "data/assets/word/complets-32-niveau-4-expert/word-ex-003-image-enonce.jpg",
       "imageResultat": "data/assets/word/complets-32-niveau-4-expert/word-ex-003-image-enonce.jpg",
-      "description": "Réalisez une gazette en colonnes avec sauts de section et images.",
-      "consignes": [],
+      "description": "Réalisez une gazette en colonnes avec des sauts de section continus, un tableau d'images et des titres de rubriques avec points de suite.",
+      "consignes": [
+        "Fichiers : téléchargez le fichier de travail et les images (bouton « Télécharger les images »), décompressez le ZIP, puis ouvrez le fichier dans Word.",
+        "Sauts de section : placez le curseur au début de chaque zone (2, 3 et 4), puis « Mise en page » > « Sauts de page » > « Continu ». Chaque zone pourra ainsi avoir son propre nombre de colonnes.",
+        "Zone 1, titre : mettez le titre en Bahnschrift Condensed avec une trame de fond sur le paragraphe (« Accueil » > « Bordures » > « Bordure et trame » > « Trame » > « Appliquer à : Paragraphe »).",
+        "Zone 1, colonnes : cliquez dans le texte d'introduction, puis « Mise en page » > « Colonnes » > « Deux ». Justifiez le texte en Calibri 11.",
+        "Zone 2, tableau : « Insertion » > « Tableau », 4 colonnes × 2 lignes. Placez les photos et leurs légendes comme sur l'image, et retirez les bordures si besoin.",
+        "Zones 3 et 4, colonnes : cliquez dans chaque zone, puis « Mise en page » > « Colonnes » > « Trois ». Justifiez le texte en Calibri 11.",
+        "Titres de rubriques : VIDEO, EVENEMENT, RANDONNEES, CONTACT… sont suivis d'une tabulation. Mettez-les en Bahnschrift Condensed avec une trame de fond. Placez un taquet à droite avec des points de suite en tirets : « Paragraphe » > « Tabulations » > position, alignement « Droite », points de suite « 3 ».",
+        "Images : insérez les images de chaque rubrique (habillage « Aligné sur le texte ») et les logos des réseaux sociaux dans « SUIVEZ-NOUS ». Pour forcer le passage à la colonne suivante : « Mise en page » > « Sauts de page » > « Colonne ».",
+        "Vérification : comparez votre gazette avec l'image de résultat, puis enregistrez."
+      ],
       "instructions": [
-        "La mise en colonne.",
-        "Les sauts de sections.",
-        "L'insertion d'images.",
-        "L'insertion de tableau."
+        "Fichiers : téléchargez le fichier de travail et les images (bouton « Télécharger les images »), décompressez le ZIP, puis ouvrez le fichier dans Word.",
+        "Sauts de section : placez le curseur au début de chaque zone (2, 3 et 4), puis « Mise en page » > « Sauts de page » > « Continu ». Chaque zone pourra ainsi avoir son propre nombre de colonnes.",
+        "Zone 1, titre : mettez le titre en Bahnschrift Condensed avec une trame de fond sur le paragraphe (« Accueil » > « Bordures » > « Bordure et trame » > « Trame » > « Appliquer à : Paragraphe »).",
+        "Zone 1, colonnes : cliquez dans le texte d'introduction, puis « Mise en page » > « Colonnes » > « Deux ». Justifiez le texte en Calibri 11.",
+        "Zone 2, tableau : « Insertion » > « Tableau », 4 colonnes × 2 lignes. Placez les photos et leurs légendes comme sur l'image, et retirez les bordures si besoin.",
+        "Zones 3 et 4, colonnes : cliquez dans chaque zone, puis « Mise en page » > « Colonnes » > « Trois ». Justifiez le texte en Calibri 11.",
+        "Titres de rubriques : VIDEO, EVENEMENT, RANDONNEES, CONTACT… sont suivis d'une tabulation. Mettez-les en Bahnschrift Condensed avec une trame de fond. Placez un taquet à droite avec des points de suite en tirets : « Paragraphe » > « Tabulations » > position, alignement « Droite », points de suite « 3 ».",
+        "Images : insérez les images de chaque rubrique (habillage « Aligné sur le texte ») et les logos des réseaux sociaux dans « SUIVEZ-NOUS ». Pour forcer le passage à la colonne suivante : « Mise en page » > « Sauts de page » > « Colonne ».",
+        "Vérification : comparez votre gazette avec l'image de résultat, puis enregistrez."
       ],
       "scrape": {
         "ok": true,
@@ -11133,15 +11148,23 @@
           "data/assets/word/complets-32-niveau-4-expert/word-ex-003-image-enonce.jpg"
         ]
       },
-      "preamble": "",
-      "criteria": [],
+      "preamble": "Les numéros 1 à 4 de l'image de résultat correspondent aux zones décrites dans les étapes. Texte justifié en Calibri 11 dans toutes les zones.",
+      "criteria": [
+        "Insérer des sauts de section continus.",
+        "Mettre du texte en 2 ou 3 colonnes.",
+        "Appliquer une trame de fond à un paragraphe.",
+        "Poser une tabulation avec points de suite.",
+        "Insérer un tableau et des images."
+      ],
       "originalConsignes": [],
       "originalInstructions": [
         "La mise en colonne.",
         "Les sauts de sections.",
         "L'insertion d'images.",
         "L'insertion de tableau."
-      ]
+      ],
+      "downloadUrl": "data/assets/word/complets-32-niveau-4-expert/word-ex-003-annexe-1.zip",
+      "downloadLabel": "Télécharger les images"
     },
     {
       "id": "ex-214",
