@@ -8398,7 +8398,7 @@
       "workFileUrl": null,
       "imageEnonce": null,
       "imageResultat": "data/assets/word/avance-26-lier-le-document/word-ex-001-image-enonce.jpg",
-      "description": "Collez un tableau Excel dans Word comme objet Excel, puis modifiez-le directement depuis Word par un double-clic.",
+      "description": "Collez un tableau Excel dans Word comme objet Excel, puis modifiez-le directement depuis Word par un double-clic. Le tableau collé est une copie : il ne change plus si vous modifiez le fichier Excel. Pour garder le lien, voir l'exercice suivant.",
       "consignes": [
         "Tableau Excel : téléchargez le tableau Excel et ouvrez-le. Il contient le classement d'une course (rang, nom, prénom, catégorie).",
         "Copier : sélectionnez A3:E29 (des titres « Clas. scratch » jusqu'à la ligne 29), puis « Ctrl + C ».",
