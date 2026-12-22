@@ -11062,17 +11062,18 @@
       "downloadUrl": null,
       "downloadLabel": "",
       "imageEnonce": "data/assets/excel/avance-08-nommer-une-cellule/excel-ex-008-scrape-extra-1.gif",
-      "imageResultat": "data/assets/excel/avance-08-nommer-une-cellule/excel-ex-008-image-enonce.gif",
+      "imageResultat": "data/assets/excel/avance-08-nommer-une-cellule/excel-ex-008-image-resultat.png",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Nommez des cellules et complétez le tableau avec des formules qui les utilisent.",
+      "description": "Nommez le taux de TVA, les prix hors taxe et les montants de TVA, puis calculez la TVA et le prix TTC avec des formules qui utilisent ces noms.",
       "preamble": "",
       "instructions": [
-        "Vous téléchargez votre fichier de travail ci-contre.",
-        "Nommer les cellules et complétez ce tableau avec des formules comportant ces zones nommées.",
-        "B2: Montant_TVA.",
-        "B2:B15 : Prix_HT.",
-        "C5:C15 : Montant_TVA."
+        "Fichier de travail : téléchargez le fichier de travail et ouvrez-le dans Excel. Le taux de TVA est en B3 et les prix hors taxe de 11 produits en B6:B16.",
+        "Noms existants : « Formules » > « Gestionnaire de noms ». Le fichier contient déjà des noms en erreur (#REF!) : sélectionnez-les tous, cliquez sur « Supprimer », puis « Fermer ».",
+        "Nommer les cellules : cliquez en B3, tapez Taux_tva dans la « Zone Nom » (à gauche de la barre de formule) et appuyez sur Entrée. De même : B6:B16 → Prix_HT, puis C6:C16 → Montant_TVA.",
+        "Montant de la TVA : en C6, tapez =Prix_HT*Taux_tva. Excel 365 remplit C6:C16 d'un coup ; avec une version plus ancienne, recopiez la formule jusqu'en C16.",
+        "Prix TTC : en D6, tapez =Prix_HT+Montant_TVA, puis recopiez jusqu'en D16 si Excel ne l'a pas fait.",
+        "Vérification : « Formules » > « Gestionnaire de noms » affiche les 3 noms et leur plage. Le canapé coûte 956,80 € TTC. Comparez avec l'image de résultat."
       ],
       "levelLabel": "🟡 Intermédiaire ⭐⭐",
       "scrape": {
@@ -11087,19 +11088,24 @@
           "data/assets/excel/avance-08-nommer-une-cellule/excel-ex-008-scrape-extra-1.gif"
         ],
         "resultImages": [
-          "data/assets/excel/avance-08-nommer-une-cellule/excel-ex-008-image-enonce.gif"
+          "data/assets/excel/avance-08-nommer-une-cellule/excel-ex-008-image-resultat.png"
         ]
       },
       "section": "avance",
       "moduleSlug": "nommer-une-cellule",
       "consignes": [
-        "Vous téléchargez votre fichier de travail ci-contre.",
-        "Nommer les cellules et complétez ce tableau avec des formules comportant ces zones nommées.",
-        "B2: Montant_TVA.",
-        "B2:B15 : Prix_HT.",
-        "C5:C15 : Montant_TVA."
+        "Fichier de travail : téléchargez le fichier de travail et ouvrez-le dans Excel. Le taux de TVA est en B3 et les prix hors taxe de 11 produits en B6:B16.",
+        "Noms existants : « Formules » > « Gestionnaire de noms ». Le fichier contient déjà des noms en erreur (#REF!) : sélectionnez-les tous, cliquez sur « Supprimer », puis « Fermer ».",
+        "Nommer les cellules : cliquez en B3, tapez Taux_tva dans la « Zone Nom » (à gauche de la barre de formule) et appuyez sur Entrée. De même : B6:B16 → Prix_HT, puis C6:C16 → Montant_TVA.",
+        "Montant de la TVA : en C6, tapez =Prix_HT*Taux_tva. Excel 365 remplit C6:C16 d'un coup ; avec une version plus ancienne, recopiez la formule jusqu'en C16.",
+        "Prix TTC : en D6, tapez =Prix_HT+Montant_TVA, puis recopiez jusqu'en D16 si Excel ne l'a pas fait.",
+        "Vérification : « Formules » > « Gestionnaire de noms » affiche les 3 noms et leur plage. Le canapé coûte 956,80 € TTC. Comparez avec l'image de résultat."
       ],
-      "criteria": [],
+      "criteria": [
+        "Nommer une cellule et une plage avec la Zone Nom.",
+        "Supprimer des noms en erreur dans le Gestionnaire de noms.",
+        "Écrire des formules avec des noms plutôt qu'avec des références."
+      ],
       "originalConsignes": [
         "Vous téléchargez votre fichier de travail ci-contre.",
         "Consignes :.",
