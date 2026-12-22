@@ -2312,7 +2312,6 @@
         "Vous téléchargez votre fichier de travail ci-contre.",
         "Étape 1 : Ouvrez côte à côte une fenêtre du classeur et une page web sur cette URL https://www.intermarche.com/.",
         "Étape 2 : Vous cliquez sur le menu insertion --> Capture --> Capture d'écran.",
-        "Étape 3 :.",
         "vous vous rendez rapidement sur la page Intermarché.",
         "vous attendez quelques secondes quand l'écran devient opaque.",
         "vous sélectionnez une partie de la page web.",
@@ -2340,7 +2339,6 @@
         "Vous téléchargez votre fichier de travail ci-contre.",
         "Étape 1 : Ouvrez côte à côte une fenêtre du classeur et une page web sur cette URL https://www.intermarche.com/.",
         "Étape 2 : Vous cliquez sur le menu insertion --> Capture --> Capture d'écran.",
-        "Étape 3 :.",
         "vous vous rendez rapidement sur la page Intermarché.",
         "vous attendez quelques secondes quand l'écran devient opaque.",
         "vous sélectionnez une partie de la page web.",
@@ -3552,12 +3550,10 @@
       "description": "Additionnez des données dont le tableau de réponse est orienté autrement, en vous aidant du collage spécial « Transposer ».",
       "preamble": "",
       "instructions": [
-        "T élécharger votre fichier de travail ici.",
+        "Téléchargez votre fichier de travail.",
         "Vous devez effectuer les additions ou les SOMME dans les cellules vertes B31-D38. (ne pas toucher au tableau de référence).",
         "Solution 1 : vous faites tout à la main, mais du fait du décalage du tableau et de l'orientation du tableau de réponse, ça va être long.",
-        "Solution 2 : vous créez un tableau de résultat temporaire et vous effectuez un copier-coller --> collage spécial--> Transposer (voir le résultat attendu).",
-        "Résultat attendu :.",
-        "Solution."
+        "Solution 2 : vous créez un tableau de résultat temporaire et vous effectuez un copier-coller --> collage spécial--> Transposer (voir le résultat attendu)."
       ],
       "levelLabel": "🟠 Avancé ⭐⭐⭐",
       "scrape": {
@@ -3578,12 +3574,10 @@
       "section": "bases",
       "moduleSlug": "faire-une-addition",
       "consignes": [
-        "T élécharger votre fichier de travail ici.",
+        "Téléchargez votre fichier de travail.",
         "Vous devez effectuer les additions ou les SOMME dans les cellules vertes B31-D38. (ne pas toucher au tableau de référence).",
         "Solution 1 : vous faites tout à la main, mais du fait du décalage du tableau et de l'orientation du tableau de réponse, ça va être long.",
-        "Solution 2 : vous créez un tableau de résultat temporaire et vous effectuez un copier-coller --> collage spécial--> Transposer (voir le résultat attendu).",
-        "Résultat attendu :.",
-        "Solution."
+        "Solution 2 : vous créez un tableau de résultat temporaire et vous effectuez un copier-coller --> collage spécial--> Transposer (voir le résultat attendu)."
       ],
       "criteria": [],
       "originalConsignes": [
@@ -3624,8 +3618,8 @@
       "description": "Complétez le budget prévisionnel d'une association avec des additions et des multiplications.",
       "preamble": "",
       "instructions": [
-        "T élécharger votre fichier de travail ici.",
-        "L'association des 12 vents finalise son tableau budget prévisionnel, vous remplissez les cellules bleues :.",
+        "Téléchargez votre fichier de travail.",
+        "L'association des 12 vents finalise son tableau budget prévisionnel, vous remplissez les cellules bleues :",
         "D8 : Addition.",
         "D13 : Addition.",
         "D15 : Addition.",
@@ -3652,8 +3646,8 @@
       "section": "bases",
       "moduleSlug": "faire-une-addition",
       "consignes": [
-        "T élécharger votre fichier de travail ici.",
-        "L'association des 12 vents finalise son tableau budget prévisionnel, vous remplissez les cellules bleues :.",
+        "Téléchargez votre fichier de travail.",
+        "L'association des 12 vents finalise son tableau budget prévisionnel, vous remplissez les cellules bleues :",
         "D8 : Addition.",
         "D13 : Addition.",
         "D15 : Addition.",
@@ -3710,7 +3704,7 @@
       "description": "Calculez les totaux de 3 régions par trimestre et sur l'année avec la somme automatique.",
       "preamble": "",
       "instructions": [
-        "T élécharger votre fichier de travail ici.",
+        "Téléchargez votre fichier de travail.",
         "Insérez les totaux pour les 3 régions.",
         "pour les 4 trimestres et pour toute l'année à l'aide de la somme automatique.",
         "Pour aller plus vite.",
@@ -3735,7 +3729,7 @@
       "section": "bases",
       "moduleSlug": "faire-une-addition",
       "consignes": [
-        "T élécharger votre fichier de travail ici.",
+        "Téléchargez votre fichier de travail.",
         "Insérez les totaux pour les 3 régions.",
         "pour les 4 trimestres et pour toute l'année à l'aide de la somme automatique.",
         "Pour aller plus vite.",
@@ -4392,7 +4386,6 @@
       "description": "Calculez la valeur du stock de chaque type de fleur en multipliant la quantité par le prix.",
       "preamble": "",
       "instructions": [
-        "Consignes :.",
         "Dans la colonne valeur, vous calculez le prix du stock par type fleur."
       ],
       "levelLabel": "🟢 Débutant ⭐",
@@ -4412,7 +4405,6 @@
       "section": "bases",
       "moduleSlug": "faire-une-multiplication",
       "consignes": [
-        "Consignes :.",
         "Dans la colonne valeur, vous calculez le prix du stock par type fleur."
       ],
       "criteria": [],
@@ -4446,7 +4438,6 @@
       "description": "Calculez des intérêts composés à partir d'un investissement initial et d'un taux d'intérêt.",
       "preamble": "",
       "instructions": [
-        "Consignes :.",
         "Calculez les intérêts composés par l'investissement initial et le taux d'intérêt."
       ],
       "levelLabel": "🟡 Intermédiaire ⭐⭐",
@@ -4466,7 +4457,6 @@
       "section": "bases",
       "moduleSlug": "faire-une-multiplication",
       "consignes": [
-        "Consignes :.",
         "Calculez les intérêts composés par l'investissement initial et le taux d'intérêt."
       ],
       "criteria": [],
@@ -4500,7 +4490,6 @@
       "description": "Calculez le chiffre d'affaires de chaque formule en multipliant le nombre de ventes par le prix.",
       "preamble": "",
       "instructions": [
-        "Consignes :.",
         "Les cellules C12-F13 sont à calculer en faisant le produit du nombre de formules vendues et du prix de chaque formule."
       ],
       "levelLabel": "🟡 Intermédiaire ⭐⭐",
@@ -4520,7 +4509,6 @@
       "section": "bases",
       "moduleSlug": "faire-une-multiplication",
       "consignes": [
-        "Consignes :.",
         "Les cellules C12-F13 sont à calculer en faisant le produit du nombre de formules vendues et du prix de chaque formule."
       ],
       "criteria": [],
@@ -5037,10 +5025,10 @@
         "Concevoir un tableau par représentant permettant de connaître, pour chaque mois, le détail du salaire brut de chacun. (fixe + commission + prime).",
         "L’entreprise ALEOU rémunère ses représentants en leur attribuant un salaire fixe et une prime basée sur le chiffre d’affaires.",
         "En outre, chaque mois, elle partage entre eux une commission. Cette commission est partagée proportionnellement au chiffre d’affaires mensuel réalisé par chacun d’eux.",
-        "Les salaires fixes sont les suivants :.",
+        "Les salaires fixes sont les suivants :",
         "Guillon : 1 000€ - Jornet : 860€ - Blanc : 950€.",
         "La prime sur le chiffre d’affaires s’élève à 2%, la commission à partager chaque mois est de 2000 €.",
-        "Chiffres d'affaires :."
+        "Chiffres d'affaires :"
       ],
       "levelLabel": "🟠 Avancé ⭐⭐⭐",
       "scrape": {
@@ -5062,10 +5050,10 @@
         "Concevoir un tableau par représentant permettant de connaître, pour chaque mois, le détail du salaire brut de chacun. (fixe + commission + prime).",
         "L’entreprise ALEOU rémunère ses représentants en leur attribuant un salaire fixe et une prime basée sur le chiffre d’affaires.",
         "En outre, chaque mois, elle partage entre eux une commission. Cette commission est partagée proportionnellement au chiffre d’affaires mensuel réalisé par chacun d’eux.",
-        "Les salaires fixes sont les suivants :.",
+        "Les salaires fixes sont les suivants :",
         "Guillon : 1 000€ - Jornet : 860€ - Blanc : 950€.",
         "La prime sur le chiffre d’affaires s’élève à 2%, la commission à partager chaque mois est de 2000 €.",
-        "Chiffres d'affaires :."
+        "Chiffres d'affaires :"
       ],
       "criteria": [],
       "originalConsignes": [
@@ -5288,9 +5276,7 @@
         "T éléchargez votre fichier de travail ci-contre.",
         "Vous calculez sur la ligne 4 le pourcentage de chaque aliment nécessaire à chaque catégorie d'animaux par rapport au TOTAL.",
         "Pensez à utiliser la poignée de recopie et le blocage de cellule.",
-        "Après avoir calculé la cellule H3 vous trouvez l'opération et le format de cellule qui fera apparaître le pourcentage de chaque aliment.",
-        "Résultat attendu:.",
-        "Solution."
+        "Après avoir calculé la cellule H3 vous trouvez l'opération et le format de cellule qui fera apparaître le pourcentage de chaque aliment."
       ],
       "levelLabel": "🟢 Débutant ⭐",
       "scrape": {
@@ -5314,9 +5300,7 @@
         "T éléchargez votre fichier de travail ci-contre.",
         "Vous calculez sur la ligne 4 le pourcentage de chaque aliment nécessaire à chaque catégorie d'animaux par rapport au TOTAL.",
         "Pensez à utiliser la poignée de recopie et le blocage de cellule.",
-        "Après avoir calculé la cellule H3 vous trouvez l'opération et le format de cellule qui fera apparaître le pourcentage de chaque aliment.",
-        "Résultat attendu:.",
-        "Solution."
+        "Après avoir calculé la cellule H3 vous trouvez l'opération et le format de cellule qui fera apparaître le pourcentage de chaque aliment."
       ],
       "criteria": [],
       "originalConsignes": [
@@ -6446,7 +6430,6 @@
       "description": "Représentez la pyramide des âges de la France en 2019 avec un graphique.",
       "preamble": "",
       "instructions": [
-        "Pyramide des âges :.",
         "L'objectif est de représenter la pyramide des âges de la France en 2019.",
         "La procédure est détaillée ci-dessous soit via quelques indices si vous êtes à l'aise avec les graphiques.",
         "soit via une vidéo si vous l'êtes moins."
@@ -6474,7 +6457,6 @@
       "section": "bases",
       "moduleSlug": "graphiques",
       "consignes": [
-        "Pyramide des âges :.",
         "L'objectif est de représenter la pyramide des âges de la France en 2019.",
         "La procédure est détaillée ci-dessous soit via quelques indices si vous êtes à l'aise avec les graphiques.",
         "soit via une vidéo si vous l'êtes moins."
@@ -6869,9 +6851,7 @@
         "Vous téléchargez le fichier de travail ici.",
         "Vous insérez un en-tête \"Mon impression est vraiment bonne\" et un pied de page avec la date et l'heure courante.",
         "Les tableaux tiennent sur une page.",
-        "PS : Pour tester votre travail, vous utilisez l'option \"microsoft print to PDF\".",
-        "Résultat attendu :.",
-        "Solution."
+        "PS : Pour tester votre travail, vous utilisez l'option \"microsoft print to PDF\"."
       ],
       "levelLabel": "🟡 Intermédiaire ⭐⭐",
       "scrape": {
@@ -6891,9 +6871,7 @@
         "Vous téléchargez le fichier de travail ici.",
         "Vous insérez un en-tête \"Mon impression est vraiment bonne\" et un pied de page avec la date et l'heure courante.",
         "Les tableaux tiennent sur une page.",
-        "PS : Pour tester votre travail, vous utilisez l'option \"microsoft print to PDF\".",
-        "Résultat attendu :.",
-        "Solution."
+        "PS : Pour tester votre travail, vous utilisez l'option \"microsoft print to PDF\"."
       ],
       "criteria": [],
       "originalConsignes": [
@@ -7046,11 +7024,8 @@
       "description": "Retrouvez les valeurs attendues uniquement en modifiant le format des cellules.",
       "preamble": "",
       "instructions": [
-        "Consignes :.",
         "Après avoir ouvert un classeur Excel reproduire le tableau ci-dessous ou télécharger le fichier de travail ci-contre.",
-        "Retrouvez les valeurs attendues uniquement en modifiant le format de cellule.",
-        "Résultat attendu :.",
-        "Solution."
+        "Retrouvez les valeurs attendues uniquement en modifiant le format de cellule."
       ],
       "levelLabel": "🟢 Débutant ⭐",
       "scrape": {
@@ -7071,11 +7046,8 @@
       "section": "avance",
       "moduleSlug": "format-de-cellule",
       "consignes": [
-        "Consignes :.",
         "Après avoir ouvert un classeur Excel reproduire le tableau ci-dessous ou télécharger le fichier de travail ci-contre.",
-        "Retrouvez les valeurs attendues uniquement en modifiant le format de cellule.",
-        "Résultat attendu :.",
-        "Solution."
+        "Retrouvez les valeurs attendues uniquement en modifiant le format de cellule."
       ],
       "criteria": [],
       "originalConsignes": [
@@ -8066,9 +8038,7 @@
         "RAPPEL : le volume s'obtient en multipliant la hauteur par la largeur, par la longueur.",
         "L'épaisseur sera déterminée par une liste de choix créée par vos soins.",
         "La largeur et la hauteur ne sont pas dans le fichier de travail (à faire).",
-        "L'expression en M³ s'obtient avec un format personnalisé et la table des caractères de Windows.",
-        "Résultat attendu :.",
-        "Solution."
+        "L'expression en M³ s'obtient avec un format personnalisé et la table des caractères de Windows."
       ],
       "levelLabel": "🟠 Avancé ⭐⭐⭐",
       "scrape": {
@@ -8096,9 +8066,7 @@
         "RAPPEL : le volume s'obtient en multipliant la hauteur par la largeur, par la longueur.",
         "L'épaisseur sera déterminée par une liste de choix créée par vos soins.",
         "La largeur et la hauteur ne sont pas dans le fichier de travail (à faire).",
-        "L'expression en M³ s'obtient avec un format personnalisé et la table des caractères de Windows.",
-        "Résultat attendu :.",
-        "Solution."
+        "L'expression en M³ s'obtient avec un format personnalisé et la table des caractères de Windows."
       ],
       "criteria": [],
       "originalConsignes": [
@@ -8152,8 +8120,7 @@
         "Feuille 3 : Classez les concurrents pas années de naissance, les gens qui habitent dans le département 31.",
         "Feuille 4 : Filtrez la catégorie V1.",
         "Feuille 5 : Filtrez les femmes de la catégorie V1.",
-        "Feuille 6 : Faire un classement au temps de la catégorie S pour les hommes.",
-        "Résultat attendu :."
+        "Feuille 6 : Faire un classement au temps de la catégorie S pour les hommes."
       ],
       "levelLabel": "🟢 Débutant ⭐",
       "scrape": {
@@ -8183,8 +8150,7 @@
         "Feuille 3 : Classez les concurrents pas années de naissance, les gens qui habitent dans le département 31.",
         "Feuille 4 : Filtrez la catégorie V1.",
         "Feuille 5 : Filtrez les femmes de la catégorie V1.",
-        "Feuille 6 : Faire un classement au temps de la catégorie S pour les hommes.",
-        "Résultat attendu :."
+        "Feuille 6 : Faire un classement au temps de la catégorie S pour les hommes."
       ],
       "criteria": [],
       "originalConsignes": [
@@ -8233,7 +8199,6 @@
       "description": "Triez une liste sur un ou plusieurs niveaux et filtrez les sociétés.",
       "preamble": "",
       "instructions": [
-        "Consignes :.",
         "Feuille 1 : Trier dans l'ordre alphabétique des régions.",
         "Feuille 2 : Trier dans l'ordre alphabétique des noms de société.",
         "Feuille 3 : Faire un tri plusieurs niveaux.",
@@ -8260,7 +8225,6 @@
       "section": "avance",
       "moduleSlug": "trier-et-filtrer",
       "consignes": [
-        "Consignes :.",
         "Feuille 1 : Trier dans l'ordre alphabétique des régions.",
         "Feuille 2 : Trier dans l'ordre alphabétique des noms de société.",
         "Feuille 3 : Faire un tri plusieurs niveaux.",
@@ -8311,7 +8275,6 @@
       "description": "Filtrez des chiffres d'affaires et mettez-les en valeur avec une mise en forme conditionnelle.",
       "preamble": "",
       "instructions": [
-        "Consignes :.",
         "Feuille 1 : Filtrez les CA de plus de 10 000 €.",
         "Feuille 2 : Filtrez les CA au-dessus de la moyenne des CA et par ville.",
         "Feuille 3 : Insérez une mise en forme conditionnelle qui va mettre un fond en couleur (au choix), au CA de plus de 10.000 €, Triez sur cette couleur et du plus grand au plus petit CA.",
@@ -8335,7 +8298,6 @@
       "section": "avance",
       "moduleSlug": "trier-et-filtrer",
       "consignes": [
-        "Consignes :.",
         "Feuille 1 : Filtrez les CA de plus de 10 000 €.",
         "Feuille 2 : Filtrez les CA au-dessus de la moyenne des CA et par ville.",
         "Feuille 3 : Insérez une mise en forme conditionnelle qui va mettre un fond en couleur (au choix), au CA de plus de 10.000 €, Triez sur cette couleur et du plus grand au plus petit CA.",
@@ -8435,13 +8397,10 @@
       "description": "Filtrez une liste de plantes selon 3 critères différents, sur 3 copies de la feuille.",
       "preamble": "",
       "instructions": [
-        "Consignes :.",
         "Vous dupliquez trois fois cette feuille.",
         "Feuille 1 : Vous filtrez les familles de plantes surlignées bleues.",
         "Feuille 2 : Vous filtrez les CYTISES (deux sortes).",
-        "Feuille 3 : Vous filtrez les plantes des numéros de 26 à 36.",
-        "Résultat attendu :.",
-        "Solution."
+        "Feuille 3 : Vous filtrez les plantes des numéros de 26 à 36."
       ],
       "levelLabel": "🟡 Intermédiaire ⭐⭐",
       "scrape": {
@@ -8466,13 +8425,10 @@
       "section": "avance",
       "moduleSlug": "trier-et-filtrer",
       "consignes": [
-        "Consignes :.",
         "Vous dupliquez trois fois cette feuille.",
         "Feuille 1 : Vous filtrez les familles de plantes surlignées bleues.",
         "Feuille 2 : Vous filtrez les CYTISES (deux sortes).",
-        "Feuille 3 : Vous filtrez les plantes des numéros de 26 à 36.",
-        "Résultat attendu :.",
-        "Solution."
+        "Feuille 3 : Vous filtrez les plantes des numéros de 26 à 36."
       ],
       "criteria": [],
       "originalConsignes": [
@@ -8515,11 +8471,9 @@
       "description": "Créez des zones de critères pour utiliser les filtres avancés.",
       "preamble": "",
       "instructions": [
-        "En utilisant les \"filtres avancés\" vous :.",
+        "En utilisant les \"filtres avancés\" vous :",
         "Créez une zone de critères pour filtrer CFS AG.",
-        "Créez une zone de critères qui filtrera les femmes nées après le 01/01/1970 ayant un salaire supérieur à 2500€.",
-        "Résultat attendu (exercice 2) :.",
-        "Solution."
+        "Créez une zone de critères qui filtrera les femmes nées après le 01/01/1970 ayant un salaire supérieur à 2500€."
       ],
       "levelLabel": "🟠 Avancé ⭐⭐⭐",
       "scrape": {
@@ -8536,11 +8490,9 @@
       "section": "avance",
       "moduleSlug": "trier-et-filtrer",
       "consignes": [
-        "En utilisant les \"filtres avancés\" vous :.",
+        "En utilisant les \"filtres avancés\" vous :",
         "Créez une zone de critères pour filtrer CFS AG.",
-        "Créez une zone de critères qui filtrera les femmes nées après le 01/01/1970 ayant un salaire supérieur à 2500€.",
-        "Résultat attendu (exercice 2) :.",
-        "Solution."
+        "Créez une zone de critères qui filtrera les femmes nées après le 01/01/1970 ayant un salaire supérieur à 2500€."
       ],
       "criteria": [],
       "originalConsignes": [
@@ -8757,7 +8709,6 @@
       "instructions": [
         "Dans cet exercice, vous mettez en pratique une autre solution pour filtrer dynamiquement votre tableau : le segment.",
         "Vous travaillez sur un tableau qui recense les 400 villes de l'Union européenne qui regroupe plus de 100 000 habitants.",
-        "Consignes :.",
         "Vous déplacez le tableau en ligne 7.",
         "Vous utilisez le menu \"mettre sous forme de tableau\" de façon à le transformer en tableau \"structuré\".",
         "Vous insérez le segment \" pays \" dans le menu insertion-->segment.",
@@ -8784,7 +8735,6 @@
       "consignes": [
         "Dans cet exercice, vous mettez en pratique une autre solution pour filtrer dynamiquement votre tableau : le segment.",
         "Vous travaillez sur un tableau qui recense les 400 villes de l'Union européenne qui regroupe plus de 100 000 habitants.",
-        "Consignes :.",
         "Vous déplacez le tableau en ligne 7.",
         "Vous utilisez le menu \"mettre sous forme de tableau\" de façon à le transformer en tableau \"structuré\".",
         "Vous insérez le segment \" pays \" dans le menu insertion-->segment.",
@@ -9614,7 +9564,6 @@
       "description": "Créez des menus déroulants de désignation et de TVA, puis masquez les colonnes sources.",
       "preamble": "",
       "instructions": [
-        "CONSIGNES :.",
         "Dans la colonne désignation et la colonne TVA, vous mettez en place un menu déroulant en vous appuyant sur les colonnes L et M que vous masquerez à l'issue."
       ],
       "levelLabel": "🟡 Intermédiaire ⭐⭐",
@@ -9634,7 +9583,6 @@
       "section": "avance",
       "moduleSlug": "outils-de-donnees",
       "consignes": [
-        "CONSIGNES :.",
         "Dans la colonne désignation et la colonne TVA, vous mettez en place un menu déroulant en vous appuyant sur les colonnes L et M que vous masquerez à l'issue."
       ],
       "criteria": [],
@@ -10682,7 +10630,6 @@
       "preamble": "",
       "instructions": [
         "Vous téléchargez votre fichier de travail ici.",
-        "Consignes :.",
         "Vous nommez F5, F7 et F9 en \"taux2010\", \"taux2011\" et \"taux 2012\".",
         "Vous utilisez le nom de cellule pour insérer l'opération qui calcule les \"gains\" des différentes années pour chaque titre.",
         "Vous nommez B5, B7 et B9 \"eurotunnel\", procédez de même pour Michelin et Peugeot.",
@@ -10706,7 +10653,6 @@
       "moduleSlug": "nommer-une-cellule",
       "consignes": [
         "Vous téléchargez votre fichier de travail ici.",
-        "Consignes :.",
         "Vous nommez F5, F7 et F9 en \"taux2010\", \"taux2011\" et \"taux 2012\".",
         "Vous utilisez le nom de cellule pour insérer l'opération qui calcule les \"gains\" des différentes années pour chaque titre.",
         "Vous nommez B5, B7 et B9 \"eurotunnel\", procédez de même pour Michelin et Peugeot.",
@@ -10884,12 +10830,9 @@
       "preamble": "",
       "instructions": [
         "Vous téléchargez votre fichier de travail ici-contre.",
-        "Consignes :.",
         "Vous nommez les jours de la semaine. Exemple pour \"LUNDI\" il vous faut sélectionner B4:D4 et nommer cette zone \"lundi\".",
         "Vous nommez les volailles. Exemple pour \"DINDE\" il vous faut sélectionner B4:B9 et nommer cette zone \"dinde\".",
-        "Vous effectuez les calculs dans les zones bleues en tenant compte des cellules nommées.",
-        "Résultat attendu :.",
-        "Solution."
+        "Vous effectuez les calculs dans les zones bleues en tenant compte des cellules nommées."
       ],
       "levelLabel": "🟡 Intermédiaire ⭐⭐",
       "scrape": {
@@ -10907,12 +10850,9 @@
       "moduleSlug": "nommer-une-cellule",
       "consignes": [
         "Vous téléchargez votre fichier de travail ici-contre.",
-        "Consignes :.",
         "Vous nommez les jours de la semaine. Exemple pour \"LUNDI\" il vous faut sélectionner B4:D4 et nommer cette zone \"lundi\".",
         "Vous nommez les volailles. Exemple pour \"DINDE\" il vous faut sélectionner B4:B9 et nommer cette zone \"dinde\".",
-        "Vous effectuez les calculs dans les zones bleues en tenant compte des cellules nommées.",
-        "Résultat attendu :.",
-        "Solution."
+        "Vous effectuez les calculs dans les zones bleues en tenant compte des cellules nommées."
       ],
       "criteria": [],
       "originalConsignes": [
@@ -10956,14 +10896,11 @@
       "preamble": "",
       "instructions": [
         "Vous téléchargez votre fichier de travail ci-contre.",
-        "Consignes :.",
         "Vous nommez les colonnes adresse, code postal et ville et toute la zone en tant que fournisseur.",
         "Dans la colonne F vous \"concatener\" avec les zones nommées.",
         "En A20. Vous insérez une liste déroulante pour choisir le nom de la société.",
         "En B20,C20 et D20, vous insérez une fonction de recherche V qui sortira les adresses, CP et villes du fournisseur sélectionné en A20.",
-        "Dans la fonction recherche, vous utilisez la zone \"fournisseur\".",
-        "Résultat attendu :.",
-        "Solution."
+        "Dans la fonction recherche, vous utilisez la zone \"fournisseur\"."
       ],
       "levelLabel": "🟠 Avancé ⭐⭐⭐",
       "scrape": {
@@ -10981,14 +10918,11 @@
       "moduleSlug": "nommer-une-cellule",
       "consignes": [
         "Vous téléchargez votre fichier de travail ci-contre.",
-        "Consignes :.",
         "Vous nommez les colonnes adresse, code postal et ville et toute la zone en tant que fournisseur.",
         "Dans la colonne F vous \"concatener\" avec les zones nommées.",
         "En A20. Vous insérez une liste déroulante pour choisir le nom de la société.",
         "En B20,C20 et D20, vous insérez une fonction de recherche V qui sortira les adresses, CP et villes du fournisseur sélectionné en A20.",
-        "Dans la fonction recherche, vous utilisez la zone \"fournisseur\".",
-        "Résultat attendu :.",
-        "Solution."
+        "Dans la fonction recherche, vous utilisez la zone \"fournisseur\"."
       ],
       "criteria": [],
       "originalConsignes": [
@@ -11126,13 +11060,10 @@
       "preamble": "",
       "instructions": [
         "Vous téléchargez votre fichier de travail ci-contre.",
-        "Consignes :.",
         "Nommer les cellules et complétez ce tableau avec des formules comportant ces zones nommées.",
         "B2: Montant_TVA.",
         "B2:B15 : Prix_HT.",
-        "C5:C15 : Montant_TVA.",
-        "Résultat attendu :.",
-        "Solution."
+        "C5:C15 : Montant_TVA."
       ],
       "levelLabel": "🟡 Intermédiaire ⭐⭐",
       "scrape": {
@@ -11154,13 +11085,10 @@
       "moduleSlug": "nommer-une-cellule",
       "consignes": [
         "Vous téléchargez votre fichier de travail ci-contre.",
-        "Consignes :.",
         "Nommer les cellules et complétez ce tableau avec des formules comportant ces zones nommées.",
         "B2: Montant_TVA.",
         "B2:B15 : Prix_HT.",
-        "C5:C15 : Montant_TVA.",
-        "Résultat attendu :.",
-        "Solution."
+        "C5:C15 : Montant_TVA."
       ],
       "criteria": [],
       "originalConsignes": [
@@ -12768,11 +12696,10 @@
       "description": "Analysez des ventes de véhicules par modèle, vendeur et carburant avec des tableaux croisés dynamiques et un graphique.",
       "preamble": "",
       "instructions": [
-        "Après avoir téléchargé votre fichier de travail ci-contre, vous répondez aux questions ci-dessous :.",
+        "Après avoir téléchargé votre fichier de travail ci-contre, vous répondez aux questions ci-dessous :",
         "Feuille 1 : Présentez le nombre de véhicules vendu par modèle et par vendeur.",
         "Feuille 2 : Présentez le nombre de véhicules vendu par modèle et par vendeur avec une distinction du carburant du véhicule.",
-        "Feuille 3 : Présentez le nombre de véhicules vendu par vendeur avec une distinction du carburant. Vous en ferez un graphique comme sur le résultat attendu.",
-        "Résultat attendu :."
+        "Feuille 3 : Présentez le nombre de véhicules vendu par vendeur avec une distinction du carburant. Vous en ferez un graphique comme sur le résultat attendu."
       ],
       "levelLabel": "🟡 Intermédiaire ⭐⭐",
       "scrape": {
@@ -12792,11 +12719,10 @@
       "section": "avance",
       "moduleSlug": "tableaux-croises-dynamiques",
       "consignes": [
-        "Après avoir téléchargé votre fichier de travail ci-contre, vous répondez aux questions ci-dessous :.",
+        "Après avoir téléchargé votre fichier de travail ci-contre, vous répondez aux questions ci-dessous :",
         "Feuille 1 : Présentez le nombre de véhicules vendu par modèle et par vendeur.",
         "Feuille 2 : Présentez le nombre de véhicules vendu par modèle et par vendeur avec une distinction du carburant du véhicule.",
-        "Feuille 3 : Présentez le nombre de véhicules vendu par vendeur avec une distinction du carburant. Vous en ferez un graphique comme sur le résultat attendu.",
-        "Résultat attendu :."
+        "Feuille 3 : Présentez le nombre de véhicules vendu par vendeur avec une distinction du carburant. Vous en ferez un graphique comme sur le résultat attendu."
       ],
       "criteria": [],
       "originalConsignes": [
@@ -13129,9 +13055,7 @@
       "description": "Consolidez les trois premières feuilles du classeur dans une nouvelle feuille.",
       "preamble": "",
       "instructions": [
-        "Dans une feuille supplémentaire, vous insérez un tableau qui va faire la \"consolidation\" des trois premières feuilles du classeur.",
-        "Résultat attendu :.",
-        "Solution."
+        "Dans une feuille supplémentaire, vous insérez un tableau qui va faire la \"consolidation\" des trois premières feuilles du classeur."
       ],
       "levelLabel": "🟡 Intermédiaire ⭐⭐",
       "scrape": {
@@ -13152,9 +13076,7 @@
       "section": "avance",
       "moduleSlug": "consolidation",
       "consignes": [
-        "Dans une feuille supplémentaire, vous insérez un tableau qui va faire la \"consolidation\" des trois premières feuilles du classeur.",
-        "Résultat attendu :.",
-        "Solution."
+        "Dans une feuille supplémentaire, vous insérez un tableau qui va faire la \"consolidation\" des trois premières feuilles du classeur."
       ],
       "criteria": [],
       "originalConsignes": [
@@ -13189,9 +13111,7 @@
       "description": "Consolidez les quatre premières feuilles du classeur dans une nouvelle feuille.",
       "preamble": "",
       "instructions": [
-        "Dans une feuille supplémentaire, vous insérez un tableau qui va faire la \"consolidation\" des 4 premières feuilles du classeur.",
-        "Résultat attendu :.",
-        "Solution."
+        "Dans une feuille supplémentaire, vous insérez un tableau qui va faire la \"consolidation\" des 4 premières feuilles du classeur."
       ],
       "levelLabel": "🟡 Intermédiaire ⭐⭐",
       "scrape": {
@@ -13212,9 +13132,7 @@
       "section": "avance",
       "moduleSlug": "consolidation",
       "consignes": [
-        "Dans une feuille supplémentaire, vous insérez un tableau qui va faire la \"consolidation\" des 4 premières feuilles du classeur.",
-        "Résultat attendu :.",
-        "Solution."
+        "Dans une feuille supplémentaire, vous insérez un tableau qui va faire la \"consolidation\" des 4 premières feuilles du classeur."
       ],
       "criteria": [],
       "originalConsignes": [
@@ -13249,9 +13167,7 @@
       "description": "Consolidez les trois tableaux de la feuille énoncé dans une nouvelle feuille.",
       "preamble": "",
       "instructions": [
-        "Dans une feuille supplémentaire, vous insérez un tableau qui va faire la \"consolidation\" des trois tableaux de la feuille énoncée.",
-        "Résultat attendu :.",
-        "Solution."
+        "Dans une feuille supplémentaire, vous insérez un tableau qui va faire la \"consolidation\" des trois tableaux de la feuille énoncée."
       ],
       "levelLabel": "🟡 Intermédiaire ⭐⭐",
       "scrape": {
@@ -13272,9 +13188,7 @@
       "section": "avance",
       "moduleSlug": "consolidation",
       "consignes": [
-        "Dans une feuille supplémentaire, vous insérez un tableau qui va faire la \"consolidation\" des trois tableaux de la feuille énoncée.",
-        "Résultat attendu :.",
-        "Solution."
+        "Dans une feuille supplémentaire, vous insérez un tableau qui va faire la \"consolidation\" des trois tableaux de la feuille énoncée."
       ],
       "criteria": [],
       "originalConsignes": [
@@ -13385,9 +13299,7 @@
         "Le fichier de travail est un dossier qui comprend 3 classeurs.",
         "Pour un confort de travail.",
         "il est conseiller de décompresser les fichiers sur le bureau dans un dossier et d'enregistrer le quatrième dedans avant de commencer à travailler.",
-        "Sur le quatrième classeur (à créer donc) vous agrégez les données des produits et des villes.",
-        "Résultat attendu :.",
-        "Solution."
+        "Sur le quatrième classeur (à créer donc) vous agrégez les données des produits et des villes."
       ],
       "levelLabel": "🟠 Avancé ⭐⭐⭐",
       "scrape": {
@@ -13407,9 +13319,7 @@
         "Le fichier de travail est un dossier qui comprend 3 classeurs.",
         "Pour un confort de travail.",
         "il est conseiller de décompresser les fichiers sur le bureau dans un dossier et d'enregistrer le quatrième dedans avant de commencer à travailler.",
-        "Sur le quatrième classeur (à créer donc) vous agrégez les données des produits et des villes.",
-        "Résultat attendu :.",
-        "Solution."
+        "Sur le quatrième classeur (à créer donc) vous agrégez les données des produits et des villes."
       ],
       "criteria": [],
       "originalConsignes": [
@@ -13450,9 +13360,7 @@
       "description": "Consolidez des tableaux dont la disposition diffère légèrement, en laissant Excel faire correspondre les étiquettes.",
       "preamble": "",
       "instructions": [
-        "Même travail que sur les premiers exercices à la différence que les tableaux différents sensiblement. L'outil de consolidation d'Excel doit le prendre en compte et vous donner les bons résultats.",
-        "Résultat attendu :.",
-        "Solution."
+        "Même travail que sur les premiers exercices à la différence que les tableaux différents sensiblement. L'outil de consolidation d'Excel doit le prendre en compte et vous donner les bons résultats."
       ],
       "levelLabel": "🟡 Intermédiaire ⭐⭐",
       "scrape": {
@@ -13473,9 +13381,7 @@
       "section": "avance",
       "moduleSlug": "consolidation",
       "consignes": [
-        "Même travail que sur les premiers exercices à la différence que les tableaux différents sensiblement. L'outil de consolidation d'Excel doit le prendre en compte et vous donner les bons résultats.",
-        "Résultat attendu :.",
-        "Solution."
+        "Même travail que sur les premiers exercices à la différence que les tableaux différents sensiblement. L'outil de consolidation d'Excel doit le prendre en compte et vous donner les bons résultats."
       ],
       "criteria": [],
       "originalConsignes": [
@@ -13512,9 +13418,7 @@
       "instructions": [
         "Dans les trois feuilles du fichier ci-contre sont ventilés des tableaux de production alimentaire.",
         "L'objectif de l'exercice est de créer une feuille supplémentaire afin de créer un tableau via la fonction \"consolider\".",
-        "Les étiquettes seront dans la ligne du haut et les données seront liés au tableau \"source\".",
-        "Résultat attendu :.",
-        "Solution."
+        "Les étiquettes seront dans la ligne du haut et les données seront liés au tableau \"source\"."
       ],
       "levelLabel": "🟡 Intermédiaire ⭐⭐",
       "scrape": {
@@ -13533,9 +13437,7 @@
       "consignes": [
         "Dans les trois feuilles du fichier ci-contre sont ventilés des tableaux de production alimentaire.",
         "L'objectif de l'exercice est de créer une feuille supplémentaire afin de créer un tableau via la fonction \"consolider\".",
-        "Les étiquettes seront dans la ligne du haut et les données seront liés au tableau \"source\".",
-        "Résultat attendu :.",
-        "Solution."
+        "Les étiquettes seront dans la ligne du haut et les données seront liés au tableau \"source\"."
       ],
       "criteria": [],
       "originalConsignes": [
@@ -13575,7 +13477,7 @@
       "preamble": "",
       "instructions": [
         "Vous partez d'un nouveau classeur.",
-        "Pour ce premier exercice, il vous faudra :.",
+        "Pour ce premier exercice, il vous faudra :",
         "> Enregistrer une macro pour dessiner le bonhomme.",
         "> Arrêter l'enregistrement.",
         "> Enregistrer une macro pour effacer le bonhomme.",
@@ -13598,7 +13500,7 @@
       "moduleSlug": "macro",
       "consignes": [
         "Vous partez d'un nouveau classeur.",
-        "Pour ce premier exercice, il vous faudra :.",
+        "Pour ce premier exercice, il vous faudra :",
         "> Enregistrer une macro pour dessiner le bonhomme.",
         "> Arrêter l'enregistrement.",
         "> Enregistrer une macro pour effacer le bonhomme.",
@@ -14010,14 +13912,10 @@
       "description": "Insérez des cases à cocher et colorez les lignes cochées avec une mise en forme conditionnelle.",
       "preamble": "",
       "instructions": [
-        "CONSIGNES :.",
         "Vous insérez via le menu développeur une case à cocher.",
         "Après avoir supprimé son nom, vous utilisez la fonction copier/coller pour la dupliquer dans les différentes cellules.",
-        "Après avoir sélectionné la plage B2 :.",
-        "B8.",
-        "vous utilisez la mise en forme conditionnelle et l'entrée \"utiliser une formule pour…\" afin de mettre en place le résultat visuel.",
-        "à savoir :.",
-        "texte barré et fond de cellule de couleur quand la case est cochée."
+        "Après avoir sélectionné la plage B2:B8, vous utilisez la mise en forme conditionnelle et l'entrée \"utiliser une formule pour…\" afin de mettre en place le résultat visuel.",
+        "À savoir : texte barré et fond de cellule de couleur quand la case est cochée."
       ],
       "levelLabel": "🟡 Intermédiaire ⭐⭐",
       "scrape": {
@@ -14036,14 +13934,10 @@
       "section": "avance",
       "moduleSlug": "controles-de-formulaire",
       "consignes": [
-        "CONSIGNES :.",
         "Vous insérez via le menu développeur une case à cocher.",
         "Après avoir supprimé son nom, vous utilisez la fonction copier/coller pour la dupliquer dans les différentes cellules.",
-        "Après avoir sélectionné la plage B2 :.",
-        "B8.",
-        "vous utilisez la mise en forme conditionnelle et l'entrée \"utiliser une formule pour…\" afin de mettre en place le résultat visuel.",
-        "à savoir :.",
-        "texte barré et fond de cellule de couleur quand la case est cochée."
+        "Après avoir sélectionné la plage B2:B8, vous utilisez la mise en forme conditionnelle et l'entrée \"utiliser une formule pour…\" afin de mettre en place le résultat visuel.",
+        "À savoir : texte barré et fond de cellule de couleur quand la case est cochée."
       ],
       "criteria": [],
       "originalConsignes": [
@@ -14088,7 +13982,6 @@
       "description": "Créez un tableau de cases à cocher liées à des cellules et comptez les cases cochées avec SI et SOMME.",
       "preamble": "",
       "instructions": [
-        "CONSIGNES :.",
         "Prévoir la distribution des cellules pour votre tableau.",
         "Insérez une case à cocher de F3 à L5 et attribuez les cellules liées (la tâche est un peu fastidieuse, il est possible d'attribuer automatiquement les cellules liées via la macro disponible dans le tuto plus bas).",
         "Dans les colonnes M à S, vous distribuez une fonction SI pour attribuer la valeur 1 si la case est cochée, et 0 si non cochée. Vous pouvez masquer les colonnes après la mise en place.",
@@ -14112,7 +14005,6 @@
       "section": "avance",
       "moduleSlug": "controles-de-formulaire",
       "consignes": [
-        "CONSIGNES :.",
         "Prévoir la distribution des cellules pour votre tableau.",
         "Insérez une case à cocher de F3 à L5 et attribuez les cellules liées (la tâche est un peu fastidieuse, il est possible d'attribuer automatiquement les cellules liées via la macro disponible dans le tuto plus bas).",
         "Dans les colonnes M à S, vous distribuez une fonction SI pour attribuer la valeur 1 si la case est cochée, et 0 si non cochée. Vous pouvez masquer les colonnes après la mise en place.",
@@ -14263,7 +14155,6 @@
       "description": "Insérez des cases d'option liées à une cellule et affichez le mode de livraison choisi avec la fonction SI.",
       "preamble": "",
       "instructions": [
-        "CONSIGNES :.",
         "En B2, B3 et B4, vous insérez un bouton radio via le contrôle de formulaire du menu développeur en leur associant A5 comme cellule liée.",
         "En D6, vous insérez une fonction SI imbriquée qui indiquera le mode de livraison en fonction de la valeur de A5.",
         "À l'issue, vous masquez la ligne 5 (plus design)."
@@ -14285,7 +14176,6 @@
       "section": "avance",
       "moduleSlug": "controles-de-formulaire",
       "consignes": [
-        "CONSIGNES :.",
         "En B2, B3 et B4, vous insérez un bouton radio via le contrôle de formulaire du menu développeur en leur associant A5 comme cellule liée.",
         "En D6, vous insérez une fonction SI imbriquée qui indiquera le mode de livraison en fonction de la valeur de A5.",
         "À l'issue, vous masquez la ligne 5 (plus design)."
@@ -14325,7 +14215,6 @@
       "description": "Complétez une facture dont le taux de TVA (10 % ou 20 %) se choisit avec des cases d'option.",
       "preamble": "",
       "instructions": [
-        "CONSIGNES :.",
         "E19: E26, vous insérez le calcul qui détermine le montant de l'achat en fonction de la quantité et du prix unitaire.",
         "E28 Sous total de la zone précédente.",
         "E29 Sortir le montant (10 % ou 20 % en fonction des boutons radio C29 et C30), Fonction SI recommandée.",
@@ -14351,7 +14240,6 @@
       "section": "avance",
       "moduleSlug": "controles-de-formulaire",
       "consignes": [
-        "CONSIGNES :.",
         "E19: E26, vous insérez le calcul qui détermine le montant de l'achat en fonction de la quantité et du prix unitaire.",
         "E28 Sous total de la zone précédente.",
         "E29 Sortir le montant (10 % ou 20 % en fonction des boutons radio C29 et C30), Fonction SI recommandée.",
@@ -14802,7 +14690,6 @@
       "description": "Présentez le bilan mensuel de production d'une ferme avec un calcul matriciel.",
       "preamble": "",
       "instructions": [
-        "CONSIGNES :.",
         "Avec un calcul matriciel, vous présentez le bilan mensuel de production de la Ferme du Caroux."
       ],
       "levelLabel": "🟡 Intermédiaire ⭐⭐",
@@ -14822,7 +14709,6 @@
       "section": "avance",
       "moduleSlug": "calcul-matriciel",
       "consignes": [
-        "CONSIGNES :.",
         "Avec un calcul matriciel, vous présentez le bilan mensuel de production de la Ferme du Caroux."
       ],
       "criteria": [],
@@ -17529,7 +17415,7 @@
       "description": "Calculez des conditions de facturation avec SI, ET et OU, imbriquées ou non.",
       "preamble": "",
       "instructions": [
-        "Cet exercice vous fera travailler les fonctions :.",
+        "Cet exercice vous fera travailler les fonctions :",
         "SI.",
         "ET.",
         "OU.",
@@ -17556,7 +17442,7 @@
       "section": "complets",
       "moduleSlug": "cas-facturation",
       "consignes": [
-        "Cet exercice vous fera travailler les fonctions :.",
+        "Cet exercice vous fera travailler les fonctions :",
         "SI.",
         "ET.",
         "OU.",
