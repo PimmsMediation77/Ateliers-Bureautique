@@ -1,7 +1,196 @@
 window.RELEASES_DATA = {
-  "version": "1.36.1",
-  "updatedAt": "2026-12-22T10:58:15.769Z",
+  "version": "1.37.0",
+  "updatedAt": "2026-12-22T15:36:17.954Z",
   "releases": [
+    {
+      "version": "1.37.0",
+      "tag": "word-v1.37.0",
+      "date": "2026-12-22",
+      "releaseType": "minor",
+      "impact": {
+        "level": "medium",
+        "rationale": "Nouvelles fonctionnalites ou changements techniques structurants."
+      },
+      "summary": "Version mineure avec nouvelles fonctionnalites et ameliorations.",
+      "elements": [
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "",
+          "description": "prepare monorepo release",
+          "breaking": false,
+          "hash": "3552bd8"
+        },
+        {
+          "type": "feat",
+          "typeLabel": "Fonctionnalite",
+          "scope": "admin",
+          "description": "affiche le dernier poste de chaque usager",
+          "breaking": false,
+          "hash": "473ef72"
+        },
+        {
+          "type": "fix",
+          "typeLabel": "Correction",
+          "scope": "word",
+          "description": "précise la différence avec le collage avec liaison dans l'exercice 160",
+          "breaking": false,
+          "hash": "7289e93"
+        },
+        {
+          "type": "fix",
+          "typeLabel": "Correction",
+          "scope": "word",
+          "description": "détaille les étapes de l'exercice 164 (signets et liens) et remplace son image de résultat",
+          "breaking": false,
+          "hash": "e309358"
+        },
+        {
+          "type": "fix",
+          "typeLabel": "Correction",
+          "scope": "word",
+          "description": "détaille les étapes de l'exercice 165 (liens vers d'autres documents)",
+          "breaking": false,
+          "hash": "8cca267"
+        },
+        {
+          "type": "fix",
+          "typeLabel": "Correction",
+          "scope": "word",
+          "description": "détaille les étapes de l'exercice 163 (devis Excel dans Word)",
+          "breaking": false,
+          "hash": "66c7c09"
+        },
+        {
+          "type": "fix",
+          "typeLabel": "Correction",
+          "scope": "word",
+          "description": "réécrit l'exercice 149 (publipostage conditionnel) avec son contexte et la liste des clients",
+          "breaking": false,
+          "hash": "5110e52"
+        },
+        {
+          "type": "fix",
+          "typeLabel": "Correction",
+          "scope": "excel",
+          "description": "réécrit l'exercice 227 (fiche horticole) avec un fichier de départ propre",
+          "breaking": false,
+          "hash": "267c088"
+        },
+        {
+          "type": "fix",
+          "typeLabel": "Correction",
+          "scope": "excel",
+          "description": "réécrit les étapes de l'exercice 233 et corrige ses images",
+          "breaking": false,
+          "hash": "2daa8da"
+        },
+        {
+          "type": "fix",
+          "typeLabel": "Correction",
+          "scope": "excel",
+          "description": "réécrit les étapes de l'exercice 174 et corrige ses images",
+          "breaking": false,
+          "hash": "02966f7"
+        },
+        {
+          "type": "fix",
+          "typeLabel": "Correction",
+          "scope": "excel",
+          "description": "réécrit les étapes de l'exercice 160 et corrige ses images",
+          "breaking": false,
+          "hash": "8772b88"
+        },
+        {
+          "type": "fix",
+          "typeLabel": "Correction",
+          "scope": "excel",
+          "description": "réécrit les étapes de l'exercice 153 et corrige ses images",
+          "breaking": false,
+          "hash": "c48c21b"
+        },
+        {
+          "type": "fix",
+          "typeLabel": "Correction",
+          "scope": "excel",
+          "description": "réécrit les étapes de l'exercice 150 et corrige ses images",
+          "breaking": false,
+          "hash": "e97de8f"
+        },
+        {
+          "type": "fix",
+          "typeLabel": "Correction",
+          "scope": "excel",
+          "description": "réécrit les étapes de l'exercice 048 et corrige ses images",
+          "breaking": false,
+          "hash": "bd43b86"
+        },
+        {
+          "type": "fix",
+          "typeLabel": "Correction",
+          "scope": "word",
+          "description": "ajoute le fichier ou l'image manquant de l'exercice 201 et réécrit ses étapes",
+          "breaking": false,
+          "hash": "0cb1733"
+        },
+        {
+          "type": "fix",
+          "typeLabel": "Correction",
+          "scope": "word",
+          "description": "ajoute le fichier ou l'image manquant de l'exercice 160 et réécrit ses étapes",
+          "breaking": false,
+          "hash": "b838f1a"
+        },
+        {
+          "type": "fix",
+          "typeLabel": "Correction",
+          "scope": "word",
+          "description": "ajoute le fichier ou l'image manquant de l'exercice 147 et réécrit ses étapes",
+          "breaking": false,
+          "hash": "40fa38f"
+        },
+        {
+          "type": "fix",
+          "typeLabel": "Correction",
+          "scope": "word",
+          "description": "ajoute le fichier ou l'image manquant de l'exercice 104 et réécrit ses étapes",
+          "breaking": false,
+          "hash": "7a41993"
+        },
+        {
+          "type": "fix",
+          "typeLabel": "Correction",
+          "scope": "word",
+          "description": "ajoute le fichier ou l'image manquant de l'exercice 047 et réécrit ses étapes",
+          "breaking": false,
+          "hash": "81fdcf5"
+        },
+        {
+          "type": "fix",
+          "typeLabel": "Correction",
+          "scope": "word",
+          "description": "ajoute le fichier ou l'image manquant de l'exercice 044 et réécrit ses étapes",
+          "breaking": false,
+          "hash": "23f372e"
+        }
+      ],
+      "counts": {
+        "feat": 1,
+        "fix": 80,
+        "perf": 0,
+        "refactor": 0,
+        "docs": 0,
+        "test": 0,
+        "chore": 6,
+        "build": 0,
+        "ci": 0,
+        "style": 0,
+        "revert": 0,
+        "other": 0,
+        "breaking": 0,
+        "total": 87
+      }
+    },
     {
       "version": "1.36.1",
       "tag": "word-v1.36.1",
