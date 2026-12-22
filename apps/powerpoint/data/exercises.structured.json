@@ -358,8 +358,7 @@
         "Retour à l'index : ajoutez un bouton de retour sur chaque circuit. Sur les diapositives 4, 5 et 6, il mène à la diapositive 3 ; sur les diapositives 8, 9 et 10, il mène à la diapositive 7.",
         "Circuit suivant : à côté du bouton de retour, ajoutez le bouton d'action « Suivant » (triangle vers la droite). Le dernier circuit de chaque groupe ramène au premier.\n4 → 5, 5 → 6, 6 → 4\n8 → 9, 9 → 10, 10 → 8",
         "Clic à côté : pour que seuls les boutons fassent changer de page, sélectionnez les diapositives 2 à 10 dans la colonne de gauche (clic sur la 2, puis Maj+clic sur la 10). Dans « Transitions », décochez « Manuellement ».",
-        "Test : appuyez sur F5 et essayez chaque flèche et chaque bouton. Pour corriger un lien : clic droit sur la forme > « Modifier le lien ».",
-        "Enregistrement : comparez avec le résultat attendu, puis enregistrez."
+        "Test : appuyez sur F5 et essayez chaque flèche et chaque bouton. Pour corriger un lien : clic droit sur la forme > « Modifier le lien ». Comparez avec le résultat attendu, puis enregistrez."
       ],
       "levelLabel": "🟡 Intermédiaire ⭐⭐",
       "scrape": {
@@ -425,10 +424,13 @@
         "Retour à l'index : ajoutez un bouton de retour sur chaque circuit. Sur les diapositives 4, 5 et 6, il mène à la diapositive 3 ; sur les diapositives 8, 9 et 10, il mène à la diapositive 7.",
         "Circuit suivant : à côté du bouton de retour, ajoutez le bouton d'action « Suivant » (triangle vers la droite). Le dernier circuit de chaque groupe ramène au premier.\n4 → 5, 5 → 6, 6 → 4\n8 → 9, 9 → 10, 10 → 8",
         "Clic à côté : pour que seuls les boutons fassent changer de page, sélectionnez les diapositives 2 à 10 dans la colonne de gauche (clic sur la 2, puis Maj+clic sur la 10). Dans « Transitions », décochez « Manuellement ».",
-        "Test : appuyez sur F5 et essayez chaque flèche et chaque bouton. Pour corriger un lien : clic droit sur la forme > « Modifier le lien ».",
-        "Enregistrement : comparez avec le résultat attendu, puis enregistrez."
+        "Test : appuyez sur F5 et essayez chaque flèche et chaque bouton. Pour corriger un lien : clic droit sur la forme > « Modifier le lien ». Comparez avec le résultat attendu, puis enregistrez."
       ],
-      "criteria": [],
+      "criteria": [
+        "Créer un lien vers une autre diapositive du document.",
+        "Insérer et paramétrer des boutons d'action.",
+        "Construire une navigation non linéaire et empêcher l'avance au clic."
+      ],
       "originalConsignes": [
         "Construire l'arborescence de navigation.",
         "Ajouter les liens et boutons internes.",
