@@ -13306,12 +13306,17 @@
       "imageResultat": "data/assets/excel/avance-11-consolidation/excel-ex-005-scrape-extra-1.gif",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Agrégez les heures travaillées dans un tableau de consolidation.",
+      "description": "Additionnez les heures travaillées des 4 semaines dans une feuille de consolidation liée aux feuilles sources, avec un plan pour afficher le détail.",
       "preamble": "",
       "instructions": [
-        "Vous agrégez les heures travaillées dans un tableau de consolidation.",
-        "Résultat attendu :.",
-        "Solution."
+        "Fichier de travail : téléchargez le fichier de travail et ouvrez-le dans Excel. Les feuilles « Semaine 1 » à « Semaine 4 » contiennent les mêmes salariés, dans le même ordre.",
+        "Nouvelle feuille : cliquez sur « + » à droite des onglets, puis double-cliquez sur le nouvel onglet et renommez-le « Consolidation ».",
+        "Étiquettes : dans « Semaine 1 », copiez A1:L2 et collez en A1 de « Consolidation ». Copiez aussi A3:C23 (noms, prénoms, fonctions) et collez en A3.",
+        "Consolider : dans « Consolidation », cliquez en D3, puis « Données » > « Outils de données » > « Consolider ». Laissez la fonction « Somme ».",
+        "Références : cliquez dans « Référence », puis sur l'onglet « Semaine 1 », sélectionnez D3:L23 et cliquez sur « Ajouter ». Faites de même pour les semaines 2, 3 et 4.",
+        "Liaison : laissez « Ligne du haut » et « Colonne de gauche » décochées (les 4 tableaux ont la même disposition), cochez « Lier aux données source », puis « OK ».",
+        "Plan : Excel ajoute à gauche les boutons 1 et 2. Cliquez sur « 1 » pour n'afficher que les totaux, puis sur un « + » pour voir le détail des 4 semaines d'un salarié.",
+        "Vérification : DUPONT totalise 148,75 heures, dont 8,75 heures supplémentaires. Comparez avec le résultat attendu."
       ],
       "levelLabel": "🟡 Intermédiaire ⭐⭐",
       "scrape": {
@@ -13332,11 +13337,19 @@
       "section": "avance",
       "moduleSlug": "consolidation",
       "consignes": [
-        "Vous agrégez les heures travaillées dans un tableau de consolidation.",
-        "Résultat attendu :.",
-        "Solution."
+        "Fichier de travail : téléchargez le fichier de travail et ouvrez-le dans Excel. Les feuilles « Semaine 1 » à « Semaine 4 » contiennent les mêmes salariés, dans le même ordre.",
+        "Nouvelle feuille : cliquez sur « + » à droite des onglets, puis double-cliquez sur le nouvel onglet et renommez-le « Consolidation ».",
+        "Étiquettes : dans « Semaine 1 », copiez A1:L2 et collez en A1 de « Consolidation ». Copiez aussi A3:C23 (noms, prénoms, fonctions) et collez en A3.",
+        "Consolider : dans « Consolidation », cliquez en D3, puis « Données » > « Outils de données » > « Consolider ». Laissez la fonction « Somme ».",
+        "Références : cliquez dans « Référence », puis sur l'onglet « Semaine 1 », sélectionnez D3:L23 et cliquez sur « Ajouter ». Faites de même pour les semaines 2, 3 et 4.",
+        "Liaison : laissez « Ligne du haut » et « Colonne de gauche » décochées (les 4 tableaux ont la même disposition), cochez « Lier aux données source », puis « OK ».",
+        "Plan : Excel ajoute à gauche les boutons 1 et 2. Cliquez sur « 1 » pour n'afficher que les totaux, puis sur un « + » pour voir le détail des 4 semaines d'un salarié.",
+        "Vérification : DUPONT totalise 148,75 heures, dont 8,75 heures supplémentaires. Comparez avec le résultat attendu."
       ],
-      "criteria": [],
+      "criteria": [
+        "Consolider plusieurs feuilles de même structure avec la fonction Somme.",
+        "Lier une consolidation aux données sources et utiliser le plan."
+      ],
       "originalConsignes": [
         "Vous agrégez les heures travaillées dans un tableau de consolidation.",
         "Résultat attendu :.",
