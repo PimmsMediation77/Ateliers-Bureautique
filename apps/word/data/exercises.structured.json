@@ -8714,14 +8714,26 @@
       "workFileUrl": "data/assets/word/avance-26-lier-le-document/word-ex-006.zip",
       "imageEnonce": null,
       "imageResultat": "data/assets/word/avance-26-lier-le-document/word-ex-006-image-enonce.jpg",
-      "description": "Créez un sommaire dont les liens hypertextes ouvrent d'autres documents.",
+      "description": "But : créer un sommaire qui ouvre d'autres documents. Un « Ctrl + clic » sur le nom d'une montagne ouvre directement sa fiche Word.",
       "consignes": [
-        "Vous créez un document \"sommets.docx\"sur lequel vous listez le nom des montagnes et insérer un lien hypertexte en direction des documents créés afin qu'ils puissent s'ouvrir.",
-        "Les trois documents compressés sont \"Aneto\", \"Barre des Ecrins\" et \"Mont Blanc\"."
+        "Dossier des montagnes : téléchargez le fichier ZIP, faites un clic droit dessus > « Extraire tout », choisissez le Bureau, puis « Extraire ». Le dossier « montagnes » contient 3 documents : aneto, barre-des-ecrins et mont-blanc.",
+        "Nouveau document : ouvrez Word et créez un document vierge.",
+        "Liste : tapez Liste des sommets, puis « Entrée ». Tapez ensuite Mont Blanc, « Entrée », Barre des Écrins, « Entrée », Aneto.",
+        "Enregistrer : « Fichier » > « Enregistrer sous » > « Parcourir ». Ouvrez le dossier « montagnes », nommez le document sommets, puis « Enregistrer ».",
+        "Premier lien : sélectionnez « Mont Blanc », puis « Insertion » > « Lien ». À gauche, cliquez sur « Fichier ou page Web existant(e) ». Ouvrez le dossier « montagnes », cliquez sur mont-blanc, puis « OK ». Le texte devient bleu et souligné.",
+        "Autres liens : faites de même pour « Barre des Écrins » (fichier barre-des-ecrins) et « Aneto » (fichier aneto).",
+        "Test : passez la souris sur un lien : le chemin du fichier s'affiche. « Ctrl + clic » ouvre la fiche de la montagne. Fermez-la, puis testez les deux autres liens.",
+        "Enregistrement : enregistrez le document sommets (« Ctrl + S »)."
       ],
       "instructions": [
-        "Vous créez un document \"sommets.docx\"sur lequel vous listez le nom des montagnes et insérer un lien hypertexte en direction des documents créés afin qu'ils puissent s'ouvrir.",
-        "Les trois documents compressés sont \"Aneto\", \"Barre des Ecrins\" et \"Mont Blanc\"."
+        "Dossier des montagnes : téléchargez le fichier ZIP, faites un clic droit dessus > « Extraire tout », choisissez le Bureau, puis « Extraire ». Le dossier « montagnes » contient 3 documents : aneto, barre-des-ecrins et mont-blanc.",
+        "Nouveau document : ouvrez Word et créez un document vierge.",
+        "Liste : tapez Liste des sommets, puis « Entrée ». Tapez ensuite Mont Blanc, « Entrée », Barre des Écrins, « Entrée », Aneto.",
+        "Enregistrer : « Fichier » > « Enregistrer sous » > « Parcourir ». Ouvrez le dossier « montagnes », nommez le document sommets, puis « Enregistrer ».",
+        "Premier lien : sélectionnez « Mont Blanc », puis « Insertion » > « Lien ». À gauche, cliquez sur « Fichier ou page Web existant(e) ». Ouvrez le dossier « montagnes », cliquez sur mont-blanc, puis « OK ». Le texte devient bleu et souligné.",
+        "Autres liens : faites de même pour « Barre des Écrins » (fichier barre-des-ecrins) et « Aneto » (fichier aneto).",
+        "Test : passez la souris sur un lien : le chemin du fichier s'affiche. « Ctrl + clic » ouvre la fiche de la montagne. Fermez-la, puis testez les deux autres liens.",
+        "Enregistrement : enregistrez le document sommets (« Ctrl + S »)."
       ],
       "scrape": {
         "ok": true,
@@ -8731,11 +8743,17 @@
         "extraImages": [],
         "enonceImages": [],
         "resultImages": [
-          "data/assets/word/avance-26-lier-le-document/word-ex-006-image-enonce.jpg"
+          {
+            "src": "data/assets/word/avance-26-lier-le-document/word-ex-006-image-enonce.jpg",
+            "caption": "Le sommaire et ses 3 liens"
+          }
         ]
       },
       "preamble": "",
-      "criteria": [],
+      "criteria": [
+        "Créer un lien vers un autre document",
+        "Tester un lien hypertexte"
+      ],
       "originalConsignes": [],
       "originalInstructions": [
         "Vous téléchargez le dossier \"Montagne.zip\" ci-contre et de décompresser ou vous voulez sur votre ordinateur.",
