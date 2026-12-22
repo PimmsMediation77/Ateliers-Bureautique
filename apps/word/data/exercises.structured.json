@@ -9577,13 +9577,30 @@
       "workFileUrl": "data/assets/word/complets-30-niveau-2-moyen/word-ex-001.docx",
       "imageEnonce": "data/assets/word/complets-30-niveau-2-moyen/word-ex-001-image-enonce.jpg",
       "imageResultat": "data/assets/word/complets-30-niveau-2-moyen/word-ex-001-image-enonce.jpg",
-      "description": "Mise en forme simple, word-art, alignement, tabulation, insertion d'images",
-      "consignes": [],
+      "description": "Mettez en forme la fiche d'un film : titre avec effets, lignes, tabulation, affiche avec habillage et texte justifié.",
+      "consignes": [
+        "Fichiers : téléchargez le fichier de travail et l'affiche du film (bouton « Télécharger l'affiche »), puis ouvrez le fichier dans Word.",
+        "Titre : remplacez « Voyage en arménie » par deux lignes : « Voyage en... » et « ...Arménie », la 2e alignée à droite. Sélectionnez-les, augmentez la taille, puis « Accueil » > « Effets de texte » et choisissez un effet bleu clair avec contour.",
+        "Ligne inutile : supprimez la ligne « Avec Ariane Ascaride, Gérard Meylan, Simon Abkarian, plus ».",
+        "Lignes bleues : « Insertion » > « Formes » > « Ligne ». Tracez une ligne sous le titre en maintenant « Maj » enfoncée, puis « Format de forme » > « Contour de forme » : bleu. Copiez-collez-la pour les autres lignes de l'image.",
+        "Tabulation : sur la ligne « Durée : 2h05 min Année de production : 2006 », placez le curseur devant « Année » et appuyez sur « Tab ». Faites de même devant « Genre ». Déplacez au besoin le taquet sur la règle.",
+        "Gras : mettez en gras (« Ctrl + G ») les mots de l'image : sortie, français, Genre, Durée, Année de production.",
+        "Affiche : « Insertion » > « Images » > « Cet appareil » et choisissez l'affiche. « Format de l'image » > « Habillage du texte » > « Carré », puis placez-la à droite des informations et réduisez-la par une poignée d'angle.",
+        "Synopsis : mettez « Synopsis : » en bleu, italique et souligné. Sélectionnez les paragraphes qui suivent, puis « Accueil » > « Justifier ».",
+        "Retrait de 1re ligne : avec ces paragraphes sélectionnés, faites glisser sur la règle le triangle du haut (« Retrait de 1re ligne ») d'environ 1 cm.",
+        "Vérification : comparez votre fiche avec l'image de résultat, puis enregistrez."
+      ],
       "instructions": [
-        "Word art.",
-        "Insertion d'image.",
-        "Tabulation.",
-        "Insertion de forme."
+        "Fichiers : téléchargez le fichier de travail et l'affiche du film (bouton « Télécharger l'affiche »), puis ouvrez le fichier dans Word.",
+        "Titre : remplacez « Voyage en arménie » par deux lignes : « Voyage en... » et « ...Arménie », la 2e alignée à droite. Sélectionnez-les, augmentez la taille, puis « Accueil » > « Effets de texte » et choisissez un effet bleu clair avec contour.",
+        "Ligne inutile : supprimez la ligne « Avec Ariane Ascaride, Gérard Meylan, Simon Abkarian, plus ».",
+        "Lignes bleues : « Insertion » > « Formes » > « Ligne ». Tracez une ligne sous le titre en maintenant « Maj » enfoncée, puis « Format de forme » > « Contour de forme » : bleu. Copiez-collez-la pour les autres lignes de l'image.",
+        "Tabulation : sur la ligne « Durée : 2h05 min Année de production : 2006 », placez le curseur devant « Année » et appuyez sur « Tab ». Faites de même devant « Genre ». Déplacez au besoin le taquet sur la règle.",
+        "Gras : mettez en gras (« Ctrl + G ») les mots de l'image : sortie, français, Genre, Durée, Année de production.",
+        "Affiche : « Insertion » > « Images » > « Cet appareil » et choisissez l'affiche. « Format de l'image » > « Habillage du texte » > « Carré », puis placez-la à droite des informations et réduisez-la par une poignée d'angle.",
+        "Synopsis : mettez « Synopsis : » en bleu, italique et souligné. Sélectionnez les paragraphes qui suivent, puis « Accueil » > « Justifier ».",
+        "Retrait de 1re ligne : avec ces paragraphes sélectionnés, faites glisser sur la règle le triangle du haut (« Retrait de 1re ligne ») d'environ 1 cm.",
+        "Vérification : comparez votre fiche avec l'image de résultat, puis enregistrez."
       ],
       "scrape": {
         "ok": true,
@@ -9597,14 +9614,21 @@
         ]
       },
       "preamble": "",
-      "criteria": [],
+      "criteria": [
+        "Appliquer des effets de texte à un titre.",
+        "Tracer et mettre en forme des lignes.",
+        "Utiliser une tabulation et un retrait de 1re ligne.",
+        "Insérer une image et régler son habillage."
+      ],
       "originalConsignes": [],
       "originalInstructions": [
         "Word art.",
         "Insertion d'image.",
         "Tabulation.",
         "Insertion de forme."
-      ]
+      ],
+      "downloadUrl": "data/assets/word/complets-30-niveau-2-moyen/word-ex-001-annexe-1.jpg",
+      "downloadLabel": "Télécharger l'affiche"
     },
     {
       "id": "ex-185",
