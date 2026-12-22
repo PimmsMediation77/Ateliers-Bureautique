@@ -320,7 +320,7 @@
         "data/assets/word/bases-01-prise-en-main/word-ex-001-image-resultat-2.png",
         "data/assets/word/bases-01-prise-en-main/word-ex-001-image-resultat-3.png"
       ],
-      "description": "",
+      "description": "Prenez en main l'affichage de Word : masquez les règles, affichez deux pages côte à côte et faites apparaître les marques de paragraphe.",
       "consignes": [],
       "instructions": [
         "Faites disparaître les règles supérieures et latérales (image 1).",
@@ -645,7 +645,7 @@
       "workFileUrl": "data/assets/word/bases-03-saisir-du-texte/word-ex-002.docx",
       "imageEnonce": "data/assets/word/bases-03-saisir-du-texte/word-ex-002-image-enonce.webp",
       "imageResultat": "data/assets/word/bases-03-saisir-du-texte/word-ex-002-image-resultat.jpg",
-      "description": "Téléchargez le document de travail ci-contre",
+      "description": "Découvrez les polices de caractères en appliquant une police différente à 5 copies du même paragraphe.",
       "consignes": [
         "Téléchargez le document de travail ci-contre",
         "Après sélection, copiez-collez 5 fois le même paragraphe",
@@ -696,7 +696,7 @@
       "workFileUrl": "data/assets/word/bases-03-saisir-du-texte/word-ex-003.docx",
       "imageEnonce": "data/assets/word/bases-03-saisir-du-texte/word-ex-003-image-enonce.webp",
       "imageResultat": "data/assets/word/bases-03-saisir-du-texte/word-ex-003-image-resultat.jpg",
-      "description": "",
+      "description": "Entraînez-vous à sélectionner du texte en mettant en forme les questions et les réponses d'un document.",
       "consignes": [
         "Téléchargez le document de travail.",
         "Mettez les questions en gras et rouge et les réponses en vert."
@@ -855,7 +855,7 @@
       "workFileUrl": "data/assets/word/bases-03-saisir-du-texte/word-ex-006.docx",
       "imageEnonce": "data/assets/word/bases-03-saisir-du-texte/word-ex-006-image-enonce.webp",
       "imageResultat": "data/assets/word/bases-03-saisir-du-texte/word-ex-006-image-resultat.jpg",
-      "description": "",
+      "description": "Mettez en forme une affiche de spectacles en jouant sur les polices, les attributs et l'alignement du texte.",
       "consignes": [
         "Premier spectacle seulement : faites toutes les mises en forme sur le 1er bloc, de « LE VELO THEATRE » à « … la chute ; ». Ne touchez pas encore aux 3 autres spectacles.",
         "Titre : sélectionnez « LE VELO THEATRE », puis « Accueil » : police « Times New Roman », taille 18, « Centrer ».",
@@ -932,7 +932,7 @@
       "workFileUrl": "data/assets/word/bases-03-saisir-du-texte/word-ex-007.docx",
       "imageEnonce": "data/assets/word/bases-03-saisir-du-texte/word-ex-007-image-enonce.webp",
       "imageResultat": "data/assets/word/bases-03-saisir-du-texte/word-ex-007-image-resultat.jpg",
-      "description": "",
+      "description": "Mettez en forme un courrier de résiliation : police, alignement des blocs, texte justifié et retraits.",
       "consignes": [
         "Bloc envoyeur aligné à gauche",
         "Bloc destinataire aligné à droite",
@@ -998,7 +998,7 @@
       "workFileUrl": null,
       "imageEnonce": "data/assets/word/bases-03-saisir-du-texte/word-ex-008-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-03-saisir-du-texte/word-ex-008-image-enonce.jpg",
-      "description": "",
+      "description": "Saisissez un bulletin d'inscription à l'identique et reproduisez sa mise en forme, caractères spéciaux compris.",
       "consignes": [
         "Saisir ce texte à l'identique sur votre traitement de texte, exécuter la mise en forme comme sur le modèle. Vous pouvez aussi faire un copier-coller, mais la saisie vous permettra de vérifier si vous connaissez la façon de sortir tous les caractères.",
         "Texte à copier/coller :",
@@ -1090,7 +1090,7 @@
       "workFileUrl": "data/assets/word/bases-03-saisir-du-texte/word-ex-009.docx",
       "imageEnonce": "data/assets/word/bases-03-saisir-du-texte/word-ex-009-image-enonce.gif",
       "imageResultat": "data/assets/word/bases-03-saisir-du-texte/word-ex-009-image-resultat.gif",
-      "description": "",
+      "description": "Entraînez-vous à corriger un texte : effacer, insérer des espaces, changer l'interligne et l'alignement.",
       "consignes": [],
       "instructions": [
         "Effacement : supprimez des mots, des phrases, des paragraphes et des retours à la ligne.",
@@ -1144,7 +1144,7 @@
       "workFileUrl": "data/assets/word/bases-03-saisir-du-texte/word-ex-010.docx",
       "imageEnonce": "data/assets/word/bases-03-saisir-du-texte/word-ex-010-image-enonce.webp",
       "imageResultat": "data/assets/word/bases-03-saisir-du-texte/word-ex-010-image-resultat.jpg",
-      "description": "",
+      "description": "Mettez en forme un titre, puis appliquez la même mise en forme aux autres titres avec le pinceau de reproduction.",
       "consignes": [],
       "instructions": [
         "Mettez les titres du texte ci-dessous en gras, centré, couleur verte, taille 20, souligné.",
@@ -1188,7 +1188,7 @@
       "workFileUrl": "data/assets/word/bases-04-options-paragraphe/word-ex-001.docx",
       "imageEnonce": "data/assets/word/bases-04-options-paragraphe/word-ex-001-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-04-options-paragraphe/word-ex-001-image-enonce.jpg",
-      "description": "",
+      "description": "Faites occuper toute la page à un texte et encadrez-le d'une bordure ombrée appliquée au paragraphe.",
       "consignes": [],
       "instructions": [
         "Police : police épaisse \"Arial Rounded MT Bold\", taille 24, en italique.",
@@ -1242,7 +1242,7 @@
       "workFileUrl": "data/assets/word/bases-04-options-paragraphe/word-ex-002.docx",
       "imageEnonce": "data/assets/word/bases-04-options-paragraphe/word-ex-002-image-enonce.webp",
       "imageResultat": "data/assets/word/bases-04-options-paragraphe/word-ex-002-image-resultat.jpg",
-      "description": "",
+      "description": "Mettez en forme un dialogue avec des bordures et des trames de fond appliquées à chaque paragraphe.",
       "preamble": "Vous travaillez dans le bloc \"Paragraphe\". Séparez bien les paragraphes et mettez tout le texte en police \"Times New Roman\".",
       "consignes": [
         "Titre: 18pt, centré, bords doubles 3/4 pt, trame de fond gris 5 %, appliqué à Paragraphe.",
@@ -1310,7 +1310,7 @@
       "levelLabel": "🟢 Débutant ⭐",
       "workFileUrl": "data/assets/word/bases-04-options-paragraphe/word-ex-003.docx",
       "imageResultat": "data/assets/word/bases-04-options-paragraphe/word-ex-003-image-resultat.png",
-      "description": "",
+      "description": "Appliquez à chaque paragraphe sa propre police, son alignement, ses retraits et sa bordure.",
       "preamble": "Vous travaillez dans le bloc \"Paragraphe\" en respectant les consignes ci-dessous. Chaque bloc de texte (Titre, Paragraphe 1, 2, 3…) doit être séparé par un appui sur la touche [Entrée].",
       "consignes": [
         "Vous travaillez dans le bloc \"Paragraphe\" en respectant les consignes ci-dessous.",
@@ -1372,7 +1372,7 @@
       "workFileUrl": "data/assets/word/bases-04-options-paragraphe/word-ex-004.docx",
       "imageEnonce": null,
       "imageResultat": "data/assets/word/bases-04-options-paragraphe/word-ex-004-image-resultat.jpg",
-      "description": "",
+      "description": "Réglez l'alignement, les retraits et l'interligne de chaque paragraphe d'un texte.",
       "consignes": [],
       "instructions": [
         "Titre : police \"Trebuchet MS\", 18, gras, centré.",
@@ -1432,7 +1432,7 @@
       "downloadUrl": "data/assets/word/bases-04-options-paragraphe/word-ex-005-annexe-1.zip",
       "imageEnonce": "data/assets/word/bases-04-options-paragraphe/word-ex-005-image-enonce.webp",
       "imageResultat": "data/assets/word/bases-04-options-paragraphe/word-ex-005-image-resultat.webp",
-      "description": "",
+      "description": "Présentez des fiches d'oiseaux avec des fonds de paragraphe colorés et des photos bien habillées.",
       "consignes": [
         "Téléchargez les images",
         "Téléchargez le fichier de travail",
@@ -1501,7 +1501,7 @@
       "workFileUrl": "data/assets/word/bases-04-options-paragraphe/word-ex-006.docx",
       "imageEnonce": "data/assets/word/bases-04-options-paragraphe/word-ex-006-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-04-options-paragraphe/word-ex-006-image-enonce.jpg",
-      "description": "",
+      "description": "Aérez un texte en réglant l'espacement après les paragraphes et l'interligne.",
       "consignes": [],
       "instructions": [
         "Espacement : ajoutez un espace après chaque paragraphe.",
@@ -1545,7 +1545,7 @@
       "workFileUrl": "data/assets/word/bases-05-puces-et-numeros/word-ex-001.docx",
       "imageEnonce": "data/assets/word/bases-05-puces-et-numeros/word-ex-001-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-05-puces-et-numeros/word-ex-001-image-enonce.jpg",
-      "description": "",
+      "description": "Reproduisez des listes à puces et insérez des icônes en début de paragraphe.",
       "consignes": [],
       "instructions": [
         "Centrez le titre de l'exercice et mettez-le en gras.",
@@ -1588,7 +1588,7 @@
       "workFileUrl": "data/assets/word/bases-05-puces-et-numeros/word-ex-002.docx",
       "imageEnonce": "data/assets/word/bases-05-puces-et-numeros/word-ex-002-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-05-puces-et-numeros/word-ex-002-image-enonce.jpg",
-      "description": "1- Téléchargez les visuels qui vous serviront de puces personnalisées",
+      "description": "Créez 4 listes à puces dont les puces sont des images que vous choisissez.",
       "consignes": [],
       "instructions": [
         "Listes : faites quatre listes distinctes avec les puces personnalisées que vous venez de télécharger.",
@@ -1640,7 +1640,7 @@
       "workFileUrl": "data/assets/word/bases-05-puces-et-numeros/word-ex-003.docx",
       "imageEnonce": "data/assets/word/bases-05-puces-et-numeros/word-ex-003-image-enonce.webp",
       "imageResultat": "data/assets/word/bases-05-puces-et-numeros/word-ex-003-image-resultat.jpg",
-      "description": "",
+      "description": "Numérotez des recettes par des lettres et créez un format de numérotation personnalisé pour chaque liste.",
       "consignes": [],
       "instructions": [
         "Vous sélectionnez les noms des 4 recettes et vous appliquez la numérotation par lettre.",
@@ -1682,7 +1682,7 @@
       "workFileUrl": "data/assets/word/bases-05-puces-et-numeros/word-ex-004.docx",
       "imageEnonce": "data/assets/word/bases-05-puces-et-numeros/word-ex-004-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-05-puces-et-numeros/word-ex-004-image-enonce.jpg",
-      "description": "",
+      "description": "Créez des listes numérotées à plusieurs niveaux et réglez les retraits de chaque niveau.",
       "consignes": [
         "Texte : \"Calibri\", 12.",
         "Créer des listes numérotées pour chaque niveau identifié.",
@@ -1736,7 +1736,7 @@
       "workFileUrl": "data/assets/word/bases-05-puces-et-numeros/word-ex-005.docx",
       "imageEnonce": "data/assets/word/bases-05-puces-et-numeros/word-ex-005-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-05-puces-et-numeros/word-ex-005-image-resultat.jpg",
-      "description": "Téléchargez aussi l'image associée au travail en cliquant droit sur l'image en bas, puis \"enregistrer l'image sous\". Vous pourrez ensuite l'insérer dans votre document Word.",
+      "description": "Mettez en page une recette avec une liste à puces en flèches, une icône et une image d'illustration.",
       "consignes": [
         "Le titre est mis en forme avec la police de votre choix.",
         "Le texte de la recette est en police Calibri, taille 16.",
@@ -1927,7 +1927,7 @@
       "workFileUrl": "data/assets/word/bases-06-mise-en-colonne/word-ex-001.docx",
       "imageEnonce": "data/assets/word/bases-06-mise-en-colonne/word-ex-001-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-06-mise-en-colonne/word-ex-001-image-enonce.jpg",
-      "description": "Téléchargez aussi l'image à insérer.",
+      "description": "Présentez un texte sur 3 colonnes, avec des marges réduites et une photo centrée en fin de texte.",
       "consignes": [],
       "instructions": [
         "Colonnes : sélectionnez le texte, puis Mise en page > Colonnes > Autres colonnes > 3 colonnes.",
@@ -1981,7 +1981,7 @@
       "workFileUrl": "data/assets/word/bases-06-mise-en-colonne/word-ex-002.docx",
       "imageEnonce": "data/assets/word/bases-06-mise-en-colonne/word-ex-002-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-06-mise-en-colonne/word-ex-002-image-enonce.jpg",
-      "description": "",
+      "description": "Découpez un texte en 3 sections pour mettre chaque partie sur un nombre de colonnes différent.",
       "consignes": [],
       "instructions": [
         "Sections : scindez le texte en trois sections (Mise en page > Sauts de page > Saut de section continu).",
@@ -2033,7 +2033,7 @@
       "downloadUrl": "data/assets/word/bases-06-mise-en-colonne/word-ex-003-annexe-1.zip",
       "imageEnonce": "data/assets/word/bases-06-mise-en-colonne/word-ex-003-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-06-mise-en-colonne/word-ex-003-image-resultat.jpg",
-      "description": "",
+      "description": "Réalisez le flyer d'une halte-garderie en paysage, sur deux colonnes, avec une bordure de page à motifs.",
       "consignes": [],
       "instructions": [
         "Orientation : mise en page en « paysage ».",
@@ -2084,7 +2084,7 @@
       "workFileUrl": "data/assets/word/bases-06-mise-en-colonne/word-ex-004.docx",
       "imageEnonce": "data/assets/word/bases-06-mise-en-colonne/word-ex-004-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-06-mise-en-colonne/word-ex-004-image-resultat.jpg",
-      "description": "Vous utilisez les sauts de colonnes pour bien partitionner le texte.\nLes titres sont à faire simplement avec Word-art.\nColonne de gauche les photos (à décompresser après téléchargement), colonne de droite le texte.",
+      "description": "Mettez un texte sur 2 colonnes, avec les photos à gauche, le texte à droite et des sauts de colonne.",
       "consignes": [],
       "instructions": [
         "Insérer une image au début du paragraphe.",
@@ -2131,7 +2131,7 @@
       "workFileUrl": "data/assets/word/bases-06-mise-en-colonne/word-ex-005.docx",
       "imageEnonce": "data/assets/word/bases-06-mise-en-colonne/word-ex-005-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-06-mise-en-colonne/word-ex-005-image-enonce.jpg",
-      "description": "Téléchargez aussi les images à insérer pour reproduire le modèle.",
+      "description": "Mettez en page un texte long sur 3 colonnes, avec sauts de section, lettrines et images.",
       "consignes": [],
       "instructions": [
         "Ajuster les marges pour coller au modèle.",
@@ -2185,7 +2185,7 @@
       "workFileUrl": "data/assets/word/bases-06-mise-en-colonne/word-ex-006.docx",
       "imageEnonce": "data/assets/word/bases-06-mise-en-colonne/word-ex-006-image-enonce.webp",
       "imageResultat": "data/assets/word/bases-06-mise-en-colonne/word-ex-006-image-enonce.webp",
-      "description": "Téléchargez aussi le ZIP qui contient les illustrations.",
+      "description": "Mettez en page un document de 4 pages en colonnes, avec sauts de colonne, de section et de page.",
       "consignes": [],
       "instructions": [
         "Page 1 : police originale, grande taille, mots en couleur.",
@@ -2334,7 +2334,7 @@
       "workFileUrl": "data/assets/word/bases-07-word-art-et-lettrine/word-ex-004.docx",
       "imageEnonce": "data/assets/word/bases-07-word-art-et-lettrine/word-ex-004-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-07-word-art-et-lettrine/word-ex-004-image-enonce.jpg",
-      "description": "",
+      "description": "Installez une police, puis reproduisez une mise en page avec des lettrines.",
       "consignes": [],
       "instructions": [
         "Si la police \"SF Comic Script Shaded\" n'est pas déjà installée, ouvrez votre navigateur web et rendez-vous sur le site Dafont pour la rechercher.",
@@ -2381,7 +2381,7 @@
       "workFileUrl": "data/assets/word/bases-07-word-art-et-lettrine/word-ex-005.docx",
       "imageEnonce": null,
       "imageResultat": "data/assets/word/bases-07-word-art-et-lettrine/word-ex-005-image-enonce.jpg",
-      "description": "",
+      "description": "Mettez en valeur le début de chaque paragraphe avec une lettrine.",
       "consignes": [],
       "instructions": [
         "Texte : copiez le texte dans votre traitement de texte.",
@@ -2428,7 +2428,7 @@
       "workFileUrl": "data/assets/word/bases-08-inserer-une-forme/word-ex-001.docx",
       "imageEnonce": "data/assets/word/bases-08-inserer-une-forme/word-ex-001-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-08-inserer-une-forme/word-ex-001-image-enonce.jpg",
-      "description": "",
+      "description": "Composez une page libre avec des formes et explorez leurs options : contour, remplissage, effets.",
       "consignes": [],
       "instructions": [
         "Formes : insérez des formes depuis Insertion > Illustrations > Formes.",
@@ -2610,7 +2610,7 @@
       "workFileUrl": null,
       "imageEnonce": "data/assets/word/bases-08-inserer-une-forme/word-ex-005-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-08-inserer-une-forme/word-ex-005-image-resultat.jpg",
-      "description": "Reproduisez l'organigramme avec des formes Word (aucun fichier à télécharger).",
+      "description": "Reproduisez un organigramme avec des formes, en les dupliquant et en les alignant au clavier.",
       "consignes": [],
       "instructions": [
         "Ouvrez Word et choisissez un document vierge (cet exercice ne comporte pas de fichier de travail).",
@@ -2659,7 +2659,7 @@
       "workFileUrl": null,
       "imageEnonce": "data/assets/word/bases-08-inserer-une-forme/word-ex-006-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-08-inserer-une-forme/word-ex-006-image-resultat.jpg",
-      "description": "",
+      "description": "Présentez des photos dans un SmartArt de la catégorie Image.",
       "consignes": [],
       "instructions": [
         "Nouveau document : ouvrez Word et créez un document vierge.",
@@ -2740,7 +2740,7 @@
       "workFileUrl": null,
       "imageEnonce": "data/assets/word/bases-08-inserer-une-forme/word-ex-008-image-enonce.gif",
       "imageResultat": "data/assets/word/bases-08-inserer-une-forme/word-ex-008-image-resultat.gif",
-      "description": "La Pyramide de Maslow.",
+      "description": "Construisez la pyramide de Maslow avec un tableau coloré et des triangles qui en masquent les bords.",
       "consignes": [],
       "instructions": [
         "Structure : créez un tableau d’une colonne et de cinq lignes (solution du modèle) ; des paragraphes ou des formes trapézoïdales conviennent aussi.",
@@ -2793,7 +2793,7 @@
       "downloadUrl": "data/assets/word/bases-08-inserer-une-forme/word-ex-009-annexe-1.zip",
       "imageEnonce": "data/assets/word/bases-08-inserer-une-forme/word-ex-009-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-08-inserer-une-forme/word-ex-009-image-enonce.jpg",
-      "description": "",
+      "description": "Réalisez une affiche avec des formes, des images et des flèches de direction groupées.",
       "consignes": [],
       "instructions": [
         "Fichiers : téléchargez le texte et les visuels.",
@@ -2840,7 +2840,7 @@
       "workFileUrl": "data/assets/word/bases-08-inserer-une-forme/word-ex-010.docx",
       "imageEnonce": "data/assets/word/bases-08-inserer-une-forme/word-ex-010-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-08-inserer-une-forme/word-ex-010-image-resultat.jpg",
-      "description": "Téléchargez le fichier ici",
+      "description": "Alignez et répartissez automatiquement des formes avec la fonction « Aligner ».",
       "consignes": [],
       "instructions": [],
       "imageEnonceCaption": "Comment faire pour aligner les formes ?",
@@ -2878,7 +2878,7 @@
       "workFileUrl": "data/assets/word/bases-09-zone-de-texte/word-ex-001.docx",
       "imageEnonce": "data/assets/word/bases-09-zone-de-texte/word-ex-001-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-09-zone-de-texte/word-ex-001-image-enonce.jpg",
-      "description": "",
+      "description": "Présentez un texte en 6 zones de texte distinctes, chacune avec son titre.",
       "consignes": [],
       "instructions": [
         "Titres : chaque titre de zone en \"Calibri\", taille 16, rouge.",
@@ -3229,7 +3229,7 @@
       "workFileUrl": "data/assets/word/bases-11-section-et-saut/word-ex-001.docx",
       "imageEnonce": "data/assets/word/bases-11-section-et-saut/word-ex-001-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-11-section-et-saut/word-ex-001-image-resultat.jpg",
-      "description": "",
+      "description": "Découpez un document en insérant un saut de page avant chaque grand titre.",
       "consignes": [],
       "instructions": [
         "Vous insérez des sauts de pages avant chaque gros titre (il y en a trois).",
@@ -3270,7 +3270,7 @@
       "workFileUrl": "data/assets/word/bases-11-section-et-saut/word-ex-002.docx",
       "imageEnonce": "data/assets/word/bases-11-section-et-saut/word-ex-002-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-11-section-et-saut/word-ex-002-image-enonce.jpg",
-      "description": "",
+      "description": "Créez 4 sections avec des sauts de section continus pour donner à chacune une mise en forme différente.",
       "consignes": [],
       "instructions": [
         "Paragraphe 1 : fond orange.",
@@ -3318,7 +3318,7 @@
       "workFileUrl": "data/assets/word/bases-11-section-et-saut/word-ex-003.docx",
       "imageEnonce": "data/assets/word/bases-11-section-et-saut/word-ex-003-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-11-section-et-saut/word-ex-003-image-enonce.jpg",
-      "description": "",
+      "description": "Mettez un seul paragraphe sur 3 colonnes en l'isolant entre deux sauts de section continus.",
       "consignes": [],
       "instructions": [
         "Sections : insérez des sauts de section continus avant et après le second paragraphe.",
@@ -3364,7 +3364,7 @@
       "workFileUrl": "data/assets/word/bases-11-section-et-saut/word-ex-004.docx",
       "imageEnonce": "data/assets/word/bases-11-section-et-saut/word-ex-004-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-11-section-et-saut/word-ex-004-image-enonce.jpg",
-      "description": "",
+      "description": "Mettez deux paragraphes sur deux colonnes en les isolant avec des sauts de section continus.",
       "consignes": [],
       "instructions": [
         "Sections : insérez des sauts de section continus autour des deux paragraphes centraux.",
@@ -3409,7 +3409,7 @@
       "workFileUrl": "data/assets/word/bases-12-inserer-une-image/word-ex-001.docx",
       "imageEnonce": "data/assets/word/bases-12-inserer-une-image/word-ex-001-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-12-inserer-une-image/word-ex-001-image-resultat.jpg",
-      "description": "Éléments de travail à télécharger ci-contre.",
+      "description": "Insérez des images dans un texte et choisissez l'habillage qui les place comme sur le modèle.",
       "consignes": [],
       "instructions": [
         "Insérez les images dans Word au niveau des différents paragraphes et choisir le bon \"habillage\" des visuels pour les positionner comme sur le résultat.",
@@ -3453,7 +3453,7 @@
       "workFileUrl": null,
       "imageEnonce": "data/assets/word/bases-12-inserer-une-image/word-ex-002-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-12-inserer-une-image/word-ex-002-image-resultat.jpg",
-      "description": "Téléchargez les visuels ci-contre et décompresser les sur bureau",
+      "description": "Insérez des images et découvrez les outils de mise en forme d'image.",
       "consignes": [],
       "instructions": [
         "Nouveau document : ouvrez Word et créez un document vierge.",
@@ -3542,7 +3542,7 @@
       "workFileUrl": "data/assets/word/bases-12-inserer-une-image/word-ex-004.docx",
       "imageEnonce": "data/assets/word/bases-12-inserer-une-image/word-ex-004-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-12-inserer-une-image/word-ex-004-image-enonce.jpg",
-      "description": "Téléchargez les documents ci-contre",
+      "description": "Placez une image au centre d'un paragraphe avec l'habillage « Adapté ».",
       "consignes": [],
       "instructions": [
         "Placez l'image au centre du paragraphe.",
@@ -3635,7 +3635,7 @@
       "workFileUrl": null,
       "imageEnonce": "data/assets/word/bases-12-inserer-une-image/word-ex-006-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-12-inserer-une-image/word-ex-006-image-enonce.jpg",
-      "description": "1-Téléchargez les photos",
+      "description": "Superposez des photos sur deux pages avec les fonctions « Avancer » et « Reculer », puis groupez-les.",
       "consignes": [],
       "instructions": [
         "Nouveau document : ouvrez Word et créez un document vierge.",
@@ -3685,7 +3685,7 @@
       "workFileUrl": null,
       "imageEnonce": "data/assets/word/bases-12-inserer-une-image/word-ex-007-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-12-inserer-une-image/word-ex-007-image-resultat.jpg",
-      "description": "1- Téléchargez les visuels",
+      "description": "Remplissez des formes avec des photos et rognez-les pour obtenir un gros plan.",
       "consignes": [],
       "instructions": [
         "Nouveau document : ouvrez Word et créez un document vierge.",
@@ -3733,7 +3733,7 @@
       "workFileUrl": "data/assets/word/bases-12-inserer-une-image/word-ex-008.docx",
       "imageEnonce": "data/assets/word/bases-12-inserer-une-image/word-ex-008-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-12-inserer-une-image/word-ex-008-image-enonce.jpg",
-      "description": "1-Téléchargez le fichier texte et les images ci-contre.",
+      "description": "Mettez en page un document de 7 pages illustré, en positionnant les images avec l'habillage.",
       "consignes": [],
       "instructions": [
         "Mettez en page le document sur 7 pages en vous appuyant sur le résultat attendu.",
@@ -3781,7 +3781,7 @@
       "workFileUrl": "data/assets/word/bases-12-inserer-une-image/word-ex-009.docx",
       "imageEnonce": "data/assets/word/bases-12-inserer-une-image/word-ex-009-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-12-inserer-une-image/word-ex-009-image-enonce.jpg",
-      "description": "1-Téléchargez le fichier texte et les images ci-contre.",
+      "description": "Mettez en page un catalogue de 4 pages : lignes de paragraphe, surlignage, sauts de page, numérotation et images.",
       "consignes": [],
       "instructions": [
         "Lignes : faites la ligne rouge et les lignes grises dans le bloc \"Paragraphe\", en faisant commencer et finir la ligne hors des marges.",
@@ -3835,7 +3835,7 @@
       "workFileUrl": "data/assets/word/bases-12-inserer-une-image/word-ex-010.docx",
       "imageEnonce": "data/assets/word/bases-12-inserer-une-image/word-ex-010-image-enonce.webp",
       "imageResultat": "data/assets/word/bases-12-inserer-une-image/word-ex-010-image-enonce.webp",
-      "description": "Téléchargez le fichier texte et les images ci-contre.",
+      "description": "Réalisez une page en paysage, avec fond de page, titre dans une police téléchargée et une section en 3 colonnes.",
       "consignes": [],
       "instructions": [
         "Orientation : passez la page au format paysage.",
@@ -3892,7 +3892,7 @@
       "workFileUrl": "data/assets/word/bases-13-en-tete-et-pied-de-page/word-ex-001.docx",
       "imageEnonce": "data/assets/word/bases-13-en-tete-et-pied-de-page/word-ex-001-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-13-en-tete-et-pied-de-page/word-ex-001-image-enonce.jpg",
-      "description": "Vous téléchargez votre document support",
+      "description": "Insérez un pied de page en 3 colonnes avec la date du jour et le numéro de page.",
       "consignes": [],
       "instructions": [
         "Pied de page : insérez le modèle de pied de page \"3 colonnes\".",
@@ -3937,7 +3937,7 @@
       "workFileUrl": "data/assets/word/bases-13-en-tete-et-pied-de-page/word-ex-002.docx",
       "imageEnonce": "data/assets/word/bases-13-en-tete-et-pied-de-page/word-ex-002-image-enonce.png",
       "imageResultat": "data/assets/word/bases-13-en-tete-et-pied-de-page/word-ex-002-image-resultat.jpg",
-      "description": "Vous téléchargez votre document de travail ci-contre",
+      "description": "Personnalisez l'en-tête d'un document avec un logo à gauche et un titre au centre.",
       "consignes": [],
       "instructions": [
         "Dans l'en tête, vous insérez au centre un titre au choix et ce logo à gauche (clic droit enregistré l'image sous).",
@@ -3981,7 +3981,7 @@
       "workFileUrl": "data/assets/word/bases-13-en-tete-et-pied-de-page/word-ex-003.docx",
       "imageEnonce": "data/assets/word/bases-13-en-tete-et-pied-de-page/word-ex-003-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-13-en-tete-et-pied-de-page/word-ex-003-image-enonce.jpg",
-      "description": "1-Téléchargez le texte de l'exercice et le copier dans Word",
+      "description": "Mettez un chapitre par page, ajoutez un logo en en-tête et une numérotation « page X sur Y ».",
       "consignes": [],
       "instructions": [
         "Insérez un saut de page de façon à mettre ces 4 paragraphes à 1 par page : Introduction, Biographie, Carrière d'alpiniste et Ascensions marquantes.",
@@ -4026,7 +4026,7 @@
       "workFileUrl": "data/assets/word/bases-13-en-tete-et-pied-de-page/word-ex-004.docx",
       "imageEnonce": "data/assets/word/bases-13-en-tete-et-pied-de-page/word-ex-004-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-13-en-tete-et-pied-de-page/word-ex-004-image-enonce.jpg",
-      "description": "Vous téléchargez votre document de travail ci-contre",
+      "description": "Insérez dans le pied de page le nom du document, son format et la numérotation des pages.",
       "consignes": [],
       "instructions": [
         "le nom du document.",
@@ -4367,7 +4367,7 @@
       "workFileUrl": null,
       "imageEnonce": "data/assets/word/bases-14-inserer-un-tableau/word-ex-007-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-14-inserer-un-tableau/word-ex-007-image-enonce.jpg",
-      "description": "Tableau simple avec photo.",
+      "description": "Créez un tableau de 4 × 4 avec bordures épaisses, cellules fusionnées et une photo d'hélicoptère.",
       "consignes": [],
       "instructions": [
         "Nouveau document : ouvrez Word et créez un document vierge.",
@@ -4419,7 +4419,7 @@
       "workFileUrl": "data/assets/word/bases-14-inserer-un-tableau/word-ex-008.docx",
       "imageEnonce": "data/assets/word/bases-14-inserer-un-tableau/word-ex-008-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-14-inserer-un-tableau/word-ex-008-image-enonce.jpg",
-      "description": "Fiche d'adhésion en 5 tableaux.",
+      "description": "Reproduisez une fiche d'adhésion composée de 5 tableaux de tailles différentes.",
       "consignes": [],
       "instructions": [
         "Textes : les textes hors tableau sont déjà dans le fichier de travail.",
@@ -4466,7 +4466,7 @@
       "workFileUrl": "data/assets/word/bases-14-inserer-un-tableau/word-ex-009.docx",
       "imageEnonce": "data/assets/word/bases-14-inserer-un-tableau/word-ex-009-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-14-inserer-un-tableau/word-ex-009-image-resultat.gif",
-      "description": "",
+      "description": "Effacez les bordures d'un tableau avec la gomme, puis redessinez-le avec le crayon.",
       "consignes": [],
       "instructions": [
         "Sur le premier tableau, vous supprimez toutes les bordures avec la gomme.",
@@ -4509,7 +4509,7 @@
       "workFileUrl": "data/assets/word/bases-15-mise-en-forme-tableau/word-ex-001.docx",
       "imageEnonce": "data/assets/word/bases-15-mise-en-forme-tableau/word-ex-001-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-15-mise-en-forme-tableau/word-ex-001-image-enonce.jpg",
-      "description": "1-Téléchargez le document qui vous évite la saisie",
+      "description": "Réglez la hauteur des lignes d'un tableau et centrez le contenu des cellules.",
       "consignes": [],
       "instructions": [
         "Hauteur des lignes : ajustez-la à 3 cm.",
@@ -4553,7 +4553,7 @@
       "workFileUrl": "data/assets/word/bases-15-mise-en-forme-tableau/word-ex-002.docx",
       "imageEnonce": "data/assets/word/bases-15-mise-en-forme-tableau/word-ex-002-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-15-mise-en-forme-tableau/word-ex-002-image-enonce.jpg",
-      "description": "1-Téléchargez le document qui vous évite la saisie",
+      "description": "Mettez en forme un tableau : texte vertical dans les en-têtes et style de tableau.",
       "consignes": [],
       "instructions": [
         "En-têtes : changez l'orientation du texte des cellules d'en-tête et les attributs de la police.",
@@ -4597,7 +4597,7 @@
       "workFileUrl": null,
       "imageEnonce": "data/assets/word/bases-15-mise-en-forme-tableau/word-ex-003-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-15-mise-en-forme-tableau/word-ex-003-image-enonce.jpg",
-      "description": "",
+      "description": "Reproduisez un tableau avec une ligne d'en-tête verticale et des colonnes de couleurs alternées.",
       "consignes": [],
       "instructions": [
         "Nouveau document : ouvrez Word et créez un document vierge.",
@@ -4691,7 +4691,7 @@
       "workFileUrl": "data/assets/word/bases-15-mise-en-forme-tableau/word-ex-005.docx",
       "imageEnonce": "data/assets/word/bases-15-mise-en-forme-tableau/word-ex-005-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-15-mise-en-forme-tableau/word-ex-005-image-enonce.jpg",
-      "description": "",
+      "description": "Créez un tableau, puis dupliquez-le et modifiez la copie pour obtenir rapidement le suivant.",
       "consignes": [],
       "instructions": [
         "Après avoir réalisé le premier tableau.",
@@ -4746,7 +4746,7 @@
       "workFileUrl": "data/assets/word/bases-15-mise-en-forme-tableau/word-ex-006.docx",
       "imageEnonce": "data/assets/word/bases-15-mise-en-forme-tableau/word-ex-006-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-15-mise-en-forme-tableau/word-ex-006-image-enonce.jpg",
-      "description": "",
+      "description": "Gagnez du temps en dupliquant un tableau, puis en adaptant chaque copie à sa rubrique.",
       "consignes": [],
       "instructions": [
         "Dupliquer : copiez le tableau 3 fois.",
@@ -4790,7 +4790,7 @@
       "workFileUrl": "data/assets/word/bases-15-mise-en-forme-tableau/word-ex-007.docx",
       "imageEnonce": "data/assets/word/bases-15-mise-en-forme-tableau/word-ex-007-image-enonce.gif",
       "imageResultat": "data/assets/word/bases-15-mise-en-forme-tableau/word-ex-007-image-enonce.gif",
-      "description": "",
+      "description": "Transformez un tableau : fusion de cellules, hauteur des lignes, centrage, bordures et couleurs de fond.",
       "consignes": [],
       "instructions": [
         "Hauteur et centrage : hauteur de ligne importante, en-tête centré en hauteur et en largeur, autres cellules centrées en hauteur uniquement.",
@@ -4994,7 +4994,7 @@
       "workFileUrl": "data/assets/word/bases-16-tableau-avance/word-ex-004.docx",
       "imageEnonce": "data/assets/word/bases-16-tableau-avance/word-ex-004-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-16-tableau-avance/word-ex-004-image-enonce.jpg",
-      "description": "Vous pouvez télécharger le texte en vrac ici",
+      "description": "Créez un tableau de 5 × 5 aux cellules colorées et aux larges bordures blanches.",
       "consignes": [],
       "instructions": [
         "Tableau : 5 colonnes et 5 lignes.",
@@ -5042,7 +5042,7 @@
       "workFileUrl": "data/assets/word/bases-16-tableau-avance/word-ex-005.docx",
       "imageEnonce": "data/assets/word/bases-16-tableau-avance/word-ex-005-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-16-tableau-avance/word-ex-005-image-enonce.jpg",
-      "description": "Téléchargez le tableau de base pour vous éviter la saisie",
+      "description": "Préparez un long tableau en paysage dont la ligne d'en-tête se répète sur chaque page.",
       "consignes": [],
       "instructions": [
         "Orientez le document en paysage.",
@@ -5085,7 +5085,7 @@
       "workFileUrl": "data/assets/word/bases-16-tableau-avance/word-ex-006.docx",
       "imageEnonce": null,
       "imageResultat": "data/assets/word/bases-16-tableau-avance/word-ex-006-image-enonce.jpg",
-      "description": "Téléchargez le tableau de base pour vous éviter la saisie",
+      "description": "Fractionnez un long tableau en plusieurs sous-tableaux qui gardent leur ligne d'en-tête.",
       "consignes": [],
       "instructions": [
         "Fractionnez les \"sous-tableaux\" comme sur le résultat attendu.",
@@ -5127,7 +5127,7 @@
       "workFileUrl": "data/assets/word/bases-16-tableau-avance/word-ex-007.docx",
       "imageEnonce": "data/assets/word/bases-16-tableau-avance/word-ex-007-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-16-tableau-avance/word-ex-007-image-enonce.jpg",
-      "description": "",
+      "description": "Transformez des séries de texte en tableaux avec « Convertir le texte en tableau ».",
       "consignes": [],
       "instructions": [
         "Sélection : sélectionnez la première série de texte.",
@@ -5174,7 +5174,7 @@
       "workFileUrl": "data/assets/word/bases-16-tableau-avance/word-ex-008.docx",
       "imageEnonce": "data/assets/word/bases-16-tableau-avance/word-ex-008-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-16-tableau-avance/word-ex-008-image-enonce.jpg",
-      "description": "",
+      "description": "Classez les noms des coureurs par ordre alphabétique avec la fonction Trier du tableau.",
       "consignes": [],
       "instructions": [
         "Tri : triez les noms des coureurs par ordre alphabétique avec la fonction Trier du groupe \"Données\" (onglet Disposition du tableau)."
@@ -5215,7 +5215,7 @@
       "workFileUrl": "data/assets/word/avance-17-regles-et-tabulations/word-ex-001.docx",
       "imageEnonce": "data/assets/word/avance-17-regles-et-tabulations/word-ex-001-image-enonce.gif",
       "imageResultat": "data/assets/word/avance-17-regles-et-tabulations/word-ex-001-image-enonce.gif",
-      "description": "Saisir ou téléchargez le courrier",
+      "description": "Mettez en page un courrier avec une tabulation pour les blocs de droite et un retrait de première ligne.",
       "consignes": [],
       "instructions": [
         "Expéditeur : « Établissement Lerose » centré.",
@@ -5264,7 +5264,7 @@
       "workFileUrl": "data/assets/word/avance-17-regles-et-tabulations/word-ex-002.docx",
       "imageEnonce": "data/assets/word/avance-17-regles-et-tabulations/word-ex-002-image-enonce.jpg",
       "imageResultat": "data/assets/word/avance-17-regles-et-tabulations/word-ex-002-image-enonce.jpg",
-      "description": "Saisir ou téléchargez le texte",
+      "description": "Présentez une table des matières avec des tabulations et des points de suite.",
       "consignes": [],
       "instructions": [
         "Deux premières lignes : centrez-les.",
@@ -5312,7 +5312,7 @@
       "workFileUrl": "data/assets/word/avance-17-regles-et-tabulations/word-ex-003.docx",
       "imageEnonce": "data/assets/word/avance-17-regles-et-tabulations/word-ex-003-image-enonce.jpg",
       "imageResultat": "data/assets/word/avance-17-regles-et-tabulations/word-ex-003-image-enonce.jpg",
-      "description": "Saisir ou téléchargez le texte",
+      "description": "Alignez une adresse et des montants avec des tabulations gauches et décimales, avec points de suite.",
       "consignes": [],
       "instructions": [
         "Adresse : définissez une tabulation gauche à 8.",
@@ -5358,7 +5358,7 @@
       "workFileUrl": "data/assets/word/avance-17-regles-et-tabulations/word-ex-004.docx",
       "imageEnonce": "data/assets/word/avance-17-regles-et-tabulations/word-ex-004-image-enonce.webp",
       "imageResultat": "data/assets/word/avance-17-regles-et-tabulations/word-ex-004-image-enonce.webp",
-      "description": "Télécharger le document de travail",
+      "description": "Reproduisez une mise en page avec des tabulations centrées et alignées à droite.",
       "consignes": [],
       "instructions": [
         "Tabulations : posez des tabulations centrées et droites pour reproduire le résultat attendu.",
@@ -5402,7 +5402,7 @@
       "workFileUrl": "data/assets/word/avance-17-regles-et-tabulations/word-ex-005.docx",
       "imageEnonce": "data/assets/word/avance-17-regles-et-tabulations/word-ex-005-image-enonce.jpg",
       "imageResultat": "data/assets/word/avance-17-regles-et-tabulations/word-ex-005-image-enonce.jpg",
-      "description": "",
+      "description": "Présentez une liste de prix avec des tabulations, des points de suite et des chiffres alignés à droite.",
       "consignes": [],
       "instructions": [
         "Tabulations : utilisez des tabulations à 8 et à 14.",
@@ -5493,7 +5493,7 @@
       "workFileUrl": "data/assets/word/avance-17-regles-et-tabulations/word-ex-007.docx",
       "imageEnonce": "data/assets/word/avance-17-regles-et-tabulations/word-ex-007-image-enonce.gif",
       "imageResultat": "data/assets/word/avance-17-regles-et-tabulations/word-ex-007-image-enonce.gif",
-      "description": "Saisir ou téléchargez le texte",
+      "description": "Reproduisez une mise en page qui mêle de nombreuses tabulations différentes.",
       "consignes": [],
       "instructions": [
         "Mise en page : reproduisez le résultat attendu.",
@@ -5538,7 +5538,7 @@
       "workFileUrl": "data/assets/word/avance-18-chercher-et-remplacer/word-ex-001.docx",
       "imageEnonce": "data/assets/word/avance-18-chercher-et-remplacer/word-ex-001-image-enonce.webp",
       "imageResultat": "data/assets/word/avance-18-chercher-et-remplacer/word-ex-001-image-resultat.webp",
-      "description": "",
+      "description": "Remplacez en une fois tous les noms des personnages d'une fable avec « Rechercher et remplacer ».",
       "consignes": [],
       "instructions": [
         "Remplacer : ouvrez Rechercher et remplacer (Ctrl+H, rapide et pratique).",
@@ -5586,7 +5586,7 @@
       "workFileUrl": "data/assets/word/avance-18-chercher-et-remplacer/word-ex-002.docx",
       "imageEnonce": "data/assets/word/avance-18-chercher-et-remplacer/word-ex-002-image-enonce.jpg",
       "imageResultat": "data/assets/word/avance-18-chercher-et-remplacer/word-ex-002-image-enonce.jpg",
-      "description": "",
+      "description": "Remplacez des mots dans tout un texte avec « Rechercher et remplacer ».",
       "consignes": [],
       "instructions": [
         "Meunier : remplacez « Meunier » par « Boulanger ».",
@@ -5631,7 +5631,7 @@
       "workFileUrl": "data/assets/word/avance-18-chercher-et-remplacer/word-ex-003.docx",
       "imageEnonce": "data/assets/word/avance-18-chercher-et-remplacer/word-ex-003-image-enonce.webp",
       "imageResultat": "data/assets/word/avance-18-chercher-et-remplacer/word-ex-003-image-resultat.webp",
-      "description": "",
+      "description": "Comptez les occurrences de plusieurs mots, remplacez-les, puis comptez les mots et les caractères du document.",
       "consignes": [],
       "instructions": [
         "Compter combien de fois apparaît le mot « France », « paris » et « secteur ».",
@@ -5676,7 +5676,7 @@
       "workFileUrl": "data/assets/word/avance-18-chercher-et-remplacer/word-ex-004.docx",
       "imageEnonce": "data/assets/word/avance-18-chercher-et-remplacer/word-ex-004-image-enonce.webp",
       "imageResultat": "data/assets/word/avance-18-chercher-et-remplacer/word-ex-004-image-resultat.webp",
-      "description": "",
+      "description": "Remplacez des mots et changez leur mise en forme en une fois avec le bouton « Format » de « Remplacer ».",
       "consignes": [],
       "instructions": [
         "Sommet : remplacez « sommet » et « sommets » par « sommets ».",
@@ -5724,7 +5724,7 @@
       "workFileUrl": "data/assets/word/avance-18-chercher-et-remplacer/word-ex-005.docx",
       "imageEnonce": "data/assets/word/avance-18-chercher-et-remplacer/word-ex-005-image-enonce.webp",
       "imageResultat": "data/assets/word/avance-18-chercher-et-remplacer/word-ex-005-image-resultat.webp",
-      "description": "",
+      "description": "Transformez une liste de sports en une ligne séparée par des virgules avec les caractères spéciaux de « Remplacer ».",
       "consignes": [],
       "instructions": [
         "Vous utilisez la fonction \"Remplacer\" pour.",
@@ -5767,7 +5767,7 @@
       "workFileUrl": "data/assets/word/avance-18-chercher-et-remplacer/word-ex-006.docx",
       "imageEnonce": "data/assets/word/avance-18-chercher-et-remplacer/word-ex-006-image-enonce.jpg",
       "imageResultat": "data/assets/word/avance-18-chercher-et-remplacer/word-ex-006-image-enonce.jpg",
-      "description": "",
+      "description": "Extrayez les adresses e-mail d'un texte, puis présentez-les en liste utilisable avec « Remplacer ».",
       "consignes": [],
       "instructions": [
         "Vous copiez le texte du document.",
@@ -5810,7 +5810,7 @@
       "workFileUrl": "data/assets/word/avance-18-chercher-et-remplacer/word-ex-007.docx",
       "imageEnonce": "data/assets/word/avance-18-chercher-et-remplacer/word-ex-007-image-enonce.jpg",
       "imageResultat": "data/assets/word/avance-18-chercher-et-remplacer/word-ex-007-image-enonce.jpg",
-      "description": "",
+      "description": "Mettez en forme des mots et supprimez toute la ponctuation d'un texte avec « Remplacer ».",
       "consignes": [],
       "instructions": [
         "Mots : mettez « Lion », « Loup » et « Renard » en gras, \"Calibri\" 18.",
@@ -5854,7 +5854,7 @@
       "workFileUrl": "data/assets/word/avance-18-chercher-et-remplacer/word-ex-008.docx",
       "imageEnonce": "data/assets/word/avance-18-chercher-et-remplacer/word-ex-008-image-enonce.gif",
       "imageResultat": "data/assets/word/avance-18-chercher-et-remplacer/word-ex-008-image-resultat.gif",
-      "description": "",
+      "description": "Déchiffrez un texte codé en remplaçant chaque chiffre par la bonne lettre.",
       "consignes": [],
       "instructions": [
         "Enquête : trouvez quelle lettre correspond à chaque chiffre.",
@@ -5901,7 +5901,7 @@
       "workFileUrl": "data/assets/word/avance-19-format-de-page/word-ex-001.docx",
       "imageEnonce": "data/assets/word/avance-19-format-de-page/word-ex-001-image-enonce.jpg",
       "imageResultat": "data/assets/word/avance-19-format-de-page/word-ex-001-image-enonce.jpg",
-      "description": "",
+      "description": "Appliquez un fond de page en dégradé à un document.",
       "consignes": [],
       "instructions": [
         "Fond de page : appliquez un dégradé bicolore.",
@@ -5945,7 +5945,7 @@
       "workFileUrl": null,
       "imageEnonce": "data/assets/word/avance-19-format-de-page/word-ex-002-image-enonce.jpg",
       "imageResultat": "data/assets/word/avance-19-format-de-page/word-ex-002-image-enonce.jpg",
-      "description": "",
+      "description": "Utilisez une photo comme fond de page et ajoutez un texte centré par-dessus.",
       "consignes": [],
       "instructions": [
         "Nouveau document : ouvrez Word et créez un document vierge.",
@@ -5994,7 +5994,7 @@
       "workFileUrl": "data/assets/word/avance-19-format-de-page/word-ex-003.docx",
       "imageEnonce": "data/assets/word/avance-19-format-de-page/word-ex-003-image-enonce.jpg",
       "imageResultat": "data/assets/word/avance-19-format-de-page/word-ex-003-image-enonce.jpg",
-      "description": "",
+      "description": "Encadrez la page d'une bordure en double filet et ajoutez un filigrane.",
       "consignes": [],
       "instructions": [
         "Bordure de page : insérez un tour de page en double filet.",
@@ -6038,7 +6038,7 @@
       "workFileUrl": "data/assets/word/avance-19-format-de-page/word-ex-004.docx",
       "imageEnonce": "data/assets/word/avance-19-format-de-page/word-ex-004-image-enonce.jpg",
       "imageResultat": "data/assets/word/avance-19-format-de-page/word-ex-004-image-enonce.jpg",
-      "description": "",
+      "description": "Donnez une bordure de page différente à chacune des deux pages grâce à un saut de section.",
       "consignes": [],
       "instructions": [
         "Saut de section : insérez un saut de section entre la première et la seconde page.",
@@ -6084,7 +6084,7 @@
       "workFileUrl": "data/assets/word/avance-19-format-de-page/word-ex-005.docx",
       "imageEnonce": "data/assets/word/avance-19-format-de-page/word-ex-005-image-enonce.jpg",
       "imageResultat": "data/assets/word/avance-19-format-de-page/word-ex-005-image-enonce.jpg",
-      "description": "",
+      "description": "Colorez le fond d'un paragraphe sur deux et réglez l'espacement des paragraphes.",
       "consignes": [],
       "instructions": [
         "Fond : colorez le fond d'un paragraphe sur deux.",
@@ -6129,7 +6129,7 @@
       "workFileUrl": "data/assets/word/avance-19-format-de-page/word-ex-006.docx",
       "imageEnonce": "data/assets/word/avance-19-format-de-page/word-ex-006-image-enonce.jpg",
       "imageResultat": "data/assets/word/avance-19-format-de-page/word-ex-006-image-enonce.jpg",
-      "description": "",
+      "description": "Ajoutez un fond de page à motifs et un filigrane personnalisé.",
       "consignes": [],
       "instructions": [
         "Fond de page : insérez un fond de page à motif de points partout.",
@@ -6174,7 +6174,7 @@
       "workFileUrl": null,
       "imageEnonce": "data/assets/word/avance-19-format-de-page/word-ex-007-image-enonce.gif",
       "imageResultat": "data/assets/word/avance-19-format-de-page/word-ex-007-image-enonce.gif",
-      "description": "Télécharger le texte et les images",
+      "description": "Réalisez une affiche au format A3 en adaptant la taille du texte à la page.",
       "consignes": [],
       "instructions": [
         "Nouveau document : ouvrez Word et créez un document vierge.",
@@ -6227,7 +6227,7 @@
       "workFileUrl": "data/assets/word/avance-19-format-de-page/word-ex-008.docx",
       "imageEnonce": "data/assets/word/avance-19-format-de-page/word-ex-008-image-enonce.gif",
       "imageResultat": "data/assets/word/avance-19-format-de-page/word-ex-008-image-resultat.gif",
-      "description": "Télécharger le texte et les images ci-contre",
+      "description": "Réalisez un carton d'invitation au format 21 × 10 cm, avec polices, WordArt et pied de page.",
       "consignes": [],
       "instructions": [
         "Format : la carte mesure 21 cm x 10 cm.",
@@ -6281,7 +6281,7 @@
       "workFileUrl": "data/assets/word/avance-20-affichage/word-ex-001.docx",
       "imageEnonce": "data/assets/word/avance-20-affichage/word-ex-001-image-enonce.jpg",
       "imageResultat": "data/assets/word/avance-20-affichage/word-ex-001-image-enonce.jpg",
-      "description": "",
+      "description": "Agrandissez l'affichage avec le zoom et découvrez le raccourci Ctrl + molette.",
       "consignes": [],
       "instructions": [
         "Zoom : appliquez un zoom de 200 % avec la réglette en bas à droite de la fenêtre, ou avec Ctrl+molette.",
@@ -6326,7 +6326,7 @@
       "workFileUrl": "data/assets/word/avance-20-affichage/word-ex-002.docx",
       "imageEnonce": "data/assets/word/avance-20-affichage/word-ex-002-image-enonce.jpg",
       "imageResultat": "data/assets/word/avance-20-affichage/word-ex-002-image-enonce.jpg",
-      "description": "",
+      "description": "Affichez deux parties du même document l'une au-dessus de l'autre avec « Fractionner ».",
       "consignes": [],
       "instructions": [
         "Fractionner : dans l'onglet Affichage, cliquez sur Fractionner pour obtenir le même document dans 2 affichages superposés."
@@ -6370,7 +6370,7 @@
       "workFileUrl": "data/assets/word/avance-20-affichage/word-ex-003.docx",
       "imageEnonce": "data/assets/word/avance-20-affichage/word-ex-003-image-enonce.jpg",
       "imageResultat": "data/assets/word/avance-20-affichage/word-ex-003-image-enonce.jpg",
-      "description": "Vous pouvez télécharger votre document de travail ci-contre.",
+      "description": "Utilisez le quadrillage pour placer une forme avec précision.",
       "consignes": [],
       "instructions": [
         "Dans le menu \"Affichage\" vous cochez l'option \"Quadrillage\".",
@@ -6413,7 +6413,7 @@
       "workFileUrl": "data/assets/word/avance-20-affichage/word-ex-004.docx",
       "imageEnonce": "data/assets/word/avance-20-affichage/word-ex-004-image-enonce.jpg",
       "imageResultat": "data/assets/word/avance-20-affichage/word-ex-004-image-enonce.jpg",
-      "description": "Vous téléchargez le document Word",
+      "description": "Affichez la règle et utilisez-la pour poser une tabulation au centre de la page.",
       "consignes": [],
       "instructions": [
         "Faites apparaître les règles supérieures.",
@@ -6456,7 +6456,7 @@
       "workFileUrl": "data/assets/word/avance-20-affichage/word-ex-005.docx",
       "imageEnonce": null,
       "imageResultat": null,
-      "description": "",
+      "description": "Découvrez les différents modes d'affichage de Word : Lecture, Web, Plan et Brouillon.",
       "consignes": [],
       "instructions": [
         "\"Mode lecture\".",
@@ -6497,7 +6497,7 @@
       "workFileUrl": null,
       "imageEnonce": "data/assets/word/avance-20-affichage/word-ex-006-image-enonce.jpg",
       "imageResultat": null,
-      "description": "",
+      "description": "Passez d'un document ouvert à un autre avec « Changer de fenêtre ».",
       "consignes": [],
       "instructions": [
         "Documents : ouvrez plusieurs documents Word.",
@@ -6544,7 +6544,7 @@
       "workFileUrl": null,
       "imageEnonce": "data/assets/word/avance-21-smart-art/word-ex-001-image-enonce.jpg",
       "imageResultat": "data/assets/word/avance-21-smart-art/word-ex-001-image-enonce.jpg",
-      "description": "",
+      "description": "Illustrez les étapes d'un processus avec un SmartArt.",
       "consignes": [],
       "instructions": [
         "Nouveau document : ouvrez Word et créez un document vierge.",
@@ -6633,7 +6633,7 @@
       "workFileUrl": null,
       "imageEnonce": "data/assets/word/avance-21-smart-art/word-ex-003-image-enonce.jpg",
       "imageResultat": "data/assets/word/avance-21-smart-art/word-ex-003-image-enonce.jpg",
-      "description": "Téléchargez les visuels",
+      "description": "Présentez des images avec un SmartArt adapté à la composition du modèle.",
       "consignes": [],
       "instructions": [
         "Nouveau document : ouvrez Word et créez un document vierge.",
@@ -6727,7 +6727,7 @@
       "workFileUrl": "data/assets/word/avance-21-smart-art/word-ex-005.docx",
       "imageEnonce": "data/assets/word/avance-21-smart-art/word-ex-005-image-enonce.jpg",
       "imageResultat": "data/assets/word/avance-21-smart-art/word-ex-005-image-enonce.jpg",
-      "description": "",
+      "description": "Modifiez un SmartArt existant : disposition, nouveaux éléments et ordre.",
       "consignes": [],
       "instructions": [
         "Ouvrez le fichier de travail puis modifiez le SmartArt déjà présent.",
@@ -6769,7 +6769,7 @@
       "workFileUrl": "data/assets/word/avance-21-smart-art/word-ex-006.docx",
       "imageEnonce": "data/assets/word/avance-21-smart-art/word-ex-006-image-enonce.jpg",
       "imageResultat": "data/assets/word/avance-21-smart-art/word-ex-006-image-enonce.jpg",
-      "description": "",
+      "description": "Modifiez la structure et la présentation d'un SmartArt pour obtenir le modèle.",
       "consignes": [],
       "instructions": [
         "Ouvrez le fichier de travail puis insérez ou modifiez le SmartArt demandé.",
@@ -7264,7 +7264,7 @@
       "workFileUrl": "data/assets/word/avance-23-styles/word-ex-004.docx",
       "imageEnonce": "data/assets/word/avance-23-styles/word-ex-004-image-enonce.jpg",
       "imageResultat": "data/assets/word/avance-23-styles/word-ex-004-image-enonce.jpg",
-      "description": "",
+      "description": "Modifiez le style Normal pour changer l'apparence par défaut de vos documents.",
       "consignes": [],
       "instructions": [
         "Style Normal : modifiez-le comme sur la capture d'écran.",
@@ -7310,7 +7310,7 @@
       "workFileUrl": null,
       "imageEnonce": "data/assets/word/avance-23-styles/word-ex-005-image-enonce.jpg",
       "imageResultat": "data/assets/word/avance-23-styles/word-ex-005-image-enonce.jpg",
-      "description": "",
+      "description": "Créez 5 styles personnalisés pour réutiliser vos mises en forme en un clic.",
       "consignes": [
         "Enregistrez ces 5 nouveaux styles dans Word via le menu \"Nouveau style\".",
         "Style 1 : \"Arial\", taille : 12.",
@@ -7376,7 +7376,7 @@
       "workFileUrl": "data/assets/word/avance-24-publipostage/word-ex-001.docx",
       "imageEnonce": "data/assets/word/avance-24-publipostage/word-ex-001-image-enonce.jpg",
       "imageResultat": "data/assets/word/avance-24-publipostage/word-ex-001-image-resultat.jpg",
-      "description": "Télécharger ci-contre les données et la lettre type",
+      "description": "Envoyez un même courrier personnalisé à plusieurs destinataires avec l'assistant Publipostage.",
       "consignes": [],
       "instructions": [
         "Créer un dossier sur votre bureau.",
@@ -7424,7 +7424,7 @@
       "workFileUrl": "data/assets/word/avance-24-publipostage/word-ex-002.docx",
       "imageEnonce": "data/assets/word/avance-24-publipostage/word-ex-002-image-enonce.jpg",
       "imageResultat": "data/assets/word/avance-24-publipostage/word-ex-002-image-enonce.jpg",
-      "description": "Télécharger ci-contre les données et la lettre type",
+      "description": "Réalisez un publipostage à partir d'un carnet d'adresses et d'un courrier préparé dans Word.",
       "consignes": [],
       "instructions": [
         "Créer un dossier sur votre bureau.",
@@ -7469,7 +7469,7 @@
       "workFileUrl": "data/assets/word/avance-24-publipostage/word-ex-003.docx",
       "imageEnonce": "data/assets/word/avance-24-publipostage/word-ex-003-image-enonce.jpg",
       "imageResultat": "data/assets/word/avance-24-publipostage/word-ex-003-image-resultat.jpg",
-      "description": "",
+      "description": "Réalisez un publipostage dont la civilité et la remise changent selon le destinataire, grâce aux champs conditionnels.",
       "consignes": [],
       "instructions": [
         "Mise en forme : mettez le courrier en forme comme sur le modèle.",
@@ -7625,7 +7625,7 @@
       "workFileUrl": "data/assets/word/avance-24-publipostage/word-ex-006.docx",
       "imageEnonce": "data/assets/word/avance-24-publipostage/word-ex-006-image-enonce.webp",
       "imageResultat": "data/assets/word/avance-24-publipostage/word-ex-006-image-enonce.webp",
-      "description": "",
+      "description": "Créez une planche d'étiquettes d'adresses avec le publipostage.",
       "consignes": [],
       "instructions": [
         "Base de données : créez la liste des destinataires dans Word ou Excel.",
@@ -7672,7 +7672,7 @@
       "workFileUrl": "data/assets/word/avance-24-publipostage/word-ex-007.docx",
       "imageEnonce": null,
       "imageResultat": null,
-      "description": "Téléchargez votre document de travail ici",
+      "description": "Adaptez la civilité au destinataire avec « Si… Alors… Sinon » et filtrez les destinataires d'un publipostage.",
       "consignes": [],
       "instructions": [
         "Envoyez la lettre à tous les clients.",
@@ -7713,7 +7713,7 @@
       "workFileUrl": "data/assets/word/avance-24-publipostage/word-ex-008.docx",
       "imageEnonce": "data/assets/word/avance-24-publipostage/word-ex-008-image-enonce.gif",
       "imageResultat": "data/assets/word/avance-24-publipostage/word-ex-008-image-resultat.gif",
-      "description": "",
+      "description": "Réalisez un publipostage et corrigez le format de la date importée d'Excel dans le code de champ.",
       "consignes": [],
       "instructions": [
         "Fichiers : utilisez le fichier Excel des noms et adresses et le fichier Word du modèle de courrier.",
@@ -7843,7 +7843,7 @@
       "workFileUrl": "data/assets/word/avance-25-document-long/word-ex-002.docx",
       "imageEnonce": "data/assets/word/avance-25-document-long/word-ex-002-image-enonce.jpg",
       "imageResultat": "data/assets/word/avance-25-document-long/word-ex-002-image-enonce.jpg",
-      "description": "",
+      "description": "Structurez un document long en appliquant les styles Titre 1 et Titre 2 aux titres.",
       "consignes": [],
       "instructions": [
         "Titre 1 : sur « les formes glaciaires ».",
@@ -7889,7 +7889,7 @@
       "workFileUrl": "data/assets/word/avance-25-document-long/word-ex-003.docx",
       "imageEnonce": null,
       "imageResultat": "data/assets/word/avance-25-document-long/word-ex-003-image-enonce.jpg",
-      "description": "",
+      "description": "Structurez un document long sur trois niveaux de titres.",
       "consignes": [],
       "instructions": [
         "Niveaux : même exercice que le précédent, avec un troisième niveau hiérarchique (Titre 1, Titre 2, Titre 3).",
@@ -7934,7 +7934,7 @@
       "workFileUrl": "data/assets/word/avance-25-document-long/word-ex-004.docx",
       "imageEnonce": null,
       "imageResultat": "data/assets/word/avance-25-document-long/word-ex-004-image-enonce.jpg",
-      "description": "",
+      "description": "Structurez un document avec des titres, répartissez les sauts de page et générez une table des matières.",
       "consignes": [],
       "instructions": [
         "Vous définissez 8 titres de niveau 1 sur : L'ours blanc, Caractéristiques physiques, habileté physiques, répartition et abondance, habitat et régime, cycle de vie, valeur économique et conservation.",
@@ -7977,7 +7977,7 @@
       "workFileUrl": "data/assets/word/avance-25-document-long/word-ex-005.docx",
       "imageEnonce": null,
       "imageResultat": "data/assets/word/avance-25-document-long/word-ex-005-image-enonce.jpg",
-      "description": "",
+      "description": "Structurez un document de 12 pages sur les planètes et générez sa table des matières.",
       "consignes": [],
       "instructions": [
         "Chaque planète est un titre de niveau 1, le reste de niveau 2.",
@@ -8019,7 +8019,7 @@
       "workFileUrl": "data/assets/word/avance-25-document-long/word-ex-006.docx",
       "imageEnonce": null,
       "imageResultat": "data/assets/word/avance-25-document-long/word-ex-006-image-enonce.jpg",
-      "description": "",
+      "description": "Générez deux tables des matières : l'une à partir des titres, l'autre à partir de signets.",
       "consignes": [],
       "instructions": [
         "Vous générez deux tables des matières : une classque et une via des signets que vous aurez pris soin de répartir sur le document de travail.",
@@ -8060,7 +8060,7 @@
       "workFileUrl": "data/assets/word/avance-25-document-long/word-ex-007.docx",
       "imageEnonce": null,
       "imageResultat": "data/assets/word/avance-25-document-long/word-ex-007-image-enonce.jpg",
-      "description": "",
+      "description": "Placez une table des matières en première page d'un document structuré en deux niveaux de titres.",
       "consignes": [],
       "instructions": [
         "Table des matières : placez-la sur la première page.",
@@ -8107,7 +8107,7 @@
       "workFileUrl": "data/assets/word/avance-25-document-long/word-ex-008.docx",
       "imageEnonce": "data/assets/word/avance-25-document-long/word-ex-008-image-enonce.jpg",
       "imageResultat": "data/assets/word/avance-25-document-long/word-ex-008-image-enonce.jpg",
-      "description": "",
+      "description": "Expliquez les mots difficiles d'un texte avec des notes de bas de page.",
       "consignes": [],
       "instructions": [
         "Notes de bas de page : insérez une note pour chaque mot surligné en jaune, avec les textes ci-dessous.",
@@ -8157,7 +8157,7 @@
       "workFileUrl": "data/assets/word/avance-25-document-long/word-ex-009.docx",
       "imageEnonce": "data/assets/word/avance-25-document-long/word-ex-009-image-enonce.gif",
       "imageResultat": "data/assets/word/avance-25-document-long/word-ex-009-image-resultat.jpg",
-      "description": "",
+      "description": "Créez deux styles de titres, puis une table des matières pour un calendrier d'un mois par page.",
       "consignes": [],
       "instructions": [
         "Titre 1.",
@@ -8346,7 +8346,7 @@
       "workFileUrl": "data/assets/word/avance-26-lier-le-document/word-ex-004.docx",
       "imageEnonce": "data/assets/word/avance-26-lier-le-document/word-ex-004-image-enonce.webp",
       "imageResultat": "data/assets/word/avance-26-lier-le-document/word-ex-004-scrape-extra-1.webp",
-      "description": "Le document de travail est à télécharger ci-contre.",
+      "description": "Réalisez un devis dans Word dont le tableau, lié à Excel, calcule automatiquement les montants.",
       "consignes": [],
       "instructions": [
         "Reproduire le devis sous Excel.",
@@ -8403,7 +8403,7 @@
       "workFileUrl": "data/assets/word/avance-26-lier-le-document/word-ex-005.docx",
       "imageEnonce": "data/assets/word/avance-26-lier-le-document/word-ex-005-image-enonce.webp",
       "imageResultat": null,
-      "description": "1 - Téléchargez le document Word",
+      "description": "Ajoutez à un document un signet, un lien vers une adresse e-mail et un lien vers un site web.",
       "consignes": [],
       "instructions": [
         "Insérez un signet identifiable à la fin des 5 pages.",
@@ -8448,7 +8448,7 @@
       "workFileUrl": "data/assets/word/avance-26-lier-le-document/word-ex-006.zip",
       "imageEnonce": null,
       "imageResultat": "data/assets/word/avance-26-lier-le-document/word-ex-006-image-enonce.jpg",
-      "description": "Vous téléchargez le dossier \"Montagne.zip\" ci-contre et de décompresser ou vous voulez sur votre ordinateur",
+      "description": "Créez un sommaire dont les liens hypertextes ouvrent d'autres documents.",
       "consignes": [],
       "instructions": [
         "Vous créez un document \"sommets.docx\"sur lequel vous listez le nom des montagnes et insérer un lien hypertexte en direction des documents créés afin qu'ils puissent s'ouvrir.",
@@ -8669,7 +8669,7 @@
       "workFileUrl": "data/assets/word/avance-28-trucs-et-astuces/word-ex-001.docx",
       "imageEnonce": "data/assets/word/avance-28-trucs-et-astuces/word-ex-001-image-enonce.jpg",
       "imageResultat": "data/assets/word/avance-28-trucs-et-astuces/word-ex-001-image-enonce.jpg",
-      "description": "",
+      "description": "Changez la casse d'un texte en un clic avec « Modifier la casse » ou Maj+F3.",
       "consignes": [],
       "instructions": [
         "Minuscules : convertissez en un clic le texte en minuscules avec Modifier la casse (bloc Police), ou sélectionnez le texte puis faites Maj+F3."
@@ -8831,7 +8831,7 @@
       "workFileUrl": "data/assets/word/complets-29-niveau-1-debutant/word-ex-001.docx",
       "imageEnonce": "data/assets/word/complets-29-niveau-1-debutant/word-ex-001-image-enonce.gif",
       "imageResultat": "data/assets/word/complets-29-niveau-1-debutant/word-ex-001-image-enonce.gif",
-      "description": "Associe du texte à une image",
+      "description": "Associez du texte et des images en travaillant leur position et la mise en forme des paragraphes.",
       "consignes": [],
       "instructions": [
         "L'insertion d'image et leur positionnement.",
@@ -8872,7 +8872,7 @@
       "workFileUrl": "data/assets/word/complets-29-niveau-1-debutant/word-ex-002.docx",
       "imageEnonce": "data/assets/word/complets-29-niveau-1-debutant/word-ex-002-image-enonce.gif",
       "imageResultat": "data/assets/word/complets-29-niveau-1-debutant/word-ex-002-image-enonce.gif",
-      "description": "Tabulations, listes à puces...",
+      "description": "Réalisez un devis pour enveloppe à fenêtre, avec puces, zones de texte et tabulations.",
       "consignes": [],
       "instructions": [
         "Courrier : présentez un courrier type \"devis\" classique.",
@@ -9796,7 +9796,7 @@
       "workFileUrl": "data/assets/word/complets-30-niveau-2-moyen/word-ex-009.docx",
       "imageEnonce": "data/assets/word/complets-30-niveau-2-moyen/word-ex-009-image-enonce.webp",
       "imageResultat": "data/assets/word/complets-30-niveau-2-moyen/word-ex-009-image-enonce.webp",
-      "description": "Mise en colonne et saut de section",
+      "description": "Mettez en page un document avec des sauts de section et des colonnes séparées par une ligne.",
       "consignes": [],
       "instructions": [
         "Les sauts de sections.",
@@ -9894,7 +9894,7 @@
       "workFileUrl": "data/assets/word/complets-30-niveau-2-moyen/word-ex-011.docx",
       "imageEnonce": "data/assets/word/complets-30-niveau-2-moyen/word-ex-011-image-enonce.webp",
       "imageResultat": "data/assets/word/complets-30-niveau-2-moyen/word-ex-011-image-resultat.webp",
-      "description": "Saut de section et mise en colonne",
+      "description": "Présentez des destinations de vacances en 2 colonnes, au choix avec un tableau, des colonnes ou des retraits.",
       "consignes": [],
       "instructions": [
         "Images : téléchargez-les, puis décompressez-les sur votre espace de travail.",
@@ -10059,7 +10059,7 @@
       "workFileUrl": "data/assets/word/complets-31-niveau-3-intermediaire/word-ex-001.docx",
       "imageEnonce": "data/assets/word/complets-31-niveau-3-intermediaire/word-ex-001-image-enonce.webp",
       "imageResultat": "data/assets/word/complets-31-niveau-3-intermediaire/word-ex-001-image-enonce.webp",
-      "description": "Documents longs: Les Lacs Italiens",
+      "description": "Réalisez un document de 5 pages sur les lacs italiens, avec images, SmartArt, sauts de page et pied de page.",
       "consignes": [],
       "instructions": [
         "Images : le dossier zippé contient les images à insérer.",
@@ -10292,7 +10292,7 @@
       "workFileUrl": "data/assets/word/complets-31-niveau-3-intermediaire/word-ex-006.docx",
       "imageEnonce": "data/assets/word/complets-31-niveau-3-intermediaire/word-ex-006-image-enonce.gif",
       "imageResultat": "data/assets/word/complets-31-niveau-3-intermediaire/word-ex-006-image-enonce.gif",
-      "description": "Tabulations de partout",
+      "description": "Reproduisez la fiche d'une association avec tabulations, puces, zone de texte et tableau à points de suite.",
       "consignes": [],
       "instructions": [
         "Tabulations : avec points de suite \"ligne\" et alignement \"centré\".",
@@ -10394,7 +10394,7 @@
       "workFileUrl": "data/assets/word/complets-31-niveau-3-intermediaire/word-ex-008.docx",
       "imageEnonce": "data/assets/word/complets-31-niveau-3-intermediaire/word-ex-008-image-enonce.jpg",
       "imageResultat": "data/assets/word/complets-31-niveau-3-intermediaire/word-ex-008-image-resultat.jpg",
-      "description": "Tableau, outils dessin",
+      "description": "Réalisez un document de 3 pages avec une banderole dessinée, des styles, des listes à puces et un pied de page.",
       "consignes": [],
       "instructions": [
         "les sauts de pages.",
@@ -10500,7 +10500,7 @@
       "workFileUrl": "data/assets/word/complets-31-niveau-3-intermediaire/word-ex-010.docx",
       "imageEnonce": "data/assets/word/complets-31-niveau-3-intermediaire/word-ex-010-image-enonce.jpg",
       "imageResultat": "data/assets/word/complets-31-niveau-3-intermediaire/word-ex-010-image-enonce.jpg",
-      "description": "Composition d'un flyer",
+      "description": "Composez un flyer en superposant zones de texte, formes et images.",
       "consignes": [],
       "instructions": [
         "Zones et formes : insérez les zones de texte et/ou les formes.",
@@ -10548,7 +10548,7 @@
       "workFileUrl": "data/assets/word/complets-31-niveau-3-intermediaire/word-ex-011.docx",
       "imageEnonce": "data/assets/word/complets-31-niveau-3-intermediaire/word-ex-011-image-enonce.jpg",
       "imageResultat": "data/assets/word/complets-31-niveau-3-intermediaire/word-ex-011-image-enonce.jpg",
-      "description": "Fond de page et zone de texte",
+      "description": "Réalisez un flyer avec un fond de page, un tableau, des images et une zone de texte transparente.",
       "consignes": [],
       "instructions": [
         "Fond de page : insérez le fond de page.",
@@ -10646,7 +10646,7 @@
       "workFileUrl": "data/assets/word/complets-31-niveau-3-intermediaire/word-ex-013.docx",
       "imageEnonce": "data/assets/word/complets-31-niveau-3-intermediaire/word-ex-013-image-enonce.gif",
       "imageResultat": "data/assets/word/complets-31-niveau-3-intermediaire/word-ex-013-image-resultat.gif",
-      "description": "Colonne ou tableau ? Au choix",
+      "description": "Mettez en page le programme d'un salon avec des colonnes, un tableau et la reproduction de mise en forme.",
       "consignes": [],
       "instructions": [
         "La première partie de la première page est à réaliser avec une mise en deux colonnes. (c'est le plus simple).",
@@ -10696,7 +10696,7 @@
       "workFileUrl": "data/assets/word/complets-31-niveau-3-intermediaire/word-ex-014.docx",
       "imageEnonce": "data/assets/word/complets-31-niveau-3-intermediaire/word-ex-014-image-enonce.gif",
       "imageResultat": "data/assets/word/complets-31-niveau-3-intermediaire/word-ex-014-image-enonce.gif",
-      "description": "Tableau planning complexe",
+      "description": "Construisez un planning dans un tableau complexe de 20 lignes et 17 colonnes, avec de nombreuses fusions.",
       "consignes": [],
       "instructions": [
         "Ouvrez le fichier de travail.",
@@ -10738,7 +10738,7 @@
       "workFileUrl": "data/assets/word/complets-32-niveau-4-expert/word-ex-001.docx",
       "imageEnonce": "data/assets/word/complets-32-niveau-4-expert/word-ex-001-image-enonce.jpg",
       "imageResultat": "data/assets/word/complets-32-niveau-4-expert/word-ex-001-image-enonce.jpg",
-      "description": "",
+      "description": "Composez une page complète avec des zones de texte groupées et des images, alignées grâce au quadrillage.",
       "consignes": [],
       "instructions": [
         "Fichiers : décompressez les images sur votre espace de travail.",

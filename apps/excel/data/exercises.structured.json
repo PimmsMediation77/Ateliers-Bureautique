@@ -2532,7 +2532,7 @@
       "imageResultat": "data/assets/excel/bases-06-poignee-de-recopie/excel-ex-002-image-resultat.gif",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Poignée de recopie",
+      "description": "Construisez un tableau de prénoms en recopiant des cellules fusionnées et colorées avec la poignée de recopie.",
       "preamble": "",
       "instructions": [
         "Ouvrez Microsoft Excel : cliquez sur le bouton Démarrer, recherchez « Excel », puis ouvrez l'application. Ensuite, cliquez sur « Classeur vierge » pour créer un nouveau classeur, puis enregistrez-le avant de commencer.",
@@ -2602,7 +2602,7 @@
       "imageResultat": "data/assets/excel/bases-06-poignee-de-recopie/excel-ex-003-image-resultat.webp",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Poignée de recopie",
+      "description": "Créez des suites de montants et de pourcentages en ne saisissant que les premières valeurs, puis en tirant la poignée de recopie.",
       "preamble": "",
       "instructions": [
         "Ouvrez Microsoft Excel : cliquez sur le bouton Démarrer, recherchez « Excel », puis ouvrez l'application. Ensuite, cliquez sur « Classeur vierge » pour créer un nouveau classeur, puis enregistrez-le avant de commencer.",
@@ -2680,7 +2680,7 @@
       "imageResultat": "data/assets/excel/bases-06-poignee-de-recopie/excel-ex-004-image-resultat.jpg",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Poignée de recopie",
+      "description": "Reproduisez un tableau en ne saisissant que deux cellules et en propageant le reste avec la poignée de recopie.",
       "preamble": "",
       "instructions": [
         "Ouvrez Microsoft Excel : cliquez sur le bouton Démarrer, recherchez « Excel », puis ouvrez l'application. Ensuite, cliquez sur « Classeur vierge » pour créer un nouveau classeur, puis enregistrez-le avant de commencer.",
@@ -2746,7 +2746,7 @@
       "imageResultat": "data/assets/excel/bases-06-poignee-de-recopie/excel-ex-005-image-resultat.jpg",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Poignée de recopie",
+      "description": "Créez un damier gris en recopiant deux cellules colorées vers la droite, puis vers le bas.",
       "preamble": "",
       "instructions": [
         "Ouvrez Microsoft Excel : cliquez sur le bouton Démarrer, recherchez « Excel », puis ouvrez l'application. Ensuite, cliquez sur « Classeur vierge » pour créer un nouveau classeur, puis enregistrez-le avant de commencer.",
@@ -2808,7 +2808,7 @@
       "imageResultat": "data/assets/excel/bases-06-poignee-de-recopie/excel-ex-006-image-resultat.jpg",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Poignée de recopie",
+      "description": "Remplissez un tableau entier à partir de 8 cellules seulement, grâce au bon format de cellule et à la poignée de recopie.",
       "preamble": "",
       "instructions": [
         "Ouvrez Microsoft Excel : cliquez sur le bouton Démarrer, recherchez « Excel », puis ouvrez l'application. Ensuite, cliquez sur « Classeur vierge » pour créer un nouveau classeur, puis enregistrez-le avant de commencer.",
@@ -2862,7 +2862,7 @@
       "imageResultat": "data/assets/excel/bases-06-poignee-de-recopie/excel-ex-007-image-resultat.gif",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Poignée de recopie",
+      "description": "Découvrez le double-clic sur la poignée de recopie pour remplir une colonne entière en un geste.",
       "preamble": "",
       "instructions": [
         "Fichier de travail à télécharger ci-contre.",
@@ -3130,7 +3130,7 @@
       "imageResultat": "data/assets/excel/bases-07-faire-une-addition/excel-ex-001-image-resultat.webp",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Addition",
+      "description": "Calculez les totaux par atelier et par mois avec le signe + ou la fonction SOMME, puis affichez-les en dollars.",
       "preamble": "",
       "instructions": [
         "Fichier de travail : téléchargez le fichier de travail et ouvrez-le dans Excel. Vous pouvez aussi reproduire le tableau (ateliers 1 à 4, janvier à mars).",
@@ -3194,7 +3194,7 @@
       "imageResultat": "data/assets/excel/bases-07-faire-une-addition/excel-ex-002-image-resultat.webp",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Addition",
+      "description": "Complétez les cellules bleues d'un tableau par des additions ou la fonction SOMME.",
       "preamble": "",
       "instructions": [
         "Reproduisez le tableau ci-dessous ou téléchargez-le.",
@@ -3248,7 +3248,7 @@
       "imageResultat": null,
       "imageEnonceCaption": null,
       "imageResultatCaption": null,
-      "description": "Addition",
+      "description": "Calculez les totaux d'un trimestre avec la somme automatique, puis la part de chaque mois dans le total.",
       "preamble": "",
       "instructions": [
         "Pour la saisie des mois, taper « janvier » et recopier vers la droite sur deux cellules.",
@@ -3319,7 +3319,7 @@
       "imageResultat": "data/assets/excel/bases-07-faire-une-addition/excel-ex-004-image-resultat.webp",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Addition",
+      "description": "Calculez des cumuls mois par mois en additionnant chaque mois au total des mois précédents.",
       "preamble": "",
       "instructions": [
         "Reproduisez le tableau ci-dessous.",
@@ -3377,7 +3377,7 @@
       "imageResultat": "data/assets/excel/bases-07-faire-une-addition/excel-ex-005-image-resultat.jpg",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Addition",
+      "description": "Effectuez dans chaque cellule l'opération indiquée par le signe placé à côté.",
       "preamble": "",
       "instructions": [
         "Reproduisez le tableau ci-dessous ou téléchargez-le.",
@@ -3431,7 +3431,7 @@
       "imageResultat": "data/assets/excel/bases-07-faire-une-addition/excel-ex-006-image-resultat.jpg",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Addition",
+      "description": "Complétez toutes les cellules bleues par des additions, en gagnant du temps avec la poignée de recopie.",
       "preamble": "",
       "instructions": [
         "T éléchargez votre fichier de travail ici.",
@@ -3485,7 +3485,7 @@
       "imageResultat": "data/assets/excel/bases-07-faire-une-addition/excel-ex-007-image-resultat.webp",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Addition",
+      "description": "Calculez les totaux avec la fonction SOMME, puis la variation en pourcentage par rapport à l'année précédente.",
       "preamble": "",
       "instructions": [
         "T éléchargez votre fichier de travail ici.",
@@ -3549,7 +3549,7 @@
       "imageResultat": "data/assets/excel/bases-07-faire-une-addition/excel-ex-008-scrape-extra-1.webp",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Addition",
+      "description": "Additionnez des données dont le tableau de réponse est orienté autrement, en vous aidant du collage spécial « Transposer ».",
       "preamble": "",
       "instructions": [
         "T élécharger votre fichier de travail ici.",
@@ -3621,7 +3621,7 @@
       "imageResultat": "data/assets/excel/bases-07-faire-une-addition/excel-ex-009-image-resultat.webp",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Addition",
+      "description": "Complétez le budget prévisionnel d'une association avec des additions et des multiplications.",
       "preamble": "",
       "instructions": [
         "T élécharger votre fichier de travail ici.",
@@ -3707,7 +3707,7 @@
       "imageResultat": "data/assets/excel/bases-07-faire-une-addition/excel-ex-010-image-resultat.webp",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Addition",
+      "description": "Calculez les totaux de 3 régions par trimestre et sur l'année avec la somme automatique.",
       "preamble": "",
       "instructions": [
         "T élécharger votre fichier de travail ici.",
@@ -3781,7 +3781,7 @@
       "imageResultat": "data/assets/excel/bases-08-faire-une-soustraction/excel-ex-001-image-resultat.webp",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Soustraction",
+      "description": "Trouvez les 2 opérations (additions et soustractions) qui donnent le bon résultat pour chaque rayon.",
       "preamble": "",
       "instructions": [
         "Fichier de travail : téléchargez le fichier de travail et ouvrez-le dans Excel. Il contient les achats par rayon (boucherie, fromage, conserves…).",
@@ -3844,7 +3844,7 @@
       "imageResultat": "data/assets/excel/bases-08-faire-une-soustraction/excel-ex-002-image-resultat.jpg",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Soustraction",
+      "description": "Calculez le salaire brut, puis le salaire net de chaque employé par soustraction, et les totaux.",
       "preamble": "",
       "instructions": [
         "Calculez le salaire brut pour chacun des employés. Colonne D.",
@@ -3906,7 +3906,7 @@
       "imageResultat": "data/assets/excel/bases-08-faire-une-soustraction/excel-ex-003-image-resultat.jpg",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Soustraction",
+      "description": "Reproduisez un tableau de résultats et complétez-le par des soustractions, recopiées vers la droite.",
       "preamble": "",
       "instructions": [
         "Reproduire ce tableau sur une feuille de votre tableur et insérer les bonnes formules dans les cellules fond bleu. La colonne B et C24 devrait suffire si vous utilisez la poignée de recopie.",
@@ -3984,7 +3984,7 @@
       "imageResultat": "data/assets/excel/bases-08-faire-une-soustraction/excel-ex-004-image-resultat.jpg",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Soustraction",
+      "description": "Calculez la production totale de chaque atelier, puis le solde de chaque mois (production moins commandes).",
       "preamble": "",
       "instructions": [
         "Fichier de travail : téléchargez le fichier de travail et ouvrez-le dans Excel. Il contient la production des ateliers 1 à 4 de janvier à mars et les commandes.",
@@ -4042,7 +4042,7 @@
       "imageResultat": "data/assets/excel/bases-08-faire-une-soustraction/excel-ex-005-image-resultat.jpg",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Soustraction",
+      "description": "Calculez les heures travaillées de chaque personne, puis l'écart avec son horaire prévu.",
       "preamble": "",
       "instructions": [
         "Fichier de travail : téléchargez le fichier de travail et ouvrez-le dans Excel. Il contient les heures de chaque personne du lundi au vendredi et leur horaire prévu.",
@@ -4100,7 +4100,7 @@
       "imageResultat": "data/assets/excel/bases-08-faire-une-soustraction/excel-ex-006-image-resultat.jpg",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Soustraction",
+      "description": "Calculez les commandes et livraisons par mois, puis le reste à livrer par soustraction.",
       "preamble": "",
       "instructions": [
         "Fichier de travail : téléchargez le fichier de travail et ouvrez-le dans Excel. Il contient le calendrier des commandes et des livraisons de janvier à juin.",
@@ -4281,7 +4281,7 @@
       "imageResultat": "data/assets/excel/bases-09-faire-une-multiplication/excel-ex-001-image-resultat.gif",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Multiplication",
+      "description": "Calculez les recettes d'un spectacle par date et par zone en multipliant les places par leur prix.",
       "preamble": "",
       "instructions": [
         "Calculez les recettes par date et par zone (parterre et balcon).",
@@ -4335,7 +4335,7 @@
       "imageResultat": "data/assets/excel/bases-09-faire-une-multiplication/excel-ex-002-image-resultat.gif",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Multiplication",
+      "description": "Complétez un tableau par des multiplications et mettez les totaux au format monétaire.",
       "preamble": "",
       "instructions": [
         "Compléter le tableau.",
@@ -4389,7 +4389,7 @@
       "imageResultat": "data/assets/excel/bases-09-faire-une-multiplication/excel-ex-003-image-resultat.jpg",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Multiplication",
+      "description": "Calculez la valeur du stock de chaque type de fleur en multipliant la quantité par le prix.",
       "preamble": "",
       "instructions": [
         "Consignes :.",
@@ -4443,7 +4443,7 @@
       "imageResultat": "data/assets/excel/bases-09-faire-une-multiplication/excel-ex-004-image-resultat.jpg",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Multiplication",
+      "description": "Calculez des intérêts composés à partir d'un investissement initial et d'un taux d'intérêt.",
       "preamble": "",
       "instructions": [
         "Consignes :.",
@@ -4497,7 +4497,7 @@
       "imageResultat": "data/assets/excel/bases-09-faire-une-multiplication/excel-ex-005-image-resultat.jpg",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Multiplication",
+      "description": "Calculez le chiffre d'affaires de chaque formule en multipliant le nombre de ventes par le prix.",
       "preamble": "",
       "instructions": [
         "Consignes :.",
@@ -4551,7 +4551,7 @@
       "imageResultat": "data/assets/excel/bases-09-faire-une-multiplication/excel-ex-006-image-resultat.jpg",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Multiplication",
+      "description": "Calculez des frais kilométriques par multiplication, en bloquant la cellule du taux avec une référence absolue.",
       "preamble": "",
       "instructions": [
         "La colonne C est à calculer en fonction du kilométrage parcouru.",
@@ -4609,7 +4609,7 @@
       "imageResultat": "data/assets/excel/bases-09-faire-une-multiplication/excel-ex-007-image-resultat.jpg",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Multiplication",
+      "description": "Calculez la consommation et le coût en carburant d'une série de trajets, avec une référence absolue et un format personnalisé.",
       "preamble": "",
       "instructions": [
         "B1 et B2 sont rapatriés depuis C22 et D22.",
@@ -4675,7 +4675,7 @@
       "imageResultat": "data/assets/excel/bases-10-faire-une-division/excel-ex-001-image-resultat.jpg",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Division",
+      "description": "Calculez le chiffre d'affaires par personne en divisant la dépense totale par le nombre de personnes.",
       "preamble": "",
       "instructions": [
         "Fichier de travail : téléchargez le fichier de travail et ouvrez-le dans Excel. Il contient le relevé du chiffre d'affaires et de la fréquentation régionale du 1er au 15 juillet.",
@@ -4732,7 +4732,7 @@
       "imageResultat": null,
       "imageEnonceCaption": null,
       "imageResultatCaption": null,
-      "description": "Division",
+      "description": "Calculez le chiffre d'affaires de la quinzaine, puis la part de chaque jour par une division.",
       "preamble": "",
       "instructions": [
         "Dans un premier temps.",
@@ -4803,7 +4803,7 @@
       "imageResultat": "data/assets/excel/bases-10-faire-une-division/excel-ex-003-image-resultat.jpg",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Division",
+      "description": "Calculez un budget en euros constants et son taux de croissance à partir de l'indice des prix.",
       "preamble": "",
       "instructions": [
         "Calcul d'un budget en € constant et calcul du taux de croissance de ce budget.",
@@ -4861,7 +4861,7 @@
       "imageResultat": "data/assets/excel/bases-10-faire-une-division/excel-ex-004-image-resultat.jpg",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Division",
+      "description": "Calculez la répartition des entreprises par secteur d'activité avec une somme et des divisions.",
       "preamble": "",
       "instructions": [
         "Complétez les cellules bleues avec la division et la somme.",
@@ -4915,7 +4915,7 @@
       "imageResultat": "data/assets/excel/bases-10-faire-une-division/excel-ex-005-image-resultat.jpg",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Division",
+      "description": "Calculez les postes de dépenses d'une année à partir de fractions et de variations par rapport à 2005.",
       "preamble": "",
       "instructions": [
         "Total des achats : 1.039.300€ (dont 15/16ᵉ de marchandises, le reste pour les autres achats).",
@@ -5053,7 +5053,7 @@
       "imageResultat": "data/assets/excel/bases-10-faire-une-division/excel-ex-006-image-resultat.jpg",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Division",
+      "description": "Calculez le salaire brut mensuel de chaque représentant : fixe, prime sur le chiffre d'affaires et part de commission.",
       "preamble": "",
       "instructions": [
         "Concevoir un tableau par représentant permettant de connaître, pour chaque mois, le détail du salaire brut de chacun. (fixe + commission + prime).",
@@ -5127,7 +5127,7 @@
       "imageResultat": "data/assets/excel/bases-10-faire-une-division/excel-ex-007-image-resultat.gif",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Division",
+      "description": "Complétez un tableau par des additions, des soustractions et des divisions, selon la cellule.",
       "preamble": "",
       "instructions": [
         "B7, A16 et A24 sont affichées avec une addition ou une somme.",
@@ -5189,7 +5189,7 @@
       "imageResultat": "data/assets/excel/bases-10-faire-une-division/excel-ex-008-image-resultat.webp",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Division",
+      "description": "Calculez le rendement de chaque machiniste en objets par heure, à partir d'un temps donné en minutes.",
       "preamble": "",
       "instructions": [
         "Fichier de travail : téléchargez le fichier de travail et ouvrez-le dans Excel. Il contient, pour chaque machiniste, le nombre d'objets confectionnés et le temps de réalisation d'un objet en minutes.",
@@ -5246,7 +5246,7 @@
       "imageResultat": "data/assets/excel/bases-10-faire-une-division/excel-ex-009-image-resultat.webp",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Division",
+      "description": "Calculez le taux de perte de chaque produit en divisant les pertes par la livraison, au format Pourcentage.",
       "preamble": "",
       "instructions": [
         "Fichier de travail : téléchargez le fichier de travail et ouvrez-le dans Excel. Il contient les livraisons et les pertes en kg des produits de Fruits & Légumes du Languedoc 34.",
@@ -5304,7 +5304,7 @@
       "imageResultat": "data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-001-scrape-extra-1.jpg",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Pourcentage",
+      "description": "Calculez la part de chaque aliment dans le total, en bloquant la cellule du total avec une référence absolue.",
       "preamble": "",
       "instructions": [
         "T éléchargez votre fichier de travail ci-contre.",
@@ -5376,7 +5376,7 @@
       "imageResultat": null,
       "imageEnonceCaption": null,
       "imageResultatCaption": null,
-      "description": "Pourcentage",
+      "description": "Calculez la part des effectifs et du chiffre d'affaires de chaque nationalité dans le total, avec une référence absolue.",
       "preamble": "",
       "instructions": [
         "Fichier de travail : téléchargez le fichier de travail et ouvrez-le dans Excel. Il contient l'effectif et le chiffre d'affaires de 4 nationalités (anglais, allemand, espagnol, russe).",
@@ -5441,7 +5441,7 @@
       "imageResultat": "data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-003-scrape-resultat-2.jpg",
       "imageEnonceCaption": null,
       "imageResultatCaption": null,
-      "description": "Pourcentage",
+      "description": "Calculez la part de chaque dossard dans le total en euros, avec une référence absolue et le format Pourcentage.",
       "preamble": "",
       "instructions": [
         "Total des quantités : en D6, saisissez =SOMME(D2:D5). D6 affiche 69.",
@@ -5508,7 +5508,7 @@
       "imageResultat": "data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-004-scrape-resultat-2.jpg",
       "imageEnonceCaption": null,
       "imageResultatCaption": null,
-      "description": "Pourcentage",
+      "description": "Calculez les parts d'audience des chaînes en 1995 et en 2015, puis leur évolution en pourcentage.",
       "preamble": "",
       "instructions": [
         "Part de TF1 en 1995 : en C2, saisissez =B2/SOMME($B$2:$B$7). Pour les $, sélectionnez B2:B7 dans la formule, puis appuyez sur F4.",
@@ -5575,7 +5575,7 @@
       "imageResultat": null,
       "imageEnonceCaption": null,
       "imageResultatCaption": null,
-      "description": "Pourcentage",
+      "description": "Calculez le total annuel de chaque secteur, puis sa part dans le chiffre d'affaires général.",
       "preamble": "",
       "instructions": [
         "Fichier de travail : téléchargez le fichier de travail et ouvrez-le dans Excel. Il contient le chiffre d'affaires des secteurs International, Course, Messagerie et Express sur 4 trimestres.",
@@ -5640,7 +5640,7 @@
       "imageResultat": "data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-006-scrape-resultat-2.jpg",
       "imageEnonceCaption": null,
       "imageResultatCaption": null,
-      "description": "Pourcentage",
+      "description": "Calculez la part de chaque mois dans le carburant du trimestre, au format Pourcentage.",
       "preamble": "",
       "instructions": [
         "Le calcul : chaque mois compte deux pleins. Janvier = C2+C3, février = C4+C5, mars = C6+C7. Le trimestre = la somme de C2 à C7.",
@@ -5915,7 +5915,7 @@
       "imageResultat": null,
       "imageEnonceCaption": null,
       "imageResultatCaption": null,
-      "description": "Graphique Excel",
+      "description": "Créez 4 graphiques de types différents (histogramme, 3D, pourcentage, courbe) à partir d'un tableau de ventes.",
       "preamble": "",
       "instructions": [
         "Ouvrez Microsoft Excel : cliquez sur le bouton Démarrer, recherchez « Excel », puis ouvrez l'application. Ensuite, cliquez sur « Classeur vierge » pour créer un nouveau classeur, puis enregistrez-le avant de commencer.",
@@ -5983,7 +5983,7 @@
       "imageResultat": null,
       "imageEnonceCaption": null,
       "imageResultatCaption": null,
-      "description": "Graphique Excel",
+      "description": "Insérez et mettez en forme une série de graphiques simples : histogramme, courbe, 3D, avec titres, légende et étiquettes.",
       "preamble": "Série de graphiques facile. Vous pouvez télécharger le fichier de travail ou reproduire les tableaux de données.",
       "instructions": [
         "Fichier de travail : téléchargez le fichier de travail et ouvrez-le dans Excel. Il contient 4 feuilles : Electricité, Ventes, Charges et Chiffres.",
@@ -6060,7 +6060,7 @@
       "imageResultat": null,
       "imageEnonceCaption": null,
       "imageResultatCaption": null,
-      "description": "Graphique Excel",
+      "description": "Effectuez les calculs des tableaux, puis créez les graphiques qui les illustrent.",
       "preamble": "",
       "instructions": [
         "Dans un premier temps, vous effectuez les calculs dans les tableaux.",
@@ -6121,7 +6121,7 @@
       "imageResultat": null,
       "imageEnonceCaption": null,
       "imageResultatCaption": null,
-      "description": "Graphique Excel",
+      "description": "Créez un graphique de l'évolution par département et un graphique de répartition en pourcentage, puis personnalisez-les.",
       "preamble": "",
       "instructions": [
         "Évolution par département en fonction des années.",
@@ -6222,7 +6222,7 @@
       "imageResultat": null,
       "imageEnonceCaption": null,
       "imageResultatCaption": null,
-      "description": "Graphique Excel",
+      "description": "Créez un graphique dynamique qui change selon le commercial choisi dans une liste déroulante.",
       "preamble": "",
       "instructions": [
         "Fichier de travail : téléchargez le fichier de travail et ouvrez-le dans Excel. Il contient les salaires de chaque commercial par année.",
@@ -6346,7 +6346,7 @@
       "imageResultat": "data/assets/excel/bases-12-graphiques/excel-ex-007-image-resultat.jpg",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Graphique Excel",
+      "description": "Illustrez les notes des élèves d'une classe avec un graphique en radar.",
       "preamble": "",
       "instructions": [
         "Après avoir téléchargé le fichier de travail.",
@@ -6402,7 +6402,7 @@
       "imageResultat": "data/assets/excel/bases-12-graphiques/excel-ex-008-image-resultat.jpg",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Graphique Excel",
+      "description": "Représentez deux séries de valeurs très différentes sur un même graphique grâce à un axe secondaire.",
       "preamble": "",
       "instructions": [
         "Graphique à deux axes L'objectif est de représenter ces deux séries de données sur le même graphique.",
@@ -6958,7 +6958,7 @@
       "imageResultat": "data/assets/excel/bases-13-impression/excel-ex-006-image-resultat.jpg",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Exercice 6",
+      "description": "Préparez l'impression d'une feuille sur une seule page, sans marge, avec une image en arrière-plan.",
       "preamble": "",
       "instructions": [
         "Vous pouvez télécharger le fichier de travail ci-contre ainsi que le visuel pour le fond.",
@@ -8459,7 +8459,7 @@
       "imageResultat": "data/assets/excel/avance-04-trier-et-filtrer/excel-ex-007-scrape-extra-1.gif",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Exercice 7",
+      "description": "Filtrez une liste de plantes selon 3 critères différents, sur 3 copies de la feuille.",
       "preamble": "",
       "instructions": [
         "Consignes :.",
@@ -8603,7 +8603,7 @@
       "imageResultat": "data/assets/excel/avance-04-trier-et-filtrer/excel-ex-006-scrape-resultat-2.jpg",
       "imageEnonceCaption": null,
       "imageResultatCaption": null,
-      "description": "Exercice 6",
+      "description": "Extrayez des clients d'une liste avec le filtre avancé et une zone de critères.",
       "preamble": "",
       "instructions": [
         "Feuille Enonce1 : cliquez sur l'onglet « Enonce1 ». Les lignes 2 et 3 forment la zone de critères ; la liste des clients commence en ligne 5.",
@@ -8885,7 +8885,7 @@
       "imageResultat": "data/assets/excel/avance-05-mise-en-forme-conditionnelle/excel-ex-001-image-resultat.gif",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Mise en forme conditionnelle",
+      "description": "Colorez automatiquement les cellules selon la ville et le montant avec la mise en forme conditionnelle.",
       "preamble": "",
       "instructions": [
         "Les cellules MENTON sont en Vert.",
@@ -8947,7 +8947,7 @@
       "imageResultat": "data/assets/excel/avance-05-mise-en-forme-conditionnelle/excel-ex-002-image-resultat.gif",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Mise en forme conditionnelle",
+      "description": "Appliquez une échelle de couleurs de l'orange au vert à un tableau de ventes, puis écrivez le titre en diagonale.",
       "preamble": "",
       "instructions": [
         "Dans la zone C4:F9, vous mettez en place une mise en forme conditionnelle avec une échelle de couleur qui va de l'orange au vert avec \"en milieu\" le chiffre 1000.",
@@ -9001,7 +9001,7 @@
       "imageResultat": "data/assets/excel/avance-05-mise-en-forme-conditionnelle/excel-ex-003-image-resultat.webp",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Mise en forme conditionnelle",
+      "description": "Mettez en valeur des résultats avec un jeu d'icônes à 3 niveaux et des barres de données.",
       "preamble": "",
       "instructions": [
         "Jeux d'icônes à 3 valeurs à régler en pourcentage : vert supérieur à 67 % orange supérieur à 33 %.",
@@ -9055,7 +9055,7 @@
       "imageResultat": "data/assets/excel/avance-05-mise-en-forme-conditionnelle/excel-ex-004-image-resultat.webp",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Mise en forme conditionnelle",
+      "description": "Appliquez un jeu de flèches et des couleurs de fond selon que la valeur est positive, nulle ou négative.",
       "preamble": "",
       "instructions": [
         "Jeux d'icônes à quatre flèches avec une variation en pourcentage de 75, 50, 25 et 0%.",
@@ -9117,7 +9117,7 @@
       "imageResultat": null,
       "imageEnonceCaption": null,
       "imageResultatCaption": null,
-      "description": "Mise en forme conditionnelle",
+      "description": "Appliquez une échelle à 3 couleurs à toutes les valeurs d'un tableau de ventes.",
       "preamble": "",
       "instructions": [
         "Pour toutes les valeurs du tableau (hors total) vous appliquez une règle de mise en forme conditionnelle à trois couleurs : du jaune au vert en passant par le rouge. La valeur médiane en pourcentage sera réglée à 50%.",
@@ -9173,7 +9173,7 @@
       "imageResultat": "data/assets/excel/avance-05-mise-en-forme-conditionnelle/excel-ex-006-image-resultat.jpg",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Mise en forme conditionnelle",
+      "description": "Révisez toute la mise en forme conditionnelle en appliquant une règle différente à chaque colonne.",
       "preamble": "",
       "instructions": [
         "T éléchargez le fichier ici.",
@@ -9261,7 +9261,7 @@
       "imageResultat": "data/assets/excel/avance-05-mise-en-forme-conditionnelle/excel-ex-007-image-resultat.gif",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Exercice 7",
+      "description": "Repérez les doublons et les niveaux de quantité avec des règles de mise en surbrillance et des jeux d'icônes.",
       "preamble": "",
       "instructions": [
         "Produits du 1er exemple : sélectionnez la plage B4:B13.",
@@ -9448,7 +9448,7 @@
       "imageResultat": "data/assets/excel/avance-05-mise-en-forme-conditionnelle/excel-ex-009-scrape-resultat-2.webp",
       "imageEnonceCaption": null,
       "imageResultatCaption": null,
-      "description": "Mise en forme conditionnelle",
+      "description": "Faites ressortir en rouge les mesures de pH hors de la fourchette autorisée.",
       "preamble": "",
       "instructions": [
         "Mesures de pH : sélectionnez la plage B7:B15.",
@@ -10646,7 +10646,7 @@
       "imageResultat": "data/assets/excel/avance-08-nommer-une-cellule/excel-ex-001-image-resultat.jpg",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": ": Nommer une cellule ou une plage de cellules",
+      "description": "Donnez un nom à des plages de cellules pour les retrouver et les utiliser plus facilement.",
       "preamble": "",
       "instructions": [
         "B2:M2 \"geneve\".",
@@ -10708,7 +10708,7 @@
       "imageResultat": "data/assets/excel/avance-08-nommer-une-cellule/excel-ex-002-image-resultat.gif",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": ": Nommer une cellule ou une plage de cellules",
+      "description": "Nommez des cellules, puis utilisez ces noms dans les formules de calcul des gains et du cours moyen.",
       "preamble": "",
       "instructions": [
         "Vous téléchargez votre fichier de travail ici.",
@@ -10982,7 +10982,7 @@
       "imageResultat": "data/assets/excel/avance-08-nommer-une-cellule/excel-ex-006-image-enonce.jpg",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Exercice 6",
+      "description": "Nommez des plages, puis utilisez-les pour concaténer des adresses et alimenter une recherche par liste déroulante.",
       "preamble": "",
       "instructions": [
         "Vous téléchargez votre fichier de travail ci-contre.",
@@ -11062,7 +11062,7 @@
       "imageResultat": "data/assets/excel/avance-08-nommer-une-cellule/excel-ex-007-image-enonce.gif",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Exercice 7",
+      "description": "Définissez des zones nommées, puis utilisez-les dans les formules d'un bon de commande.",
       "preamble": "",
       "instructions": [
         "Vous téléchargez votre fichier de travail ici-contre.",
@@ -12797,7 +12797,7 @@
       "imageResultat": null,
       "imageEnonceCaption": null,
       "imageResultatCaption": null,
-      "description": "Tableau Croisé Dynamique",
+      "description": "Analysez des ventes de véhicules par modèle, vendeur et carburant avec des tableaux croisés dynamiques et un graphique.",
       "preamble": "",
       "instructions": [
         "Après avoir téléchargé votre fichier de travail ci-contre, vous répondez aux questions ci-dessous :.",
@@ -13398,7 +13398,7 @@
       "imageResultat": "data/assets/excel/avance-11-consolidation/excel-ex-006-image-enonce.gif",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Exercice 6",
+      "description": "Regroupez dans un nouveau classeur les données de 3 classeurs avec l'outil Consolider.",
       "preamble": "",
       "instructions": [
         "Le fichier de travail est un dossier qui comprend 3 classeurs.",
@@ -13466,7 +13466,7 @@
       "imageResultat": "data/assets/excel/avance-11-consolidation/excel-ex-007-image-enonce.jpg",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Exercice 7",
+      "description": "Consolidez des tableaux dont la disposition diffère légèrement, en laissant Excel faire correspondre les étiquettes.",
       "preamble": "",
       "instructions": [
         "Même travail que sur les premiers exercices à la différence que les tableaux différents sensiblement. L'outil de consolidation d'Excel doit le prendre en compte et vous donner les bons résultats.",
@@ -14305,7 +14305,7 @@
       "imageResultat": "data/assets/excel/avance-13-controles-de-formulaire/excel-ex-001-g191-image-resultat.webp",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Cases d'option",
+      "description": "Insérez des cases d'option liées à une cellule et affichez le mode de livraison choisi avec la fonction SI.",
       "preamble": "",
       "instructions": [
         "CONSIGNES :.",
@@ -14367,7 +14367,7 @@
       "imageResultat": "data/assets/excel/avance-13-controles-de-formulaire/excel-ex-002-g192-image-resultat.webp",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Cases d'option",
+      "description": "Complétez une facture dont le taux de TVA (10 % ou 20 %) se choisit avec des cases d'option.",
       "preamble": "",
       "instructions": [
         "CONSIGNES :.",
@@ -14445,7 +14445,7 @@
       "imageResultat": "data/assets/excel/avance-13-controles-de-formulaire/excel-ex-003-g193-image-resultat.webp",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Cases d'option",
+      "description": "Créez une grille de cases d'option groupées, chaque groupe étant lié à sa propre cellule.",
       "preamble": "",
       "instructions": [
         "CONSIGNES :.",
@@ -14748,7 +14748,7 @@
       "imageResultat": "data/assets/excel/avance-15-calcul-matriciel/excel-ex-001-image-resultat.webp",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Calcul Matriciel",
+      "description": "Calculez le chiffre d'affaires par produit et par ville, puis le total, avec une formule matricielle.",
       "preamble": "",
       "instructions": [
         "En J3:L7, vous calculez le CA par produit et par ville grâce à l'outil matrice.",
@@ -14802,7 +14802,7 @@
       "imageResultat": "data/assets/excel/avance-15-calcul-matriciel/excel-ex-002-image-resultat.webp",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Calcul Matriciel",
+      "description": "Remplissez un tableau d'un seul coup avec un calcul matriciel, puis ajoutez les totaux.",
       "preamble": "",
       "instructions": [
         "Cellule B20:D24, vous déployez un calcul matriciel pour remplir le tableau.",
@@ -14856,7 +14856,7 @@
       "imageResultat": "data/assets/excel/avance-15-calcul-matriciel/excel-ex-003-image-resultat.webp",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Calcul Matriciel",
+      "description": "Présentez le bilan mensuel de production d'une ferme avec un calcul matriciel.",
       "preamble": "",
       "instructions": [
         "CONSIGNES :.",
@@ -14910,7 +14910,7 @@
       "imageResultat": "data/assets/excel/avance-15-calcul-matriciel/excel-ex-004-image-resultat.webp",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Calcul Matriciel",
+      "description": "Comptez les jours où les mesures de pH et de chlore sont bonnes avec des SI imbriqués dans un calcul matriciel.",
       "preamble": "",
       "instructions": [
         "F2 : Calculer le nombre de jours où la mesure est bonne pour le PH.",
