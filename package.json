@@ -1,6 +1,6 @@
 {
   "name": "ateliers-bureautique",
-  "version": "1.65.1",
+  "version": "1.65.2",
   "private": true,
   "description": "Monorepo des ateliers bureautiques Pimms.",
   "repository": {

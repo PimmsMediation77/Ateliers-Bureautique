@@ -2,6 +2,15 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [1.65.2](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/bureautique-v1.65.1...bureautique-v1.65.2) (2026-12-22)
+
+
+### Bug Fixes
+
+* **excel:** corrige le fichier, les images et les étapes de l'exercice 134 (valeurs hors fourchette) ([a2f145f](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/a2f145f5bf400cfc46a82e8a31c7fe02fe8fb61c))
+* **excel:** corrige les fichiers de travail et réécrit les étapes des exercices 075, 076, 078, 123 et 143 ([5859528](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/585952852d0c8b878afdd21617c5bf7c3d75ae26))
+* **exercices:** rétablit les bons fichiers de travail et retire les copies importées à tort ([97e0d1b](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/97e0d1b569f8e12a598366e192ac1c1f2288a9f3))
+
 ### [1.65.1](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/bureautique-v1.65.0...bureautique-v1.65.1) (2026-12-21)
 
 
