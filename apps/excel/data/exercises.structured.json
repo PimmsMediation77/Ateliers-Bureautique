@@ -10372,14 +10372,15 @@
       "imageResultat": "data/assets/excel/avance-07-lier-des-feuilles/excel-ex-006-image-resultat.jpg",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Transposez un tableau avec le collage spécial.",
+      "description": "Transposez une liste de contacts avec le collage spécial : les lignes deviennent des colonnes.",
       "preamble": "",
       "instructions": [
-        "Sélection du tableau.",
-        "Copier.",
-        "Clic droit.",
-        "Collage spécial.",
-        "Transposé."
+        "Fichier de travail : téléchargez le fichier de travail et ouvrez-le dans Excel. La liste A1:F11 contient 10 contacts, un par ligne (civilité, prénom, nom, adresse, CP, ville).",
+        "Copier : sélectionnez A1:F11, puis appuyez sur « Ctrl + C ».",
+        "Destination : cliquez en A14, sous la liste.",
+        "Collage transposé : clic droit > « Collage spécial… ». En bas de la fenêtre, cochez « Transposé », puis « OK ».",
+        "Mise en forme : les intitulés sont maintenant en A14:A19 et chaque contact occupe une colonne. Coloriez A14:A19 en vert (« Accueil » > « Couleur de remplissage ») et élargissez les colonnes en double-cliquant entre deux lettres de colonnes.",
+        "Vérification : comparez avec l'image de résultat."
       ],
       "levelLabel": "🟡 Intermédiaire ⭐⭐",
       "scrape": {
@@ -10398,13 +10399,17 @@
       "section": "avance",
       "moduleSlug": "lier-des-feuilles",
       "consignes": [
-        "Sélection du tableau.",
-        "Copier.",
-        "Clic droit.",
-        "Collage spécial.",
-        "Transposé."
+        "Fichier de travail : téléchargez le fichier de travail et ouvrez-le dans Excel. La liste A1:F11 contient 10 contacts, un par ligne (civilité, prénom, nom, adresse, CP, ville).",
+        "Copier : sélectionnez A1:F11, puis appuyez sur « Ctrl + C ».",
+        "Destination : cliquez en A14, sous la liste.",
+        "Collage transposé : clic droit > « Collage spécial… ». En bas de la fenêtre, cochez « Transposé », puis « OK ».",
+        "Mise en forme : les intitulés sont maintenant en A14:A19 et chaque contact occupe une colonne. Coloriez A14:A19 en vert (« Accueil » > « Couleur de remplissage ») et élargissez les colonnes en double-cliquant entre deux lettres de colonnes.",
+        "Vérification : comparez avec l'image de résultat."
       ],
-      "criteria": [],
+      "criteria": [
+        "Utiliser le collage spécial.",
+        "Transposer un tableau (lignes ↔ colonnes)."
+      ],
       "originalConsignes": [
         "Sélection du tableau.",
         "Copier.",
