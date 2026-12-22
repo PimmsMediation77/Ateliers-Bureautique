@@ -1,7 +1,84 @@
 window.RELEASES_DATA = {
-  "version": "1.29.1",
-  "updatedAt": "2026-12-21T16:03:40.110Z",
+  "version": "1.29.2",
+  "updatedAt": "2026-12-22T10:58:26.527Z",
   "releases": [
+    {
+      "version": "1.29.2",
+      "tag": "excel-v1.29.2",
+      "date": "2026-12-22",
+      "releaseType": "patch",
+      "impact": {
+        "level": "low",
+        "rationale": "Corrections ciblees, documentation ou maintenance."
+      },
+      "summary": "Version corrective orientee stabilite.",
+      "elements": [
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "1.36.1",
+          "breaking": false,
+          "hash": "5c1c9cc"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "",
+          "description": "prepare monorepo release",
+          "breaking": false,
+          "hash": "cfa5c13"
+        },
+        {
+          "type": "fix",
+          "typeLabel": "Correction",
+          "scope": "exercices",
+          "description": "rétablit les bons fichiers de travail et retire les copies importées à tort",
+          "breaking": false,
+          "hash": "97e0d1b"
+        },
+        {
+          "type": "fix",
+          "typeLabel": "Correction",
+          "scope": "excel",
+          "description": "corrige les fichiers de travail et réécrit les étapes des exercices 075, 076, 078, 123 et 143",
+          "breaking": false,
+          "hash": "5859528"
+        },
+        {
+          "type": "fix",
+          "typeLabel": "Correction",
+          "scope": "excel",
+          "description": "corrige le fichier, les images et les étapes de l'exercice 134 (valeurs hors fourchette)",
+          "breaking": false,
+          "hash": "a2f145f"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "1.65.1",
+          "breaking": false,
+          "hash": "f4eea55"
+        }
+      ],
+      "counts": {
+        "feat": 0,
+        "fix": 3,
+        "perf": 0,
+        "refactor": 0,
+        "docs": 0,
+        "test": 0,
+        "chore": 3,
+        "build": 0,
+        "ci": 0,
+        "style": 0,
+        "revert": 0,
+        "other": 0,
+        "breaking": 0,
+        "total": 6
+      }
+    },
     {
       "version": "1.29.1",
       "tag": "excel-v1.29.1",
