@@ -10580,17 +10580,29 @@
       "pageUrl": "https://www.clic-formation.net/exercices-niveau-3/agro-alimentaire.html",
       "level": 3,
       "levelLabel": "🟠 Avancé ⭐⭐⭐",
-      "workFileUrl": null,
+      "workFileUrl": "data/assets/word/complets-31-niveau-3-intermediaire/word-ex-005.docx",
       "imageEnonce": "data/assets/word/complets-31-niveau-3-intermediaire/word-ex-005-image-enonce.webp",
       "imageResultat": "data/assets/word/complets-31-niveau-3-intermediaire/word-ex-005-image-enonce.webp",
-      "description": "Combinez saut de section, colonnes, collages Excel et réglages de marges.",
-      "consignes": [],
+      "description": "Mettez en page un article : marges étroites, une partie en deux colonnes grâce aux sauts de section, puis un tableau et un graphique copiés depuis Excel.",
+      "consignes": [
+        "Fichiers : téléchargez le document Word et le classeur Excel, puis ouvrez-les. Dans Word, les cadres « Insérez ici… » indiquent la place du tableau et du graphique.",
+        "Marges : dans Word, « Mise en page » > « Marges » > « Étroites » (1,27 cm).",
+        "Sauts de section : cliquez au début de « Emploi », puis « Mise en page » > « Sauts de page » > « Continu ». Faites de même au début de « Le secteur de la viande… ».",
+        "Deux colonnes : cliquez dans le paragraphe « Emploi », puis « Mise en page » > « Colonnes » > « Deux ». Seule cette section passe en deux colonnes.",
+        "Tableau : dans Excel, sélectionnez A9:D14 et « Ctrl + C ». Dans Word, supprimez le cadre du tableau (clic sur son bord, « Suppr »), cliquez à la fin du paragraphe « Emploi », puis « Mise en page » > « Sauts de page » > « Colonne » et « Ctrl + V ».",
+        "Graphique : dans Excel, sélectionnez A9:A14, puis avec « Ctrl » C9:C14. « Insertion » > « Histogramme groupé ». Remplacez le titre par « Effectifs en 2014 ».",
+        "Graphique dans Word : cliquez sur le bord du graphique et « Ctrl + C ». Dans Word, supprimez le cadre du graphique, cliquez sous le dernier paragraphe, puis « Ctrl + V ».",
+        "Vérification : comparez avec le résultat attendu, puis enregistrez le document."
+      ],
       "instructions": [
-        "Ouvrez Word depuis le menu Démarrer ou la barre de recherche Windows : tapez \"Word\", cliquez sur l'application Microsoft Word, puis choisissez \"Document vierge\" pour commencer.",
-        "Le saut de section.",
-        "La mise en colonne.",
-        "Le copier-coller de tableau et graphique via Excel.",
-        "Les marges."
+        "Fichiers : téléchargez le document Word et le classeur Excel, puis ouvrez-les. Dans Word, les cadres « Insérez ici… » indiquent la place du tableau et du graphique.",
+        "Marges : dans Word, « Mise en page » > « Marges » > « Étroites » (1,27 cm).",
+        "Sauts de section : cliquez au début de « Emploi », puis « Mise en page » > « Sauts de page » > « Continu ». Faites de même au début de « Le secteur de la viande… ».",
+        "Deux colonnes : cliquez dans le paragraphe « Emploi », puis « Mise en page » > « Colonnes » > « Deux ». Seule cette section passe en deux colonnes.",
+        "Tableau : dans Excel, sélectionnez A9:D14 et « Ctrl + C ». Dans Word, supprimez le cadre du tableau (clic sur son bord, « Suppr »), cliquez à la fin du paragraphe « Emploi », puis « Mise en page » > « Sauts de page » > « Colonne » et « Ctrl + V ».",
+        "Graphique : dans Excel, sélectionnez A9:A14, puis avec « Ctrl » C9:C14. « Insertion » > « Histogramme groupé ». Remplacez le titre par « Effectifs en 2014 ».",
+        "Graphique dans Word : cliquez sur le bord du graphique et « Ctrl + C ». Dans Word, supprimez le cadre du graphique, cliquez sous le dernier paragraphe, puis « Ctrl + V ».",
+        "Vérification : comparez avec le résultat attendu, puis enregistrez le document."
       ],
       "scrape": {
         "ok": true,
@@ -10604,14 +10616,20 @@
         ]
       },
       "preamble": "",
-      "criteria": [],
+      "criteria": [
+        "Insérer des sauts de section continus et mettre une seule section en colonnes.",
+        "Copier un tableau et un graphique d'Excel vers Word.",
+        "Régler les marges d'un document."
+      ],
       "originalConsignes": [],
       "originalInstructions": [
         "Le saut de section.",
         "La mise en colonne.",
         "Le copier-coller de tableau et graphique via Excel.",
         "Les marges."
-      ]
+      ],
+      "downloadUrl": "data/assets/word/complets-31-niveau-3-intermediaire/word-ex-005-annexe-1.xlsx",
+      "downloadLabel": "Télécharger le classeur Excel"
     },
     {
       "id": "ex-202",
