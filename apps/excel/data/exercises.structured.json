@@ -14551,8 +14551,7 @@
         "Cases d'option : « Développeur » > « Insérer » > « Case d'option (contrôle de formulaire) », puis dessinez la case dans une cellule de la colonne H, sans toucher les bords. Créez 7 cases, une par activité : Yoga, Musculation, Renfo, Fitness, Stretching, Multi, Zumba.",
         "Renommer les cases : clic droit sur une case > « Modifier le texte », effacez « Case d'option 1 » et tapez le nom de l'activité.",
         "Cellule liée : clic droit sur la case Yoga > « Format de contrôle » > onglet « Contrôle » > « Cellule liée » : B2, puis « OK ». Toutes les cases partagent cette cellule : Yoga écrit 1 en B2, Musculation 2, et ainsi de suite. Vérifiez en cliquant sur chaque case.",
-        "Nom du tableau : sur la feuille « Base », cliquez dans la liste puis sur l'onglet « Création de tableau » : son nom (Tableau13) s'affiche à gauche du ruban. Vous pouvez aussi taper =FILTRE( puis cliquer sur la flèche oblique en haut à gauche du tableau pour le sélectionner.",
-        "FILTRE pour une activité : la formule =FILTRE(Tableau13;Tableau13[ACTIVITE]=\"YOGA\") renvoie toutes les lignes dont l'activité est YOGA. [ACTIVITE] est le nom de la colonne du tableau.",
+        "FILTRE pour une activité : sur la feuille « Base », cliquez dans la liste : le nom du tableau (Tableau13) s'affiche à gauche de l'onglet « Création de tableau ». La formule =FILTRE(Tableau13;Tableau13[ACTIVITE]=\"YOGA\") renvoie alors toutes les lignes dont l'activité est YOGA ([ACTIVITE] est le nom de la colonne). Vous pouvez aussi taper =FILTRE( puis cliquer sur la flèche oblique en haut à gauche du tableau pour le sélectionner.",
         "CHOISIR en B4 : sur la feuille « Requete », en B4, regroupez les 7 filtres dans l'ordre des cases : =CHOISIR(B2;FILTRE(Tableau13;Tableau13[ACTIVITE]=\"YOGA\");FILTRE(Tableau13;Tableau13[ACTIVITE]=\"MUSCULATION\");…;FILTRE(Tableau13;Tableau13[ACTIVITE]=\"ZUMBA\")). Vérifiez les « ; » entre les filtres et la parenthèse finale qui ferme CHOISIR.",
         "Format des dates : si la colonne FORFAIT affiche des nombres (45000…), sélectionnez-la, puis « Accueil » > « Format de nombre » > « Date courte ».",
         "Nombre d'inscrits : en I3, tapez =NBVAL(B4:B3400). Le nombre change à chaque clic sur une case.",
@@ -14589,14 +14588,17 @@
         "Cases d'option : « Développeur » > « Insérer » > « Case d'option (contrôle de formulaire) », puis dessinez la case dans une cellule de la colonne H, sans toucher les bords. Créez 7 cases, une par activité : Yoga, Musculation, Renfo, Fitness, Stretching, Multi, Zumba.",
         "Renommer les cases : clic droit sur une case > « Modifier le texte », effacez « Case d'option 1 » et tapez le nom de l'activité.",
         "Cellule liée : clic droit sur la case Yoga > « Format de contrôle » > onglet « Contrôle » > « Cellule liée » : B2, puis « OK ». Toutes les cases partagent cette cellule : Yoga écrit 1 en B2, Musculation 2, et ainsi de suite. Vérifiez en cliquant sur chaque case.",
-        "Nom du tableau : sur la feuille « Base », cliquez dans la liste puis sur l'onglet « Création de tableau » : son nom (Tableau13) s'affiche à gauche du ruban. Vous pouvez aussi taper =FILTRE( puis cliquer sur la flèche oblique en haut à gauche du tableau pour le sélectionner.",
-        "FILTRE pour une activité : la formule =FILTRE(Tableau13;Tableau13[ACTIVITE]=\"YOGA\") renvoie toutes les lignes dont l'activité est YOGA. [ACTIVITE] est le nom de la colonne du tableau.",
+        "FILTRE pour une activité : sur la feuille « Base », cliquez dans la liste : le nom du tableau (Tableau13) s'affiche à gauche de l'onglet « Création de tableau ». La formule =FILTRE(Tableau13;Tableau13[ACTIVITE]=\"YOGA\") renvoie alors toutes les lignes dont l'activité est YOGA ([ACTIVITE] est le nom de la colonne). Vous pouvez aussi taper =FILTRE( puis cliquer sur la flèche oblique en haut à gauche du tableau pour le sélectionner.",
         "CHOISIR en B4 : sur la feuille « Requete », en B4, regroupez les 7 filtres dans l'ordre des cases : =CHOISIR(B2;FILTRE(Tableau13;Tableau13[ACTIVITE]=\"YOGA\");FILTRE(Tableau13;Tableau13[ACTIVITE]=\"MUSCULATION\");…;FILTRE(Tableau13;Tableau13[ACTIVITE]=\"ZUMBA\")). Vérifiez les « ; » entre les filtres et la parenthèse finale qui ferme CHOISIR.",
         "Format des dates : si la colonne FORFAIT affiche des nombres (45000…), sélectionnez-la, puis « Accueil » > « Format de nombre » > « Date courte ».",
         "Nombre d'inscrits : en I3, tapez =NBVAL(B4:B3400). Le nombre change à chaque clic sur une case.",
         "Tester et masquer : cliquez sur chaque case, le tableau et le nombre changent. Masquez ensuite la ligne 2 : clic droit sur le numéro 2 > « Masquer ». Pour la retrouver : sélectionnez les lignes 1 et 3, clic droit > « Afficher »."
       ],
-      "criteria": [],
+      "criteria": [
+        "Insérer des cases d'option et les relier à une même cellule.",
+        "Combiner CHOISIR et FILTRE pour afficher une sélection selon un choix.",
+        "Compter les lignes affichées avec NBVAL."
+      ],
       "originalConsignes": [
         "Dans cet exercice, vous allez pouvoir filtrer un tableau sur place, en fonction de critères présents dans des cases d'options.",
         "Dans l'exemple.",
