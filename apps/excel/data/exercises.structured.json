@@ -15087,8 +15087,7 @@
         "Taux de ristourne : appliquez la règle de l'annexe 2 avec des SI imbriqués : 0 si « NON », sinon 1 % sous 10 000 €, 2 % sous 25 000 €, 3 % au-delà, par exemple =SI(H3=\"NON\";0;SI(G3<10000;1%;SI(G3<25000;2%;3%))) en remplaçant les valeurs par des références absolues à la table.",
         "Montant de ristourne : calculez CA × taux, arrondi à 2 décimales : =ARRONDI(G3*I3;2).",
         "Totaux : calculez le total du CA, le total des ristournes et le « % de ristournes accordées » (total des ristournes / total du CA).",
-        "Mise en forme : présentez le tableau comme l'annexe 1, avec ombrage et gras sur les cellules calculées significatives ; une page en paysage, centrée horizontalement, sans en-têtes de lignes et de colonnes.",
-        "Pied de page : à gauche le nom de la société, au centre votre numéro de candidat, à droite « Édité le » et la date.",
+        "Mise en forme : présentez le tableau comme l'annexe 1, avec ombrage et gras sur les cellules calculées significatives ; une page en paysage, centrée horizontalement, sans en-têtes de lignes et de colonnes ; pied de page avec, à gauche, le nom de la société, au centre votre numéro de candidat, à droite « Édité le » et la date.",
         "Formules : imprimez les formules avec les en-têtes de lignes et de colonnes, en police de taille 10 minimum.",
         "Graphique : sur une nouvelle feuille, créez un histogramme empilé des commandes trimestrielles cumulées par client, avec un titre, la légende en dessous, des étiquettes de données et sans l'axe des montants ; mise en page en paysage et même pied de page."
       ],
@@ -15126,12 +15125,16 @@
         "Taux de ristourne : appliquez la règle de l'annexe 2 avec des SI imbriqués : 0 si « NON », sinon 1 % sous 10 000 €, 2 % sous 25 000 €, 3 % au-delà, par exemple =SI(H3=\"NON\";0;SI(G3<10000;1%;SI(G3<25000;2%;3%))) en remplaçant les valeurs par des références absolues à la table.",
         "Montant de ristourne : calculez CA × taux, arrondi à 2 décimales : =ARRONDI(G3*I3;2).",
         "Totaux : calculez le total du CA, le total des ristournes et le « % de ristournes accordées » (total des ristournes / total du CA).",
-        "Mise en forme : présentez le tableau comme l'annexe 1, avec ombrage et gras sur les cellules calculées significatives ; une page en paysage, centrée horizontalement, sans en-têtes de lignes et de colonnes.",
-        "Pied de page : à gauche le nom de la société, au centre votre numéro de candidat, à droite « Édité le » et la date.",
+        "Mise en forme : présentez le tableau comme l'annexe 1, avec ombrage et gras sur les cellules calculées significatives ; une page en paysage, centrée horizontalement, sans en-têtes de lignes et de colonnes ; pied de page avec, à gauche, le nom de la société, au centre votre numéro de candidat, à droite « Édité le » et la date.",
         "Formules : imprimez les formules avec les en-têtes de lignes et de colonnes, en police de taille 10 minimum.",
         "Graphique : sur une nouvelle feuille, créez un histogramme empilé des commandes trimestrielles cumulées par client, avec un titre, la légende en dessous, des étiquettes de données et sans l'axe des montants ; mise en page en paysage et même pied de page."
       ],
-      "criteria": [],
+      "criteria": [
+        "Imbriquer plusieurs fonctions SI pour appliquer un barème.",
+        "Arrondir un résultat avec ARRONDI.",
+        "Créer un histogramme empilé et le mettre en forme.",
+        "Préparer l'impression d'un tableau et de ses formules (mise en page, pied de page)."
+      ],
       "originalConsignes": [
         "La ristourne est une réduction attribuée en fin d'année et dont l'ampleur est basée sur le montant total des commandes réalisées sur l'année.",
         "Les conditions de ristourne sont contractuelles : pour l'entreprise, la ristourne représente un pourcentage fixe du chiffre d'affaires.",
