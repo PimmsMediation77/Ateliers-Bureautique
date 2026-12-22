@@ -8286,11 +8286,26 @@
       "workFileUrl": null,
       "imageEnonce": "data/assets/word/avance-26-lier-le-document/word-ex-002-image-enonce.jpg",
       "imageResultat": null,
-      "description": "1-Vous réalisez ce tableau sous Excel",
-      "consignes": [],
+      "description": "Créez un tableau des ventes dans Excel, puis collez-le dans Word avec une liaison : ce que vous changez dans Excel se met à jour dans Word.",
+      "consignes": [
+        "Nouveau classeur : ouvrez Excel et créez un classeur vierge.",
+        "Titre et mois : en A1, tapez « Ventes du Semestre 1 », sélectionnez A1:G1, puis « Accueil » > « Fusionner et centrer ». En B3, tapez « Janvier » et tirez la poignée de recopie jusqu'en G3 (Juin).",
+        "Béziers et Pézenas : tapez « BEZIERS » en A4, « Bricolage » en A5, « TOTAL BEZIERS » en A6, puis « PEZENAS » en A7, « Bricolage » en A8, « TOTAL PEZENAS » en A9 et « TOTAL GENERAL » en A10. Fusionnez et centrez A4:G4, puis A7:G7.",
+        "Second tableau : tapez « Bricolage » en B14, « Bois et Accessoires » en D14 et « Jardinage » en F14, puis fusionnez et centrez B14:C14, D14:E14 et F14:G14. En B15:G15, tapez trois fois « TRIMESTRE 1 », « TRIMESTRE 2 ». Tapez « BEZIERS » en A16 et « PEZENAS » en A17.",
+        "Bordures : sélectionnez A3:G10, puis « Accueil » > « Bordures » > « Toutes les bordures ». Faites de même pour A14:G17. Enregistrez le classeur.",
+        "Copier : sélectionnez A1:G17 et appuyez sur « Ctrl + C ».",
+        "Coller avec liaison : ouvrez Word et créez un document vierge. « Accueil » > flèche sous « Coller » > « Collage spécial ». Cochez « Coller avec liaison », choisissez « Feuille Microsoft Excel Objet », puis « OK ».",
+        "Test de la liaison : dans Excel, tapez un nombre en B5. Dans Word, clic droit sur le tableau > « Mettre à jour la liaison » : le nombre apparaît. Enregistrez le document Word."
+      ],
       "instructions": [
-        "Vous réalisez ce tableau sous Excel.",
-        "Vous l'importer dans Word."
+        "Nouveau classeur : ouvrez Excel et créez un classeur vierge.",
+        "Titre et mois : en A1, tapez « Ventes du Semestre 1 », sélectionnez A1:G1, puis « Accueil » > « Fusionner et centrer ». En B3, tapez « Janvier » et tirez la poignée de recopie jusqu'en G3 (Juin).",
+        "Béziers et Pézenas : tapez « BEZIERS » en A4, « Bricolage » en A5, « TOTAL BEZIERS » en A6, puis « PEZENAS » en A7, « Bricolage » en A8, « TOTAL PEZENAS » en A9 et « TOTAL GENERAL » en A10. Fusionnez et centrez A4:G4, puis A7:G7.",
+        "Second tableau : tapez « Bricolage » en B14, « Bois et Accessoires » en D14 et « Jardinage » en F14, puis fusionnez et centrez B14:C14, D14:E14 et F14:G14. En B15:G15, tapez trois fois « TRIMESTRE 1 », « TRIMESTRE 2 ». Tapez « BEZIERS » en A16 et « PEZENAS » en A17.",
+        "Bordures : sélectionnez A3:G10, puis « Accueil » > « Bordures » > « Toutes les bordures ». Faites de même pour A14:G17. Enregistrez le classeur.",
+        "Copier : sélectionnez A1:G17 et appuyez sur « Ctrl + C ».",
+        "Coller avec liaison : ouvrez Word et créez un document vierge. « Accueil » > flèche sous « Coller » > « Collage spécial ». Cochez « Coller avec liaison », choisissez « Feuille Microsoft Excel Objet », puis « OK ».",
+        "Test de la liaison : dans Excel, tapez un nombre en B5. Dans Word, clic droit sur le tableau > « Mettre à jour la liaison » : le nombre apparaît. Enregistrez le document Word."
       ],
       "scrape": {
         "ok": true,
@@ -8306,7 +8321,11 @@
         ]
       },
       "preamble": "",
-      "criteria": [],
+      "criteria": [
+        "Construire un tableau simple dans Excel (fusion, recopie, bordures).",
+        "Coller un tableau Excel dans Word avec une liaison.",
+        "Mettre à jour une liaison après une modification dans Excel."
+      ],
       "originalConsignes": [],
       "originalInstructions": [
         "Vous réalisez ce tableau sous Excel.",
