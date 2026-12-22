@@ -15269,8 +15269,7 @@
         "Mise en forme : ombrage sur les zones de calcul ; une page en paysage, centrée horizontalement, sans en-têtes ; pied de page avec, à gauche, « Com'un parfum » et le nom de la feuille, à droite « Édité le » et la date.",
         "Formules : imprimez les formules (et la liste des noms, s'il y en a) avec les en-têtes de lignes et de colonnes.",
         "Tableau des médias : saisissez le tableau de l'annexe 2 (investissements médias d'août 2003 à juillet 2004) et calculez le total avec SOMME.",
-        "Graphique en secteurs : sur une nouvelle feuille nommée INVESTMEDIAS-GRAPH, créez un graphique en secteurs avec le même titre que le tableau, la légende à gauche, des étiquettes en pourcentage à une décimale, le total des dépenses en millions d'euros et la source.",
-        "Page du graphique : une page en portrait, pied de page avec, à gauche, « Com'un parfum » et le nom de la feuille, à droite « Édité le » et la date."
+        "Graphique en secteurs : sur une nouvelle feuille nommée INVESTMEDIAS-GRAPH, créez un graphique en secteurs avec le même titre que le tableau, la légende à gauche, des étiquettes en pourcentage à une décimale, le total des dépenses en millions d'euros et la source. Mise en page : une page en portrait, même pied de page que la feuille SENTEURS."
       ],
       "levelLabel": "🟢 Débutant ⭐",
       "scrape": {
@@ -15312,10 +15311,14 @@
         "Mise en forme : ombrage sur les zones de calcul ; une page en paysage, centrée horizontalement, sans en-têtes ; pied de page avec, à gauche, « Com'un parfum » et le nom de la feuille, à droite « Édité le » et la date.",
         "Formules : imprimez les formules (et la liste des noms, s'il y en a) avec les en-têtes de lignes et de colonnes.",
         "Tableau des médias : saisissez le tableau de l'annexe 2 (investissements médias d'août 2003 à juillet 2004) et calculez le total avec SOMME.",
-        "Graphique en secteurs : sur une nouvelle feuille nommée INVESTMEDIAS-GRAPH, créez un graphique en secteurs avec le même titre que le tableau, la légende à gauche, des étiquettes en pourcentage à une décimale, le total des dépenses en millions d'euros et la source.",
-        "Page du graphique : une page en portrait, pied de page avec, à gauche, « Com'un parfum » et le nom de la feuille, à droite « Édité le » et la date."
+        "Graphique en secteurs : sur une nouvelle feuille nommée INVESTMEDIAS-GRAPH, créez un graphique en secteurs avec le même titre que le tableau, la légende à gauche, des étiquettes en pourcentage à une décimale, le total des dépenses en millions d'euros et la source. Mise en page : une page en portrait, même pied de page que la feuille SENTEURS."
       ],
-      "criteria": [],
+      "criteria": [
+        "Trier un tableau et classer des valeurs avec RANG.",
+        "Utiliser SOMME et MIN.",
+        "Créer un graphique en secteurs sur une feuille dédiée.",
+        "Préparer l'impression d'un tableau et de ses formules (mise en page, pied de page)."
+      ],
       "originalConsignes": [
         "Vous pouvez télécharger au format PDF, l'original du sujet ASCA pour l'imprimer. L'exercice est à faire en 1 heure. Condition complète ici.",
         "Le magazine COM'UN PARFUM édite une revue spécialisée dans les produits « mode ». Chaque année, un article traite des senteurs ; des tableaux et graphiques y sont associés.",
