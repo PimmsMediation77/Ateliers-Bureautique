@@ -2556,15 +2556,33 @@
       "pageUrl": "https://www.clic-formation.net/18-inserer-une-forme/exercice-04-insertion-de-formes.html",
       "level": 3,
       "levelLabel": "🟠 Avancé ⭐⭐⭐",
-      "workFileUrl": null,
+      "workFileUrl": "data/assets/word/bases-08-inserer-une-forme/word-ex-004.docx",
       "imageEnonce": "data/assets/word/bases-08-inserer-une-forme/word-ex-004-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-08-inserer-une-forme/word-ex-004-image-enonce.jpg",
-      "description": "Reproduisez la composition en formes en vous aidant du modèle fourni.",
-      "consignes": [],
+      "description": "Reproduisez le schéma d'une procédure communale avec des formes alignées, des flèches et des accolades, à partir des textes fournis.",
+      "consignes": [
+        "Fichier de travail : téléchargez le fichier de travail et ouvrez-le dans Word. Il contient les 12 textes du schéma, un par ligne : vous allez les couper (« Ctrl + X ») pour les coller dans les formes (« Ctrl + V »).",
+        "Titre : « Insertion » > « Formes » > « Rectangle », tracez-le en haut de la page et collez-y « Fixation de l'ordre du jour du conseil communal ». Contour orange, puis « Format de la forme » > « Effets sur la forme » > « Biseau » pour le relief.",
+        "Flèche centrale : « Insertion » > « Formes » > « Flèche ». Tracez-la de haut en bas au milieu de la page en maintenant « Maj ». « Contour de forme » : rouge, épaisseur 6 pt.",
+        "Étapes : tracez un rectangle blanc à contour bleu en tirets (« Contour de forme » > « Tirets »). Copiez-le pour en obtenir 7 : six à gauche et un en bas pour « Entrée en vigueur ». Collez dans chacun le texte d'une étape.",
+        "Délais : à droite, tracez 4 rectangles à contour bleu continu pour « Minimum 7 jours francs », « Maximum 15 jours », « Délai de 30 jours sauf prorogation » et « 5 jours sauf disposition contraire ».",
+        "Flèches horizontales : « Formes » > « Flèche », tracez une flèche bleue de chaque étape de gauche jusqu'à droite de la flèche centrale, en maintenant « Maj » pour qu'elle reste droite.",
+        "Accolades : « Formes » > « Accolade fermante », contour bleu en tirets. Placez-en une entre deux flèches, face à chaque délai, et étirez-la avec ses poignées.",
+        "Aligner : sélectionnez les six étapes de gauche (« Maj » + clic), puis « Format de la forme » > « Aligner » > « Aligner à gauche », puis « Distribuer verticalement ». Faites de même pour les délais.",
+        "Grouper : sélectionnez les formes d'une colonne, puis « Format de la forme » > « Grouper » > « Grouper » pour les déplacer d'un bloc. Supprimez enfin les lignes de texte restées vides.",
+        "Vérification : comparez avec le modèle, puis enregistrez le document."
+      ],
       "instructions": [
-        "Ouvrez Word depuis le menu Démarrer ou la barre de recherche Windows : tapez \"Word\", cliquez sur l'application Microsoft Word, puis choisissez \"Document vierge\" pour commencer.",
-        "Grouper : pour gagner du temps, groupez les formes deux à deux et par colonnes, puis alignez les groupes.",
-        "Zone du haut : utilisez les effets 3D."
+        "Fichier de travail : téléchargez le fichier de travail et ouvrez-le dans Word. Il contient les 12 textes du schéma, un par ligne : vous allez les couper (« Ctrl + X ») pour les coller dans les formes (« Ctrl + V »).",
+        "Titre : « Insertion » > « Formes » > « Rectangle », tracez-le en haut de la page et collez-y « Fixation de l'ordre du jour du conseil communal ». Contour orange, puis « Format de la forme » > « Effets sur la forme » > « Biseau » pour le relief.",
+        "Flèche centrale : « Insertion » > « Formes » > « Flèche ». Tracez-la de haut en bas au milieu de la page en maintenant « Maj ». « Contour de forme » : rouge, épaisseur 6 pt.",
+        "Étapes : tracez un rectangle blanc à contour bleu en tirets (« Contour de forme » > « Tirets »). Copiez-le pour en obtenir 7 : six à gauche et un en bas pour « Entrée en vigueur ». Collez dans chacun le texte d'une étape.",
+        "Délais : à droite, tracez 4 rectangles à contour bleu continu pour « Minimum 7 jours francs », « Maximum 15 jours », « Délai de 30 jours sauf prorogation » et « 5 jours sauf disposition contraire ».",
+        "Flèches horizontales : « Formes » > « Flèche », tracez une flèche bleue de chaque étape de gauche jusqu'à droite de la flèche centrale, en maintenant « Maj » pour qu'elle reste droite.",
+        "Accolades : « Formes » > « Accolade fermante », contour bleu en tirets. Placez-en une entre deux flèches, face à chaque délai, et étirez-la avec ses poignées.",
+        "Aligner : sélectionnez les six étapes de gauche (« Maj » + clic), puis « Format de la forme » > « Aligner » > « Aligner à gauche », puis « Distribuer verticalement ». Faites de même pour les délais.",
+        "Grouper : sélectionnez les formes d'une colonne, puis « Format de la forme » > « Grouper » > « Grouper » pour les déplacer d'un bloc. Supprimez enfin les lignes de texte restées vides.",
+        "Vérification : comparez avec le modèle, puis enregistrez le document."
       ],
       "scrape": {
         "ok": true,
@@ -2577,11 +2595,11 @@
           "data/assets/word/bases-08-inserer-une-forme/word-ex-004-image-enonce.jpg"
         ]
       },
-      "preamble": "Exercice de manipulation qui vise à faire travailler l'alignement des formes. Faites une mise en page conforme au modèle.",
+      "preamble": "",
       "criteria": [
-        "Aligner et répartir des formes avec les outils d'alignement.",
-        "Grouper des formes pour les manipuler ensemble.",
-        "Appliquer un effet 3D à une forme."
+        "Dessiner et mettre en forme des formes (contour, tirets, effets).",
+        "Aligner, distribuer et grouper plusieurs formes.",
+        "Construire un schéma avec flèches et accolades."
       ],
       "originalConsignes": [],
       "originalInstructions": [
