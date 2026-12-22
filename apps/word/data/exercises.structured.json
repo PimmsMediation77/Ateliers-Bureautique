@@ -9266,14 +9266,30 @@
       "workFileUrl": "data/assets/word/complets-29-niveau-1-debutant/word-ex-007.docx",
       "imageEnonce": "data/assets/word/complets-29-niveau-1-debutant/word-ex-007-image-enonce.jpg",
       "imageResultat": "data/assets/word/complets-29-niveau-1-debutant/word-ex-007-image-enonce.jpg",
-      "description": "Tabulations, alignements et pied de page",
-      "consignes": [],
+      "description": "Mettez en page un courrier avec un logo, des retraits, une tabulation, une liste à puces, une bordure et un pied de page.",
+      "consignes": [
+        "Fichiers : téléchargez le fichier de travail et le logo (bouton « Télécharger le logo »), puis ouvrez le fichier dans Word.",
+        "Logo : cliquez au début de la 1re ligne, puis « Insertion » > « Images » > « Cet appareil » et choisissez le logo. Dans « Format de l'image » > « Habillage du texte », choisissez « Carré », puis faites glisser le logo en haut à gauche.",
+        "Retraits : sélectionnez les 3 lignes de l'adresse du lycée, puis « Accueil » > « Paragraphe » (petite flèche en bas à droite du groupe) > « Retrait à gauche » : 9 cm. Faites de même pour « Le Directeur commercial, » et « P. WOBIS ».",
+        "Tabulation : sur la ligne « Opération “Porte Ouvertes” », supprimez les tabulations en trop pour n'en garder qu'une. Dans la règle, cliquez vers 10 cm pour poser un taquet : « Quimper, le… » s'aligne dessus. Soulignez « Opération “Porte Ouvertes” » (« Accueil » > « S »).",
+        "Texte justifié : sélectionnez les paragraphes du courrier, de « La société REELBUREAU » à « nos salutations… », puis « Accueil » > « Justifier ».",
+        "Date et lieu : sélectionnez les lignes « Jeudi 16 avril 2001… » et « 45 rue du Caroux… », puis centrez-les, en gras, taille 16 et en vert (« Accueil » > « Couleur de police »).",
+        "Puces : au début des 3 lignes « copieurs… », « machines… » et « micro-ordinateurs… », supprimez le symbole et la tabulation. Sélectionnez les 3 lignes, puis « Accueil » > « Puces » (flèche) et choisissez la puce ❖.",
+        "Bordure : cliquez dans le paragraphe « bénéficiera d'un “Chèque Promotion”… », puis « Accueil » > « Bordures » (flèche) > « Bordure supérieure ».",
+        "Pied de page : « Insertion » > « Pied de page » > « Vide ». Tapez « Lycée René Cassin - 7 Avenue François Mitterrand - 95 500 Gonesse », puis à la ligne « Tél. : 01 34 45 15 15 - Fax : 01 39 85 12 06 ». Centrez, mettez en gris, puis cliquez sur « Fermer l'en-tête et le pied de page ».",
+        "Vérification : comparez votre courrier avec l'image de résultat, puis enregistrez."
+      ],
       "instructions": [
-        "L'insertion d'image (en-tête ou pas).",
-        "Attributs de texte et de paragraphe.",
-        "Pied de page.",
-        "Liste à puces.",
-        "Tabulation simple."
+        "Fichiers : téléchargez le fichier de travail et le logo (bouton « Télécharger le logo »), puis ouvrez le fichier dans Word.",
+        "Logo : cliquez au début de la 1re ligne, puis « Insertion » > « Images » > « Cet appareil » et choisissez le logo. Dans « Format de l'image » > « Habillage du texte », choisissez « Carré », puis faites glisser le logo en haut à gauche.",
+        "Retraits : sélectionnez les 3 lignes de l'adresse du lycée, puis « Accueil » > « Paragraphe » (petite flèche en bas à droite du groupe) > « Retrait à gauche » : 9 cm. Faites de même pour « Le Directeur commercial, » et « P. WOBIS ».",
+        "Tabulation : sur la ligne « Opération “Porte Ouvertes” », supprimez les tabulations en trop pour n'en garder qu'une. Dans la règle, cliquez vers 10 cm pour poser un taquet : « Quimper, le… » s'aligne dessus. Soulignez « Opération “Porte Ouvertes” » (« Accueil » > « S »).",
+        "Texte justifié : sélectionnez les paragraphes du courrier, de « La société REELBUREAU » à « nos salutations… », puis « Accueil » > « Justifier ».",
+        "Date et lieu : sélectionnez les lignes « Jeudi 16 avril 2001… » et « 45 rue du Caroux… », puis centrez-les, en gras, taille 16 et en vert (« Accueil » > « Couleur de police »).",
+        "Puces : au début des 3 lignes « copieurs… », « machines… » et « micro-ordinateurs… », supprimez le symbole et la tabulation. Sélectionnez les 3 lignes, puis « Accueil » > « Puces » (flèche) et choisissez la puce ❖.",
+        "Bordure : cliquez dans le paragraphe « bénéficiera d'un “Chèque Promotion”… », puis « Accueil » > « Bordures » (flèche) > « Bordure supérieure ».",
+        "Pied de page : « Insertion » > « Pied de page » > « Vide ». Tapez « Lycée René Cassin - 7 Avenue François Mitterrand - 95 500 Gonesse », puis à la ligne « Tél. : 01 34 45 15 15 - Fax : 01 39 85 12 06 ». Centrez, mettez en gris, puis cliquez sur « Fermer l'en-tête et le pied de page ».",
+        "Vérification : comparez votre courrier avec l'image de résultat, puis enregistrez."
       ],
       "scrape": {
         "ok": true,
@@ -9287,7 +9303,12 @@
         ]
       },
       "preamble": "",
-      "criteria": [],
+      "criteria": [
+        "Insérer une image et régler son habillage.",
+        "Appliquer un retrait et une tabulation.",
+        "Créer une liste à puces et une bordure de paragraphe.",
+        "Créer un pied de page."
+      ],
       "originalConsignes": [],
       "originalInstructions": [
         "L'insertion d'image (en-tête ou pas).",
@@ -9295,7 +9316,9 @@
         "Pied de page.",
         "Liste à puces.",
         "Tabulation simple."
-      ]
+      ],
+      "downloadUrl": "data/assets/word/complets-29-niveau-1-debutant/word-ex-007-annexe-1.png",
+      "downloadLabel": "Télécharger le logo"
     },
     {
       "id": "ex-179",
