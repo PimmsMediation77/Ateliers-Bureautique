@@ -7157,24 +7157,21 @@
       "imageEnonce": "data/assets/word/avance-23-styles/word-ex-002-image-enonce.jpg",
       "imageResultat": "data/assets/word/avance-23-styles/word-ex-002-image-enonce.jpg",
       "description": "Collez le texte, puis appliquez des styles cohérents aux questions et aux réponses.",
-      "consignes": [],
+      "consignes": [
+        "Nouveau document : ouvrez Word et créez un document vierge.",
+        "Texte de l'interview : sélectionnez le texte ci-dessous, « Ctrl + C », puis cliquez dans Word et « Ctrl + V ».\nCETTE ÉCOLE EST-ELLE ACCUEILLANTE ?\nOui, très accueillante ; les gens et les locaux.\nLes enfants écoutent-ils bien ?\nCela dépend des moments.\nPourquoi votre voiture est-elle immatriculée 73 ?\nParce que je suis Savoyarde.\nPourquoi aviez-vous envie de devenir maîtresse ?\nParce que j'aime bien les livres et les enfants, dans ma famille, il y a beaucoup d'enseignants.\nQue faut-il faire pour devenir professeur d'école ?\nIl faut passer son Bac, aller à l'université, préparer une licence.\nQuelles activités permettent le meilleur contact avec les élèves ?\nLe sport, la musique et les sorties.",
+        "Galerie des styles : dans « Accueil » > « Styles », cliquez sur la flèche « Autres » en bas à droite de la galerie pour afficher tous les styles rapides.",
+        "Questions : cliquez dans la première question, maintenez « Ctrl » et sélectionnez les cinq autres questions (une ligne sur deux), puis cliquez sur le style « Titre ».",
+        "Réponses : sélectionnez de la même façon les six réponses, puis cliquez sur le style « Emphase intense » (texte bleu).",
+        "Vérification : comparez avec le modèle ; si un style ne convient pas, annulez avec « Ctrl + Z » et choisissez un style proche dans la galerie."
+      ],
       "instructions": [
-        "Ouvrez Word depuis le menu Démarrer ou la barre de recherche Windows : tapez \"Word\", cliquez sur l'application Microsoft Word, puis choisissez \"Document vierge\" pour commencer.",
-        "Copiez-collez le texte vers Word.",
-        "CETTE ÉCOLE EST-ELLE ACCUEILLANTE ?",
-        "Oui, très accueillante ; les gens et les locaux.",
-        "Les enfants écoutent-ils bien ?",
-        "Cela dépend des moments.",
-        "Pourquoi votre voiture est-elle immatriculée 73 ?",
-        "Parce que je suis Savoyarde.",
-        "Pourquoi aviez-vous envie de devenir maîtresse ?",
-        "Parce que j'aime bien les livres et les enfants, dans ma famille, il y a beaucoup d'enseignants.",
-        "Que faut-il faire pour devenir professeur d'école ?",
-        "Il faut passer son Bac, aller à l'université préparer une licence.",
-        "Quelles activités permettent le meilleur contact avec les élèves ?",
-        "Le sport, la musique et les sorties.",
-        "Appliquez un style de titre pour les questions et un second style pour les réponses.",
-        "Les noms exacts de styles peuvent varier selon la version de Word : choisissez des styles proches si votre galerie diffère."
+        "Nouveau document : ouvrez Word et créez un document vierge.",
+        "Texte de l'interview : sélectionnez le texte ci-dessous, « Ctrl + C », puis cliquez dans Word et « Ctrl + V ».\nCETTE ÉCOLE EST-ELLE ACCUEILLANTE ?\nOui, très accueillante ; les gens et les locaux.\nLes enfants écoutent-ils bien ?\nCela dépend des moments.\nPourquoi votre voiture est-elle immatriculée 73 ?\nParce que je suis Savoyarde.\nPourquoi aviez-vous envie de devenir maîtresse ?\nParce que j'aime bien les livres et les enfants, dans ma famille, il y a beaucoup d'enseignants.\nQue faut-il faire pour devenir professeur d'école ?\nIl faut passer son Bac, aller à l'université, préparer une licence.\nQuelles activités permettent le meilleur contact avec les élèves ?\nLe sport, la musique et les sorties.",
+        "Galerie des styles : dans « Accueil » > « Styles », cliquez sur la flèche « Autres » en bas à droite de la galerie pour afficher tous les styles rapides.",
+        "Questions : cliquez dans la première question, maintenez « Ctrl » et sélectionnez les cinq autres questions (une ligne sur deux), puis cliquez sur le style « Titre ».",
+        "Réponses : sélectionnez de la même façon les six réponses, puis cliquez sur le style « Emphase intense » (texte bleu).",
+        "Vérification : comparez avec le modèle ; si un style ne convient pas, annulez avec « Ctrl + Z » et choisissez un style proche dans la galerie."
       ],
       "scrape": {
         "ok": true,
@@ -7188,7 +7185,10 @@
         ]
       },
       "preamble": "",
-      "criteria": [],
+      "criteria": [
+        "Appliquer un style rapide à plusieurs paragraphes sélectionnés en une fois.",
+        "Distinguer questions et réponses par des styles cohérents."
+      ],
       "originalConsignes": [],
       "originalInstructions": [
         "Copiez-collez le texte vers Word.",
