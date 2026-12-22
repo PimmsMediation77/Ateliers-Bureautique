@@ -15430,8 +15430,7 @@
         "Classement : calculez le rang des médailles d'or dans la liste : =RANG(B4;$B$4:$B$18).",
         "Mise en forme : ombrage sur les zones de calcul ; une page en portrait, centrée horizontalement, sans en-têtes ; pied de page avec, à gauche, « VANCOUVER 2010 » et le nom de la feuille, à droite « Édité le » et la date.",
         "Formules : imprimez les formules (et la liste des noms, s'il y en a) avec les en-têtes de lignes et de colonnes.",
-        "Graphique : sur une nouvelle feuille nommée GRAPH MEDAILLES, créez un graphique combiné histogramme (or) et aires (total) intitulé « Comparatif médailles or et total des médailles obtenues », séries en colonnes, titre de l'axe des ordonnées et quadrillage principal.",
-        "Page du graphique : paysage, sans légende, table de données avec symboles de légende en police 7 ; pied de page « VANCOUVER 2010 », nom du graphique, « Édité le » et la date."
+        "Graphique : sur une nouvelle feuille nommée GRAPH MEDAILLES, créez un graphique combiné histogramme (or) et aires (total) intitulé « Comparatif médailles or et total des médailles obtenues » : séries en colonnes, titre de l'axe des ordonnées, quadrillage principal, sans légende, table de données avec symboles de légende en police 7. Page en paysage ; pied de page « VANCOUVER 2010 », nom du graphique, « Édité le » et la date."
       ],
       "levelLabel": "🟢 Débutant ⭐",
       "scrape": {
@@ -15469,10 +15468,14 @@
         "Classement : calculez le rang des médailles d'or dans la liste : =RANG(B4;$B$4:$B$18).",
         "Mise en forme : ombrage sur les zones de calcul ; une page en portrait, centrée horizontalement, sans en-têtes ; pied de page avec, à gauche, « VANCOUVER 2010 » et le nom de la feuille, à droite « Édité le » et la date.",
         "Formules : imprimez les formules (et la liste des noms, s'il y en a) avec les en-têtes de lignes et de colonnes.",
-        "Graphique : sur une nouvelle feuille nommée GRAPH MEDAILLES, créez un graphique combiné histogramme (or) et aires (total) intitulé « Comparatif médailles or et total des médailles obtenues », séries en colonnes, titre de l'axe des ordonnées et quadrillage principal.",
-        "Page du graphique : paysage, sans légende, table de données avec symboles de légende en police 7 ; pied de page « VANCOUVER 2010 », nom du graphique, « Édité le » et la date."
+        "Graphique : sur une nouvelle feuille nommée GRAPH MEDAILLES, créez un graphique combiné histogramme (or) et aires (total) intitulé « Comparatif médailles or et total des médailles obtenues » : séries en colonnes, titre de l'axe des ordonnées, quadrillage principal, sans légende, table de données avec symboles de légende en police 7. Page en paysage ; pied de page « VANCOUVER 2010 », nom du graphique, « Édité le » et la date."
       ],
-      "criteria": [],
+      "criteria": [
+        "Calculer total, maximum, minimum et pourcentage d'un tableau.",
+        "Trier un tableau et classer des valeurs avec RANG.",
+        "Créer un graphique combiné histogramme et aires.",
+        "Préparer l'impression d'un tableau et de ses formules (mise en page, pied de page)."
+      ],
       "originalConsignes": [
         "Mise en forme en tenant compte de l’annexe 1 (sans les en-têtes de lignes ni de colonnes) ;.",
         "Mise en page, sur une page, en mode portrait (à centrer horizontalement dans la page) ;.",
