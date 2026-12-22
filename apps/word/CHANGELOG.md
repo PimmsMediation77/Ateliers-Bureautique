@@ -2,6 +2,17 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [1.36.1](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/word-v1.36.0...word-v1.36.1) (2026-12-22)
+
+
+### Bug Fixes
+
+* **excel:** clarifie les étapes de l'exercice excel-ex-133 (évolution du CA) ([28814a3](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/28814a3756561ed422d30b6a04522b5e6ee10c83))
+* **excel:** corrige le fichier, les images et les étapes de l'exercice 134 (valeurs hors fourchette) ([a2f145f](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/a2f145f5bf400cfc46a82e8a31c7fe02fe8fb61c))
+* **excel:** corrige les fichiers de travail et réécrit les étapes des exercices 075, 076, 078, 123 et 143 ([5859528](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/585952852d0c8b878afdd21617c5bf7c3d75ae26))
+* **excel:** simplifie la règle « Suspension » de l'exercice 132 et détaille les étapes ([0b21d00](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/0b21d000554bfe393e8dfffaea067438bd920e11))
+* **exercices:** rétablit les bons fichiers de travail et retire les copies importées à tort ([97e0d1b](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/97e0d1b569f8e12a598366e192ac1c1f2288a9f3))
+
 ## [1.36.0](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/word-v1.35.0...word-v1.36.0) (2026-12-21)
 
 
