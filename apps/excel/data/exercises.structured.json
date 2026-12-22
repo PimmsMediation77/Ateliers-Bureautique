@@ -6708,16 +6708,19 @@
       "downloadUrl": null,
       "downloadLabel": "",
       "imageEnonce": null,
-      "imageResultat": "data/assets/excel/bases-13-impression/excel-ex-003-image-resultat.jpg",
+      "imageResultat": "data/assets/excel/bases-13-impression/excel-ex-003-image-resultat.png",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Placez des sauts de page pour imprimer 8 tableaux sur 8 pages.",
+      "description": "Placez des sauts de page pour imprimer les 8 tableaux d'une feuille sur 8 pages, un tableau par page.",
       "preamble": "",
       "instructions": [
-        "Vous téléchargez le fichier de travail ici.",
-        "Vous préparez l'impression afin d'avoir les 8 tableaux sur 8 pages différentes en utilisant les sauts de pages aux bons endroits.",
-        "Vous visualisez les sauts de pages dans le bloc \"Mode d'affichage\".",
-        "PS : Pour tester votre travail, vous utilisez l'option \"microsoft print to PDF\"."
+        "Fichier de travail : téléchargez le fichier de travail et ouvrez-le dans Excel. La feuille contient 8 tableaux (semaines 1 à 8), deux par ligne : colonnes A à E et G à K.",
+        "Aperçu des sauts de page : « Affichage » > « Modes d'affichage » > « Aperçu des sauts de page ». Les pointillés bleus sont les sauts automatiques ; les numéros « Page 1 », « Page 2 »… s'affichent en grisé.",
+        "Sauts horizontaux : cliquez sur A12 (la ligne sous les totaux des semaines 1 et 2), puis « Mise en page » > « Sauts de page » > « Insérer un saut de page ». Faites de même en A23 et en A34.",
+        "Saut vertical : cliquez sur G1, puis « Mise en page » > « Sauts de page » > « Insérer un saut de page ». Un trait bleu continu sépare maintenant les colonnes A à F des colonnes G à K.",
+        "Vérification : chaque tableau est seul dans sa page, de « Page 1 » à « Page 8 ». Si un trait est mal placé, faites-le glisser avec la souris ; pour l'enlever : « Sauts de page » > « Supprimer le saut de page ».",
+        "Test à l'impression : « Fichier » > « Imprimer », choisissez l'imprimante « Microsoft Print to PDF ». L'aperçu indique 8 pages. Cliquez sur « Imprimer » et enregistrez le PDF.",
+        "Retour : « Affichage » > « Normal », puis enregistrez le classeur."
       ],
       "levelLabel": "🟡 Intermédiaire ⭐⭐",
       "scrape": {
@@ -6728,18 +6731,25 @@
         "extraImages": [],
         "enonceImages": [],
         "resultImages": [
-          "data/assets/excel/bases-13-impression/excel-ex-003-image-resultat.jpg"
+          "data/assets/excel/bases-13-impression/excel-ex-003-image-resultat.png"
         ]
       },
       "section": "bases",
       "moduleSlug": "impression",
       "consignes": [
-        "Vous téléchargez le fichier de travail ici.",
-        "Vous préparez l'impression afin d'avoir les 8 tableaux sur 8 pages différentes en utilisant les sauts de pages aux bons endroits.",
-        "Vous visualisez les sauts de pages dans le bloc \"Mode d'affichage\".",
-        "PS : Pour tester votre travail, vous utilisez l'option \"microsoft print to PDF\"."
+        "Fichier de travail : téléchargez le fichier de travail et ouvrez-le dans Excel. La feuille contient 8 tableaux (semaines 1 à 8), deux par ligne : colonnes A à E et G à K.",
+        "Aperçu des sauts de page : « Affichage » > « Modes d'affichage » > « Aperçu des sauts de page ». Les pointillés bleus sont les sauts automatiques ; les numéros « Page 1 », « Page 2 »… s'affichent en grisé.",
+        "Sauts horizontaux : cliquez sur A12 (la ligne sous les totaux des semaines 1 et 2), puis « Mise en page » > « Sauts de page » > « Insérer un saut de page ». Faites de même en A23 et en A34.",
+        "Saut vertical : cliquez sur G1, puis « Mise en page » > « Sauts de page » > « Insérer un saut de page ». Un trait bleu continu sépare maintenant les colonnes A à F des colonnes G à K.",
+        "Vérification : chaque tableau est seul dans sa page, de « Page 1 » à « Page 8 ». Si un trait est mal placé, faites-le glisser avec la souris ; pour l'enlever : « Sauts de page » > « Supprimer le saut de page ».",
+        "Test à l'impression : « Fichier » > « Imprimer », choisissez l'imprimante « Microsoft Print to PDF ». L'aperçu indique 8 pages. Cliquez sur « Imprimer » et enregistrez le PDF.",
+        "Retour : « Affichage » > « Normal », puis enregistrez le classeur."
       ],
-      "criteria": [],
+      "criteria": [
+        "Afficher l'aperçu des sauts de page.",
+        "Insérer, déplacer et supprimer des sauts de page horizontaux et verticaux.",
+        "Contrôler le nombre de pages avant d'imprimer."
+      ],
       "originalConsignes": [
         "Vous téléchargez le fichier de travail ici.",
         "Vous préparez l'impression afin d'avoir les 8 tableaux sur 8 pages différentes en utilisant les sauts de pages aux bons endroits.",
