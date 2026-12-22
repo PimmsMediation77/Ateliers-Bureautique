@@ -17040,11 +17040,13 @@
       "imageResultat": null,
       "imageEnonceCaption": null,
       "imageResultatCaption": null,
-      "description": "Combinez SOMME, NB.VAL, NB.SI, SOMME.SI et MIN pour analyser les données de la société Clicou.",
+      "description": "Analysez le fichier clients et les ventes de la société Clicou avec les fonctions SOMME, NBVAL, NB.SI, SOMME.SI, MIN, MOYENNE et SI, et séparez les noms des prénoms avec l'outil Convertir.",
       "preamble": "",
       "instructions": [
-        "Dans cet exercice, vous mettez en œuvre les fonctions SOMME, NB.VAL, NB.SI, SOMME.SI, MIN, en les combinants. La fonction \"convertir\" dans le groupe \"Outils de données\".",
-        "Vous pouvez télécharger le fichier de travail ici."
+        "Fichier de travail : téléchargez le fichier de travail et ouvrez-le dans Excel. Il contient 3 feuilles : « Clients » (104 clients et leur chiffre d'affaires par année), « Analyse » (6 indicateurs à calculer) et « Ventes » (les ventes 2022 de 16 vendeurs).",
+        "Feuille Clients : séparez les noms des prénoms, puis calculez le CA total et le nombre d'années avec commande de chaque client (onglet « Clients »).",
+        "Feuille Analyse : comptez les clients et calculez les indicateurs demandés avec NBVAL, SOMME, NB.SI et SOMME.SI (onglet « Analyse »).",
+        "Feuille Ventes : calculez les totaux, les 3 meilleurs trimestres, la progression, la répartition, les moyennes et l'appréciation (onglet « Ventes »)."
       ],
       "levelLabel": "🟡 Intermédiaire ⭐⭐",
       "scrape": {
@@ -17053,23 +17055,31 @@
         "prevUrl": null,
         "nextUrl": null,
         "extraImages": [],
-        "enonceImages": [],
-        "resultImages": [
+        "enonceImages": [
           "data/assets/excel/complets-10-cas-societe-clicou/excel-ex-001-depart-clients.webp",
           "data/assets/excel/complets-10-cas-societe-clicou/excel-ex-001-scrape-resultat-2.webp",
-          "data/assets/excel/complets-10-cas-societe-clicou/excel-ex-001-scrape-resultat-3.webp",
-          "data/assets/excel/complets-10-cas-societe-clicou/excel-ex-001-scrape-resultat-4.webp",
-          "data/assets/excel/complets-10-cas-societe-clicou/excel-ex-001-scrape-resultat-5.webp",
-          "data/assets/excel/complets-10-cas-societe-clicou/excel-ex-001-scrape-resultat-6.webp"
+          "data/assets/excel/complets-10-cas-societe-clicou/excel-ex-001-scrape-resultat-3.webp"
+        ],
+        "resultImages": [
+          "data/assets/excel/complets-10-cas-societe-clicou/excel-ex-001-resultat-clients.webp",
+          "data/assets/excel/complets-10-cas-societe-clicou/excel-ex-001-resultat-analyse.webp",
+          "data/assets/excel/complets-10-cas-societe-clicou/excel-ex-001-resultat-ventes.webp"
         ]
       },
       "section": "complets",
       "moduleSlug": "cas-societe-clicou",
       "consignes": [
-        "Dans cet exercice, vous mettez en œuvre les fonctions SOMME, NB.VAL, NB.SI, SOMME.SI, MIN, en les combinants. La fonction \"convertir\" dans le groupe \"Outils de données\".",
-        "Vous pouvez télécharger le fichier de travail ici."
+        "Fichier de travail : téléchargez le fichier de travail et ouvrez-le dans Excel. Il contient 3 feuilles : « Clients » (104 clients et leur chiffre d'affaires par année), « Analyse » (6 indicateurs à calculer) et « Ventes » (les ventes 2022 de 16 vendeurs).",
+        "Feuille Clients : séparez les noms des prénoms, puis calculez le CA total et le nombre d'années avec commande de chaque client (onglet « Clients »).",
+        "Feuille Analyse : comptez les clients et calculez les indicateurs demandés avec NBVAL, SOMME, NB.SI et SOMME.SI (onglet « Analyse »).",
+        "Feuille Ventes : calculez les totaux, les 3 meilleurs trimestres, la progression, la répartition, les moyennes et l'appréciation (onglet « Ventes »)."
       ],
-      "criteria": [],
+      "criteria": [
+        "Séparer le contenu d'une colonne avec l'outil Convertir.",
+        "Compter avec NBVAL et NB.SI, additionner avec SOMME et SOMME.SI.",
+        "Combiner MIN, MOYENNE, SI et NB.SI dans une formule.",
+        "Calculer une progression et une répartition en pourcentage."
+      ],
       "originalConsignes": [
         "Dans cet exercice, vous mettez en œuvre les fonctions SOMME, NB.VAL, NB.SI, SOMME.SI, MIN, en les combinants. La fonction \"convertir\" dans le groupe \"Outils de données\".",
         "Vous pouvez télécharger le fichier de travail ici."
@@ -17080,7 +17090,55 @@
       ],
       "paragraphMode": false,
       "extraDownloadUrls": [],
-      "extraImages": []
+      "extraImages": [],
+      "exerciseTabs": [
+        {
+          "id": "clients",
+          "title": "Clients",
+          "instructions": [
+            "Place pour les prénoms : dans la feuille « Clients », sélectionnez les colonnes B à D (clic sur la lettre B, puis Maj + clic sur D), clic droit > « Insérer ». Trois colonnes, car certains noms comptent plusieurs mots.",
+            "Convertir : sélectionnez A2:A105, puis « Données » > « Outils de données » > « Convertir ». Choisissez « Délimité » > « Suivant », cochez « Espace », puis « Terminer ». C'est l'outil de l'exercice « Convertir des données » (Outils de données 9).",
+            "Noms composés : quatre clients ont été coupés en trop de morceaux : LE VAN Jean, FONTAINE VIVE CURTAZ Giovanni, CHARPENTIER Jean michel et DE WITTE Ronan. Pour chacun, retapez le nom complet en colonne A et le prénom en colonne B.",
+            "Colonnes en trop : supprimez les colonnes C et D, désormais vides (clic droit sur les lettres > « Supprimer »), puis tapez PRENOM en B1.",
+            "CA total : en O2, tapez =SOMME(F2:N2) : SOMME additionne toutes les cellules de la plage, ici les années 2014 à 2022. Recopiez jusqu'en O105 (double-clic sur la poignée de recopie).",
+            "Années avec commande : en P2, tapez =NBVAL(F2:N2) : NBVAL compte les cellules non vides, donc les années où le client a commandé. Recopiez jusqu'en P105."
+          ],
+          "resultImages": [
+            "data/assets/excel/complets-10-cas-societe-clicou/excel-ex-001-resultat-clients.webp"
+          ]
+        },
+        {
+          "id": "analyse",
+          "title": "Analyse",
+          "instructions": [
+            "Nombre total de clients : dans la feuille « Analyse », en B2, tapez =NBVAL(Clients!A2:A105) : NBVAL compte les noms remplis.",
+            "CA 2022 : en B4, tapez =SOMME(Clients!N2:N105) (la colonne 2022 de la feuille « Clients »).",
+            "Clients ayant commandé en 2021 : en B6, tapez =NBVAL(Clients!M2:M105) : seules les cellules remplies de 2021 sont comptées.",
+            "Clients de Carpentras : en B8, tapez =NB.SI(Clients!E2:E105;\"CARPENTRAS\") : NB.SI compte les cellules qui remplissent une condition, ici la ville.",
+            "Clients du Vaucluse : les codes postaux vont de 84000 à 84999. En B10, tapez =NB.SI(Clients!D2:D105;\">=84000\")-NB.SI(Clients!D2:D105;\">=85000\") : on compte les codes à partir de 84000, moins ceux à partir de 85000.",
+            "Moyenne 2022 du 13 : le libellé indique 2012, mais il s'agit bien de 2022. SOMME.SI additionne les cellules d'une plage dont la ligne remplit une condition. En B12, tapez =(SOMME.SI(Clients!D2:D105;\">=13000\";Clients!N2:N105)-SOMME.SI(Clients!D2:D105;\">=14000\";Clients!N2:N105))/(NB.SI(Clients!D2:D105;\">=13000\")-NB.SI(Clients!D2:D105;\">=14000\")) : la somme des ventes 2022 du département 13, divisée par le nombre de clients du 13."
+          ],
+          "resultImages": [
+            "data/assets/excel/complets-10-cas-societe-clicou/excel-ex-001-resultat-analyse.webp"
+          ]
+        },
+        {
+          "id": "ventes",
+          "title": "Ventes",
+          "instructions": [
+            "Total 2022 : dans la feuille « Ventes », en F6, tapez =SOMME(B6:E6) et recopiez jusqu'en F21.",
+            "3 meilleurs trimestres : en G6, tapez =F6-MIN(B6:E6) : MIN renvoie la plus petite valeur, le moins bon trimestre, qu'on retire du total. Recopiez jusqu'en G21.",
+            "Totaux des colonnes : en B23, tapez =SOMME(B6:B21) et recopiez jusqu'en F23.",
+            "Progression : en I6, tapez =(F6-H6)/H6 : l'écart entre 2022 et 2021, divisé par 2021. Mettez au format « Pourcentage » et recopiez jusqu'en I21 (voir « Calculer des pourcentages 4 »).",
+            "Répartition : en J6, tapez =F6/$F$23 : la part de chaque vendeur dans le total. Les $ bloquent F23 pendant la recopie (voir « Référence absolue »). Format « Pourcentage », recopiez jusqu'en J21.",
+            "Moyennes : en B25, tapez =MOYENNE(B6:B21) et recopiez jusqu'en F25.",
+            "Appréciation : en B27, tapez =SI(NB.SI(B6:B21;\">=500\")>=7;\"Bien\";\"\") : « Bien » si au moins 7 vendeurs ont vendu 500 ou plus dans le trimestre, sinon rien. Recopiez jusqu'en E27, puis comparez avec le résultat attendu."
+          ],
+          "resultImages": [
+            "data/assets/excel/complets-10-cas-societe-clicou/excel-ex-001-resultat-ventes.webp"
+          ]
+        }
+      ]
     },
     {
       "id": "excel-ex-230",
