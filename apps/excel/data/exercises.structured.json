@@ -5423,18 +5423,22 @@
       "title": "Pourcentage (Calculer des pourcentages 3)",
       "level": 1,
       "pageUrl": "https://www.clic-formation.net/pourcentage/exercice-3-pourcentage.html",
-      "workFileUrl": "data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-003.xlsx",
-      "downloadUrl": "data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-003-annexe-1.xlsx",
-      "downloadLabel": "Télécharger le 2e fichier",
-      "imageEnonce": null,
-      "imageResultat": null,
+      "workFileUrl": "data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-003-annexe-1.xlsx",
+      "downloadUrl": null,
+      "downloadLabel": "",
+      "imageEnonce": "data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-003-scrape-resultat-1.gif",
+      "imageResultat": "data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-003-scrape-resultat-2.jpg",
       "imageEnonceCaption": null,
       "imageResultatCaption": null,
       "description": "Pourcentage",
       "preamble": "",
       "instructions": [
-        "Vous calculez le pourcentage de chaque désignation en euros par rapport au total.",
-        "L'addition des colonnes D et E sont sans souci."
+        "Total des quantités : en D6, saisissez =SOMME(D2:D5). D6 affiche 69.",
+        "Total en euros : en E6, saisissez =SOMME(E2:E5). E6 affiche 1 848,50 €.",
+        "Pourcentage du 1er dossard : en F2, saisissez =E2/$E$6. Pour obtenir les $, appuyez sur F4 juste après avoir tapé E6.",
+        "Recopier : recopiez F2 jusqu'en F5 avec la poignée de recopie. Grâce aux $, chaque ligne est divisée par le même total.",
+        "Format pourcentage : sélectionnez F2:F5, puis « Accueil » > « Style de pourcentage » (bouton %). Cliquez deux fois sur « Ajouter une décimale ».",
+        "Vérifier : vous obtenez 31,78 %, 19,88 %, 22,34 % et 26,00 %. Leur somme fait 100 %."
       ],
       "levelLabel": "🟢 Débutant ⭐",
       "scrape": {
@@ -5443,19 +5447,27 @@
         "prevUrl": null,
         "nextUrl": null,
         "extraImages": [],
-        "enonceImages": [],
+        "enonceImages": [
+          "data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-003-scrape-resultat-1.gif"
+        ],
         "resultImages": [
-          "data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-003-scrape-resultat-1.gif",
           "data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-003-scrape-resultat-2.jpg"
         ]
       },
       "section": "bases",
       "moduleSlug": "calculer-des-pourcentages",
       "consignes": [
-        "Vous calculez le pourcentage de chaque désignation en euros par rapport au total.",
-        "L'addition des colonnes D et E sont sans souci."
+        "Total des quantités : en D6, saisissez =SOMME(D2:D5). D6 affiche 69.",
+        "Total en euros : en E6, saisissez =SOMME(E2:E5). E6 affiche 1 848,50 €.",
+        "Pourcentage du 1er dossard : en F2, saisissez =E2/$E$6. Pour obtenir les $, appuyez sur F4 juste après avoir tapé E6.",
+        "Recopier : recopiez F2 jusqu'en F5 avec la poignée de recopie. Grâce aux $, chaque ligne est divisée par le même total.",
+        "Format pourcentage : sélectionnez F2:F5, puis « Accueil » > « Style de pourcentage » (bouton %). Cliquez deux fois sur « Ajouter une décimale ».",
+        "Vérifier : vous obtenez 31,78 %, 19,88 %, 22,34 % et 26,00 %. Leur somme fait 100 %."
       ],
-      "criteria": [],
+      "criteria": [
+        "Calculer la part en pourcentage d'un total.",
+        "Bloquer une cellule avec une référence absolue pour recopier une formule."
+      ],
       "originalConsignes": [
         "Vous calculez le pourcentage de chaque désignation en euros par rapport au total.",
         "L'addition des colonnes D et E sont sans souci."
@@ -5478,18 +5490,22 @@
       "title": "Pourcentage (Calculer des pourcentages 4)",
       "level": 2,
       "pageUrl": "https://www.clic-formation.net/pourcentage/exercice-4-pourcentage.html",
-      "workFileUrl": "data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-004.xlsx",
-      "downloadUrl": "data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-004-annexe-1.xlsx",
-      "downloadLabel": "Télécharger le 2e fichier",
-      "imageEnonce": null,
-      "imageResultat": null,
+      "workFileUrl": "data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-004-annexe-1.xlsx",
+      "downloadUrl": null,
+      "downloadLabel": "",
+      "imageEnonce": "data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-004-scrape-resultat-1.gif",
+      "imageResultat": "data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-004-scrape-resultat-2.jpg",
       "imageEnonceCaption": null,
       "imageResultatCaption": null,
       "description": "Pourcentage",
       "preamble": "",
       "instructions": [
-        "Vous calculez l'évolution des parts de marché des différentes chaînes entre les deux années.",
-        "En colonne C et E, vous devrez bloquer une série de cellules pour tirer la poignée de recopie vers le bas."
+        "Part de TF1 en 1995 : en C2, saisissez =B2/SOMME($B$2:$B$7). Pour les $, sélectionnez B2:B7 dans la formule, puis appuyez sur F4.",
+        "Recopier 1995 : recopiez C2 jusqu'en C7 avec la poignée de recopie. Grâce aux $, chaque chaîne est divisée par le même total.",
+        "Part de TF1 en 2015 : en E2, saisissez =D2/SOMME($D$2:$D$7), puis recopiez jusqu'en E7.",
+        "Évolution : en F2, saisissez =E2-C2, puis recopiez jusqu'en F7. C'est l'écart entre les deux parts de marché.",
+        "Format pourcentage : sélectionnez C2:C7, puis, en maintenant « Ctrl » enfoncé, E2:E7 et F2:F7. « Accueil » > « Style de pourcentage » (bouton %), puis cliquez deux fois sur « Ajouter une décimale ».",
+        "Vérifier : TF1 passe de 14,52 % à 11,35 %, soit −3,17 %. ARTE passe de 3,05 % à 19,56 %, soit +16,51 %."
       ],
       "levelLabel": "🟡 Intermédiaire ⭐⭐",
       "scrape": {
@@ -5498,19 +5514,27 @@
         "prevUrl": null,
         "nextUrl": null,
         "extraImages": [],
-        "enonceImages": [],
+        "enonceImages": [
+          "data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-004-scrape-resultat-1.gif"
+        ],
         "resultImages": [
-          "data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-004-scrape-resultat-1.gif",
           "data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-004-scrape-resultat-2.jpg"
         ]
       },
       "section": "bases",
       "moduleSlug": "calculer-des-pourcentages",
       "consignes": [
-        "Vous calculez l'évolution des parts de marché des différentes chaînes entre les deux années.",
-        "En colonne C et E, vous devrez bloquer une série de cellules pour tirer la poignée de recopie vers le bas."
+        "Part de TF1 en 1995 : en C2, saisissez =B2/SOMME($B$2:$B$7). Pour les $, sélectionnez B2:B7 dans la formule, puis appuyez sur F4.",
+        "Recopier 1995 : recopiez C2 jusqu'en C7 avec la poignée de recopie. Grâce aux $, chaque chaîne est divisée par le même total.",
+        "Part de TF1 en 2015 : en E2, saisissez =D2/SOMME($D$2:$D$7), puis recopiez jusqu'en E7.",
+        "Évolution : en F2, saisissez =E2-C2, puis recopiez jusqu'en F7. C'est l'écart entre les deux parts de marché.",
+        "Format pourcentage : sélectionnez C2:C7, puis, en maintenant « Ctrl » enfoncé, E2:E7 et F2:F7. « Accueil » > « Style de pourcentage » (bouton %), puis cliquez deux fois sur « Ajouter une décimale ».",
+        "Vérifier : TF1 passe de 14,52 % à 11,35 %, soit −3,17 %. ARTE passe de 3,05 % à 19,56 %, soit +16,51 %."
       ],
-      "criteria": [],
+      "criteria": [
+        "Calculer une part de marché en divisant par le total d'une plage bloquée.",
+        "Calculer une évolution en points entre deux pourcentages."
+      ],
       "originalConsignes": [
         "Vous calculez l'évolution des parts de marché des différentes chaînes entre les deux années.",
         "En colonne C et E, vous devrez bloquer une série de cellules pour tirer la poignée de recopie vers le bas."
@@ -5598,18 +5622,22 @@
       "title": "Pourcentage (Calculer des pourcentages 6)",
       "level": 2,
       "pageUrl": "https://www.clic-formation.net/pourcentage/exercice-6-pourcentage.html",
-      "workFileUrl": "data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-006.xlsx",
-      "downloadUrl": "data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-006-annexe-1.xlsx",
-      "downloadLabel": "Télécharger le 2e fichier",
-      "imageEnonce": null,
-      "imageResultat": null,
+      "workFileUrl": "data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-006-annexe-1.xlsx",
+      "downloadUrl": null,
+      "downloadLabel": "",
+      "imageEnonce": "data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-006-scrape-resultat-1.gif",
+      "imageResultat": "data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-006-scrape-resultat-2.jpg",
       "imageEnonceCaption": null,
       "imageResultatCaption": null,
       "description": "Pourcentage",
       "preamble": "",
       "instructions": [
-        "Vous imaginez le calcul qui vous permettra de connaître l'évolution de la consommation par mois par rapport à la consommation globale du trimestre.",
-        "Deux chiffres après la virgule et format pourcentage requis."
+        "Le calcul : chaque mois compte deux pleins. Janvier = C2+C3, février = C4+C5, mars = C6+C7. Le trimestre = la somme de C2 à C7.",
+        "Janvier : en F2, saisissez =(C2+C3)/SOMME(C2:C7).",
+        "Février : en F3, saisissez =(C4+C5)/SOMME(C2:C7).",
+        "Mars : en F4, saisissez =(C6+C7)/SOMME(C2:C7). Pas de poignée de recopie ici : chaque mois additionne deux autres pleins.",
+        "Format pourcentage : sélectionnez F2:F4, puis « Accueil » > « Style de pourcentage » (bouton %). Cliquez deux fois sur « Ajouter une décimale ».",
+        "Vérifier : janvier 36,21 %, février 28,45 %, mars 35,34 %. Leur somme fait 100 %."
       ],
       "levelLabel": "🟡 Intermédiaire ⭐⭐",
       "scrape": {
@@ -5618,19 +5646,27 @@
         "prevUrl": null,
         "nextUrl": null,
         "extraImages": [],
-        "enonceImages": [],
+        "enonceImages": [
+          "data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-006-scrape-resultat-1.gif"
+        ],
         "resultImages": [
-          "data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-006-scrape-resultat-1.gif",
           "data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-006-scrape-resultat-2.jpg"
         ]
       },
       "section": "bases",
       "moduleSlug": "calculer-des-pourcentages",
       "consignes": [
-        "Vous imaginez le calcul qui vous permettra de connaître l'évolution de la consommation par mois par rapport à la consommation globale du trimestre.",
-        "Deux chiffres après la virgule et format pourcentage requis."
+        "Le calcul : chaque mois compte deux pleins. Janvier = C2+C3, février = C4+C5, mars = C6+C7. Le trimestre = la somme de C2 à C7.",
+        "Janvier : en F2, saisissez =(C2+C3)/SOMME(C2:C7).",
+        "Février : en F3, saisissez =(C4+C5)/SOMME(C2:C7).",
+        "Mars : en F4, saisissez =(C6+C7)/SOMME(C2:C7). Pas de poignée de recopie ici : chaque mois additionne deux autres pleins.",
+        "Format pourcentage : sélectionnez F2:F4, puis « Accueil » > « Style de pourcentage » (bouton %). Cliquez deux fois sur « Ajouter une décimale ».",
+        "Vérifier : janvier 36,21 %, février 28,45 %, mars 35,34 %. Leur somme fait 100 %."
       ],
-      "criteria": [],
+      "criteria": [
+        "Construire une formule de pourcentage à partir de plusieurs cellules.",
+        "Appliquer le format pourcentage avec deux décimales."
+      ],
       "originalConsignes": [
         "Vous imaginez le calcul qui vous permettra de connaître l'évolution de la consommation par mois par rapport à la consommation globale du trimestre.",
         "Deux chiffres après la virgule et format pourcentage requis."
@@ -8583,21 +8619,25 @@
       "level": 3,
       "pageUrl": "https://www.clic-formation.net/tri/exercice-6-tri-filtre.html",
       "workFileUrl": "data/assets/excel/avance-04-trier-et-filtrer/excel-ex-006.xlsx",
-      "downloadUrl": "data/assets/excel/avance-04-trier-et-filtrer/excel-ex-006-annexe-1.xlsx",
-      "downloadLabel": "Télécharger le 2e fichier",
+      "downloadUrl": null,
+      "downloadLabel": "",
       "imageEnonce": null,
-      "imageResultat": null,
+      "imageResultat": "data/assets/excel/avance-04-trier-et-filtrer/excel-ex-006-scrape-resultat-2.jpg",
       "imageEnonceCaption": null,
       "imageResultatCaption": null,
       "description": "Exercice 6",
       "preamble": "",
       "instructions": [
-        "En utilisant les \"filtres avancés\" vous :.",
-        "Filtrez sur place Les sociétés commençant par la lettre M dans le secteur de l'électronique en région Île-de-France.",
-        "Filtrez sur place Les sociétés commençant par la lettre B dans le secteur du BTP.",
-        "Filtrez sur place Les sociétés dont le code client est supérieur à 200 dans le Val-de-Marne.",
-        "Résultat attendu :.",
-        "Solution."
+        "Feuille Enonce1 : cliquez sur l'onglet « Enonce1 ». Les lignes 2 et 3 forment la zone de critères ; la liste des clients commence en ligne 5.",
+        "Critères du filtre 1 : en C3, saisissez ELECTRONIQUE ; en D3, saisissez M* ; en F3, saisissez ILE-DE-FRANCE. L'astérisque remplace n'importe quelle suite de lettres : M* veut dire « commence par M ».",
+        "Filtre avancé : cliquez dans la liste (par exemple en A6), puis « Données » > « Avancé ».",
+        "Plages : laissez « Filtrer la liste sur place ». Vérifiez que « Plages » indique $A$5:$F$269. Dans « Zone de critères », sélectionnez A2:F3, puis cliquez sur OK.",
+        "Vérifier le filtre 1 : il reste 2 sociétés d'électronique en Île-de-France dont la ville commence par M : MEDIA AVENIR (Meaux) et UPSALM (Melun).",
+        "Feuille Enonce2 : cliquez sur l'onglet « Enonce2 ». En B3, saisissez B* ; en C3, saisissez BTP.",
+        "Filtre 2 : refaites les étapes 3 et 4. Il reste 7 sociétés du BTP dont le nom commence par B, de BENAR à BRIAND.",
+        "Feuille enonce3 : cliquez sur l'onglet « enonce3 ». En A3, saisissez >200 ; en E3, saisissez 94*. Les codes postaux du Val-de-Marne commencent par 94.",
+        "Filtre 3 : refaites les étapes 3 et 4. Il reste 6 sociétés : ARNO, C.D.U., LOGBIOS, OGI INFO, ORTIO et TRIACT.",
+        "Tout réafficher : pour retrouver toute la liste, « Données » > « Effacer »."
       ],
       "levelLabel": "🟠 Avancé ⭐⭐⭐",
       "scrape": {
@@ -8608,22 +8648,28 @@
         "extraImages": [],
         "enonceImages": [],
         "resultImages": [
-          "data/assets/excel/avance-04-trier-et-filtrer/excel-ex-006-scrape-resultat-1.jpg",
           "data/assets/excel/avance-04-trier-et-filtrer/excel-ex-006-scrape-resultat-2.jpg",
-          "data/assets/excel/avance-04-trier-et-filtrer/excel-ex-006-scrape-resultat-3.jpg"
+          "data/assets/excel/avance-04-trier-et-filtrer/excel-ex-006-scrape-resultat-1.jpg"
         ]
       },
       "section": "avance",
       "moduleSlug": "trier-et-filtrer",
       "consignes": [
-        "En utilisant les \"filtres avancés\" vous :.",
-        "Filtrez sur place Les sociétés commençant par la lettre M dans le secteur de l'électronique en région Île-de-France.",
-        "Filtrez sur place Les sociétés commençant par la lettre B dans le secteur du BTP.",
-        "Filtrez sur place Les sociétés dont le code client est supérieur à 200 dans le Val-de-Marne.",
-        "Résultat attendu :.",
-        "Solution."
+        "Feuille Enonce1 : cliquez sur l'onglet « Enonce1 ». Les lignes 2 et 3 forment la zone de critères ; la liste des clients commence en ligne 5.",
+        "Critères du filtre 1 : en C3, saisissez ELECTRONIQUE ; en D3, saisissez M* ; en F3, saisissez ILE-DE-FRANCE. L'astérisque remplace n'importe quelle suite de lettres : M* veut dire « commence par M ».",
+        "Filtre avancé : cliquez dans la liste (par exemple en A6), puis « Données » > « Avancé ».",
+        "Plages : laissez « Filtrer la liste sur place ». Vérifiez que « Plages » indique $A$5:$F$269. Dans « Zone de critères », sélectionnez A2:F3, puis cliquez sur OK.",
+        "Vérifier le filtre 1 : il reste 2 sociétés d'électronique en Île-de-France dont la ville commence par M : MEDIA AVENIR (Meaux) et UPSALM (Melun).",
+        "Feuille Enonce2 : cliquez sur l'onglet « Enonce2 ». En B3, saisissez B* ; en C3, saisissez BTP.",
+        "Filtre 2 : refaites les étapes 3 et 4. Il reste 7 sociétés du BTP dont le nom commence par B, de BENAR à BRIAND.",
+        "Feuille enonce3 : cliquez sur l'onglet « enonce3 ». En A3, saisissez >200 ; en E3, saisissez 94*. Les codes postaux du Val-de-Marne commencent par 94.",
+        "Filtre 3 : refaites les étapes 3 et 4. Il reste 6 sociétés : ARNO, C.D.U., LOGBIOS, OGI INFO, ORTIO et TRIACT.",
+        "Tout réafficher : pour retrouver toute la liste, « Données » > « Effacer »."
       ],
-      "criteria": [],
+      "criteria": [
+        "Utiliser le filtre avancé avec une zone de critères.",
+        "Écrire des critères avec l'astérisque (*) et le signe supérieur (>)."
+      ],
       "originalConsignes": [
         "En utilisant les \"filtres avancés\" vous :.",
         "Filtrez sur place Les sociétés commençant par la lettre M dans le secteur de l'électronique en région Île-de-France.",
@@ -9980,21 +10026,22 @@
       "title": "Convertir des données",
       "level": 1,
       "pageUrl": "https://www.clic-formation.net/validation-des-donnees/exercice-8-convertir-des-donnees.html",
-      "workFileUrl": "data/assets/excel/avance-06-outils-de-donnees/excel-ex-009.xlsx",
-      "downloadUrl": "data/assets/excel/avance-06-outils-de-donnees/excel-ex-009-annexe-1.xlsx",
-      "downloadLabel": "Télécharger le 2e fichier",
-      "imageEnonce": null,
-      "imageResultat": null,
+      "workFileUrl": "data/assets/excel/avance-06-outils-de-donnees/excel-ex-009-annexe-1.xlsx",
+      "downloadUrl": null,
+      "downloadLabel": "",
+      "imageEnonce": "data/assets/excel/avance-06-outils-de-donnees/excel-ex-009-scrape-resultat-2.gif",
+      "imageResultat": "data/assets/excel/avance-06-outils-de-donnees/excel-ex-009-scrape-resultat-3.gif",
       "imageEnonceCaption": null,
       "imageResultatCaption": null,
       "description": "Séparez le département et le nom de la ville avec l'outil Convertir.",
       "preamble": "",
       "instructions": [
-        "L'objectif de l'exercice est d'utiliser la fonction CONVERTIR d'Excel pour séparer le département et le nom de la ville.",
-        "À noter que vous obtiendrez un résultat identique avec les fonctions TEXTE du tableur.",
-        "C'est moins facile à mettre en œuvre.",
-        "Démarche à mettre en œuvre :.",
-        "Vue de départ."
+        "Sélectionner la colonne : cliquez sur la lettre A, en haut de la colonne. Chaque cellule contient un département, puis sa préfecture.",
+        "Convertir : « Données » > « Convertir ». L'assistant s'ouvre.",
+        "Étape 1 de l'assistant : laissez « Délimité » coché, puis cliquez sur « Suivant ».",
+        "Séparateur espace : à l'étape 2, décochez « Tabulation » et cochez « Espace ».",
+        "Espaces doublés : cochez « Interpréter des séparateurs identiques consécutifs comme uniques », puis cliquez sur « Terminer ».",
+        "Vérifier : la colonne A contient les départements (Ain, Aisne…) et la colonne B les villes (Bourg-en-Bresse, Laon…). Élargissez la colonne B si besoin, en double-cliquant sur la bordure entre B et C."
       ],
       "levelLabel": "🟢 Débutant ⭐",
       "scrape": {
@@ -10003,23 +10050,26 @@
         "prevUrl": null,
         "nextUrl": null,
         "extraImages": [],
-        "enonceImages": [],
+        "enonceImages": [
+          "data/assets/excel/avance-06-outils-de-donnees/excel-ex-009-scrape-resultat-2.gif"
+        ],
         "resultImages": [
-          "data/assets/excel/avance-06-outils-de-donnees/excel-ex-009-scrape-resultat-1.gif",
-          "data/assets/excel/avance-06-outils-de-donnees/excel-ex-009-scrape-resultat-2.gif",
           "data/assets/excel/avance-06-outils-de-donnees/excel-ex-009-scrape-resultat-3.gif"
         ]
       },
       "section": "avance",
       "moduleSlug": "outils-de-donnees",
       "consignes": [
-        "L'objectif de l'exercice est d'utiliser la fonction CONVERTIR d'Excel pour séparer le département et le nom de la ville.",
-        "À noter que vous obtiendrez un résultat identique avec les fonctions TEXTE du tableur.",
-        "C'est moins facile à mettre en œuvre.",
-        "Démarche à mettre en œuvre :.",
-        "Vue de départ."
+        "Sélectionner la colonne : cliquez sur la lettre A, en haut de la colonne. Chaque cellule contient un département, puis sa préfecture.",
+        "Convertir : « Données » > « Convertir ». L'assistant s'ouvre.",
+        "Étape 1 de l'assistant : laissez « Délimité » coché, puis cliquez sur « Suivant ».",
+        "Séparateur espace : à l'étape 2, décochez « Tabulation » et cochez « Espace ».",
+        "Espaces doublés : cochez « Interpréter des séparateurs identiques consécutifs comme uniques », puis cliquez sur « Terminer ».",
+        "Vérifier : la colonne A contient les départements (Ain, Aisne…) et la colonne B les villes (Bourg-en-Bresse, Laon…). Élargissez la colonne B si besoin, en double-cliquant sur la bordure entre B et C."
       ],
-      "criteria": [],
+      "criteria": [
+        "Séparer le contenu d'une colonne en deux avec l'outil Convertir."
+      ],
       "originalConsignes": [
         "L'objectif de l'exercice est d'utiliser la fonction CONVERTIR d'Excel pour séparer le département et le nom de la ville.",
         "À noter que vous obtiendrez un résultat identique avec les fonctions TEXTE du tableur.",
@@ -10036,7 +10086,9 @@
       ],
       "paragraphMode": false,
       "extraDownloadUrls": [],
-      "extraImages": []
+      "extraImages": [
+        "data/assets/excel/avance-06-outils-de-donnees/excel-ex-009-scrape-resultat-1.gif"
+      ]
     },
     {
       "id": "excel-ex-144",
