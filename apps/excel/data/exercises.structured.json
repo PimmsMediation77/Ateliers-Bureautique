@@ -8664,24 +8664,14 @@
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
       "description": "Créez un tableau de recherche par nom de famille avec la fonction FILTRE.",
-      "preamble": "",
+      "preamble": "La fonction FILTRE existe dans Excel 2021 et Microsoft 365. Elle renvoie toutes les lignes d'un tableau qui respectent une condition ; les résultats se répartissent seuls dans les cellules voisines.",
       "instructions": [
-        "Vous devez réaliser un tableau de recherche avec la fonction FILTRE ? pour trouver rapidement.",
-        "par le nom de famille.",
-        "la fiche de chaque inscrit.",
-        "En saisissant le début du nom et ENTRÉE.",
-        "la zone de résultat les occurrences rencontrées.",
-        "Description de la procédure comme dans le fichier de solution.",
-        "La mise en forme et la couleur sont bien sûr au choix.",
-        "En I7, vous commencez par insérer la formule de filtre =FILTRE(B1:F3395;GAUCHE(C1:C3395;NBCAR(J2))=J2;\"rien\").",
-        "B1:F3395 : totalité du tableau de recherche.",
-        "GAUCHE(C1:C3395 : recherche des x premiers caractères des noms.",
-        "NBCAR(J2))=J2 : On compte le nombre de caractères dans J2 il faut que cela corresponde à J2.",
-        "\"rien\" : Si pas de résultat, on n'affiche rien (ou ce que vous voulez).",
-        "Colonne F mettre au format DATE.",
-        "Pour tester votre travail vous saisissez bien sût une lettre ou plus en J2 et validez.",
-        "Résultat attendu :.",
-        "Solution."
+        "Fichier de travail : téléchargez le fichier de travail et ouvrez-le dans Excel. La liste des inscrits occupe B1:F3336 ; vous tapez le début d'un nom en J2, et les fiches trouvées s'affichent à partir de I7.",
+        "Dates des forfaits : sélectionnez les colonnes F et M (Ctrl+clic sur les lettres), puis « Accueil » > « Nombre » > « Date courte ». La colonne M recevra les forfaits trouvés.",
+        "Formule FILTRE : en I7, tapez =FILTRE(B2:F3336;GAUCHE(C2:C3336;NBCAR(J2))=J2;\"rien\") puis appuyez sur Entrée. Les résultats remplissent I7:M7 et les lignes suivantes.",
+        "Comprendre la condition : NBCAR(J2) compte les lettres tapées en J2 ; GAUCHE(C2:C3336;NBCAR(J2)) prend autant de premières lettres de chaque nom ; seules les lignes où elles sont égales à J2 sont gardées. « rien » s'affiche si aucun nom ne correspond.",
+        "Tester : en J2, tapez SER puis appuyez sur Entrée : 14 inscrits s'affichent, de SERBES à SERVANT. Tapez ensuite une suite de lettres absente : « rien » s'affiche.",
+        "Mise en forme : au choix. Par exemple, sélectionnez B1:F3336, « Accueil » > « Mettre sous forme de tableau », puis colorez J1:J2 et I6:M6."
       ],
       "levelLabel": "🟠 Avancé ⭐⭐⭐",
       "scrape": {
@@ -8689,11 +8679,8 @@
         "url": "https://www.clic-formation.net/tri/exercice-8-tri-filtre.html",
         "prevUrl": null,
         "nextUrl": null,
-        "extraImages": [
-          "data/assets/excel/avance-04-trier-et-filtrer/excel-ex-008-image-resultat.webp"
-        ],
+        "extraImages": [],
         "enonceImages": [
-          "data/assets/excel/avance-04-trier-et-filtrer/excel-ex-008-image-resultat.webp",
           "data/assets/excel/avance-04-trier-et-filtrer/excel-ex-008-image-enonce.webp"
         ],
         "resultImages": [
@@ -8703,24 +8690,18 @@
       "section": "avance",
       "moduleSlug": "trier-et-filtrer",
       "consignes": [
-        "Vous devez réaliser un tableau de recherche avec la fonction FILTRE ? pour trouver rapidement.",
-        "par le nom de famille.",
-        "la fiche de chaque inscrit.",
-        "En saisissant le début du nom et ENTRÉE.",
-        "la zone de résultat les occurrences rencontrées.",
-        "Description de la procédure comme dans le fichier de solution.",
-        "La mise en forme et la couleur sont bien sûr au choix.",
-        "En I7, vous commencez par insérer la formule de filtre =FILTRE(B1:F3395;GAUCHE(C1:C3395;NBCAR(J2))=J2;\"rien\").",
-        "B1:F3395 : totalité du tableau de recherche.",
-        "GAUCHE(C1:C3395 : recherche des x premiers caractères des noms.",
-        "NBCAR(J2))=J2 : On compte le nombre de caractères dans J2 il faut que cela corresponde à J2.",
-        "\"rien\" : Si pas de résultat, on n'affiche rien (ou ce que vous voulez).",
-        "Colonne F mettre au format DATE.",
-        "Pour tester votre travail vous saisissez bien sût une lettre ou plus en J2 et validez.",
-        "Résultat attendu :.",
-        "Solution."
+        "Fichier de travail : téléchargez le fichier de travail et ouvrez-le dans Excel. La liste des inscrits occupe B1:F3336 ; vous tapez le début d'un nom en J2, et les fiches trouvées s'affichent à partir de I7.",
+        "Dates des forfaits : sélectionnez les colonnes F et M (Ctrl+clic sur les lettres), puis « Accueil » > « Nombre » > « Date courte ». La colonne M recevra les forfaits trouvés.",
+        "Formule FILTRE : en I7, tapez =FILTRE(B2:F3336;GAUCHE(C2:C3336;NBCAR(J2))=J2;\"rien\") puis appuyez sur Entrée. Les résultats remplissent I7:M7 et les lignes suivantes.",
+        "Comprendre la condition : NBCAR(J2) compte les lettres tapées en J2 ; GAUCHE(C2:C3336;NBCAR(J2)) prend autant de premières lettres de chaque nom ; seules les lignes où elles sont égales à J2 sont gardées. « rien » s'affiche si aucun nom ne correspond.",
+        "Tester : en J2, tapez SER puis appuyez sur Entrée : 14 inscrits s'affichent, de SERBES à SERVANT. Tapez ensuite une suite de lettres absente : « rien » s'affiche.",
+        "Mise en forme : au choix. Par exemple, sélectionnez B1:F3336, « Accueil » > « Mettre sous forme de tableau », puis colorez J1:J2 et I6:M6."
       ],
-      "criteria": [],
+      "criteria": [
+        "Extraire des lignes avec la fonction FILTRE.",
+        "Combiner GAUCHE et NBCAR dans une condition.",
+        "Appliquer un format de date à des résultats calculés."
+      ],
       "originalConsignes": [
         "Vous devez réaliser un tableau de recherche avec la fonction FILTRE ? pour trouver rapidement.",
         "par le nom de famille.",
