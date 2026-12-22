@@ -517,15 +517,21 @@
       "pageUrl": "https://www.clic-formation.net/gerer-les-documents-dans-word/exercice-2.html",
       "level": 1,
       "levelLabel": "🟢 Débutant ⭐",
-      "workFileUrl": "data/assets/word/bases-02-gerer-les-documents/word-ex-002.docx",
+      "workFileUrl": null,
       "imageEnonce": "data/assets/word/bases-02-gerer-les-documents/word-ex-002-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-02-gerer-les-documents/word-ex-002-image-enonce.jpg",
       "description": "Comment utiliser les modèle disponible avec via \"Microsoft Word\"",
-      "consignes": [],
+      "consignes": [
+        "Nouveau : ouvrez Word et cliquez sur « Nouveau » (ou « Fichier » > « Nouveau »).",
+        "Rechercher un modèle : dans la zone de recherche, saisissez CV, puis appuyez sur Entrée. Selon votre version, vous pouvez aussi cliquer sur la recherche suggérée « Professionnel ».",
+        "Choisir un CV : cliquez sur le modèle qui vous plaît, puis sur « Créer ». Les modèles proposés varient selon la version de Word.",
+        "Personnaliser : cliquez sur les textes du modèle et remplacez-en quelques-uns par vos informations (nom, coordonnées)."
+      ],
       "instructions": [
-        "Une fois votre logiciel ouvert, Cliquer sur \"Nouveau\"",
-        "Sur la ligne \"recherche suggérées\" choisir \"Professionnel\" et trouvez un modèle de CV.",
-        "En fonction de la version de votre logiciel, vous aurez des choix différents."
+        "Nouveau : ouvrez Word et cliquez sur « Nouveau » (ou « Fichier » > « Nouveau »).",
+        "Rechercher un modèle : dans la zone de recherche, saisissez CV, puis appuyez sur Entrée. Selon votre version, vous pouvez aussi cliquer sur la recherche suggérée « Professionnel ».",
+        "Choisir un CV : cliquez sur le modèle qui vous plaît, puis sur « Créer ». Les modèles proposés varient selon la version de Word.",
+        "Personnaliser : cliquez sur les textes du modèle et remplacez-en quelques-uns par vos informations (nom, coordonnées)."
       ],
       "scrape": {
         "ok": true,
@@ -539,7 +545,9 @@
         ]
       },
       "preamble": "",
-      "criteria": [],
+      "criteria": [
+        "Créer un document à partir d'un modèle proposé par Word."
+      ],
       "originalConsignes": [],
       "originalInstructions": [
         "Comment utiliser les modèle disponible avec votre logiciel via \"Microsoft\".",
@@ -8437,7 +8445,7 @@
       "pageUrl": "https://www.clic-formation.net/lier-votre-document/exercice-6.html",
       "level": 1,
       "levelLabel": "🟢 Débutant ⭐",
-      "workFileUrl": "data/assets/word/avance-26-lier-le-document/word-ex-006.docx",
+      "workFileUrl": "data/assets/word/avance-26-lier-le-document/word-ex-006.zip",
       "imageEnonce": null,
       "imageResultat": "data/assets/word/avance-26-lier-le-document/word-ex-006-image-enonce.jpg",
       "description": "Vous téléchargez le dossier \"Montagne.zip\" ci-contre et de décompresser ou vous voulez sur votre ordinateur",
@@ -9428,12 +9436,25 @@
       "imageEnonce": "data/assets/word/complets-30-niveau-2-moyen/word-ex-002-image-enonce.gif",
       "imageResultat": "data/assets/word/complets-30-niveau-2-moyen/word-ex-002-image-enonce.gif",
       "description": "Tabulation et points de suite, réglage de l'interligne, filigrane",
-      "consignes": [],
+      "consignes": [
+        "Le document : le fichier contient le texte du bulletin, sans mise en page.",
+        "Tabulation centrée : sélectionnez le titre et les trois lignes de l'adresse. « Accueil » > lanceur du groupe « Paragraphe » > « Tabulations ». Position 10 cm, alignement « Centré », « Définir », puis OK.",
+        "Centrer le titre et l'adresse : cliquez au début de chacune de ces quatre lignes et appuyez sur Tab.",
+        "Tabulations des champs : sélectionnez les lignes de Titre du stage à Télécopie. Ouvrez « Tabulations » : 5 cm alignement « Gauche », « Définir » ; puis 16 cm alignement « Droite » avec les points de suite « 2 ……. », « Définir », OK.",
+        "Points de suite : cliquez à la fin de chaque champ et appuyez deux fois sur Tab. Les pointillés vont jusqu'à 16 cm.",
+        "Interligne : les champs toujours sélectionnés, « Accueil » > « Interligne et espacement de paragraphe » > 2,0.",
+        "Filigrane : « Création » > « Filigrane » > « Filigrane personnalisé ». Cochez « Filigrane texte », saisissez le texte de votre choix, disposition « Diagonale », puis OK.",
+        "Fond de page : « Création » > « Couleur de page » > « Motifs et textures ». Onglet « Motif », choisissez « Brique diagonale » avec un avant-plan gris clair, puis OK."
+      ],
       "instructions": [
-        "Titre et adresse : tabulation centrée sur la valeur 10 de la règle.",
-        "Champs : interligne de 2.",
-        "Filigrane : oblique, texte au choix.",
-        "Fond de page : motif \"brique diagonale\" en gris clair."
+        "Le document : le fichier contient le texte du bulletin, sans mise en page.",
+        "Tabulation centrée : sélectionnez le titre et les trois lignes de l'adresse. « Accueil » > lanceur du groupe « Paragraphe » > « Tabulations ». Position 10 cm, alignement « Centré », « Définir », puis OK.",
+        "Centrer le titre et l'adresse : cliquez au début de chacune de ces quatre lignes et appuyez sur Tab.",
+        "Tabulations des champs : sélectionnez les lignes de Titre du stage à Télécopie. Ouvrez « Tabulations » : 5 cm alignement « Gauche », « Définir » ; puis 16 cm alignement « Droite » avec les points de suite « 2 ……. », « Définir », OK.",
+        "Points de suite : cliquez à la fin de chaque champ et appuyez deux fois sur Tab. Les pointillés vont jusqu'à 16 cm.",
+        "Interligne : les champs toujours sélectionnés, « Accueil » > « Interligne et espacement de paragraphe » > 2,0.",
+        "Filigrane : « Création » > « Filigrane » > « Filigrane personnalisé ». Cochez « Filigrane texte », saisissez le texte de votre choix, disposition « Diagonale », puis OK.",
+        "Fond de page : « Création » > « Couleur de page » > « Motifs et textures ». Onglet « Motif », choisissez « Brique diagonale » avec un avant-plan gris clair, puis OK."
       ],
       "scrape": {
         "ok": true,
@@ -9448,7 +9469,7 @@
       },
       "preamble": "",
       "criteria": [
-        "Utiliser une tabulation centrée.",
+        "Utiliser une tabulation centrée et une tabulation avec points de suite.",
         "Ajouter un filigrane et un fond de page à motif."
       ],
       "originalConsignes": [],
@@ -10799,7 +10820,9 @@
         "la pagination.",
         "l'insertion des zones de textes.",
         "les listes à puces."
-      ]
+      ],
+      "downloadUrl": "data/assets/word/complets-32-niveau-4-expert/word-ex-002-annexe-1.zip",
+      "downloadLabel": "Télécharger les images"
     },
     {
       "id": "ex-213",

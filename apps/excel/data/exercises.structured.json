@@ -4219,8 +4219,12 @@
       "description": "Calculez le différentiel entre dépenses et subvention d'une association, puis le solde cumulé.",
       "preamble": "",
       "instructions": [
-        "En B11, vous saisissez la soustraction qui vous permet de faire le différentiel entre le total dépense de l'association et sa subvention. (vous utilisez la poignée de recopie pour déployer l'opération horizontalement).",
-        "En C12, vous calculez le solde cumulé (addition) et vous tirez également par la droite."
+        "Le tableau : le fichier contient le budget de l'association de janvier à avril. Les totaux des dépenses (ligne 8) sont déjà calculés.",
+        "Soldes : en B11, saisissez =B8-B10 (dépenses moins subvention), puis recopiez jusqu'en E11 avec la poignée de recopie.",
+        "Cumul de février : en C12, saisissez =B11+C11. Il additionne les soldes de janvier et février.",
+        "Cumul de mars et avril : en D12, saisissez =C12+D11 (le cumul précédent plus le solde du mois), puis recopiez en E12.",
+        "Format monétaire : sélectionnez B11:E12, puis « Accueil » > « Format Nombre Comptabilité » (bouton €).",
+        "Vérifier : soldes −800 €, 1 700 €, −2 700 € et −600 € ; cumuls 900 €, −1 800 € et −2 400 €. Un montant négatif veut dire que la subvention dépasse les dépenses."
       ],
       "levelLabel": "🟢 Débutant ⭐",
       "scrape": {
@@ -4239,10 +4243,17 @@
       "section": "bases",
       "moduleSlug": "faire-une-soustraction",
       "consignes": [
-        "En B11, vous saisissez la soustraction qui vous permet de faire le différentiel entre le total dépense de l'association et sa subvention. (vous utilisez la poignée de recopie pour déployer l'opération horizontalement).",
-        "En C12, vous calculez le solde cumulé (addition) et vous tirez également par la droite."
+        "Le tableau : le fichier contient le budget de l'association de janvier à avril. Les totaux des dépenses (ligne 8) sont déjà calculés.",
+        "Soldes : en B11, saisissez =B8-B10 (dépenses moins subvention), puis recopiez jusqu'en E11 avec la poignée de recopie.",
+        "Cumul de février : en C12, saisissez =B11+C11. Il additionne les soldes de janvier et février.",
+        "Cumul de mars et avril : en D12, saisissez =C12+D11 (le cumul précédent plus le solde du mois), puis recopiez en E12.",
+        "Format monétaire : sélectionnez B11:E12, puis « Accueil » > « Format Nombre Comptabilité » (bouton €).",
+        "Vérifier : soldes −800 €, 1 700 €, −2 700 € et −600 € ; cumuls 900 €, −1 800 € et −2 400 €. Un montant négatif veut dire que la subvention dépasse les dépenses."
       ],
-      "criteria": [],
+      "criteria": [
+        "Écrire une soustraction et la recopier vers la droite.",
+        "Calculer un solde cumulé en additionnant le cumul précédent."
+      ],
       "originalConsignes": [
         "En B11, vous saisissez la soustraction qui vous permet de faire le différentiel entre le total dépense de l'association et sa subvention. (vous utilisez la poignée de recopie pour déployer l'opération horizontalement).",
         "En C12, vous calculez le solde cumulé (addition) et vous tirez également par la droite."
@@ -5689,38 +5700,23 @@
       "title": "Pourcentage (Calculer des pourcentages 7)",
       "level": 3,
       "pageUrl": "https://www.clic-formation.net/pourcentage/exercice-7-pourcentage.html",
-      "workFileUrl": "data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-007.xlsx",
+      "workFileUrl": null,
       "downloadUrl": null,
       "downloadLabel": "",
-      "imageEnonce": null,
-      "imageResultat": "data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-007-image-enonce.webp",
+      "imageEnonce": "data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-007-image-enonce.webp",
+      "imageResultat": "data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-007-image-resultat.webp",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Pourcentage",
+      "description": "Appliquez un pourcentage à une valeur pour résoudre 10 problèmes.",
       "preamble": "",
       "instructions": [
-        "Question 1 - 15 % des élèves d'un lycée de 400 élèves sont internes,.",
-        "Quel est le nombre d'élèves internes de ce lycée ?",
-        "Question 2 - Sur les 4 000 habitants d'une commune, 13 % sont âgés de plus de 80 ans.",
-        "Quel est le nombre d'habitants qui ont plus de 80 ans dans cette commune ?",
-        "Question 3 - Chaque mois, M Dupont place 12 % de son salaire (1 450 €) dans un compte épargne.",
-        "Quelle somme place-t-il chaque mois ?",
-        "Question 4 - Sur 2 500 personnes interrogées, 8 % disent « faire la sieste » l'après-midi.",
-        "Quel est le nombre de personnes qui font la sieste l'après-midi ?",
-        "Question 5 -Un commerçant accepte de faire une remise de 30 % sur un article de 120 €.",
-        "Quel est le montant de cette remise ?",
-        "Quel est le prix de l’article après remise ?",
-        "Question 6 - Un devis pour la peinture d’un studio est de 1 500 € HT.",
-        "Quel est le montant de la TVA sur ce devis TTC (avec une TVA de 19,6 %) ? Quel est alors le prix TTC ?",
-        "Question 7 - Un devis pour la peinture d’un studio est de 1 500 € HT.",
-        "Quel est le montant de la TVA sur ce devis TTC (avec une TVA de 5,5 %) ? Quel est alors le prix TTC ?",
-        "Question 8 - Sur un pot de crème fraiche de 20 g, on peut lire qu'il y a 20 % de matières grasses.",
-        "Quelle est la quantité de matière grasse dans ce pot ?",
-        "Question 9 - On dit que l'air contient environ 21 % d'oxygène.",
-        "Quel est le volume d'oxygène dans une pièce de 64 m³ de volume ?",
-        "Question 10 - Les océans occupent approximativement 71 % de la surface totale de la planète terre.",
-        "Quelle est la surface occupée par les océans sachant que la surface de la terre est de 509,6 millions de km² ?",
-        "Résultat attendu :."
+        "Nouveau classeur : ouvrez Excel et créez un classeur vierge.",
+        "Le tableau : reproduisez le modèle de l'énoncé de A1 à F11 (question, énoncé, valeur, taux). Saisissez les taux avec le signe %, par exemple 15%.",
+        "Question 1 : en E2, saisissez =C2*D2. 15 % de 400 élèves, cela fait 60 internes.",
+        "Questions 2 à 10 : recopiez E2 jusqu'en E11 avec la poignée de recopie.",
+        "Prix après remise : en F6, saisissez =C6-E6. L'article à 120 € ne coûte plus que 84 €.",
+        "Prix TTC : en F7, saisissez =C7+E7, puis recopiez en F8. On ajoute la TVA au prix HT.",
+        "Vérifier : 60, 520, 174, 200, 36, 300, 82,5, 4, 13,44 et 361 816 000. Prix finaux : 84, 1 800 et 1 582,5."
       ],
       "levelLabel": "🟠 Avancé ⭐⭐⭐",
       "scrape": {
@@ -5729,38 +5725,28 @@
         "prevUrl": null,
         "nextUrl": null,
         "extraImages": [],
-        "enonceImages": [],
-        "resultImages": [
+        "enonceImages": [
           "data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-007-image-enonce.webp"
+        ],
+        "resultImages": [
+          "data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-007-image-resultat.webp"
         ]
       },
       "section": "bases",
       "moduleSlug": "calculer-des-pourcentages",
       "consignes": [
-        "Question 1 - 15 % des élèves d'un lycée de 400 élèves sont internes,.",
-        "Quel est le nombre d'élèves internes de ce lycée ?",
-        "Question 2 - Sur les 4 000 habitants d'une commune, 13 % sont âgés de plus de 80 ans.",
-        "Quel est le nombre d'habitants qui ont plus de 80 ans dans cette commune ?",
-        "Question 3 - Chaque mois, M Dupont place 12 % de son salaire (1 450 €) dans un compte épargne.",
-        "Quelle somme place-t-il chaque mois ?",
-        "Question 4 - Sur 2 500 personnes interrogées, 8 % disent « faire la sieste » l'après-midi.",
-        "Quel est le nombre de personnes qui font la sieste l'après-midi ?",
-        "Question 5 -Un commerçant accepte de faire une remise de 30 % sur un article de 120 €.",
-        "Quel est le montant de cette remise ?",
-        "Quel est le prix de l’article après remise ?",
-        "Question 6 - Un devis pour la peinture d’un studio est de 1 500 € HT.",
-        "Quel est le montant de la TVA sur ce devis TTC (avec une TVA de 19,6 %) ? Quel est alors le prix TTC ?",
-        "Question 7 - Un devis pour la peinture d’un studio est de 1 500 € HT.",
-        "Quel est le montant de la TVA sur ce devis TTC (avec une TVA de 5,5 %) ? Quel est alors le prix TTC ?",
-        "Question 8 - Sur un pot de crème fraiche de 20 g, on peut lire qu'il y a 20 % de matières grasses.",
-        "Quelle est la quantité de matière grasse dans ce pot ?",
-        "Question 9 - On dit que l'air contient environ 21 % d'oxygène.",
-        "Quel est le volume d'oxygène dans une pièce de 64 m³ de volume ?",
-        "Question 10 - Les océans occupent approximativement 71 % de la surface totale de la planète terre.",
-        "Quelle est la surface occupée par les océans sachant que la surface de la terre est de 509,6 millions de km² ?",
-        "Résultat attendu :."
+        "Nouveau classeur : ouvrez Excel et créez un classeur vierge.",
+        "Le tableau : reproduisez le modèle de l'énoncé de A1 à F11 (question, énoncé, valeur, taux). Saisissez les taux avec le signe %, par exemple 15%.",
+        "Question 1 : en E2, saisissez =C2*D2. 15 % de 400 élèves, cela fait 60 internes.",
+        "Questions 2 à 10 : recopiez E2 jusqu'en E11 avec la poignée de recopie.",
+        "Prix après remise : en F6, saisissez =C6-E6. L'article à 120 € ne coûte plus que 84 €.",
+        "Prix TTC : en F7, saisissez =C7+E7, puis recopiez en F8. On ajoute la TVA au prix HT.",
+        "Vérifier : 60, 520, 174, 200, 36, 300, 82,5, 4, 13,44 et 361 816 000. Prix finaux : 84, 1 800 et 1 582,5."
       ],
-      "criteria": [],
+      "criteria": [
+        "Calculer le pourcentage d'une valeur (valeur × taux).",
+        "Appliquer une remise ou ajouter une TVA à un prix."
+      ],
       "originalConsignes": [
         "Question 1 - 15 % des élèves d'un lycée de 400 élèves sont internes,.",
         "Quel est le nombre d'élèves internes de ce lycée ?",
@@ -5821,34 +5807,24 @@
       "title": "Pourcentage (Calculer des pourcentages 8)",
       "level": 3,
       "pageUrl": "https://www.clic-formation.net/pourcentage/exercice-8-pourcentage.html",
-      "workFileUrl": "data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-008.xlsx",
+      "workFileUrl": null,
       "downloadUrl": null,
       "downloadLabel": "",
-      "imageEnonce": null,
+      "imageEnonce": "data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-008-image-enonce.webp",
       "imageResultat": "data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-008-image-resultat.webp",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Pourcentage",
+      "description": "Retrouvez un pourcentage ou un taux d'évolution pour résoudre 9 problèmes.",
       "preamble": "",
       "instructions": [
-        "Question 1 - Sur 500 employés d'une entreprise, 18 ont un salaire de plus de 3 000 €.",
-        "Quel est le pourcentage d'employé ayant un salaire supérieur à 3 000 € ?",
-        "Question 2 - Sur 3000 votes exprimés, Batman a recueilli 268 voix.",
-        "Quel pourcentage des voix a-t-il recueilli ?",
-        "Question 3 - Sur 748 élèves d'un lycée, 440 sont des garçons.",
-        "Quel est le pourcentage de garçons dans ce lycée ?",
-        "Question 4 - Sur 1 500 adhérents d'une association sportive, seuls 255 personnes participent aux compétitions.",
-        "Quel est le pourcentage d'adhérents qui participent aux compétitions ?",
-        "Question 5 - Dans une boîte de thon de 840 g, il y a 378 g de matières grasses.",
-        "Quel est le pourcentage de matières grasses ?",
-        "Question 6 - Un beurre de 250 g contient 102,5 g de matières grasses.",
-        "Quel est son pourcentage en matières grasses ?",
-        "Question 7 - Sur une facture, on peut lire un prix HT de 840 € et le prix TTC de 1 050 €.",
-        "Quel est le taux de la TVA ?",
-        "Question 8 - Un commerçant accepte de faire une remise sur un article valant 120 € et indique un prix de 100 €.",
-        "Quel est le taux de la remise ?",
-        "Question 9 - Si le coût d'un produit passe de 30 euros en janvier à 48 euros en juin :.",
-        "Quel est le pourcentage de l’augmentation de janvier à juin ?"
+        "Nouveau classeur : ouvrez Excel et créez un classeur vierge.",
+        "Le tableau : reproduisez le modèle de l'énoncé de A1 à E10. La colonne C reçoit le total (ou la valeur de départ), la colonne D la partie (ou la valeur d'arrivée).",
+        "Question 1 : en E2, saisissez =D2/C2. On divise la partie par le total.",
+        "Questions 2 à 6 : recopiez E2 jusqu'en E7 avec la poignée de recopie.",
+        "Taux d'évolution : en E8, saisissez =(D8-C8)/C8. On divise l'écart par la valeur de départ.",
+        "Questions 8 et 9 : recopiez E8 jusqu'en E10. En E9, −16,67 % veut dire une remise de 16,67 %.",
+        "Format pourcentage : sélectionnez E2:E10, puis « Accueil » > « Style de pourcentage » (bouton %). Cliquez deux fois sur « Ajouter une décimale ».",
+        "Vérifier : 3,60 %, 8,93 %, 58,82 %, 17,00 %, 45,00 %, 41,00 %, 25,00 %, −16,67 % et 60,00 %."
       ],
       "levelLabel": "🟠 Avancé ⭐⭐⭐",
       "scrape": {
@@ -5857,7 +5833,9 @@
         "prevUrl": null,
         "nextUrl": null,
         "extraImages": [],
-        "enonceImages": [],
+        "enonceImages": [
+          "data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-008-image-enonce.webp"
+        ],
         "resultImages": [
           "data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-008-image-resultat.webp"
         ]
@@ -5865,26 +5843,19 @@
       "section": "bases",
       "moduleSlug": "calculer-des-pourcentages",
       "consignes": [
-        "Question 1 - Sur 500 employés d'une entreprise, 18 ont un salaire de plus de 3 000 €.",
-        "Quel est le pourcentage d'employé ayant un salaire supérieur à 3 000 € ?",
-        "Question 2 - Sur 3000 votes exprimés, Batman a recueilli 268 voix.",
-        "Quel pourcentage des voix a-t-il recueilli ?",
-        "Question 3 - Sur 748 élèves d'un lycée, 440 sont des garçons.",
-        "Quel est le pourcentage de garçons dans ce lycée ?",
-        "Question 4 - Sur 1 500 adhérents d'une association sportive, seuls 255 personnes participent aux compétitions.",
-        "Quel est le pourcentage d'adhérents qui participent aux compétitions ?",
-        "Question 5 - Dans une boîte de thon de 840 g, il y a 378 g de matières grasses.",
-        "Quel est le pourcentage de matières grasses ?",
-        "Question 6 - Un beurre de 250 g contient 102,5 g de matières grasses.",
-        "Quel est son pourcentage en matières grasses ?",
-        "Question 7 - Sur une facture, on peut lire un prix HT de 840 € et le prix TTC de 1 050 €.",
-        "Quel est le taux de la TVA ?",
-        "Question 8 - Un commerçant accepte de faire une remise sur un article valant 120 € et indique un prix de 100 €.",
-        "Quel est le taux de la remise ?",
-        "Question 9 - Si le coût d'un produit passe de 30 euros en janvier à 48 euros en juin :.",
-        "Quel est le pourcentage de l’augmentation de janvier à juin ?"
+        "Nouveau classeur : ouvrez Excel et créez un classeur vierge.",
+        "Le tableau : reproduisez le modèle de l'énoncé de A1 à E10. La colonne C reçoit le total (ou la valeur de départ), la colonne D la partie (ou la valeur d'arrivée).",
+        "Question 1 : en E2, saisissez =D2/C2. On divise la partie par le total.",
+        "Questions 2 à 6 : recopiez E2 jusqu'en E7 avec la poignée de recopie.",
+        "Taux d'évolution : en E8, saisissez =(D8-C8)/C8. On divise l'écart par la valeur de départ.",
+        "Questions 8 et 9 : recopiez E8 jusqu'en E10. En E9, −16,67 % veut dire une remise de 16,67 %.",
+        "Format pourcentage : sélectionnez E2:E10, puis « Accueil » > « Style de pourcentage » (bouton %). Cliquez deux fois sur « Ajouter une décimale ».",
+        "Vérifier : 3,60 %, 8,93 %, 58,82 %, 17,00 %, 45,00 %, 41,00 %, 25,00 %, −16,67 % et 60,00 %."
       ],
-      "criteria": [],
+      "criteria": [
+        "Calculer la part en pourcentage d'un total.",
+        "Calculer un taux d'évolution entre deux valeurs."
+      ],
       "originalConsignes": [
         "Question 1 - Sur 500 employés d'une entreprise, 18 ont un salaire de plus de 3 000 €.",
         "Quel est le pourcentage d'employé ayant un salaire supérieur à 3 000 € ?",
@@ -6316,8 +6287,13 @@
       "description": "Graphique Excel",
       "preamble": "",
       "instructions": [
-        "Comparatif de la production par atelier.",
-        "Évolution de la production des trois ateliers sur le premier semestre."
+        "Le tableau : le fichier contient la production des 3 ateliers, de janvier à juin.",
+        "Données du 1er graphique : sélectionnez A1:D4 (les ateliers, de janvier à mars).",
+        "Histogramme 3D : « Insertion » > « Insérer un graphique de colonne ou de barre » > « Histogramme groupé 3D ». Si la légende affiche les ateliers, cliquez sur « Création de graphique » > « Intervertir les lignes/colonnes ».",
+        "Titre et valeurs : cliquez sur le titre et saisissez Production par atelier. Puis « Création de graphique » > « Ajouter un élément de graphique » > « Étiquettes de données » > « Afficher ».",
+        "Données du 2e graphique : cliquez en dehors du graphique, puis sélectionnez A1:G4.",
+        "Courbes : « Insertion » > « Insérer un graphique en courbes ou en aires » > « Courbes avec marqueurs ». Chaque atelier a sa courbe, de janvier à juin.",
+        "Titre et légende : saisissez le titre Évolution de la production pour le semestre 1. Puis « Ajouter un élément de graphique » > « Légende » > « Haut »."
       ],
       "levelLabel": "🟢 Débutant ⭐",
       "scrape": {
@@ -6337,10 +6313,18 @@
       "section": "bases",
       "moduleSlug": "graphiques",
       "consignes": [
-        "Comparatif de la production par atelier.",
-        "Évolution de la production des trois ateliers sur le premier semestre."
+        "Le tableau : le fichier contient la production des 3 ateliers, de janvier à juin.",
+        "Données du 1er graphique : sélectionnez A1:D4 (les ateliers, de janvier à mars).",
+        "Histogramme 3D : « Insertion » > « Insérer un graphique de colonne ou de barre » > « Histogramme groupé 3D ». Si la légende affiche les ateliers, cliquez sur « Création de graphique » > « Intervertir les lignes/colonnes ».",
+        "Titre et valeurs : cliquez sur le titre et saisissez Production par atelier. Puis « Création de graphique » > « Ajouter un élément de graphique » > « Étiquettes de données » > « Afficher ».",
+        "Données du 2e graphique : cliquez en dehors du graphique, puis sélectionnez A1:G4.",
+        "Courbes : « Insertion » > « Insérer un graphique en courbes ou en aires » > « Courbes avec marqueurs ». Chaque atelier a sa courbe, de janvier à juin.",
+        "Titre et légende : saisissez le titre Évolution de la production pour le semestre 1. Puis « Ajouter un élément de graphique » > « Légende » > « Haut »."
       ],
-      "criteria": [],
+      "criteria": [
+        "Créer un histogramme et une courbe à partir d'un tableau.",
+        "Ajouter un titre, des étiquettes de données et placer la légende."
+      ],
       "originalConsignes": [
         "Comparatif de la production par atelier.",
         "Évolution de la production des trois ateliers sur le premier semestre."
@@ -10598,9 +10582,9 @@
       "title": "Lier des feuilles de calculs dans plusieurs classeurs",
       "level": 3,
       "pageUrl": "https://www.clic-formation.net/lier-des-feuilles-de-calculs/exercice-8.html",
-      "workFileUrl": "data/assets/excel/avance-07-lier-des-feuilles/excel-ex-008.xlsx",
-      "downloadUrl": "data/assets/excel/avance-07-lier-des-feuilles/excel-ex-008-annexe-1.zip",
-      "downloadLabel": "Télécharger le 2e fichier",
+      "workFileUrl": "data/assets/excel/avance-07-lier-des-feuilles/excel-ex-008-annexe-1.zip",
+      "downloadUrl": null,
+      "downloadLabel": "",
       "imageEnonce": null,
       "imageResultat": null,
       "imageEnonceCaption": null,
