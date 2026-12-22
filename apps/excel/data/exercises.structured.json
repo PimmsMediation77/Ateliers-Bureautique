@@ -3685,16 +3685,17 @@
       "imageResultat": "data/assets/excel/bases-07-faire-une-addition/excel-ex-010-image-resultat.webp",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Calculez les totaux de 3 régions par trimestre et sur l'année avec la somme automatique.",
+      "description": "Calculez avec la somme automatique les totaux de chaque trimestre et de chaque région, pour tous les mois de l'année.",
       "preamble": "",
       "instructions": [
-        "Téléchargez votre fichier de travail.",
-        "Insérez les totaux pour les 3 régions.",
-        "pour les 4 trimestres et pour toute l'année à l'aide de la somme automatique.",
-        "Pour aller plus vite.",
-        "vous pouvez.",
-        "bien sûr.",
-        "tenter le copier-coller sur les tableaux alignés horizontalement."
+        "Fichier de travail : téléchargez le fichier de travail et ouvrez-le dans Excel. Il contient les ventes mensuelles de 13 filiales suisses, en 3 régions, dans 4 tableaux côte à côte (un par trimestre).",
+        "Total d'une filiale : cliquez en E2, puis « Accueil » > « Somme automatique » (Σ). Excel propose =SOMME(B2:D2) : validez avec Entrée.",
+        "Recopie : faites glisser la poignée de recopie (petit carré en bas à droite de E2) jusqu'en E5. Faites de même pour E8:E13 et E16:E18 (les lignes vides coupent la recopie).",
+        "Total d'une région : cliquez en B6, puis « Somme automatique ». Vérifiez que la plage proposée est B2:B5 (sinon, sélectionnez-la à la souris), puis Entrée. Recopiez B6 vers la droite jusqu'en E6.",
+        "Autres régions : de même, B14 additionne B8:B13 et B19 additionne B16:B18. Recopiez-les jusqu'en colonne E.",
+        "Autres trimestres (totaux des filiales) : sélectionnez E2:E19 et copiez (« Ctrl + C »). Cliquez en J2 et collez (« Ctrl + V »), puis faites de même en O2 et en T2.",
+        "Autres trimestres (totaux des régions) : copiez B6:E6 et collez en G6, L6 et Q6. Faites de même pour les lignes 14 et 19.",
+        "Vérification : E6 affiche 3449 et T19 affiche 359. Comparez avec l'image de résultat."
       ],
       "levelLabel": "🟡 Intermédiaire ⭐⭐",
       "scrape": {
@@ -3713,15 +3714,20 @@
       "section": "bases",
       "moduleSlug": "faire-une-addition",
       "consignes": [
-        "Téléchargez votre fichier de travail.",
-        "Insérez les totaux pour les 3 régions.",
-        "pour les 4 trimestres et pour toute l'année à l'aide de la somme automatique.",
-        "Pour aller plus vite.",
-        "vous pouvez.",
-        "bien sûr.",
-        "tenter le copier-coller sur les tableaux alignés horizontalement."
+        "Fichier de travail : téléchargez le fichier de travail et ouvrez-le dans Excel. Il contient les ventes mensuelles de 13 filiales suisses, en 3 régions, dans 4 tableaux côte à côte (un par trimestre).",
+        "Total d'une filiale : cliquez en E2, puis « Accueil » > « Somme automatique » (Σ). Excel propose =SOMME(B2:D2) : validez avec Entrée.",
+        "Recopie : faites glisser la poignée de recopie (petit carré en bas à droite de E2) jusqu'en E5. Faites de même pour E8:E13 et E16:E18 (les lignes vides coupent la recopie).",
+        "Total d'une région : cliquez en B6, puis « Somme automatique ». Vérifiez que la plage proposée est B2:B5 (sinon, sélectionnez-la à la souris), puis Entrée. Recopiez B6 vers la droite jusqu'en E6.",
+        "Autres régions : de même, B14 additionne B8:B13 et B19 additionne B16:B18. Recopiez-les jusqu'en colonne E.",
+        "Autres trimestres (totaux des filiales) : sélectionnez E2:E19 et copiez (« Ctrl + C »). Cliquez en J2 et collez (« Ctrl + V »), puis faites de même en O2 et en T2.",
+        "Autres trimestres (totaux des régions) : copiez B6:E6 et collez en G6, L6 et Q6. Faites de même pour les lignes 14 et 19.",
+        "Vérification : E6 affiche 3449 et T19 affiche 359. Comparez avec l'image de résultat."
       ],
-      "criteria": [],
+      "criteria": [
+        "Utiliser la somme automatique et contrôler la plage proposée.",
+        "Recopier une formule avec la poignée de recopie.",
+        "Copier-coller des formules vers des tableaux de même structure."
+      ],
       "originalConsignes": [
         "T élécharger votre fichier de travail ici.",
         "Insérez les totaux pour les 3 régions.",
