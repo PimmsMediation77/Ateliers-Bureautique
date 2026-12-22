@@ -10362,14 +10362,28 @@
       "workFileUrl": "data/assets/word/complets-31-niveau-3-intermediaire/word-ex-003.docx",
       "imageEnonce": "data/assets/word/complets-31-niveau-3-intermediaire/word-ex-003-image-enonce.webp",
       "imageResultat": "data/assets/word/complets-31-niveau-3-intermediaire/word-ex-003-image-enonce.webp",
-      "description": "Création d'une affichette A4 avec zones de textes, word-art et listes à puces",
-      "consignes": [],
+      "description": "Réalisez une affichette A4 sans marges avec une photo en fond, des zones de texte, du WordArt et des listes à puces.",
+      "consignes": [
+        "Fichiers : téléchargez le fichier de travail et les images (bouton « Télécharger les images »). Décompressez le ZIP (clic droit > « Extraire tout »), puis ouvrez le fichier dans Word.",
+        "Marges : « Mise en page » > « Marges » > « Marges personnalisées » : 0 cm partout (validez le message d'avertissement par « Ignorer »).",
+        "Texte à compléter : le fichier ne contient que le début du texte. Corrigez « 17èmes » en « 35èmes », puis tapez le reste en suivant l'image (inscriptions, lavage des vélos, raid, LA COOL & RAIDE, préinscriptions).",
+        "Photo : insérez la photo verticale (vertical.jpg), puis « Format de l'image » > « Habillage du texte » > « Derrière le texte ». Placez-la sur le bord gauche de la page.",
+        "Date : « Insertion » > « Zone de texte » > « Zone de texte simple ». Tapez « Dimanche 2 avril 2024 », mettez une bordure verte (« Format de forme » > « Contour de forme »), puis faites-la pivoter avec la flèche ronde.",
+        "Titres : sélectionnez « Coulées vertes », puis « Insertion » > « WordArt » et choisissez un style ; mettez-le en vert avec une ombre (« Format de forme » > « Effets du texte » > « Ombre »). Faites de même pour « La Cool & Raide ».",
+        "Listes : sélectionnez les lignes des inscriptions, puis « Accueil » > « Puces » (flèche) > « Définir une puce » > « Symbole » et choisissez la coche ✓. Appliquez la même puce à la liste des préinscriptions.",
+        "Logos : insérez chrono.jpg, giant.jpg et spad.jpg en bas de page, avec l'habillage « Devant le texte ». Sélectionnez-les avec « Maj », puis « Format de l'image » > « Aligner » > « Aligner en bas ».",
+        "Une seule page : ajustez tailles et espacements pour que tout tienne sur une page A4. Comparez avec l'image de résultat, puis enregistrez."
+      ],
       "instructions": [
-        "L'insertion de zones de texte.",
-        "Les listes à puces.",
-        "L'insertion d'image.",
-        "Wordart avec zone ombrée.",
-        "Superposition des objets."
+        "Fichiers : téléchargez le fichier de travail et les images (bouton « Télécharger les images »). Décompressez le ZIP (clic droit > « Extraire tout »), puis ouvrez le fichier dans Word.",
+        "Marges : « Mise en page » > « Marges » > « Marges personnalisées » : 0 cm partout (validez le message d'avertissement par « Ignorer »).",
+        "Texte à compléter : le fichier ne contient que le début du texte. Corrigez « 17èmes » en « 35èmes », puis tapez le reste en suivant l'image (inscriptions, lavage des vélos, raid, LA COOL & RAIDE, préinscriptions).",
+        "Photo : insérez la photo verticale (vertical.jpg), puis « Format de l'image » > « Habillage du texte » > « Derrière le texte ». Placez-la sur le bord gauche de la page.",
+        "Date : « Insertion » > « Zone de texte » > « Zone de texte simple ». Tapez « Dimanche 2 avril 2024 », mettez une bordure verte (« Format de forme » > « Contour de forme »), puis faites-la pivoter avec la flèche ronde.",
+        "Titres : sélectionnez « Coulées vertes », puis « Insertion » > « WordArt » et choisissez un style ; mettez-le en vert avec une ombre (« Format de forme » > « Effets du texte » > « Ombre »). Faites de même pour « La Cool & Raide ».",
+        "Listes : sélectionnez les lignes des inscriptions, puis « Accueil » > « Puces » (flèche) > « Définir une puce » > « Symbole » et choisissez la coche ✓. Appliquez la même puce à la liste des préinscriptions.",
+        "Logos : insérez chrono.jpg, giant.jpg et spad.jpg en bas de page, avec l'habillage « Devant le texte ». Sélectionnez-les avec « Maj », puis « Format de l'image » > « Aligner » > « Aligner en bas ».",
+        "Une seule page : ajustez tailles et espacements pour que tout tienne sur une page A4. Comparez avec l'image de résultat, puis enregistrez."
       ],
       "scrape": {
         "ok": true,
@@ -10383,7 +10397,13 @@
         ]
       },
       "preamble": "",
-      "criteria": [],
+      "criteria": [
+        "Régler les marges d'une page.",
+        "Positionner une image derrière le texte.",
+        "Créer une zone de texte et du WordArt.",
+        "Personnaliser une liste à puces.",
+        "Aligner plusieurs images."
+      ],
       "originalConsignes": [],
       "originalInstructions": [
         "L'insertion de zones de texte.",
@@ -10391,7 +10411,9 @@
         "L'insertion d'image.",
         "Wordart avec zone ombrée.",
         "Superposition des objets."
-      ]
+      ],
+      "downloadUrl": "data/assets/word/complets-31-niveau-3-intermediaire/word-ex-003-annexe-1.zip",
+      "downloadLabel": "Télécharger les images"
     },
     {
       "id": "ex-200",
