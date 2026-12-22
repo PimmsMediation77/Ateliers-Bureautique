@@ -1,7 +1,60 @@
 window.RELEASES_DATA = {
-  "version": "1.65.2",
-  "updatedAt": "2026-12-22T10:58:37.334Z",
+  "version": "1.65.3",
+  "updatedAt": "2026-12-22T11:26:54.055Z",
   "releases": [
+    {
+      "version": "1.65.3",
+      "tag": "bureautique-v1.65.3",
+      "date": "2026-12-22",
+      "releaseType": "patch",
+      "impact": {
+        "level": "low",
+        "rationale": "Corrections ciblees, documentation ou maintenance."
+      },
+      "summary": "Version corrective orientee stabilite.",
+      "elements": [
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "release",
+          "description": "1.29.3",
+          "breaking": false,
+          "hash": "d621f93"
+        },
+        {
+          "type": "chore",
+          "typeLabel": "Maintenance",
+          "scope": "",
+          "description": "prepare monorepo release",
+          "breaking": false,
+          "hash": "f3a19ae"
+        },
+        {
+          "type": "fix",
+          "typeLabel": "Correction",
+          "scope": "excel",
+          "description": "simplifie les étapes de l'exercice 086 (deux graphiques)",
+          "breaking": false,
+          "hash": "8610e5f"
+        }
+      ],
+      "counts": {
+        "feat": 0,
+        "fix": 1,
+        "perf": 0,
+        "refactor": 0,
+        "docs": 0,
+        "test": 0,
+        "chore": 2,
+        "build": 0,
+        "ci": 0,
+        "style": 0,
+        "revert": 0,
+        "other": 0,
+        "breaking": 0,
+        "total": 3
+      }
+    },
     {
       "version": "1.65.2",
       "tag": "bureautique-v1.65.2",

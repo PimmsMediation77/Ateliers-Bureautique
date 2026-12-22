@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [1.65.3](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/bureautique-v1.65.2...bureautique-v1.65.3) (2026-12-22)
+
+
+### Bug Fixes
+
+* **excel:** simplifie les étapes de l'exercice 086 (deux graphiques) ([8610e5f](https://github.com/PimmsMediation77/Ateliers-Bureautique/commit/8610e5f658c2efb3b5afdd2a214bb986cae87e39))
+
 ### [1.65.2](https://github.com/PimmsMediation77/Ateliers-Bureautique/compare/bureautique-v1.65.1...bureautique-v1.65.2) (2026-12-22)
 
 
