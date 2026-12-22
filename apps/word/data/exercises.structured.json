@@ -8375,37 +8375,56 @@
       "workFileUrl": null,
       "imageEnonce": null,
       "imageResultat": "data/assets/word/avance-26-lier-le-document/word-ex-001-image-enonce.jpg",
-      "description": "Collez un tableau Excel dans Word et vérifiez que la liaison fonctionne.",
+      "description": "Collez un tableau Excel dans Word comme objet Excel, puis modifiez-le directement depuis Word par un double-clic.",
       "consignes": [
-        "Ouvrez Word depuis le menu Démarrer ou la barre de recherche Windows : tapez \"Word\", cliquez sur l'application Microsoft Word, puis choisissez \"Document vierge\" pour commencer.",
-        "Copier-coller le tableau Excel en direction de Word."
+        "Tableau Excel : téléchargez le tableau Excel et ouvrez-le. Il contient le classement d'une course (rang, nom, prénom, catégorie).",
+        "Copier : sélectionnez A3:E29 (des titres « Clas. scratch » jusqu'à la ligne 29), puis « Ctrl + C ».",
+        "Nouveau document : ouvrez Word et créez un document vierge.",
+        "Collage spécial : « Accueil » > flèche sous « Coller » > « Collage spécial ». Choisissez « Feuille Microsoft Excel Objet », puis « OK ».",
+        "Un clic : cliquez une fois sur le tableau : il est entouré de poignées, comme une image. Vous pouvez l'agrandir ou le déplacer (1re image du résultat).",
+        "Double-clic : double-cliquez sur le tableau : les menus d'Excel s'affichent dans Word, avec les lettres de colonnes et les numéros de lignes (2e image). Modifiez une cellule, puis cliquez à côté du tableau pour revenir à Word.",
+        "Enregistrement : enregistrez le document Word."
       ],
       "instructions": [
-        "Ouvrez Word depuis le menu Démarrer ou la barre de recherche Windows : tapez \"Word\", cliquez sur l'application Microsoft Word, puis choisissez \"Document vierge\" pour commencer.",
-        "Copier-coller le tableau Excel en direction de Word."
+        "Tableau Excel : téléchargez le tableau Excel et ouvrez-le. Il contient le classement d'une course (rang, nom, prénom, catégorie).",
+        "Copier : sélectionnez A3:E29 (des titres « Clas. scratch » jusqu'à la ligne 29), puis « Ctrl + C ».",
+        "Nouveau document : ouvrez Word et créez un document vierge.",
+        "Collage spécial : « Accueil » > flèche sous « Coller » > « Collage spécial ». Choisissez « Feuille Microsoft Excel Objet », puis « OK ».",
+        "Un clic : cliquez une fois sur le tableau : il est entouré de poignées, comme une image. Vous pouvez l'agrandir ou le déplacer (1re image du résultat).",
+        "Double-clic : double-cliquez sur le tableau : les menus d'Excel s'affichent dans Word, avec les lettres de colonnes et les numéros de lignes (2e image). Modifiez une cellule, puis cliquez à côté du tableau pour revenir à Word.",
+        "Enregistrement : enregistrez le document Word."
       ],
       "scrape": {
         "ok": true,
         "url": "https://www.clic-formation.net/lier-votre-document/exercice-1.html",
         "prevUrl": null,
         "nextUrl": null,
-        "extraImages": [
-          "data/assets/word/avance-26-lier-le-document/word-ex-001-scrape-extra-1.jpg"
-        ],
+        "extraImages": [],
         "enonceImages": [],
         "resultImages": [
-          "data/assets/word/avance-26-lier-le-document/word-ex-001-image-enonce.jpg",
-          "data/assets/word/avance-26-lier-le-document/word-ex-001-scrape-extra-1.jpg"
+          {
+            "src": "data/assets/word/avance-26-lier-le-document/word-ex-001-image-enonce.jpg",
+            "caption": "Après un clic sur le tableau"
+          },
+          {
+            "src": "data/assets/word/avance-26-lier-le-document/word-ex-001-scrape-extra-1.jpg",
+            "caption": "Après un double-clic sur le tableau"
+          }
         ]
       },
       "preamble": "",
-      "criteria": [],
+      "criteria": [
+        "Coller un tableau Excel dans Word comme objet Excel.",
+        "Modifier un objet Excel depuis Word par un double-clic."
+      ],
       "originalConsignes": [],
       "originalInstructions": [
         "Copier-coller le tableau Excel en direction de Word.",
         "Résultat attendu avec 1 clic dans le tableau : .",
         "Résultat attendu avec 1 double clic dans le tableau : ."
-      ]
+      ],
+      "downloadUrl": "data/assets/word/avance-26-lier-le-document/word-ex-001-annexe-1.xlsx",
+      "downloadLabel": "Télécharger le tableau Excel"
     },
     {
       "id": "ex-161",
