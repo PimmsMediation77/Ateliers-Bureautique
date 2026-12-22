@@ -3619,15 +3619,7 @@
       "preamble": "",
       "instructions": [
         "Téléchargez votre fichier de travail.",
-        "L'association des 12 vents finalise son tableau budget prévisionnel, vous remplissez les cellules bleues :",
-        "D8 : Addition.",
-        "D13 : Addition.",
-        "D15 : Addition.",
-        "D18 et D20 : Multiplication.",
-        "D21 : Addition.",
-        "D29 : SOMME.",
-        "D31 : Addition.",
-        "D33 : Soustraction."
+        "L'association des 12 vents finalise son tableau budget prévisionnel, vous remplissez les cellules bleues :\nD8 : Addition.\nD13 : Addition.\nD15 : Addition.\nD18 et D20 : Multiplication.\nD21 : Addition.\nD29 : SOMME.\nD31 : Addition.\nD33 : Soustraction."
       ],
       "levelLabel": "🟡 Intermédiaire ⭐⭐",
       "scrape": {
@@ -3647,15 +3639,7 @@
       "moduleSlug": "faire-une-addition",
       "consignes": [
         "Téléchargez votre fichier de travail.",
-        "L'association des 12 vents finalise son tableau budget prévisionnel, vous remplissez les cellules bleues :",
-        "D8 : Addition.",
-        "D13 : Addition.",
-        "D15 : Addition.",
-        "D18 et D20 : Multiplication.",
-        "D21 : Addition.",
-        "D29 : SOMME.",
-        "D31 : Addition.",
-        "D33 : Soustraction."
+        "L'association des 12 vents finalise son tableau budget prévisionnel, vous remplissez les cellules bleues :\nD8 : Addition.\nD13 : Addition.\nD15 : Addition.\nD18 et D20 : Multiplication.\nD21 : Addition.\nD29 : SOMME.\nD31 : Addition.\nD33 : Soustraction."
       ],
       "criteria": [],
       "originalConsignes": [
@@ -5025,10 +5009,9 @@
         "Concevoir un tableau par représentant permettant de connaître, pour chaque mois, le détail du salaire brut de chacun. (fixe + commission + prime).",
         "L’entreprise ALEOU rémunère ses représentants en leur attribuant un salaire fixe et une prime basée sur le chiffre d’affaires.",
         "En outre, chaque mois, elle partage entre eux une commission. Cette commission est partagée proportionnellement au chiffre d’affaires mensuel réalisé par chacun d’eux.",
-        "Les salaires fixes sont les suivants :",
-        "Guillon : 1 000€ - Jornet : 860€ - Blanc : 950€.",
+        "Les salaires fixes sont les suivants :\nGuillon : 1 000€ - Jornet : 860€ - Blanc : 950€.",
         "La prime sur le chiffre d’affaires s’élève à 2%, la commission à partager chaque mois est de 2000 €.",
-        "Chiffres d'affaires :"
+        "Chiffres d'affaires : ceux de chaque représentant, mois par mois, sont dans le fichier de travail."
       ],
       "levelLabel": "🟠 Avancé ⭐⭐⭐",
       "scrape": {
@@ -5050,10 +5033,9 @@
         "Concevoir un tableau par représentant permettant de connaître, pour chaque mois, le détail du salaire brut de chacun. (fixe + commission + prime).",
         "L’entreprise ALEOU rémunère ses représentants en leur attribuant un salaire fixe et une prime basée sur le chiffre d’affaires.",
         "En outre, chaque mois, elle partage entre eux une commission. Cette commission est partagée proportionnellement au chiffre d’affaires mensuel réalisé par chacun d’eux.",
-        "Les salaires fixes sont les suivants :",
-        "Guillon : 1 000€ - Jornet : 860€ - Blanc : 950€.",
+        "Les salaires fixes sont les suivants :\nGuillon : 1 000€ - Jornet : 860€ - Blanc : 950€.",
         "La prime sur le chiffre d’affaires s’élève à 2%, la commission à partager chaque mois est de 2000 €.",
-        "Chiffres d'affaires :"
+        "Chiffres d'affaires : ceux de chaque représentant, mois par mois, sont dans le fichier de travail."
       ],
       "criteria": [],
       "originalConsignes": [
@@ -8471,9 +8453,7 @@
       "description": "Créez des zones de critères pour utiliser les filtres avancés.",
       "preamble": "",
       "instructions": [
-        "En utilisant les \"filtres avancés\" vous :",
-        "Créez une zone de critères pour filtrer CFS AG.",
-        "Créez une zone de critères qui filtrera les femmes nées après le 01/01/1970 ayant un salaire supérieur à 2500€."
+        "En utilisant les \"filtres avancés\" vous :\nCréez une zone de critères pour filtrer CFS AG.\nCréez une zone de critères qui filtrera les femmes nées après le 01/01/1970 ayant un salaire supérieur à 2500€."
       ],
       "levelLabel": "🟠 Avancé ⭐⭐⭐",
       "scrape": {
@@ -8490,9 +8470,7 @@
       "section": "avance",
       "moduleSlug": "trier-et-filtrer",
       "consignes": [
-        "En utilisant les \"filtres avancés\" vous :",
-        "Créez une zone de critères pour filtrer CFS AG.",
-        "Créez une zone de critères qui filtrera les femmes nées après le 01/01/1970 ayant un salaire supérieur à 2500€."
+        "En utilisant les \"filtres avancés\" vous :\nCréez une zone de critères pour filtrer CFS AG.\nCréez une zone de critères qui filtrera les femmes nées après le 01/01/1970 ayant un salaire supérieur à 2500€."
       ],
       "criteria": [],
       "originalConsignes": [
@@ -12696,10 +12674,7 @@
       "description": "Analysez des ventes de véhicules par modèle, vendeur et carburant avec des tableaux croisés dynamiques et un graphique.",
       "preamble": "",
       "instructions": [
-        "Après avoir téléchargé votre fichier de travail ci-contre, vous répondez aux questions ci-dessous :",
-        "Feuille 1 : Présentez le nombre de véhicules vendu par modèle et par vendeur.",
-        "Feuille 2 : Présentez le nombre de véhicules vendu par modèle et par vendeur avec une distinction du carburant du véhicule.",
-        "Feuille 3 : Présentez le nombre de véhicules vendu par vendeur avec une distinction du carburant. Vous en ferez un graphique comme sur le résultat attendu."
+        "Après avoir téléchargé votre fichier de travail ci-contre, vous répondez aux questions ci-dessous :\nFeuille 1 : Présentez le nombre de véhicules vendu par modèle et par vendeur.\nFeuille 2 : Présentez le nombre de véhicules vendu par modèle et par vendeur avec une distinction du carburant du véhicule.\nFeuille 3 : Présentez le nombre de véhicules vendu par vendeur avec une distinction du carburant. Vous en ferez un graphique comme sur le résultat attendu."
       ],
       "levelLabel": "🟡 Intermédiaire ⭐⭐",
       "scrape": {
@@ -12719,10 +12694,7 @@
       "section": "avance",
       "moduleSlug": "tableaux-croises-dynamiques",
       "consignes": [
-        "Après avoir téléchargé votre fichier de travail ci-contre, vous répondez aux questions ci-dessous :",
-        "Feuille 1 : Présentez le nombre de véhicules vendu par modèle et par vendeur.",
-        "Feuille 2 : Présentez le nombre de véhicules vendu par modèle et par vendeur avec une distinction du carburant du véhicule.",
-        "Feuille 3 : Présentez le nombre de véhicules vendu par vendeur avec une distinction du carburant. Vous en ferez un graphique comme sur le résultat attendu."
+        "Après avoir téléchargé votre fichier de travail ci-contre, vous répondez aux questions ci-dessous :\nFeuille 1 : Présentez le nombre de véhicules vendu par modèle et par vendeur.\nFeuille 2 : Présentez le nombre de véhicules vendu par modèle et par vendeur avec une distinction du carburant du véhicule.\nFeuille 3 : Présentez le nombre de véhicules vendu par vendeur avec une distinction du carburant. Vous en ferez un graphique comme sur le résultat attendu."
       ],
       "criteria": [],
       "originalConsignes": [
@@ -13477,11 +13449,7 @@
       "preamble": "",
       "instructions": [
         "Vous partez d'un nouveau classeur.",
-        "Pour ce premier exercice, il vous faudra :",
-        "> Enregistrer une macro pour dessiner le bonhomme.",
-        "> Arrêter l'enregistrement.",
-        "> Enregistrer une macro pour effacer le bonhomme.",
-        "> Insérer 2 formes rectangulaires via le menu \"Insertion\" pour les attribuer aux deux macros créées."
+        "Pour ce premier exercice, il vous faudra :\n> Enregistrer une macro pour dessiner le bonhomme.\n> Arrêter l'enregistrement.\n> Enregistrer une macro pour effacer le bonhomme.\n> Insérer 2 formes rectangulaires via le menu \"Insertion\" pour les attribuer aux deux macros créées."
       ],
       "levelLabel": "🟢 Débutant ⭐",
       "scrape": {
@@ -13500,11 +13468,7 @@
       "moduleSlug": "macro",
       "consignes": [
         "Vous partez d'un nouveau classeur.",
-        "Pour ce premier exercice, il vous faudra :",
-        "> Enregistrer une macro pour dessiner le bonhomme.",
-        "> Arrêter l'enregistrement.",
-        "> Enregistrer une macro pour effacer le bonhomme.",
-        "> Insérer 2 formes rectangulaires via le menu \"Insertion\" pour les attribuer aux deux macros créées."
+        "Pour ce premier exercice, il vous faudra :\n> Enregistrer une macro pour dessiner le bonhomme.\n> Arrêter l'enregistrement.\n> Enregistrer une macro pour effacer le bonhomme.\n> Insérer 2 formes rectangulaires via le menu \"Insertion\" pour les attribuer aux deux macros créées."
       ],
       "criteria": [],
       "originalConsignes": [
@@ -17415,13 +17379,9 @@
       "description": "Calculez des conditions de facturation avec SI, ET et OU, imbriquées ou non.",
       "preamble": "",
       "instructions": [
-        "Cet exercice vous fera travailler les fonctions :",
-        "SI.",
-        "ET.",
-        "OU.",
-        "imbriquées ou pas.",
+        "Cet exercice vous fera travailler les fonctions SI, ET et OU, imbriquées ou pas.",
         "Toutes les formules sont à faire dans une cellule sur le modèle proposé à chaque fois.",
-        "Vous pouvezpar ailleurs télécharger le fichier de travail ci-dessous."
+        "Vous pouvez par ailleurs télécharger le fichier de travail ci-dessous."
       ],
       "levelLabel": "🟠 Avancé ⭐⭐⭐",
       "scrape": {
@@ -17442,13 +17402,9 @@
       "section": "complets",
       "moduleSlug": "cas-facturation",
       "consignes": [
-        "Cet exercice vous fera travailler les fonctions :",
-        "SI.",
-        "ET.",
-        "OU.",
-        "imbriquées ou pas.",
+        "Cet exercice vous fera travailler les fonctions SI, ET et OU, imbriquées ou pas.",
         "Toutes les formules sont à faire dans une cellule sur le modèle proposé à chaque fois.",
-        "Vous pouvezpar ailleurs télécharger le fichier de travail ci-dessous."
+        "Vous pouvez par ailleurs télécharger le fichier de travail ci-dessous."
       ],
       "criteria": [],
       "originalConsignes": [
