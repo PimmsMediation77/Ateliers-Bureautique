@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generatedAt": "2026-12-21T16:03:27.631Z",
-    "checked": 424,
+    "generatedAt": "2026-12-22T10:58:02.700Z",
+    "checked": 415,
     "failures": 0,
     "warnings": 0,
     "allowRemote": false,
@@ -23,21 +23,6 @@
         "packagedExists": true,
         "dataPath": "apps/word/data/assets/word/bases-01-prise-en-main/word-ex-001.docx",
         "packagedPath": "apps/word/app/data/assets/word/bases-01-prise-en-main/word-ex-001.docx"
-      }
-    },
-    {
-      "app": "word",
-      "exerciseId": "ex-005",
-      "slot": "workFileUrl",
-      "url": "data/assets/word/bases-02-gerer-les-documents/word-ex-002.docx",
-      "kind": "local",
-      "ok": true,
-      "details": {
-        "ok": true,
-        "dataExists": true,
-        "packagedExists": true,
-        "dataPath": "apps/word/data/assets/word/bases-02-gerer-les-documents/word-ex-002.docx",
-        "packagedPath": "apps/word/app/data/assets/word/bases-02-gerer-les-documents/word-ex-002.docx"
       }
     },
     {
@@ -2114,15 +2099,15 @@
       "app": "word",
       "exerciseId": "ex-165",
       "slot": "workFileUrl",
-      "url": "data/assets/word/avance-26-lier-le-document/word-ex-006.docx",
+      "url": "data/assets/word/avance-26-lier-le-document/word-ex-006.zip",
       "kind": "local",
       "ok": true,
       "details": {
         "ok": true,
         "dataExists": true,
         "packagedExists": true,
-        "dataPath": "apps/word/data/assets/word/avance-26-lier-le-document/word-ex-006.docx",
-        "packagedPath": "apps/word/app/data/assets/word/avance-26-lier-le-document/word-ex-006.docx"
+        "dataPath": "apps/word/data/assets/word/avance-26-lier-le-document/word-ex-006.zip",
+        "packagedPath": "apps/word/app/data/assets/word/avance-26-lier-le-document/word-ex-006.zip"
       }
     },
     {
@@ -2843,6 +2828,21 @@
         "packagedExists": true,
         "dataPath": "apps/word/data/assets/word/complets-32-niveau-4-expert/word-ex-002.docx",
         "packagedPath": "apps/word/app/data/assets/word/complets-32-niveau-4-expert/word-ex-002.docx"
+      }
+    },
+    {
+      "app": "word",
+      "exerciseId": "ex-212",
+      "slot": "downloadUrl",
+      "url": "data/assets/word/complets-32-niveau-4-expert/word-ex-002-annexe-1.zip",
+      "kind": "local",
+      "ok": true,
+      "details": {
+        "ok": true,
+        "dataExists": true,
+        "packagedExists": true,
+        "dataPath": "apps/word/data/assets/word/complets-32-niveau-4-expert/word-ex-002-annexe-1.zip",
+        "packagedPath": "apps/word/app/data/assets/word/complets-32-niveau-4-expert/word-ex-002-annexe-1.zip"
       }
     },
     {
@@ -3899,21 +3899,6 @@
       "app": "excel",
       "exerciseId": "excel-ex-075",
       "slot": "workFileUrl",
-      "url": "data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-003.xlsx",
-      "kind": "local",
-      "ok": true,
-      "details": {
-        "ok": true,
-        "dataExists": true,
-        "packagedExists": true,
-        "dataPath": "apps/excel/data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-003.xlsx",
-        "packagedPath": "apps/excel/app/data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-003.xlsx"
-      }
-    },
-    {
-      "app": "excel",
-      "exerciseId": "excel-ex-075",
-      "slot": "downloadUrl",
       "url": "data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-003-annexe-1.xlsx",
       "kind": "local",
       "ok": true,
@@ -3929,21 +3914,6 @@
       "app": "excel",
       "exerciseId": "excel-ex-076",
       "slot": "workFileUrl",
-      "url": "data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-004.xlsx",
-      "kind": "local",
-      "ok": true,
-      "details": {
-        "ok": true,
-        "dataExists": true,
-        "packagedExists": true,
-        "dataPath": "apps/excel/data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-004.xlsx",
-        "packagedPath": "apps/excel/app/data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-004.xlsx"
-      }
-    },
-    {
-      "app": "excel",
-      "exerciseId": "excel-ex-076",
-      "slot": "downloadUrl",
       "url": "data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-004-annexe-1.xlsx",
       "kind": "local",
       "ok": true,
@@ -3974,21 +3944,6 @@
       "app": "excel",
       "exerciseId": "excel-ex-078",
       "slot": "workFileUrl",
-      "url": "data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-006.xlsx",
-      "kind": "local",
-      "ok": true,
-      "details": {
-        "ok": true,
-        "dataExists": true,
-        "packagedExists": true,
-        "dataPath": "apps/excel/data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-006.xlsx",
-        "packagedPath": "apps/excel/app/data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-006.xlsx"
-      }
-    },
-    {
-      "app": "excel",
-      "exerciseId": "excel-ex-078",
-      "slot": "downloadUrl",
       "url": "data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-006-annexe-1.xlsx",
       "kind": "local",
       "ok": true,
@@ -3998,36 +3953,6 @@
         "packagedExists": true,
         "dataPath": "apps/excel/data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-006-annexe-1.xlsx",
         "packagedPath": "apps/excel/app/data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-006-annexe-1.xlsx"
-      }
-    },
-    {
-      "app": "excel",
-      "exerciseId": "excel-ex-079",
-      "slot": "workFileUrl",
-      "url": "data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-007.xlsx",
-      "kind": "local",
-      "ok": true,
-      "details": {
-        "ok": true,
-        "dataExists": true,
-        "packagedExists": true,
-        "dataPath": "apps/excel/data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-007.xlsx",
-        "packagedPath": "apps/excel/app/data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-007.xlsx"
-      }
-    },
-    {
-      "app": "excel",
-      "exerciseId": "excel-ex-080",
-      "slot": "workFileUrl",
-      "url": "data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-008.xlsx",
-      "kind": "local",
-      "ok": true,
-      "details": {
-        "ok": true,
-        "dataExists": true,
-        "packagedExists": true,
-        "dataPath": "apps/excel/data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-008.xlsx",
-        "packagedPath": "apps/excel/app/data/assets/excel/bases-11-calculer-des-pourcentages/excel-ex-008.xlsx"
       }
     },
     {
@@ -4647,21 +4572,6 @@
     },
     {
       "app": "excel",
-      "exerciseId": "excel-ex-123",
-      "slot": "downloadUrl",
-      "url": "data/assets/excel/avance-04-trier-et-filtrer/excel-ex-006-annexe-1.xlsx",
-      "kind": "local",
-      "ok": true,
-      "details": {
-        "ok": true,
-        "dataExists": true,
-        "packagedExists": true,
-        "dataPath": "apps/excel/data/assets/excel/avance-04-trier-et-filtrer/excel-ex-006-annexe-1.xlsx",
-        "packagedPath": "apps/excel/app/data/assets/excel/avance-04-trier-et-filtrer/excel-ex-006-annexe-1.xlsx"
-      }
-    },
-    {
-      "app": "excel",
       "exerciseId": "excel-ex-124",
       "slot": "workFileUrl",
       "url": "data/assets/excel/avance-04-trier-et-filtrer/excel-ex-008.xlsx",
@@ -4827,21 +4737,6 @@
     },
     {
       "app": "excel",
-      "exerciseId": "excel-ex-134",
-      "slot": "downloadUrl",
-      "url": "data/assets/excel/avance-05-mise-en-forme-conditionnelle/excel-ex-009-annexe-1.xlsx",
-      "kind": "local",
-      "ok": true,
-      "details": {
-        "ok": true,
-        "dataExists": true,
-        "packagedExists": true,
-        "dataPath": "apps/excel/data/assets/excel/avance-05-mise-en-forme-conditionnelle/excel-ex-009-annexe-1.xlsx",
-        "packagedPath": "apps/excel/app/data/assets/excel/avance-05-mise-en-forme-conditionnelle/excel-ex-009-annexe-1.xlsx"
-      }
-    },
-    {
-      "app": "excel",
       "exerciseId": "excel-ex-135",
       "slot": "workFileUrl",
       "url": "data/assets/excel/avance-06-outils-de-donnees/excel-ex-001.xlsx",
@@ -4964,21 +4859,6 @@
       "app": "excel",
       "exerciseId": "excel-ex-143",
       "slot": "workFileUrl",
-      "url": "data/assets/excel/avance-06-outils-de-donnees/excel-ex-009.xlsx",
-      "kind": "local",
-      "ok": true,
-      "details": {
-        "ok": true,
-        "dataExists": true,
-        "packagedExists": true,
-        "dataPath": "apps/excel/data/assets/excel/avance-06-outils-de-donnees/excel-ex-009.xlsx",
-        "packagedPath": "apps/excel/app/data/assets/excel/avance-06-outils-de-donnees/excel-ex-009.xlsx"
-      }
-    },
-    {
-      "app": "excel",
-      "exerciseId": "excel-ex-143",
-      "slot": "downloadUrl",
       "url": "data/assets/excel/avance-06-outils-de-donnees/excel-ex-009-annexe-1.xlsx",
       "kind": "local",
       "ok": true,
@@ -5114,21 +4994,6 @@
       "app": "excel",
       "exerciseId": "excel-ex-152",
       "slot": "workFileUrl",
-      "url": "data/assets/excel/avance-07-lier-des-feuilles/excel-ex-008.xlsx",
-      "kind": "local",
-      "ok": true,
-      "details": {
-        "ok": true,
-        "dataExists": true,
-        "packagedExists": true,
-        "dataPath": "apps/excel/data/assets/excel/avance-07-lier-des-feuilles/excel-ex-008.xlsx",
-        "packagedPath": "apps/excel/app/data/assets/excel/avance-07-lier-des-feuilles/excel-ex-008.xlsx"
-      }
-    },
-    {
-      "app": "excel",
-      "exerciseId": "excel-ex-152",
-      "slot": "downloadUrl",
       "url": "data/assets/excel/avance-07-lier-des-feuilles/excel-ex-008-annexe-1.zip",
       "kind": "local",
       "ok": true,
