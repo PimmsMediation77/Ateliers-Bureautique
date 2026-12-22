@@ -6473,12 +6473,28 @@
       "workFileUrl": "data/assets/word/avance-20-affichage/word-ex-005.docx",
       "imageEnonce": null,
       "imageResultat": null,
-      "description": "Découvrez les différents modes d'affichage de Word : Lecture, Web, Plan et Brouillon.",
-      "consignes": [],
+      "description": "Découvrez les vues de Word (Lecture, Page, Web, Plan, Brouillon) pour choisir la plus adaptée à chaque travail.",
+      "consignes": [
+        "Fichier de travail : téléchargez le fichier et ouvrez-le dans Word (texte sur le mont Blanc).",
+        "Groupe « Vues » : cliquez sur l'onglet « Affichage ». Le groupe « Vues » est à gauche du ruban ; la vue actuelle, « Page », est surlignée.",
+        "Mode Lecture : cliquez sur « Affichage » > « Mode Lecture ». Le texte s'affiche en plein écran, sans ruban. Tournez les pages avec les flèches sur les côtés, puis revenez avec la touche « Échap ».",
+        "Web : cliquez sur « Affichage » > « Web ». Le texte occupe toute la largeur de la fenêtre, sans découpage en pages : c'est l'aspect d'une page internet.",
+        "Plan : cliquez sur « Affichage » > « Plan ». Chaque paragraphe commence par un petit rond et l'onglet « Mode Plan » apparaît. Quittez avec « Mode Plan » > « Fermer le mode Plan ».",
+        "Brouillon : cliquez sur « Affichage » > « Brouillon ». Le texte s'affiche sans marges, en-têtes ni images : pratique pour taper vite.",
+        "Page : revenez en « Affichage » > « Page », la vue pour la mise en page et l'impression.",
+        "Barre d'état : repérez en bas à droite, à côté du zoom, les boutons des vues « Mode Lecture », « Page » et « Web » : ils permettent de changer de vue sans passer par l'onglet.",
+        "Conclusion : notez quelle vue vous utiliserez pour lire un long document, pour taper du texte et pour mettre en page."
+      ],
       "instructions": [
-        "\"Mode lecture\".",
-        "\"Web\".",
-        "\"plan\" et \"Brouillon\"."
+        "Fichier de travail : téléchargez le fichier et ouvrez-le dans Word (texte sur le mont Blanc).",
+        "Groupe « Vues » : cliquez sur l'onglet « Affichage ». Le groupe « Vues » est à gauche du ruban ; la vue actuelle, « Page », est surlignée.",
+        "Mode Lecture : cliquez sur « Affichage » > « Mode Lecture ». Le texte s'affiche en plein écran, sans ruban. Tournez les pages avec les flèches sur les côtés, puis revenez avec la touche « Échap ».",
+        "Web : cliquez sur « Affichage » > « Web ». Le texte occupe toute la largeur de la fenêtre, sans découpage en pages : c'est l'aspect d'une page internet.",
+        "Plan : cliquez sur « Affichage » > « Plan ». Chaque paragraphe commence par un petit rond et l'onglet « Mode Plan » apparaît. Quittez avec « Mode Plan » > « Fermer le mode Plan ».",
+        "Brouillon : cliquez sur « Affichage » > « Brouillon ». Le texte s'affiche sans marges, en-têtes ni images : pratique pour taper vite.",
+        "Page : revenez en « Affichage » > « Page », la vue pour la mise en page et l'impression.",
+        "Barre d'état : repérez en bas à droite, à côté du zoom, les boutons des vues « Mode Lecture », « Page » et « Web » : ils permettent de changer de vue sans passer par l'onglet.",
+        "Conclusion : notez quelle vue vous utiliserez pour lire un long document, pour taper du texte et pour mettre en page."
       ],
       "scrape": {
         "ok": true,
@@ -6490,7 +6506,11 @@
         "resultImages": []
       },
       "preamble": "",
-      "criteria": [],
+      "criteria": [
+        "Changer de vue depuis « Affichage » > « Vues » et depuis la barre d'état.",
+        "Quitter le mode Lecture et le mode Plan.",
+        "Choisir la vue adaptée à son travail."
+      ],
       "originalConsignes": [],
       "originalInstructions": [
         "\"Mode lecture\".",
