@@ -6803,21 +6803,30 @@
       "workFileUrl": null,
       "imageEnonce": "data/assets/word/avance-22-modeles/word-ex-001-image-enonce.jpg",
       "imageResultat": "data/assets/word/avance-22-modeles/word-ex-001-image-enonce.jpg",
-      "description": "1-Copier ce texte dans votre logiciel.",
-      "consignes": [],
+      "description": "Copiez un courrier dans Word, mettez-le en forme, puis enregistrez-le comme modèle.",
+      "consignes": [
+        "Nouveau document : ouvrez Word et créez un document vierge.",
+        "Texte du courrier : sélectionnez le texte ci-dessous, « Ctrl + C », puis cliquez dans Word et « Ctrl + V ».\n(Civilité Nom Prénom)\n(Adresse)\n(CP Ville)\n(DATE)\nMadame, Monsieur,\nNous avons bien reçu votre courrier du (DATE) dernier par lequel vous nous faisiez part de votre préoccupation à propos de votre inscription numéro (DOSSARD).\nPour toute information complémentaire, n'hésitez pas à me contacter au 01.01.01.10.01.\nVeuillez agréer, Madame, Monsieur, l'expression de ma considération distinguée.\nMme GUILLON\nDirectrice",
+        "Zones en gras : sélectionnez « (Civilité Nom Prénom) », maintenez « Ctrl » et sélectionnez « (Adresse) », « (CP Ville) », les deux « (DATE) » et « (DOSSARD) ». Cliquez sur « Accueil » > « Gras ».",
+        "Date à droite : cliquez dans la ligne « (DATE) » placée seule, puis sur « Accueil » > « Aligner à droite ».",
+        "Signature : sélectionnez « Mme GUILLON » et « Directrice », puis « Mise en page » > « Retrait » > « Gauche » : 10 cm.",
+        "En-tête : « Insertion » > « En-tête » > « Vide ». Saisissez « Grand Raid 6666 », puis « Accueil » > « Aligner à droite », « Gras » et « Couleur de police » > orange.",
+        "Pied de page : « Insertion » > « Pied de page » > « Vide ». Saisissez « 10 rue des Fortins 34500 Béziers Tél. 01.10.01.01.01 », centrez-le en orange, puis cliquez sur « Fermer l'en-tête et le pied de page ».",
+        "Modèle Word : « Fichier » > « Enregistrer sous » > « Parcourir ». Dans la liste « Type », choisissez « Modèle Word (*.dotx) » : Word ouvre le dossier « Modèles Office personnalisés ».",
+        "Enregistrer : nommez le fichier « Courrier Grand Raid », cliquez sur « Enregistrer », puis fermez le document.",
+        "Vérification : « Fichier » > « Nouveau » > « Personnel » > « Courrier Grand Raid » : Word ouvre un nouveau document avec le courrier prêt à compléter."
+      ],
       "instructions": [
-        "Copiez ce texte dans Word puis mettez-le en forme comme un modèle de courrier.",
-        "(Civilité Nom Prénom).",
-        "(Adresse).",
-        "(CP Ville).",
-        "(DATE).",
-        "Madame, Monsieur,.",
-        "Nous avons bien reçu votre courrier du (DATE) dernier par lequel vous nous faisiez part de votre préoccupation à propos de votre inscription numéro (DOSSARD).",
-        "Pour toute information complémentaire, n'hésitez pas à me contacter au 01.01.01.10.01.",
-        "Veuillez agréer, Madame, Monsieur, l'expression de ma considération distinguée.",
-        "Mme GUILLON.",
-        "Directrice.",
-        "Enregistrez ensuite le document comme modèle Word au format disponible dans votre version (`.dotx`, `.dot` ou `.docx` selon la consigne de votre environnement)."
+        "Nouveau document : ouvrez Word et créez un document vierge.",
+        "Texte du courrier : sélectionnez le texte ci-dessous, « Ctrl + C », puis cliquez dans Word et « Ctrl + V ».\n(Civilité Nom Prénom)\n(Adresse)\n(CP Ville)\n(DATE)\nMadame, Monsieur,\nNous avons bien reçu votre courrier du (DATE) dernier par lequel vous nous faisiez part de votre préoccupation à propos de votre inscription numéro (DOSSARD).\nPour toute information complémentaire, n'hésitez pas à me contacter au 01.01.01.10.01.\nVeuillez agréer, Madame, Monsieur, l'expression de ma considération distinguée.\nMme GUILLON\nDirectrice",
+        "Zones en gras : sélectionnez « (Civilité Nom Prénom) », maintenez « Ctrl » et sélectionnez « (Adresse) », « (CP Ville) », les deux « (DATE) » et « (DOSSARD) ». Cliquez sur « Accueil » > « Gras ».",
+        "Date à droite : cliquez dans la ligne « (DATE) » placée seule, puis sur « Accueil » > « Aligner à droite ».",
+        "Signature : sélectionnez « Mme GUILLON » et « Directrice », puis « Mise en page » > « Retrait » > « Gauche » : 10 cm.",
+        "En-tête : « Insertion » > « En-tête » > « Vide ». Saisissez « Grand Raid 6666 », puis « Accueil » > « Aligner à droite », « Gras » et « Couleur de police » > orange.",
+        "Pied de page : « Insertion » > « Pied de page » > « Vide ». Saisissez « 10 rue des Fortins 34500 Béziers Tél. 01.10.01.01.01 », centrez-le en orange, puis cliquez sur « Fermer l'en-tête et le pied de page ».",
+        "Modèle Word : « Fichier » > « Enregistrer sous » > « Parcourir ». Dans la liste « Type », choisissez « Modèle Word (*.dotx) » : Word ouvre le dossier « Modèles Office personnalisés ».",
+        "Enregistrer : nommez le fichier « Courrier Grand Raid », cliquez sur « Enregistrer », puis fermez le document.",
+        "Vérification : « Fichier » > « Nouveau » > « Personnel » > « Courrier Grand Raid » : Word ouvre un nouveau document avec le courrier prêt à compléter."
       ],
       "scrape": {
         "ok": true,
@@ -6830,10 +6839,11 @@
           "data/assets/word/avance-22-modeles/word-ex-001-image-enonce.jpg"
         ]
       },
-      "preamble": "Mettez en forme le courrier de façon proche du résultat attendu.",
+      "preamble": "Mettez en forme le courrier de façon proche du résultat attendu. Les textes entre parenthèses indiquent ce qu'il faudra compléter à chaque utilisation du modèle.",
       "criteria": [
-        "La structure du courrier est correcte.",
-        "Le fichier est enregistré dans un format de modèle compatible avec votre version de Word."
+        "Mettre en forme un courrier type (gras, alignements, retrait, en-tête et pied de page).",
+        "Enregistrer un document comme modèle Word (.dotx).",
+        "Créer un nouveau document à partir de son propre modèle."
       ],
       "originalConsignes": [],
       "originalInstructions": [
