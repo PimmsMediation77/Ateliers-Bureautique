@@ -8346,14 +8346,28 @@
       "level": 2,
       "levelLabel": "🟡 Intermédiaire ⭐⭐",
       "workFileUrl": null,
-      "imageEnonce": "data/assets/word/avance-26-lier-le-document/word-ex-003-image-enonce.webp",
-      "imageResultat": "data/assets/word/avance-26-lier-le-document/word-ex-003-image-resultat.jpg",
-      "description": "1-Dans votre navigateur internet, trouvez les URL des Trails de la Factrice, de l'UTMB et de l'Échappée Belle",
-      "consignes": [],
+      "imageEnonce": null,
+      "imageResultat": "data/assets/word/avance-26-lier-le-document/word-ex-003-scrape-enonce-1.webp",
+      "description": "Transformez trois titres en liens hypertexte vers les sites de courses de trail : chaque lien s'ouvre dans une nouvelle fenêtre et affiche une info-bulle.",
+      "consignes": [
+        "Nouveau document : ouvrez Word et créez un document vierge.",
+        "Titres : tapez « Les trails de la Factrice », « Ultra Trail du Mont Blanc » et « Échappée Belle », en laissant une ligne vide entre chaque titre. Sélectionnez-les et mettez-les en taille 24.",
+        "Adresses : dans votre navigateur internet, cherchez le site officiel de chaque course. Pour copier une adresse, cliquez dans la barre d'adresse, puis « Ctrl + C ».",
+        "Lien : dans Word, sélectionnez le premier titre, puis « Insertion » > « Lien ». Dans le champ « Adresse », collez l'adresse du site (« Ctrl + V »).",
+        "Info-bulle : dans la même fenêtre, cliquez sur « Info-bulle », tapez une courte description, par exemple « Site officiel de la course », puis « OK ».",
+        "Nouvelle fenêtre : cliquez sur « Cadre cible », choisissez « Nouvelle fenêtre », puis « OK ». Validez le lien avec « OK ».",
+        "Autres titres : faites de même pour les deux autres titres, chacun avec l'adresse de sa course.",
+        "Test : passez la souris sur un titre : l'info-bulle s'affiche. « Ctrl + clic » ouvre le site. Enregistrez le document."
+      ],
       "instructions": [
-        "Dans votre navigateur internet, trouvez les URL des Trails de la Factrice, de l'UTMB et de l'Échappée Belle.",
-        "Dans Word, vous copiez les titres tels que dans le résultat.",
-        "Faite en sorte que l'onglet s'ouvre dans une autre fenêtre et saisissez une Info-bulle pour chaque titre."
+        "Nouveau document : ouvrez Word et créez un document vierge.",
+        "Titres : tapez « Les trails de la Factrice », « Ultra Trail du Mont Blanc » et « Échappée Belle », en laissant une ligne vide entre chaque titre. Sélectionnez-les et mettez-les en taille 24.",
+        "Adresses : dans votre navigateur internet, cherchez le site officiel de chaque course. Pour copier une adresse, cliquez dans la barre d'adresse, puis « Ctrl + C ».",
+        "Lien : dans Word, sélectionnez le premier titre, puis « Insertion » > « Lien ». Dans le champ « Adresse », collez l'adresse du site (« Ctrl + V »).",
+        "Info-bulle : dans la même fenêtre, cliquez sur « Info-bulle », tapez une courte description, par exemple « Site officiel de la course », puis « OK ».",
+        "Nouvelle fenêtre : cliquez sur « Cadre cible », choisissez « Nouvelle fenêtre », puis « OK ». Validez le lien avec « OK ».",
+        "Autres titres : faites de même pour les deux autres titres, chacun avec l'adresse de sa course.",
+        "Test : passez la souris sur un titre : l'info-bulle s'affiche. « Ctrl + clic » ouvre le site. Enregistrez le document."
       ],
       "scrape": {
         "ok": true,
@@ -8361,15 +8375,17 @@
         "prevUrl": null,
         "nextUrl": null,
         "extraImages": [],
-        "enonceImages": [
-          "data/assets/word/avance-26-lier-le-document/word-ex-003-scrape-enonce-1.webp"
-        ],
+        "enonceImages": [],
         "resultImages": [
-          "data/assets/word/avance-26-lier-le-document/word-ex-003-image-resultat.jpg"
+          "data/assets/word/avance-26-lier-le-document/word-ex-003-scrape-enonce-1.webp"
         ]
       },
-      "preamble": "Résultat attendu : .",
-      "criteria": [],
+      "preamble": "",
+      "criteria": [
+        "Insérer un lien hypertexte vers un site internet.",
+        "Ajouter une info-bulle à un lien.",
+        "Faire ouvrir un lien dans une nouvelle fenêtre."
+      ],
       "originalConsignes": [],
       "originalInstructions": [
         "Dans votre navigateur internet, trouvez les URL des Trails de la Factrice, de l'UTMB et de l'Échappée Belle.",
