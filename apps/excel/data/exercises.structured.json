@@ -15172,8 +15172,7 @@
         "Nouveau classeur : ouvrez Excel et créez un classeur vierge. Téléchargez le sujet PDF : les données à saisir sont dans les annexes.",
         "Saisie du tableau : reproduisez l'annexe 1 : paramètres (40 places, 7 jours, 85 %, 0,03 € par km), distances, nombre de voyages par jour et places vendues pour les 5 destinations.",
         "Tarifs 2017 : calculez le tarif de chaque destination = distance × prix au km, arrondi à l'euro : =ARRONDI(B7*$F$5;0).",
-        "Places à vendre : calculez voyages par jour × places du car × jours de fonctionnement : =B10*$D$2*$D$3.",
-        "Places non vendues : calculez places à vendre – places vendues.",
+        "Places : calculez les places à vendre = voyages par jour × places du car × jours de fonctionnement (=B10*$D$2*$D$3), puis les places non vendues = places à vendre – places vendues.",
         "Montants des ventes : calculez les montants prévisionnels (places à vendre × tarif) et réels (places vendues × tarif).",
         "Taux de rentabilité : calculez montant réel / montant prévisionnel, affiché en pourcentage arrondi à l'entier : =ARRONDI(B17/B16;2).",
         "Constat ligne : =SI(B18>=$D$4;\"RENTABLE\";\"A SURVEILLER\").",
@@ -15207,8 +15206,7 @@
         "Nouveau classeur : ouvrez Excel et créez un classeur vierge. Téléchargez le sujet PDF : les données à saisir sont dans les annexes.",
         "Saisie du tableau : reproduisez l'annexe 1 : paramètres (40 places, 7 jours, 85 %, 0,03 € par km), distances, nombre de voyages par jour et places vendues pour les 5 destinations.",
         "Tarifs 2017 : calculez le tarif de chaque destination = distance × prix au km, arrondi à l'euro : =ARRONDI(B7*$F$5;0).",
-        "Places à vendre : calculez voyages par jour × places du car × jours de fonctionnement : =B10*$D$2*$D$3.",
-        "Places non vendues : calculez places à vendre – places vendues.",
+        "Places : calculez les places à vendre = voyages par jour × places du car × jours de fonctionnement (=B10*$D$2*$D$3), puis les places non vendues = places à vendre – places vendues.",
         "Montants des ventes : calculez les montants prévisionnels (places à vendre × tarif) et réels (places vendues × tarif).",
         "Taux de rentabilité : calculez montant réel / montant prévisionnel, affiché en pourcentage arrondi à l'entier : =ARRONDI(B17/B16;2).",
         "Constat ligne : =SI(B18>=$D$4;\"RENTABLE\";\"A SURVEILLER\").",
@@ -15216,7 +15214,12 @@
         "Formules : imprimez les formules avec les en-têtes de lignes et de colonnes, en police de taille 10 minimum, sur plusieurs pages si nécessaire.",
         "Graphique : sur une nouvelle feuille, créez un secteur 3D de la répartition du chiffre d'affaires réel par destination : titre sans légende, étiquettes avec noms et pourcentages, meilleure ligne mise en évidence (secteur détaché), page en portrait et même pied de page."
       ],
-      "criteria": [],
+      "criteria": [
+        "Construire des formules avec des références absolues aux paramètres.",
+        "Afficher un constat avec SI.",
+        "Créer un graphique en secteurs 3D et mettre un secteur en évidence.",
+        "Préparer l'impression d'un tableau et de ses formules (mise en page, pied de page)."
+      ],
       "originalConsignes": [
         "Le tarif du déplacement dépend de la ville de destination.",
         "Chaque car dispose de 40 places.",
