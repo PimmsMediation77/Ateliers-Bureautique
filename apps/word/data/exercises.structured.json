@@ -11043,15 +11043,28 @@
       "workFileUrl": "data/assets/word/complets-32-niveau-4-expert/word-ex-002.docx",
       "imageEnonce": "data/assets/word/complets-32-niveau-4-expert/word-ex-002-image-enonce.gif",
       "imageResultat": "data/assets/word/complets-32-niveau-4-expert/word-ex-002-image-resultat.gif",
-      "description": "Mettez en page une fiche commune avec table des matières, titres encadrés et tableau.",
-      "consignes": [],
+      "description": "Mettez en page la fiche d'une commune avec des titres stylés, une table des matières automatique, des tableaux, une carte annotée et un pied de page numéroté.",
+      "consignes": [
+        "Fichiers : téléchargez le fichier de travail et les images (bouton « Télécharger les images »), décompressez le ZIP, puis ouvrez le fichier dans Word.",
+        "Zone 1, image : sous le titre, insérez panneau-vieussan.png (« Insertion » > « Images » > « Cet appareil ») et centrez-la. Insérez Merdrignac.jpg à l'endroit indiqué sur l'image de résultat.",
+        "Zone 3, titres de niveau 1 : appliquez « Titre 1 » aux grandes parties. Personnalisez le style : clic droit sur « Titre 1 » > « Modifier » > « Format » > « Bordure » (encadré, trame verte) et police blanche.",
+        "Zone 5, titres de niveau 2 : appliquez « Titre 2 » aux sous-parties et personnalisez-le de la même façon (gris, italique), comme sur l'image.",
+        "Zone 4, tableaux : sélectionnez chaque texte séparé par des tabulations, puis « Insertion » > « Tableau » > « Convertir le texte en tableau ». Ligne d'en-tête : trame verte (« Création de tableau » > « Trame de fond ») et police blanche.",
+        "Zone 6, carte : insérez servicestechniques.jpg. Sur la carte, ajoutez deux zones de texte (« Insertion » > « Zone de texte ») : « Services techniques » et « Déchetterie », avec une flèche ou une forme qui montre chaque lieu.",
+        "Zone 7, pied de page : « Insertion » > « Numéro de page » > « Bas de page » > « Page X sur Y » au centre.",
+        "Zone 2, table des matières : supprimez la table des matières tapée à la main. À sa place, « Références » > « Table des matières » > « Table automatique 1 ».",
+        "Mise à jour : à la fin, cliquez dans la table des matières, puis « Références » > « Mettre à jour la table » > « Mettre à jour toute la table ». Comparez avec l'image de résultat et enregistrez."
+      ],
       "instructions": [
-        "la table des matières.",
-        "l'encadrement des titres.",
-        "l'insertion de tableau.",
-        "la pagination.",
-        "l'insertion des zones de textes.",
-        "les listes à puces."
+        "Fichiers : téléchargez le fichier de travail et les images (bouton « Télécharger les images »), décompressez le ZIP, puis ouvrez le fichier dans Word.",
+        "Zone 1, image : sous le titre, insérez panneau-vieussan.png (« Insertion » > « Images » > « Cet appareil ») et centrez-la. Insérez Merdrignac.jpg à l'endroit indiqué sur l'image de résultat.",
+        "Zone 3, titres de niveau 1 : appliquez « Titre 1 » aux grandes parties. Personnalisez le style : clic droit sur « Titre 1 » > « Modifier » > « Format » > « Bordure » (encadré, trame verte) et police blanche.",
+        "Zone 5, titres de niveau 2 : appliquez « Titre 2 » aux sous-parties et personnalisez-le de la même façon (gris, italique), comme sur l'image.",
+        "Zone 4, tableaux : sélectionnez chaque texte séparé par des tabulations, puis « Insertion » > « Tableau » > « Convertir le texte en tableau ». Ligne d'en-tête : trame verte (« Création de tableau » > « Trame de fond ») et police blanche.",
+        "Zone 6, carte : insérez servicestechniques.jpg. Sur la carte, ajoutez deux zones de texte (« Insertion » > « Zone de texte ») : « Services techniques » et « Déchetterie », avec une flèche ou une forme qui montre chaque lieu.",
+        "Zone 7, pied de page : « Insertion » > « Numéro de page » > « Bas de page » > « Page X sur Y » au centre.",
+        "Zone 2, table des matières : supprimez la table des matières tapée à la main. À sa place, « Références » > « Table des matières » > « Table automatique 1 ».",
+        "Mise à jour : à la fin, cliquez dans la table des matières, puis « Références » > « Mettre à jour la table » > « Mettre à jour toute la table ». Comparez avec l'image de résultat et enregistrez."
       ],
       "scrape": {
         "ok": true,
@@ -11065,8 +11078,14 @@
           "data/assets/word/complets-32-niveau-4-expert/word-ex-002-image-enonce.gif"
         ]
       },
-      "preamble": "",
-      "criteria": [],
+      "preamble": "Les numéros 1 à 7 de l'image de résultat correspondent aux zones décrites dans les étapes.",
+      "criteria": [
+        "Appliquer et personnaliser les styles Titre 1 et Titre 2.",
+        "Générer et mettre à jour une table des matières automatique.",
+        "Convertir un texte en tableau et le mettre en forme.",
+        "Ajouter des zones de texte sur une image.",
+        "Numéroter les pages dans le pied de page."
+      ],
       "originalConsignes": [],
       "originalInstructions": [
         "la table des matières.",
