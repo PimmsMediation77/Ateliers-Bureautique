@@ -4682,7 +4682,16 @@
       "imageEnonce": "data/assets/word/bases-15-mise-en-forme-tableau/word-ex-005-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-15-mise-en-forme-tableau/word-ex-005-image-enonce.jpg",
       "description": "Créez un tableau, puis dupliquez-le et modifiez la copie pour obtenir rapidement le suivant.",
-      "consignes": [],
+      "consignes": [
+        "Après avoir réalisé le premier tableau.",
+        "vous le dupliquez et modifier la copie pour arriver au second résultat le plus rapidement possible (suppression de ligne.",
+        "de colonne et fusion de cellules).",
+        "le troisième tableau est sans souci.",
+        "Pour les deux premiers.",
+        "vous pouvez utiliser le texte dans le doc à télécharger.",
+        "mais ce n'est pas forcément plus rapide.",
+        "Finalisez comme sur le résultat ci-dessous."
+      ],
       "instructions": [
         "Après avoir réalisé le premier tableau.",
         "vous le dupliquez et modifier la copie pour arriver au second résultat le plus rapidement possible (suppression de ligne.",
@@ -4704,7 +4713,7 @@
           "data/assets/word/bases-15-mise-en-forme-tableau/word-ex-005-image-enonce.jpg"
         ]
       },
-      "preamble": "Consignes : .",
+      "preamble": "",
       "criteria": [],
       "originalConsignes": [],
       "originalInstructions": [
@@ -5076,10 +5085,11 @@
       "imageEnonce": null,
       "imageResultat": "data/assets/word/bases-16-tableau-avance/word-ex-006-image-enonce.jpg",
       "description": "Fractionnez un long tableau en plusieurs sous-tableaux qui gardent leur ligne d'en-tête.",
-      "consignes": [],
+      "consignes": [
+        "Fractionnez les \"sous-tableaux\" comme sur le résultat attendu."
+      ],
       "instructions": [
-        "Fractionnez les \"sous-tableaux\" comme sur le résultat attendu.",
-        "Résultat attendu : ."
+        "Fractionnez les \"sous-tableaux\" comme sur le résultat attendu."
       ],
       "scrape": {
         "ok": true,
@@ -5092,7 +5102,7 @@
           "data/assets/word/bases-16-tableau-avance/word-ex-006-image-enonce.jpg"
         ]
       },
-      "preamble": "Consignes : .",
+      "preamble": "",
       "criteria": [],
       "originalConsignes": [],
       "originalInstructions": [
@@ -8187,12 +8197,15 @@
       "imageEnonce": "data/assets/word/avance-25-document-long/word-ex-009-image-enonce.gif",
       "imageResultat": "data/assets/word/avance-25-document-long/word-ex-009-image-resultat.jpg",
       "description": "Créez deux styles de titres, puis une table des matières pour un calendrier d'un mois par page.",
-      "consignes": [],
+      "consignes": [
+        "Titre 1.",
+        "Titre 2.",
+        "Dans un second temps, vous insérez les sauts de pages de manière à avoir un mois par page et vous créez la table des matières."
+      ],
       "instructions": [
         "Titre 1.",
         "Titre 2.",
-        "Dans un second temps, vous insérez les sauts de pages de manière à avoir un mois par page et vous créez la table des matières.",
-        "Résultat attendu (2 premières pages) : ."
+        "Dans un second temps, vous insérez les sauts de pages de manière à avoir un mois par page et vous créez la table des matières."
       ],
       "scrape": {
         "ok": true,
@@ -8241,11 +8254,13 @@
       "imageEnonce": null,
       "imageResultat": "data/assets/word/avance-26-lier-le-document/word-ex-001-image-enonce.jpg",
       "description": "Collez un tableau Excel dans Word et vérifiez que la liaison fonctionne.",
-      "consignes": [],
+      "consignes": [
+        "Ouvrez Word depuis le menu Démarrer ou la barre de recherche Windows : tapez \"Word\", cliquez sur l'application Microsoft Word, puis choisissez \"Document vierge\" pour commencer.",
+        "Copier-coller le tableau Excel en direction de Word."
+      ],
       "instructions": [
         "Ouvrez Word depuis le menu Démarrer ou la barre de recherche Windows : tapez \"Word\", cliquez sur l'application Microsoft Word, puis choisissez \"Document vierge\" pour commencer.",
-        "Copier-coller le tableau Excel en direction de Word.",
-        "Résultat attendu avec 1 double clic dans le tableau : ."
+        "Copier-coller le tableau Excel en direction de Word."
       ],
       "scrape": {
         "ok": true,
@@ -8261,7 +8276,7 @@
           "data/assets/word/avance-26-lier-le-document/word-ex-001-scrape-extra-1.jpg"
         ]
       },
-      "preamble": "Résultat attendu avec 1 clic dans le tableau : .",
+      "preamble": "",
       "criteria": [],
       "originalConsignes": [],
       "originalInstructions": [
@@ -8411,13 +8426,16 @@
       "imageEnonce": "data/assets/word/avance-26-lier-le-document/word-ex-004-image-enonce.webp",
       "imageResultat": "data/assets/word/avance-26-lier-le-document/word-ex-004-scrape-extra-1.webp",
       "description": "Réalisez un devis dans Word dont le tableau, lié à Excel, calcule automatiquement les montants.",
-      "consignes": [],
+      "consignes": [
+        "Reproduire le devis sous Excel.",
+        "Reproduire le document Word comme dans le résultat attendu ci-dessous.",
+        "Insérer la sélection du tableau depuis Excel dans le Word.",
+        "Devis Excel, les cellules bleues nécessitent un calcul."
+      ],
       "instructions": [
         "Reproduire le devis sous Excel.",
         "Reproduire le document Word comme dans le résultat attendu ci-dessous.",
         "Insérer la sélection du tableau depuis Excel dans le Word.",
-        "Résultat attendu (consultation) : .",
-        "Résultat attendu (saisie/modification) : .",
         "Devis Excel, les cellules bleues nécessitent un calcul."
       ],
       "scrape": {
@@ -8513,7 +8531,10 @@
       "imageEnonce": null,
       "imageResultat": "data/assets/word/avance-26-lier-le-document/word-ex-006-image-enonce.jpg",
       "description": "Créez un sommaire dont les liens hypertextes ouvrent d'autres documents.",
-      "consignes": [],
+      "consignes": [
+        "Vous créez un document \"sommets.docx\"sur lequel vous listez le nom des montagnes et insérer un lien hypertexte en direction des documents créés afin qu'ils puissent s'ouvrir.",
+        "Les trois documents compressés sont \"Aneto\", \"Barre des Ecrins\" et \"Mont Blanc\"."
+      ],
       "instructions": [
         "Vous créez un document \"sommets.docx\"sur lequel vous listez le nom des montagnes et insérer un lien hypertexte en direction des documents créés afin qu'ils puissent s'ouvrir.",
         "Les trois documents compressés sont \"Aneto\", \"Barre des Ecrins\" et \"Mont Blanc\"."
@@ -8529,7 +8550,7 @@
           "data/assets/word/avance-26-lier-le-document/word-ex-006-image-enonce.jpg"
         ]
       },
-      "preamble": "Résultat attendu : .",
+      "preamble": "",
       "criteria": [],
       "originalConsignes": [],
       "originalInstructions": [
