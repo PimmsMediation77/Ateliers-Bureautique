@@ -8629,18 +8629,26 @@
       "workFileUrl": "data/assets/word/avance-27-champs-et-formulaire/word-ex-002.docx",
       "imageEnonce": "data/assets/word/avance-27-champs-et-formulaire/word-ex-002-image-enonce.webp",
       "imageResultat": null,
-      "description": "Vous réalisez cette fiche de saisie avec des contrôles de formulaires avec les consignes suivantes:",
-      "consignes": [],
+      "description": "Transformez une fiche de réclamation en formulaire Word avec les contrôles de l'onglet « Développeur » : champs de texte, sélecteur de date, liste déroulante et cases à cocher.",
+      "consignes": [
+        "Fichier de travail : téléchargez le fichier de travail et ouvrez-le dans Word. Il contient les intitulés de la fiche ; vous ajoutez un contrôle après chacun.",
+        "Onglet Développeur : s'il n'est pas affiché, « Fichier » > « Options » > « Personnaliser le ruban », cochez « Développeur » dans la liste de droite, puis « OK ».",
+        "Champs de texte : cliquez après « N° de la commande : », puis « Développeur » > « Contrôles » > « Contrôle du contenu de texte brut » (Aa). Faites de même après « Référence article », « Nom » et « Téléphone ».",
+        "Date : cliquez après « Date de l'achat : », puis « Développeur » > « Contrôles » > « Contrôle du contenu sélecteur de date ».",
+        "Type d'achat : cliquez après « Type achat : », puis « Contrôle du contenu de liste déroulante ». Cliquez sur « Propriétés » > « Ajouter », tapez « Multimédia », puis de même « Outillage », et « OK ».",
+        "Cases à cocher : cliquez au début de « Par chèque », puis « Contrôle du contenu case à cocher » et appuyez sur Espace. Faites de même devant « Par carte bancaire » et « Par Virement ».",
+        "Protection : « Développeur » > « Restreindre la modification ». Cochez « Autoriser uniquement ce type de modifications », choisissez « Remplissage de formulaires », puis « Oui, activer la protection ».",
+        "Test : remplissez la fiche (numéro, date, type d'achat, règlement, nom, téléphone) et comparez avec le résultat attendu, puis enregistrez."
+      ],
       "instructions": [
-        "N° de la commande : Champ texte.",
-        "Date de l’achat : Sélecteur de date.",
-        "Type achat : menu déroulant (Multimédia,Outillage, Multimédia).",
-        "Référence article : Champ texte.",
-        "Type de règlement : Case à cocher( Par chèque, Par carte bancaire, Par Virement).",
-        "Nom : Champ texte.",
-        "Téléphone : Champ texte.",
-        "Résultat attendu : .",
-        "Solution."
+        "Fichier de travail : téléchargez le fichier de travail et ouvrez-le dans Word. Il contient les intitulés de la fiche ; vous ajoutez un contrôle après chacun.",
+        "Onglet Développeur : s'il n'est pas affiché, « Fichier » > « Options » > « Personnaliser le ruban », cochez « Développeur » dans la liste de droite, puis « OK ».",
+        "Champs de texte : cliquez après « N° de la commande : », puis « Développeur » > « Contrôles » > « Contrôle du contenu de texte brut » (Aa). Faites de même après « Référence article », « Nom » et « Téléphone ».",
+        "Date : cliquez après « Date de l'achat : », puis « Développeur » > « Contrôles » > « Contrôle du contenu sélecteur de date ».",
+        "Type d'achat : cliquez après « Type achat : », puis « Contrôle du contenu de liste déroulante ». Cliquez sur « Propriétés » > « Ajouter », tapez « Multimédia », puis de même « Outillage », et « OK ».",
+        "Cases à cocher : cliquez au début de « Par chèque », puis « Contrôle du contenu case à cocher » et appuyez sur Espace. Faites de même devant « Par carte bancaire » et « Par Virement ».",
+        "Protection : « Développeur » > « Restreindre la modification ». Cochez « Autoriser uniquement ce type de modifications », choisissez « Remplissage de formulaires », puis « Oui, activer la protection ».",
+        "Test : remplissez la fiche (numéro, date, type d'achat, règlement, nom, téléphone) et comparez avec le résultat attendu, puis enregistrez."
       ],
       "scrape": {
         "ok": true,
@@ -8655,8 +8663,12 @@
           "data/assets/word/avance-27-champs-et-formulaire/word-ex-002-image-enonce.webp"
         ]
       },
-      "preamble": "Vous réalisez cette fiche de saisie avec des contrôles de formulaires avec les consignes suivantes : .",
-      "criteria": [],
+      "preamble": "",
+      "criteria": [
+        "Choisir le contrôle de contenu adapté à chaque information.",
+        "Paramétrer les choix d'une liste déroulante.",
+        "Protéger un formulaire pour n'autoriser que sa saisie."
+      ],
       "originalConsignes": [],
       "originalInstructions": [
         "Vous réalisez cette fiche de saisie avec des contrôles de formulaires avec les consignes suivantes : .",
