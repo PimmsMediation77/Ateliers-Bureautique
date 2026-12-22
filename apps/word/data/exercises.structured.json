@@ -8667,15 +8667,28 @@
       "level": 2,
       "levelLabel": "🟡 Intermédiaire ⭐⭐",
       "workFileUrl": "data/assets/word/avance-26-lier-le-document/word-ex-005.docx",
-      "imageEnonce": "data/assets/word/avance-26-lier-le-document/word-ex-005-image-enonce.webp",
-      "imageResultat": null,
-      "description": "Ajoutez à un document un signet, un lien vers une adresse e-mail et un lien vers un site web.",
-      "consignes": [],
+      "imageEnonce": null,
+      "imageResultat": "data/assets/word/avance-26-lier-le-document/word-ex-005-image-resultat.png",
+      "description": "But : rendre un long document facile à parcourir. Depuis l'index de la page 1, un clic mène directement à la bonne partie grâce aux signets. Vous ajouterez aussi un lien qui prépare un e-mail et un lien vers un site internet.",
+      "consignes": [
+        "Fichier de travail : téléchargez le document et ouvrez-le dans Word. Page 1 : l'index (8 entrées), une ligne pour l'e-mail et une pour le site. Pages 2 et 3 : le Caroux en 4 parties. Pages 4 à 7 : une commune par page.",
+        "Premier signet : sélectionnez le titre « Géographie », puis « Insertion » > « Signet ». Tapez geo (sans espace ni accent), puis « Ajouter ».\nLe signet topo existe déjà pour « Toponymie ».",
+        "Autres signets : faites de même pour « Histoire » → histoire, « Tourisme » → tourisme, puis sur le nom de chaque commune, en haut de sa page : rosis, colombieres, mons, saint_martin.",
+        "Lien vers un signet : en page 1, sélectionnez « Toponymie », puis « Insertion » > « Lien ». À gauche, cliquez sur « Emplacement dans ce document », choisissez le signet topo, puis « OK ».",
+        "Autres liens de l'index : faites de même pour les 7 autres entrées de l'index, chacune vers son signet.",
+        "Lien e-mail : sélectionnez « ici » dans « Envoyer un mail en cliquant ici », puis « Insertion » > « Lien » > « Adresse de courrier ». Tapez votre adresse e-mail et un objet, par exemple Demande d'information, puis « OK ».",
+        "Lien vers le site : dans votre navigateur, cherchez le site de l'office de tourisme du Caroux et copiez son adresse (clic dans la barre d'adresse, « Ctrl + C »). Dans Word, sélectionnez « ici » à la fin de la dernière ligne, « Insertion » > « Lien », collez l'adresse dans « Adresse », puis « OK ».",
+        "Test : « Ctrl + clic » sur chaque entrée de l'index : Word affiche la bonne partie. Testez aussi le lien e-mail (votre messagerie s'ouvre) et le lien du site, puis enregistrez le document."
+      ],
       "instructions": [
-        "Insérez un signet identifiable à la fin des 5 pages.",
-        "Insérez un lien hypertexte vers un mail.",
-        "Insérez une URL.",
-        "Testez l'ensemble."
+        "Fichier de travail : téléchargez le document et ouvrez-le dans Word. Page 1 : l'index (8 entrées), une ligne pour l'e-mail et une pour le site. Pages 2 et 3 : le Caroux en 4 parties. Pages 4 à 7 : une commune par page.",
+        "Premier signet : sélectionnez le titre « Géographie », puis « Insertion » > « Signet ». Tapez geo (sans espace ni accent), puis « Ajouter ».\nLe signet topo existe déjà pour « Toponymie ».",
+        "Autres signets : faites de même pour « Histoire » → histoire, « Tourisme » → tourisme, puis sur le nom de chaque commune, en haut de sa page : rosis, colombieres, mons, saint_martin.",
+        "Lien vers un signet : en page 1, sélectionnez « Toponymie », puis « Insertion » > « Lien ». À gauche, cliquez sur « Emplacement dans ce document », choisissez le signet topo, puis « OK ».",
+        "Autres liens de l'index : faites de même pour les 7 autres entrées de l'index, chacune vers son signet.",
+        "Lien e-mail : sélectionnez « ici » dans « Envoyer un mail en cliquant ici », puis « Insertion » > « Lien » > « Adresse de courrier ». Tapez votre adresse e-mail et un objet, par exemple Demande d'information, puis « OK ».",
+        "Lien vers le site : dans votre navigateur, cherchez le site de l'office de tourisme du Caroux et copiez son adresse (clic dans la barre d'adresse, « Ctrl + C »). Dans Word, sélectionnez « ici » à la fin de la dernière ligne, « Insertion » > « Lien », collez l'adresse dans « Adresse », puis « OK ».",
+        "Test : « Ctrl + clic » sur chaque entrée de l'index : Word affiche la bonne partie. Testez aussi le lien e-mail (votre messagerie s'ouvre) et le lien du site, puis enregistrez le document."
       ],
       "scrape": {
         "ok": true,
@@ -8685,11 +8698,19 @@
         "extraImages": [],
         "enonceImages": [],
         "resultImages": [
-          "data/assets/word/avance-26-lier-le-document/word-ex-005-image-enonce.webp"
+          {
+            "src": "data/assets/word/avance-26-lier-le-document/word-ex-005-image-resultat.png",
+            "caption": "La page d'index avec ses liens"
+          }
         ]
       },
       "preamble": "",
-      "criteria": [],
+      "criteria": [
+        "Insérer un signet",
+        "Créer un lien vers un emplacement du document",
+        "Créer un lien vers une adresse e-mail",
+        "Créer un lien vers un site internet"
+      ],
       "originalConsignes": [],
       "originalInstructions": [
         "Insérez un signet identifiable à la fin des 5 pages.",
