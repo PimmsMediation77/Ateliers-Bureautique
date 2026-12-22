@@ -7004,30 +7004,29 @@
       "imageEnonce": "data/assets/word/avance-22-modeles/word-ex-004-image-enonce.jpg",
       "imageResultat": "data/assets/word/avance-22-modeles/word-ex-004-image-enonce.jpg",
       "description": "Créez puis enregistrez un modèle Word personnalisé avec zones de saisie.",
-      "consignes": [],
+      "consignes": [
+        "Nouveau document : ouvrez Word et créez un document vierge.",
+        "Texte du courrier : sélectionnez le texte ci-dessous, « Ctrl + C », puis cliquez dans Word et « Ctrl + V ».\nSaisir vos nom et prénom\nSaisir votre adresse\nSaisir votre numéro de téléphone\nSaisir le nom de la banque\nSaisir le nom du conseiller\nSaisir l'adresse de la banque\nLettre recommandée avec accusé réception\nÀ Saisir le lieu, le Saisir la date\nObjet : livret A n° Saisir le numéro de votre livret A - demande de clôture\nSaisir Madame ou Monsieur,\nJe souhaite clôturer Saisir la date « à compter du … » le livret A numéro Saisir le numéro de votre livret A tenu dans votre Agence.\nVous trouverez ci-joint le relevé d'identité bancaire (RIB) où transférer les fonds.\nJe vous remercie de me confirmer cette clôture.\nJe vous prie de croire, Saisir Madame ou Monsieur, à l'expression de mes sentiments les meilleurs.\nSigner ici\nPJ : Relevé d'identité bancaire (RIB)",
+        "Bloc de la banque : sélectionnez les trois lignes de la banque, puis « Mise en page » > « Retrait » > « Gauche » : 9 cm. Faites de même pour la ligne « À Saisir le lieu, le Saisir la date ».",
+        "Espacement : ajoutez des lignes vides (« Entrée ») entre les blocs, comme sur le modèle : avant la banque, avant l'objet, avant la formule d'appel, avant « Signer ici » et avant « PJ ».",
+        "Gras : mettez en gras « Lettre recommandée avec accusé réception », le mot « Objet » et « PJ » (« Accueil » > « Gras »).",
+        "Zones de saisie : sélectionnez chaque texte « Saisir … » (maintenez « Ctrl » pour en ajouter), puis « Accueil » > « Couleur de police » > gris.",
+        "Modèle Word : « Fichier » > « Enregistrer sous » > « Parcourir ». Dans la liste « Type », choisissez « Modèle Word (*.dotx) » : Word ouvre le dossier « Modèles Office personnalisés ».",
+        "Dossier banque : cliquez sur « Nouveau dossier », nommez-le « Banque », puis double-cliquez dessus pour l'ouvrir.",
+        "Enregistrer : nommez le fichier « Clôture livret A », cliquez sur « Enregistrer », puis fermez le document.",
+        "Vérification : « Fichier » > « Nouveau » > « Personnel » > dossier « Banque » > « Clôture livret A » : Word ouvre un nouveau document prêt à compléter."
+      ],
       "instructions": [
-        "Ouvrez Word depuis le menu Démarrer ou la barre de recherche Windows : tapez \"Word\", cliquez sur l'application Microsoft Word, puis choisissez \"Document vierge\" pour commencer.",
-        "Après avoir copier-coller ce texte en direction de votre logiciel.",
-        "vous mettez en forme votre modèle que vous enregistrez dans un dossier au sein du dossier \"Modèles office personnalisée\".",
-        "Vous prendrez soin de \"matérialiser\" les zones de saisies personnalisées.",
-        "Demande de clôture du livret A.",
-        "(Ce titre est à supprimer dans votre lettre).",
-        "Saisir vos nom et prénom.",
-        "Saisir votre adresse.",
-        "Saisir votre numéro de téléphone.",
-        "Saisir le nom de la banque.",
-        "Saisir le nom du conseiller.",
-        "Saisir l’adresse de la banque.",
-        "Lettre recommandée avec accusé réception.",
-        "À Saisir le lieu, le Saisir la date.",
-        "Objet : livret A n° Saisir le numéro de votre livret A - demande de clôture.",
-        "Saisir Madame ou Monsieur,.",
-        "Je souhaite clôturer Saisir la date « à compter du … » le livret A numéro Saisir le numéro de votre livret A tenu dans votre Agence.",
-        "Vous trouverez ci-joint le relevé d’identité bancaire (RIB) où transférer les fonds.",
-        "Je vous remercie de me confirmer cette clôture.",
-        "Je vous prie de croire, Saisir Madame ou Monsieur, à l’expression de mes sentiments les meilleurs.",
-        "Signer ici.",
-        "PJ : Relevé d’identité bancaire (RIB)."
+        "Nouveau document : ouvrez Word et créez un document vierge.",
+        "Texte du courrier : sélectionnez le texte ci-dessous, « Ctrl + C », puis cliquez dans Word et « Ctrl + V ».\nSaisir vos nom et prénom\nSaisir votre adresse\nSaisir votre numéro de téléphone\nSaisir le nom de la banque\nSaisir le nom du conseiller\nSaisir l'adresse de la banque\nLettre recommandée avec accusé réception\nÀ Saisir le lieu, le Saisir la date\nObjet : livret A n° Saisir le numéro de votre livret A - demande de clôture\nSaisir Madame ou Monsieur,\nJe souhaite clôturer Saisir la date « à compter du … » le livret A numéro Saisir le numéro de votre livret A tenu dans votre Agence.\nVous trouverez ci-joint le relevé d'identité bancaire (RIB) où transférer les fonds.\nJe vous remercie de me confirmer cette clôture.\nJe vous prie de croire, Saisir Madame ou Monsieur, à l'expression de mes sentiments les meilleurs.\nSigner ici\nPJ : Relevé d'identité bancaire (RIB)",
+        "Bloc de la banque : sélectionnez les trois lignes de la banque, puis « Mise en page » > « Retrait » > « Gauche » : 9 cm. Faites de même pour la ligne « À Saisir le lieu, le Saisir la date ».",
+        "Espacement : ajoutez des lignes vides (« Entrée ») entre les blocs, comme sur le modèle : avant la banque, avant l'objet, avant la formule d'appel, avant « Signer ici » et avant « PJ ».",
+        "Gras : mettez en gras « Lettre recommandée avec accusé réception », le mot « Objet » et « PJ » (« Accueil » > « Gras »).",
+        "Zones de saisie : sélectionnez chaque texte « Saisir … » (maintenez « Ctrl » pour en ajouter), puis « Accueil » > « Couleur de police » > gris.",
+        "Modèle Word : « Fichier » > « Enregistrer sous » > « Parcourir ». Dans la liste « Type », choisissez « Modèle Word (*.dotx) » : Word ouvre le dossier « Modèles Office personnalisés ».",
+        "Dossier banque : cliquez sur « Nouveau dossier », nommez-le « Banque », puis double-cliquez dessus pour l'ouvrir.",
+        "Enregistrer : nommez le fichier « Clôture livret A », cliquez sur « Enregistrer », puis fermez le document.",
+        "Vérification : « Fichier » > « Nouveau » > « Personnel » > dossier « Banque » > « Clôture livret A » : Word ouvre un nouveau document prêt à compléter."
       ],
       "scrape": {
         "ok": true,
@@ -7040,8 +7039,12 @@
           "data/assets/word/avance-22-modeles/word-ex-004-image-enonce.jpg"
         ]
       },
-      "preamble": "",
-      "criteria": [],
+      "preamble": "Vous créez un modèle de courrier réutilisable : les textes « Saisir … », en gris, indiquent ce qu'il faudra compléter à chaque utilisation.",
+      "criteria": [
+        "Repérer les zones à compléter d'un courrier type.",
+        "Enregistrer un document comme modèle Word (.dotx) dans un dossier de modèles personnalisés.",
+        "Créer un nouveau document à partir de son propre modèle."
+      ],
       "originalConsignes": [],
       "originalInstructions": [
         "Après avoir copier-coller ce texte en direction de votre logiciel.",
