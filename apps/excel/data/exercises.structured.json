@@ -16387,8 +16387,7 @@
         "Montant net emprunté : montant principal – frais de dossier : =B5-B9.",
         "Coût mensuel de l'assurance : montant total de l'assurance / durée en mois : =B8/B6.",
         "Mensualité constante : utilisez la fonction VPM : =-VPM(B7;B6;B5) (taux mensuel ; nombre de mois ; montant emprunté). Pour BQ1, vous devez obtenir 2 077,60 €.",
-        "Mensualité totale : mensualité constante + coût mensuel de l'assurance : =B12+B11.",
-        "Coût total du crédit : mensualité totale × durée + frais de dossier, arrondi à 2 décimales : =ARRONDI(B13*B6+B9;2).",
+        "Mensualité totale et coût : mensualité totale = mensualité constante + coût mensuel de l'assurance (=B12+B11), puis coût total du crédit = mensualité totale × durée + frais de dossier, arrondi à 2 décimales (=ARRONDI(B13*B6+B9;2)).",
         "Banque favorable : =SI(B13=MIN($B$13:$E$13);\"à privilégier\";\" \").",
         "Mise en forme : ombrage sur les zones de calcul et gras sur les sommes à comparer ; une page en portrait, centrée horizontalement, sans en-têtes ; pied de page avec « Emprunts », le nom de la feuille, « Édité le » et la date.",
         "Formules : imprimez les formules (et la liste des noms, s'il y en a) avec les en-têtes de lignes et de colonnes.",
@@ -16422,14 +16421,18 @@
         "Montant net emprunté : montant principal – frais de dossier : =B5-B9.",
         "Coût mensuel de l'assurance : montant total de l'assurance / durée en mois : =B8/B6.",
         "Mensualité constante : utilisez la fonction VPM : =-VPM(B7;B6;B5) (taux mensuel ; nombre de mois ; montant emprunté). Pour BQ1, vous devez obtenir 2 077,60 €.",
-        "Mensualité totale : mensualité constante + coût mensuel de l'assurance : =B12+B11.",
-        "Coût total du crédit : mensualité totale × durée + frais de dossier, arrondi à 2 décimales : =ARRONDI(B13*B6+B9;2).",
+        "Mensualité totale et coût : mensualité totale = mensualité constante + coût mensuel de l'assurance (=B12+B11), puis coût total du crédit = mensualité totale × durée + frais de dossier, arrondi à 2 décimales (=ARRONDI(B13*B6+B9;2)).",
         "Banque favorable : =SI(B13=MIN($B$13:$E$13);\"à privilégier\";\" \").",
         "Mise en forme : ombrage sur les zones de calcul et gras sur les sommes à comparer ; une page en portrait, centrée horizontalement, sans en-têtes ; pied de page avec « Emprunts », le nom de la feuille, « Édité le » et la date.",
         "Formules : imprimez les formules (et la liste des noms, s'il y en a) avec les en-têtes de lignes et de colonnes.",
         "Graphique : sur une nouvelle feuille nommée GRAPH PROJET 2008, créez un histogramme groupé 3D en nuances de gris avec table de données, comparant montant net emprunté et coût total du crédit par banque (séries en lignes, axe de 0 à 260 000 EUR, unité 20 000), page en portrait et pied de page avec le nom de l'entreprise."
       ],
-      "criteria": [],
+      "criteria": [
+        "Calculer une mensualité d'emprunt avec VPM.",
+        "Repérer automatiquement l'offre la plus favorable avec SI et MIN.",
+        "Créer un histogramme groupé 3D avec table de données.",
+        "Préparer l'impression d'un tableau et de ses formules (mise en page, pied de page)."
+      ],
       "originalConsignes": [
         "Présentation en tenant compte de l'annexe 1 (sans les en-têtes de lignes ni de colonnes) ;.",
         "Mise en page, sur une page, en mode portrait (à centrer horizontalement dans la page) ;.",
