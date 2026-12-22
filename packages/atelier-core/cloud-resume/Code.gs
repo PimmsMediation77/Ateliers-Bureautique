@@ -6,14 +6,15 @@
  * Ces données de reprise sont stockées dans les propriétés du script.
  *
  * GET  ?app=Word&dossier=Fatima      → { ok: true, entry: {...} | null }
- * POST { app, folderName, exerciseId, exerciseNum, exerciseTitle, done, stats, completedNow }
+ * POST { app, folderName, exerciseId, exerciseNum, exerciseTitle, done, stats, completedNow, poste }
  *
  * Tableau de bord /admin (anonymisé) : `stats` et `completedNow` sont rangés dans une feuille
  * Google sous un code (empreinte salée du nom de dossier), jamais sous le nom. Lecture protégée
  * par mot de passe :
  * POST { type: "dashboard", password } → { ok: true, users: [...], journal: [...] }
  * À l'ouverture d'un dossier, bilan et rattrapage de l'historique (sans toucher à la reprise) :
- * POST { type: "snapshot", app, folderName, stats, history }
+ * POST { type: "snapshot", app, folderName, stats, history, poste }
+ * `poste` : nom du poste de travail (numéro interne ou code « P-4F2A »), affiché en « Dernier poste ».
  *
  * Recueille aussi, sans aucune donnée personnelle, les avis de fin d'exercice
  * (compteurs par exercice, lus par le tableau de contrôle des niveaux) :
@@ -47,6 +48,11 @@ function buildKey_(app, folderName) {
 
 function cleanText_(value) {
   return String(value == null ? "" : value).trim().slice(0, MAX_TEXT_LENGTH);
+}
+
+// Nom du poste de travail (voir browser/cloud-resume.js) : court, sans balise.
+function cleanWorkstation_(value) {
+  return cleanText_(value).replace(/[<>]/g, "").slice(0, 30);
 }
 
 function jsonResponse_(payload) {
@@ -190,6 +196,7 @@ function doPost(e) {
     exerciseNum: cleanText_(body.exerciseNum),
     exerciseTitle: cleanText_(body.exerciseTitle),
     done: body.done === true,
+    poste: cleanWorkstation_(body.poste),
     updatedAt: new Date().toISOString(),
   };
 
@@ -210,7 +217,7 @@ function doPost(e) {
     }
     // Tableau de bord : un échec (feuille absente, quota) ne doit jamais bloquer la reprise.
     try {
-      recordDashboard_(entry.app, entry.folderName, body.stats, body.completedNow);
+      recordDashboard_(entry.app, entry.folderName, body.stats, body.completedNow, [], entry.poste);
     } catch (err) {
       Logger.log("Tableau de bord : " + err);
     }
@@ -367,7 +374,7 @@ function recordSnapshot_(body) {
   const lock = LockService.getScriptLock();
   lock.waitLock(10000);
   try {
-    recordDashboard_(body.app, body.folderName, body.stats, [], body.history);
+    recordDashboard_(body.app, body.folderName, body.stats, [], body.history, cleanWorkstation_(body.poste));
   } catch (err) {
     Logger.log("Tableau de bord : " + err);
   } finally {
@@ -380,7 +387,9 @@ function recordSnapshot_(body) {
 // `rawHistory` : rattrapage du journal. N'est relu que si le dossier compte plus d'exercices terminés
 // que lors du dernier rattrapage (`backfilledCount`), et seuls les exercices absents du journal sont
 // ajoutés : pas de doublon quand l'usager rouvre son dossier ou change de poste.
-function recordDashboard_(app, folderName, rawStats, rawCompleted, rawHistory) {
+// `poste` : poste de travail de l'envoi, rangé dans « Détails » (poste, posteAt). Vide pour un
+// atelier d'avant cette version : le poste déjà connu est gardé.
+function recordDashboard_(app, folderName, rawStats, rawCompleted, rawHistory, poste) {
   const appKey = normalizeKeyPart_(app);
   const stats = sanitizeStats_(rawStats);
   const completed = sanitizeCompleted_(rawCompleted);
@@ -437,11 +446,22 @@ function recordDashboard_(app, folderName, rawStats, rawCompleted, rawHistory) {
   // seules la date d'activité et la marque de rattrapage sont mises à jour.
   if (rowIndex > 0 && previous && stats.completed < (Number(keys[rowIndex - 2][3]) || 0)) {
     previous.backfilledCount = backfilledCount;
+    if (poste) {
+      previous.poste = poste;
+      previous.posteAt = now;
+    }
     sheet.getRange(rowIndex, 3).setValue(now);
     sheet.getRange(rowIndex, 7).setValue(JSON.stringify(previous));
     return;
   }
   stats.backfilledCount = backfilledCount;
+  if (poste) {
+    stats.poste = poste;
+    stats.posteAt = now;
+  } else if (previous && previous.poste) {
+    stats.poste = cleanWorkstation_(previous.poste);
+    stats.posteAt = cleanText_(previous.posteAt);
+  }
   const row = [code, appKey, now, stats.completed, stats.total, stats.validatedLevel, JSON.stringify(stats)];
   if (rowIndex > 0) {
     sheet.getRange(rowIndex, 1, 1, row.length).setValues([row]);
@@ -494,7 +514,16 @@ function readDashboard_(body) {
     const users = {};
     const ensureApp = function (code, app) {
       const user = users[code] || (users[code] = { code: code, apps: {} });
-      return user.apps[app] || (user.apps[app] = { lastActivity: "", lastExercise: null, stats: null });
+      return user.apps[app] || (user.apps[app] = {
+        lastActivity: "", lastExercise: null, stats: null, lastWorkstation: "", lastWorkstationAt: "",
+      });
+    };
+    // Dernier poste : le plus récent entre la reprise (exercice) et le bilan (ouverture du dossier).
+    const touchWorkstation = function (target, poste, date) {
+      const name = cleanWorkstation_(poste);
+      if (!name || !date || date < target.lastWorkstationAt) return;
+      target.lastWorkstation = name;
+      target.lastWorkstationAt = date;
     };
     const touch = function (target, date) {
       if (date && date > target.lastActivity) target.lastActivity = date;
@@ -520,6 +549,7 @@ function readDashboard_(body) {
         done: entry.done === true,
       };
       touch(target, cleanText_(entry.updatedAt));
+      touchWorkstation(target, entry.poste, cleanText_(entry.updatedAt));
     });
 
     const journal = [];
@@ -538,6 +568,7 @@ function readDashboard_(body) {
           target.stats = null;
         }
         touch(target, cellText_(row[2]));
+        if (target.stats) touchWorkstation(target, target.stats.poste, cleanText_(target.stats.posteAt));
       });
       const journalRows = sheets.journal.getLastRow() > 1
         ? sheets.journal.getRange(2, 1, sheets.journal.getLastRow() - 1, JOURNAL_HEADERS.length).getValues()

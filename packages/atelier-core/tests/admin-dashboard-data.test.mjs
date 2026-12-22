@@ -86,3 +86,11 @@ test("séries par semaine, niveaux et tranches d'exercices", () => {
   assert.deepEqual(Array.from(D.levelDistribution(rows), (item) => item.value), [1, 1, 0, 0, 0]);
   assert.deepEqual(Array.from(D.progressBuckets(rows), (item) => item.value), [1, 0, 1, 0]);
 });
+
+test("dernier poste : repris tel quel, vide si inconnu (trié en dernier)", () => {
+  const rows = D.buildRows({
+    users: [{ code: "CCCC-0003", apps: { word: { lastActivity: daysAgo(1), lastWorkstation: "12", stats: null } } }, data.users[1]],
+  }, { now: NOW });
+  assert.equal(rows[0].lastWorkstation, "12");
+  assert.equal(rows[1].lastWorkstation, null);
+});

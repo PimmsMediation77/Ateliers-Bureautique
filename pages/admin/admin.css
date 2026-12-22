@@ -701,6 +701,10 @@ table.users td.code {
   white-space: nowrap;
 }
 
+table.users td.workstation {
+  white-space: nowrap;
+}
+
 table.users td.last-exercise {
   max-width: 240px;
   overflow: hidden;

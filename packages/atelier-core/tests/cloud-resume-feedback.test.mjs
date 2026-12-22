@@ -118,3 +118,69 @@ test("pushSnapshot : bilan et historique, sans requête si le script n'est pas c
   assert.equal(await none.runtime.pushSnapshot({ rootHandle: { name: "Camille" } }), false);
   assert.equal(none.calls.length, 0);
 });
+
+function createWorkstationWindow(search = "") {
+  const store = new Map();
+  const replaced = [];
+  const calls = [];
+  const window = {
+    fetch: async (url, options) => {
+      calls.push({ url, options });
+      return { type: "opaque" };
+    },
+    localStorage: {
+      getItem: (key) => (store.has(key) ? store.get(key) : null),
+      setItem: (key, value) => store.set(key, String(value)),
+    },
+    location: { search, pathname: "/Ateliers-Bureautique/word/", hash: "#home" },
+    history: { state: null, replaceState: (_state, _title, url) => replaced.push(url) },
+  };
+  return { window, store, replaced, calls };
+}
+
+function runtimeFor(window) {
+  const context = { window, URL, URLSearchParams, AbortController, setTimeout, clearTimeout };
+  vm.createContext(context);
+  vm.runInContext(source, context);
+  const model = {
+    getLastExercise: () => ({ id: "ex-001", num: 1, title: "Ouvrir" }),
+    getIsDone: () => false,
+    progress: { completedIds: [] },
+  };
+  return window.createAtelierCloudResumeRuntime({
+    model,
+    appName: "Word",
+    getDeploymentConfig: () => ({ cloudResume: { endpoint: "https://script.example/exec" } }),
+  });
+}
+
+const session = { rootHandle: { name: "Camille" } };
+
+test("poste : code automatique gardé dans le navigateur et envoyé avec l'exercice", () => {
+  const first = createWorkstationWindow();
+  runtimeFor(first.window).push(session);
+  const saved = JSON.parse(first.store.get("atelier-poste"));
+  assert.match(saved.id, /^P-[0-9A-F]{4}$/);
+  assert.equal(saved.label, "");
+  assert.equal(JSON.parse(first.calls[0].options.body).poste, saved.id);
+
+  // Même navigateur, page rechargée : même code.
+  runtimeFor(first.window);
+  assert.equal(JSON.parse(first.store.get("atelier-poste")).id, saved.id);
+  assert.equal(first.replaced.length, 0, "adresse inchangée sans ?poste=");
+});
+
+test("poste : ?poste= donne le numéro interne, retiré de l'adresse ; ?poste= vide revient au code", () => {
+  const { window, store, replaced, calls } = createWorkstationWindow("?poste=%20Accueil%2012%20&x=1");
+  runtimeFor(window).push(session);
+  const saved = JSON.parse(store.get("atelier-poste"));
+  assert.equal(saved.label, "Accueil 12");
+  assert.equal(JSON.parse(calls[0].options.body).poste, "Accueil 12");
+  assert.deepEqual(replaced, ["/Ateliers-Bureautique/word/?x=1#home"]);
+
+  window.location.search = "?poste=";
+  runtimeFor(window);
+  const reset = JSON.parse(store.get("atelier-poste"));
+  assert.equal(reset.label, "");
+  assert.equal(reset.id, saved.id, "le code automatique ne change pas");
+});

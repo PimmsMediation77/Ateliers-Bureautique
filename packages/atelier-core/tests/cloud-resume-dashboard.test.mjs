@@ -258,3 +258,31 @@ test("ouverture d'un dossier : bilan et historique rattrapé une seule fois, san
   assert.deepEqual(sheet("Journal").rows.slice(1).map((row) => row[3]), ["ex-003", "ex-001", "ex-002", "ex-010"]);
   assert.equal(JSON.parse(sheet("Usagers").rows[1][6]).backfilledCount, 4);
 });
+
+test("dernier poste : le plus récent entre reprise et bilan, gardé par un atelier sans poste", async () => {
+  const { post, store, sheet } = loadScript();
+  post({ app: "Word", folderName: "Camille", exerciseId: "ex-001", stats: stats(2), poste: "  Poste <12> " });
+  const entry = JSON.parse(store.get("last:word:camille"));
+  assert.equal(entry.poste, "Poste 12", "nettoyé, sans balise");
+  assert.equal(JSON.parse(sheet("Usagers").rows[1][6]).poste, "Poste 12");
+
+  // Ouverture du dossier sur un autre poste, plus tard : le bilan porte le nouveau poste.
+  await new Promise((resolve) => setTimeout(resolve, 5));
+  post({ type: "snapshot", app: "Word", folderName: "Camille", stats: stats(2), history: [], poste: "7" });
+  let word = post({ type: "dashboard", password: "secret" }).users[0].apps.word;
+  assert.equal(word.lastWorkstation, "7");
+
+  // Atelier d'une version précédente (sans poste) : le poste connu est gardé.
+  await new Promise((resolve) => setTimeout(resolve, 5));
+  post({ type: "snapshot", app: "Word", folderName: "Camille", stats: stats(3), history: [] });
+  assert.equal(JSON.parse(sheet("Usagers").rows[1][6]).poste, "7");
+  word = post({ type: "dashboard", password: "secret" }).users[0].apps.word;
+  assert.equal(word.lastWorkstation, "7");
+
+  // Poste avec moins d'exercices : bilan conservé, mais le poste est bien mis à jour.
+  await new Promise((resolve) => setTimeout(resolve, 5));
+  post({ type: "snapshot", app: "Word", folderName: "Camille", stats: stats(1), history: [], poste: "P-4F2A" });
+  word = post({ type: "dashboard", password: "secret" }).users[0].apps.word;
+  assert.equal(word.stats.completed, 3);
+  assert.equal(word.lastWorkstation, "P-4F2A");
+});

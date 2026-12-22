@@ -96,7 +96,7 @@
               <button type="button" role="tab" data-view="inactive" aria-selected="false">Inactifs <span class="count" id="count-inactive">0</span></button>
               <button type="button" role="tab" data-view="all" aria-selected="false">Tous <span class="count" id="count-all">0</span></button>
             </div>
-            <input type="search" id="search" placeholder="Rechercher un code" aria-label="Rechercher un code (dans tous les usagers)">
+            <input type="search" id="search" placeholder="Rechercher un code ou un poste" aria-label="Rechercher un code ou un poste (dans tous les usagers)">
           </div>
         </div>
         <div class="table-scroll">
@@ -111,6 +111,7 @@
                 <th scope="col" class="num"><button type="button" data-sort="autonomyShare">En autonomie</button></th>
                 <th scope="col" class="num"><button type="button" data-sort="activeDays" class="has-hint" title="Nombre de jours différents où au moins un exercice a été terminé, depuis le début">Jours de pratique</button></th>
                 <th scope="col">Dernier exercice</th>
+                <th scope="col"><button type="button" data-sort="lastWorkstation" class="has-hint" title="Poste de travail de la dernière connexion : numéro donné par l'adresse ?poste=, sinon code automatique P-…">Dernier poste</button></th>
                 <th scope="col"><button type="button" data-sort="lastActivity">Dernière connexion</button></th>
               </tr>
             </thead>

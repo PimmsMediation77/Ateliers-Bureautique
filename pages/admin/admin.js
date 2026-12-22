@@ -334,7 +334,7 @@ function compareRows(a, b) {
 function detailRow(row) {
   const tr = el("tr", "detail");
   const td = el("td");
-  td.colSpan = 9;
+  td.colSpan = 10;
   if (!row.hasStats) {
     td.append(el("p", "muted", "Pas encore de bilan : il arrivera au prochain exercice fait par cet usager."));
   } else {
@@ -375,8 +375,9 @@ function renderUsers(rows) {
   });
   const inView = (row) => state.view === "all"
     || (state.view === "inactive" ? inactive.has(row.code) : !inactive.has(row.code));
+  const matches = (row) => row.code.includes(query) || (row.lastWorkstation || "").toUpperCase().includes(query);
   const visible = rows
-    .filter((row) => (query ? row.code.includes(query) : inView(row)))
+    .filter((row) => (query ? matches(row) : inView(row)))
     .sort(compareRows);
   const body = $("users-table").querySelector("tbody");
   const lines = [];
@@ -417,6 +418,7 @@ function renderUsers(rows) {
       cell("num", row.autonomyShare == null ? "—" : `${row.autonomyShare} %`),
       cell("num", row.hasStats ? String(row.activeDays) : "—"),
       lastCell,
+      cell("workstation", row.lastWorkstation || "—"),
       cell("", activity),
     );
     const toggle = () => {

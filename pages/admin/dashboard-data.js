@@ -45,6 +45,8 @@ function buildRows(data, { app = "all", now = Date.now() } = {}) {
         themes: stats && Array.isArray(stats.themes) ? stats.themes : [],
         lastExercise: entry.lastExercise || null,
         lastActivity: entry.lastActivity || "",
+        // Poste de travail de la dernière activité connue (numéro interne ou code « P-4F2A »).
+        lastWorkstation: entry.lastWorkstation || null,
         inactive: !lastTime || now - lastTime > INACTIVE_DAYS * DAY_MS,
       });
     }

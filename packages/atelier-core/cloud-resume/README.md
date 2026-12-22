@@ -81,6 +81,29 @@ Page `…/Ateliers-Bureautique/admin/`, protégée par mot de passe. Détail :
 - À l'ouverture d'un dossier, l'atelier envoie aussi son bilan et l'historique de ses exercices
   terminés (rattrapage, sans doublon) ; cet envoi ne modifie pas la reprise.
 - La reprise sur un autre poste continue d'utiliser le nom du dossier, comme avant.
+- Chaque envoi indique aussi le **poste de travail** (colonne « Dernier poste » de `/admin`).
+
+### Numéroter les postes
+
+Une page web ne peut pas lire le nom du PC. Chaque navigateur reçoit donc un code automatique
+(`P-4F2A`), gardé dans son stockage local. Le compte Google de l'atelier ne le partage pas
+entre les PC : chaque poste garde le sien.
+
+Pour lui donner son numéro interne, ouvrir **une fois sur ce PC**, dans le navigateur des
+ateliers :
+
+```text
+<adresse de la page d'accueil des ateliers>?poste=12      (par exemple …/Ateliers-Bureautique/?poste=12)
+```
+
+- La page d'accueil confirme « Poste enregistré : 12 » puis affiche « Poste : 12 » en bas.
+  `?poste=` est retiré de l'adresse, pour qu'un favori synchronisé ne renomme pas les autres PC.
+- **Renommer** : rouvrir l'adresse avec le nouveau numéro. `?poste=` vide revient au code
+  automatique.
+- Le nom est perdu si l'on efface les données de navigation du profil. La navigation privée et
+  un autre navigateur (Edge au lieu de Chrome) donnent un autre code.
+- `/admin` affiche le poste de la dernière activité connue. Un renommage s'y voit à la prochaine
+  ouverture d'atelier ou au prochain exercice de l'usager sur ce poste.
 
 ### Mise en service (une fois)
 

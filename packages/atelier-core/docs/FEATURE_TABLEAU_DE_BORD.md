@@ -32,6 +32,7 @@ reste prévu avec le serveur local.
 | Bilan : exercices faits / total, niveau validé, niveau en cours, avis d'autonomie, jours de pratique, première activité, progression par thème | `model.getDashboardStats()` | feuille Google, onglet « Usagers », sous un **code** |
 | Exercices terminés (date, exercice, niveau, autonomie, difficulté ressentie) | `cloud-resume.js`, exercices terminés depuis le dernier envoi | feuille Google, onglet « Journal », sous un **code** |
 | Historique (rattrapage) : exercices terminés avant la mise en ligne, avec leur jour | `model.getCompletionHistory()`, envoyé à l'ouverture du dossier | onglet « Journal », midi UTC du jour |
+| Poste de travail (numéro interne ou code `P-4F2A`) | `cloud-resume.js`, avec la reprise et à l'ouverture du dossier | reprise (`poste`) et « Détails » (`poste`, `posteAt`) |
 
 - Le code (par exemple `7F3A-9C21`) est l'empreinte SHA-256 du nom de dossier normalisé, avec un
   sel secret propre au script (`PSEUDO_SALT`). Même dossier = même code dans les trois ateliers.
@@ -73,6 +74,11 @@ cartes à coins de 8 px, logos Office.
   validé et par nombre d'exercices faits.
 - Colonne « Dernière connexion » : date et « il y a N j » de la dernière ouverture de l'atelier ou
   du dernier exercice (avant la 1.62, seul le dernier exercice ouvert était connu).
+- Colonne « Dernier poste » : poste de la dernière activité connue, le plus récent entre la
+  reprise et le bilan. Numéro donné par `?poste=` ou code automatique (voir
+  [Numéroter les postes](../cloud-resume/README.md#numéroter-les-postes)). Triable ; la recherche
+  porte sur le code de l'usager ou le poste. Un atelier d'avant cette version n'envoie pas de
+  poste : le dernier connu est gardé.
 - Colonne « Jours de pratique » : nombre de jours différents où au moins un exercice a été terminé,
   depuis le début (info-bulle sur l’en-tête).
 - Tableau des usagers (une ligne par usager et par atelier), onglets **Actifs** (par défaut),

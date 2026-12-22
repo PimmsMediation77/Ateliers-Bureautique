@@ -1,12 +1,73 @@
 (() => {
 // Reprise du dernier exercice depuis n'importe quel poste (script Google, voir cloud-resume/README.md).
 // Désactivée tant que deployment-config.json ne fournit pas cloudResume.endpoint.
+
+// Poste de travail, pour le « Dernier poste » de /admin. Une page web ne peut pas lire le nom du PC :
+// chaque navigateur reçoit un code au hasard (« P-4F2A »), gardé dans son stockage local (non
+// synchronisé par le compte Google). Le numéro interne du poste se donne une fois en ouvrant
+// l'adresse avec « ?poste=12 » (ou « ?poste= » pour revenir au code). Même clé et même règle dans
+// pages/index.html : les ateliers et la page d'accueil sont sur le même site.
+const WORKSTATION_KEY = "atelier-poste";
+const WORKSTATION_ID_PATTERN = /^P-[0-9A-F]{4}$/;
+
+function cleanWorkstationLabel(value) {
+  return String(value || "").replace(/[\u0000-\u001f<>]/g, "").replace(/\s+/g, " ").trim().slice(0, 30);
+}
+
+function newWorkstationId() {
+  const bytes = new Uint8Array(2);
+  if (window.crypto && typeof window.crypto.getRandomValues === "function") window.crypto.getRandomValues(bytes);
+  else bytes.forEach((_, index) => { bytes[index] = Math.floor(Math.random() * 256); });
+  return `P-${[...bytes].map((byte) => byte.toString(16).padStart(2, "0")).join("").toUpperCase()}`;
+}
+
+function resolveWorkstation() {
+  let storage = null;
+  try {
+    storage = window.localStorage || null;
+  } catch {
+    storage = null;
+  }
+  let data = null;
+  try {
+    data = JSON.parse((storage && storage.getItem(WORKSTATION_KEY)) || "null");
+  } catch {
+    data = null;
+  }
+  if (!data || !WORKSTATION_ID_PATTERN.test(data.id)) data = { id: newWorkstationId(), label: "" };
+  data.label = cleanWorkstationLabel(data.label);
+
+  const location = window.location;
+  if (location && typeof URLSearchParams === "function") {
+    const params = new URLSearchParams(location.search || "");
+    if (params.has("poste")) {
+      data.label = cleanWorkstationLabel(params.get("poste"));
+      // Retiré de l'adresse : un favori synchronisé ne renommerait pas les autres postes.
+      params.delete("poste");
+      const query = params.toString();
+      try {
+        window.history.replaceState(window.history.state, "", `${location.pathname}${query ? `?${query}` : ""}${location.hash || ""}`);
+      } catch {
+        // Adresse inchangée : sans conséquence.
+      }
+    }
+  }
+  try {
+    if (storage) storage.setItem(WORKSTATION_KEY, JSON.stringify({ id: data.id, label: data.label }));
+  } catch {
+    // Stockage indisponible : le code ne vaut que pour cette page.
+  }
+  return data;
+}
+
 function createAtelierCloudResumeRuntime(config = {}) {
   const model = config.model;
   const appName = config.appName || "";
   const getDeploymentConfig = typeof config.getDeploymentConfig === "function"
     ? config.getDeploymentConfig
     : () => null;
+  const workstation = resolveWorkstation();
+  const workstationName = workstation.label || workstation.id;
 
   // Dernier état « dossier|exercice|terminé » connu du script distant (évite les envois en double).
   let signature = "";
@@ -81,6 +142,7 @@ function createAtelierCloudResumeRuntime(config = {}) {
         // Tableau de bord /admin : le script remplace le nom du dossier par un code avant de les ranger.
         stats: typeof model.getDashboardStats === "function" ? model.getDashboardStats() : null,
         completedNow,
+        poste: workstationName,
       };
       // text/plain + no-cors : requête simple, sans pré-vérification CORS (non gérée par Apps Script).
       window.fetch(cfg.endpoint, {
@@ -109,6 +171,7 @@ function createAtelierCloudResumeRuntime(config = {}) {
         folderName,
         stats: model.getDashboardStats(),
         history: typeof model.getCompletionHistory === "function" ? model.getCompletionHistory() : [],
+        poste: workstationName,
       };
       try {
         await window.fetch(cfg.endpoint, {

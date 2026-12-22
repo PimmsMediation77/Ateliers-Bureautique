@@ -234,6 +234,18 @@
       border-top: 5px solid var(--powerpoint);
     }
 
+    .workstation-info {
+      margin: 18px 0 0;
+      color: #6b7280;
+      font-size: 0.85rem;
+      text-align: right;
+    }
+
+    .workstation-info.is-renamed {
+      color: #217a4b;
+      font-weight: 700;
+    }
+
     .clic-fallback {
       margin-top: 28px;
       padding: 16px 20px;
@@ -303,6 +315,54 @@
     }
 
     window.addEventListener("DOMContentLoaded", loadGlobalReleaseVersion);
+
+    // Poste de travail : même clé et même règle que packages/atelier-core/browser/cloud-resume.js.
+    // Code automatique « P-4F2A », remplacé par le numéro interne donné une fois par « ?poste=12 ».
+    function resolveWorkstation() {
+      const key = "atelier-poste";
+      const clean = (value) => String(value || "").replace(/[\u0000-\u001f<>]/g, "").replace(/\s+/g, " ").trim().slice(0, 30);
+      let data = null;
+      try {
+        data = JSON.parse(localStorage.getItem(key) || "null");
+      } catch {
+        data = null;
+      }
+      if (!data || !/^P-[0-9A-F]{4}$/.test(data.id)) {
+        const bytes = crypto.getRandomValues(new Uint8Array(2));
+        data = { id: `P-${[...bytes].map((byte) => byte.toString(16).padStart(2, "0")).join("").toUpperCase()}`, label: "" };
+      }
+      data.label = clean(data.label);
+      let renamed = false;
+      const params = new URLSearchParams(location.search);
+      if (params.has("poste")) {
+        data.label = clean(params.get("poste"));
+        renamed = true;
+        // Retiré de l'adresse : un favori synchronisé ne renommerait pas les autres postes.
+        params.delete("poste");
+        const query = params.toString();
+        history.replaceState(history.state, "", `${location.pathname}${query ? `?${query}` : ""}${location.hash}`);
+      }
+      try {
+        localStorage.setItem(key, JSON.stringify({ id: data.id, label: data.label }));
+      } catch {
+        // Stockage indisponible.
+      }
+      return { ...data, renamed };
+    }
+
+    function showWorkstation() {
+      const node = document.getElementById("workstation-info");
+      if (!node) return;
+      const poste = resolveWorkstation();
+      const name = poste.label || poste.id;
+      node.textContent = poste.renamed
+        ? `Poste enregistré : ${name}${poste.label ? "" : " (code automatique)"}.`
+        : `Poste : ${name}`;
+      node.classList.toggle("is-renamed", poste.renamed);
+      node.title = poste.label ? `Code automatique : ${poste.id}` : "Pour donner son numéro au poste : ajoutez ?poste=… à l'adresse";
+    }
+
+    window.addEventListener("DOMContentLoaded", showWorkstation);
   </script>
 </head>
 <body>
@@ -369,6 +429,8 @@
         <li><a href="https://www.clic-formation.net/quels-logiciels.html" target="_blank" rel="noopener">Exercices PowerPoint ↗</a></li>
       </ul>
     </aside>
+
+    <p class="workstation-info" id="workstation-info" role="status"></p>
   </main>
 </body>
 </html>
