@@ -554,12 +554,10 @@
         "Formes de la maison : avec « Insertion » > « Formes », dessinez un grand rectangle bleu (les murs), un triangle rouge (le toit) et deux petits rectangles jaunes (la porte et la cheminée). Pour la couleur : « Format de la forme » > « Remplissage ».",
         "Essai : assemblez la maison au centre pour vérifier les tailles. Clic droit sur la cheminée > « Mettre à l'arrière-plan », pour qu'elle passe derrière le toit. Clic droit sur la porte > « Mettre au premier plan ».",
         "Hors de la diapositive : réduisez le zoom en bas à droite de l'écran (environ 50 %). Faites glisser les quatre formes de la maison dans la zone grise, autour de la diapositive. Le bouton bleu reste en place.",
-        "Trajectoire des murs : cliquez sur le rectangle bleu, puis « Animations » > « Ajouter une animation » > « Trajectoires » > « Lignes ». Un trait apparaît : faites glisser son point rouge (l'arrivée) à la place des murs, au centre de la diapositive.",
-        "Autres trajectoires : recommencez avec le toit, la porte, puis la cheminée.",
+        "Trajectoires : cliquez sur le rectangle bleu, puis « Animations » > « Ajouter une animation » > « Trajectoires » > « Lignes ». Un trait apparaît : faites glisser son point rouge (l'arrivée) à la place des murs, au centre de la diapositive. Recommencez avec le toit, la porte, puis la cheminée.",
         "Déclencheur : cliquez sur « Animations » > « Volet Animation ». Dans ce volet, sélectionnez les quatre animations avec Ctrl+clic, puis « Déclencheur » > « Sur clic de » et choisissez le nom du bouton bleu (il commence par « Rectangle : coins arrondis »).",
         "Enchaînement : dans le volet, sélectionnez la 2e, la 3e et la 4e animation, puis réglez « Démarrer » sur « Après la précédente ». Un seul clic suffit alors à construire toute la maison.",
-        "Test : appuyez sur F5, puis cliquez sur le bouton bleu. Échap pour revenir. Si une forme arrive mal placée, déplacez son point rouge.",
-        "Enregistrement : comparez avec le résultat attendu, puis enregistrez."
+        "Test : appuyez sur F5, puis cliquez sur le bouton bleu. Échap pour revenir. Si une forme arrive mal placée, déplacez son point rouge. Comparez avec le résultat attendu, puis enregistrez."
       ],
       "levelLabel": "🟢 Débutant ⭐",
       "scrape": {
@@ -590,14 +588,16 @@
         "Formes de la maison : avec « Insertion » > « Formes », dessinez un grand rectangle bleu (les murs), un triangle rouge (le toit) et deux petits rectangles jaunes (la porte et la cheminée). Pour la couleur : « Format de la forme » > « Remplissage ».",
         "Essai : assemblez la maison au centre pour vérifier les tailles. Clic droit sur la cheminée > « Mettre à l'arrière-plan », pour qu'elle passe derrière le toit. Clic droit sur la porte > « Mettre au premier plan ».",
         "Hors de la diapositive : réduisez le zoom en bas à droite de l'écran (environ 50 %). Faites glisser les quatre formes de la maison dans la zone grise, autour de la diapositive. Le bouton bleu reste en place.",
-        "Trajectoire des murs : cliquez sur le rectangle bleu, puis « Animations » > « Ajouter une animation » > « Trajectoires » > « Lignes ». Un trait apparaît : faites glisser son point rouge (l'arrivée) à la place des murs, au centre de la diapositive.",
-        "Autres trajectoires : recommencez avec le toit, la porte, puis la cheminée.",
+        "Trajectoires : cliquez sur le rectangle bleu, puis « Animations » > « Ajouter une animation » > « Trajectoires » > « Lignes ». Un trait apparaît : faites glisser son point rouge (l'arrivée) à la place des murs, au centre de la diapositive. Recommencez avec le toit, la porte, puis la cheminée.",
         "Déclencheur : cliquez sur « Animations » > « Volet Animation ». Dans ce volet, sélectionnez les quatre animations avec Ctrl+clic, puis « Déclencheur » > « Sur clic de » et choisissez le nom du bouton bleu (il commence par « Rectangle : coins arrondis »).",
         "Enchaînement : dans le volet, sélectionnez la 2e, la 3e et la 4e animation, puis réglez « Démarrer » sur « Après la précédente ». Un seul clic suffit alors à construire toute la maison.",
-        "Test : appuyez sur F5, puis cliquez sur le bouton bleu. Échap pour revenir. Si une forme arrive mal placée, déplacez son point rouge.",
-        "Enregistrement : comparez avec le résultat attendu, puis enregistrez."
+        "Test : appuyez sur F5, puis cliquez sur le bouton bleu. Échap pour revenir. Si une forme arrive mal placée, déplacez son point rouge. Comparez avec le résultat attendu, puis enregistrez."
       ],
-      "criteria": [],
+      "criteria": [
+        "Dessiner des formes et gérer leur ordre (premier plan, arrière-plan).",
+        "Animer des formes avec des trajectoires.",
+        "Déclencher et enchaîner des animations au clic sur un bouton."
+      ],
       "originalConsignes": [
         "Mettre en oeuvre des animations au choix.",
         "Les formes de la maison sont a creer avec des formes de couleurs.",
