@@ -16921,19 +16921,25 @@
       "level": 4,
       "pageUrl": "https://www.clic-formation.net/cas-fiche-horticole.html",
       "workFileUrl": "data/assets/excel/complets-08-cas-fiche-horticole/excel-ex-001.xlsx",
-      "downloadUrl": "data/assets/excel/complets-08-cas-fiche-horticole/excel-ex-001-annexe-1.zip",
-      "downloadLabel": "Télécharger le 2e fichier",
+      "downloadUrl": null,
+      "downloadLabel": null,
       "imageEnonce": null,
       "imageResultat": null,
       "imageEnonceCaption": null,
       "imageResultatCaption": null,
-      "description": "Créez une fiche de renseignements dynamique avec noms, listes déroulantes et INDIRECT.",
+      "description": "But : construire une fiche qui se remplit toute seule. On choisit une plante dans une liste déroulante, et la fiche affiche sa photo et ses conseils (eau, soleil, période de plantation). Vous combinerez des noms de cellules, la fonction INDIRECT, une image liée et RECHERCHEX.",
       "preamble": "",
       "instructions": [
-        "le NOMMAGE DE CELLULE.",
-        "les LISTES DEROULANTES.",
-        "les fonctions INDIRECT.",
-        "les fonctions RECHERCHEX ou V."
+        "Fichier de travail : téléchargez le fichier de travail et ouvrez-le dans Excel. Il contient 3 feuilles : « fiche » (la fiche à compléter, repères 1 à 3 sur l'image), « tableau_simple » (les photos des 5 plantes en A2:A6) et « preconisations » (les conseils de chaque plante).",
+        "Noms des plantes : dans « tableau_simple », tapez Image en B1, puis de B2 à B6, en face de chaque photo : Chene, Laurier, Lierre, Olivier, Thym (sans accent, comme dans « preconisations »).",
+        "Nommer les photos : cliquez en B2 puis appuyez sur la flèche ← pour sélectionner A2 sans prendre la photo. Dans la « Zone Nom » (à gauche de la barre de formule), tapez Chene et appuyez sur « Entrée ».\nRecommencez pour A3 → Laurier, A4 → Lierre, A5 → Olivier, A6 → Thym.",
+        "Liste déroulante (repère 1) : dans « fiche », sélectionnez B2 > « Données » > « Validation des données ». Dans « Autoriser », choisissez « Liste » ; dans « Source », tapez =tableau_simple!$B$2:$B$6 puis « OK ». Choisissez Laurier dans la liste.",
+        "Nom dynamique : « Formules » > « Gestionnaire de noms » > « Nouveau ». Nom : photo ; Fait référence à : =INDIRECT(fiche!$B$2) ; « OK » puis « Fermer ».\nINDIRECT lit le texte de B2 (Laurier) et renvoie la cellule qui porte ce nom, donc celle de la photo du laurier.",
+        "Copier une cellule photo : dans « tableau_simple », sélectionnez A3 avec les flèches du clavier (comme à l'étape 3) et faites « Ctrl+C ».",
+        "Image liée (repère 2) : dans « fiche », cliquez en B4 > « Accueil » > flèche sous « Coller » > « Autres options de collage » > « Image liée ». Une image de la cellule A3, avec sa photo, apparaît.",
+        "Relier l'image au nom : l'image étant sélectionnée, cliquez dans la barre de formule, remplacez =tableau_simple!$A$3 par =photo et appuyez sur « Entrée ». Placez l'image sous B2 en la faisant glisser.",
+        "Préconisations (repère 3) : en D5, tapez =RECHERCHEX($B$2;preconisations!$A$2:$A$6;preconisations!B$2:B$6). Copiez D5 en D7 et en D9 : Excel décale la dernière plage en C2:C6 puis D2:D6.\nSi RECHERCHEX n'existe pas (Excel 2019 ou plus ancien) : =RECHERCHEV($B$2;preconisations!$A$2:$D$6;2;FAUX), avec 3 en D7 et 4 en D9.",
+        "Vérifier : choisissez Olivier en B2 : la photo des olives s'affiche, avec « Toutes les 1-2 semaines », « Plein soleil » et « Milieu du printemps »."
       ],
       "levelLabel": "🔴 Expert ⭐⭐⭐⭐",
       "scrape": {
@@ -16942,23 +16948,34 @@
         "prevUrl": null,
         "nextUrl": null,
         "extraImages": [],
-        "enonceImages": [],
+        "enonceImages": [
+          "data/assets/excel/complets-08-cas-fiche-horticole/excel-ex-001-scrape-resultat-3.webp"
+        ],
         "resultImages": [
-          "data/assets/excel/complets-08-cas-fiche-horticole/excel-ex-001-scrape-resultat-1.webp",
-          "data/assets/excel/complets-08-cas-fiche-horticole/excel-ex-001-scrape-resultat-2.webp",
-          "data/assets/excel/complets-08-cas-fiche-horticole/excel-ex-001-scrape-resultat-3.webp",
           "data/assets/excel/complets-08-cas-fiche-horticole/excel-ex-001-scrape-resultat-4.webp"
         ]
       },
       "section": "complets",
       "moduleSlug": "cas-fiche-horticole",
       "consignes": [
-        "le NOMMAGE DE CELLULE.",
-        "les LISTES DEROULANTES.",
-        "les fonctions INDIRECT.",
-        "les fonctions RECHERCHEX ou V."
+        "Fichier de travail : téléchargez le fichier de travail et ouvrez-le dans Excel. Il contient 3 feuilles : « fiche » (la fiche à compléter, repères 1 à 3 sur l'image), « tableau_simple » (les photos des 5 plantes en A2:A6) et « preconisations » (les conseils de chaque plante).",
+        "Noms des plantes : dans « tableau_simple », tapez Image en B1, puis de B2 à B6, en face de chaque photo : Chene, Laurier, Lierre, Olivier, Thym (sans accent, comme dans « preconisations »).",
+        "Nommer les photos : cliquez en B2 puis appuyez sur la flèche ← pour sélectionner A2 sans prendre la photo. Dans la « Zone Nom » (à gauche de la barre de formule), tapez Chene et appuyez sur « Entrée ».\nRecommencez pour A3 → Laurier, A4 → Lierre, A5 → Olivier, A6 → Thym.",
+        "Liste déroulante (repère 1) : dans « fiche », sélectionnez B2 > « Données » > « Validation des données ». Dans « Autoriser », choisissez « Liste » ; dans « Source », tapez =tableau_simple!$B$2:$B$6 puis « OK ». Choisissez Laurier dans la liste.",
+        "Nom dynamique : « Formules » > « Gestionnaire de noms » > « Nouveau ». Nom : photo ; Fait référence à : =INDIRECT(fiche!$B$2) ; « OK » puis « Fermer ».\nINDIRECT lit le texte de B2 (Laurier) et renvoie la cellule qui porte ce nom, donc celle de la photo du laurier.",
+        "Copier une cellule photo : dans « tableau_simple », sélectionnez A3 avec les flèches du clavier (comme à l'étape 3) et faites « Ctrl+C ».",
+        "Image liée (repère 2) : dans « fiche », cliquez en B4 > « Accueil » > flèche sous « Coller » > « Autres options de collage » > « Image liée ». Une image de la cellule A3, avec sa photo, apparaît.",
+        "Relier l'image au nom : l'image étant sélectionnée, cliquez dans la barre de formule, remplacez =tableau_simple!$A$3 par =photo et appuyez sur « Entrée ». Placez l'image sous B2 en la faisant glisser.",
+        "Préconisations (repère 3) : en D5, tapez =RECHERCHEX($B$2;preconisations!$A$2:$A$6;preconisations!B$2:B$6). Copiez D5 en D7 et en D9 : Excel décale la dernière plage en C2:C6 puis D2:D6.\nSi RECHERCHEX n'existe pas (Excel 2019 ou plus ancien) : =RECHERCHEV($B$2;preconisations!$A$2:$D$6;2;FAUX), avec 3 en D7 et 4 en D9.",
+        "Vérifier : choisissez Olivier en B2 : la photo des olives s'affiche, avec « Toutes les 1-2 semaines », « Plein soleil » et « Milieu du printemps »."
       ],
-      "criteria": [],
+      "criteria": [
+        "Nommer une cellule",
+        "Créer une liste déroulante",
+        "Utiliser INDIRECT dans un nom",
+        "Insérer une image liée",
+        "Utiliser RECHERCHEX"
+      ],
       "originalConsignes": [
         "le NOMMAGE DE CELLULE.",
         "les LISTES DEROULANTES.",
