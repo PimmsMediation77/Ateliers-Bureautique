@@ -7772,30 +7772,33 @@
       "pageUrl": "https://www.clic-formation.net/document-long/exercice-1.html",
       "level": 2,
       "levelLabel": "🟡 Intermédiaire ⭐⭐",
-      "workFileUrl": "data/assets/word/avance-25-document-long/word-ex-001.docx",
+      "workFileUrl": null,
       "imageEnonce": "data/assets/word/avance-25-document-long/word-ex-001-image-enonce.jpg",
       "imageResultat": "data/assets/word/avance-25-document-long/word-ex-001-image-resultat.jpg",
-      "description": "Créer une Hiérarchisation sur les éléments de la liste ci-dessous :",
-      "consignes": [],
+      "description": "Hiérarchisez une liste de lieux (région, départements, villes) avec les styles de titre, puis insérez une table des matières automatique.",
+      "consignes": [
+        "Nouveau document : ouvrez Word et créez un document vierge.",
+        "Liste : sélectionnez la liste ci-dessous, « Ctrl + C », puis cliquez dans Word et « Ctrl + V ».\nOccitanie\nAveyron\nMontézic\nMontpeyroux\nMontrozier\nTarn\nMouret\nMur-de-Barrez\nMuret-le-Château\nTarn et Garonne\nMurols\nNauviale\nOlemps\nHérault\nMontpellier\nBéziers\nRoquebrun",
+        "Région : cliquez dans « Occitanie », puis « Accueil » > « Styles » > « Titre 1 ».",
+        "Départements : cliquez dans « Aveyron », puis « Accueil » > « Styles » > « Titre 2 ». Faites de même pour « Tarn », « Tarn et Garonne » et « Hérault ». Les villes restent en style « Normal ».",
+        "Mode Plan : « Affichage » > « Plan » montre la hiérarchie (niveaux 1 et 2). Cliquez sur « Fermer le mode Plan » pour revenir.",
+        "Table des matières : cliquez à la fin du document (« Ctrl + Fin »), puis « Références » > « Table des matières » > « Table automatique 1 ». Tous les titres sont en page 1.",
+        "Une page par département : cliquez au début de « Aveyron », puis « Insertion » > « Saut de page ». Faites de même devant « Tarn », « Tarn et Garonne » et « Hérault ».",
+        "Mise à jour : cliquez dans la table, puis « Références » > « Mettre à jour la table » > « Mettre à jour toute la table » > « OK ». Les départements passent en pages 2 à 5.",
+        "Format de la table : « Références » > « Table des matières » > « Table des matières personnalisée ». Dans « Formats », choisissez « Formel », puis « OK » et « Oui » pour remplacer la table.",
+        "Vérification : comparez avec le résultat attendu, puis enregistrez le document."
+      ],
       "instructions": [
-        "OCCITANIE.",
-        "Aveyron.",
-        "Montézic.",
-        "Montpeyroux.",
-        "Montrozier.",
-        "Tarn.",
-        "Mouret.",
-        "Mur-de-Barrez.",
-        "Muret-le-Château.",
-        "Tarn et Garonne.",
-        "Murols.",
-        "Nauviale.",
-        "Olemps.",
-        "Hérault.",
-        "Montpellier.",
-        "Béziers.",
-        "Roquebrun.",
-        "Après avoir travaillé dans le groupe Table des matières, vous obtenez les 3 vues suivantes."
+        "Nouveau document : ouvrez Word et créez un document vierge.",
+        "Liste : sélectionnez la liste ci-dessous, « Ctrl + C », puis cliquez dans Word et « Ctrl + V ».\nOccitanie\nAveyron\nMontézic\nMontpeyroux\nMontrozier\nTarn\nMouret\nMur-de-Barrez\nMuret-le-Château\nTarn et Garonne\nMurols\nNauviale\nOlemps\nHérault\nMontpellier\nBéziers\nRoquebrun",
+        "Région : cliquez dans « Occitanie », puis « Accueil » > « Styles » > « Titre 1 ».",
+        "Départements : cliquez dans « Aveyron », puis « Accueil » > « Styles » > « Titre 2 ». Faites de même pour « Tarn », « Tarn et Garonne » et « Hérault ». Les villes restent en style « Normal ».",
+        "Mode Plan : « Affichage » > « Plan » montre la hiérarchie (niveaux 1 et 2). Cliquez sur « Fermer le mode Plan » pour revenir.",
+        "Table des matières : cliquez à la fin du document (« Ctrl + Fin »), puis « Références » > « Table des matières » > « Table automatique 1 ». Tous les titres sont en page 1.",
+        "Une page par département : cliquez au début de « Aveyron », puis « Insertion » > « Saut de page ». Faites de même devant « Tarn », « Tarn et Garonne » et « Hérault ».",
+        "Mise à jour : cliquez dans la table, puis « Références » > « Mettre à jour la table » > « Mettre à jour toute la table » > « OK ». Les départements passent en pages 2 à 5.",
+        "Format de la table : « Références » > « Table des matières » > « Table des matières personnalisée ». Dans « Formats », choisissez « Formel », puis « OK » et « Oui » pour remplacer la table.",
+        "Vérification : comparez avec le résultat attendu, puis enregistrez le document."
       ],
       "scrape": {
         "ok": true,
@@ -7805,11 +7808,16 @@
         "extraImages": [],
         "enonceImages": [],
         "resultImages": [
+          "data/assets/word/avance-25-document-long/word-ex-001-image-enonce.jpg",
           "data/assets/word/avance-25-document-long/word-ex-001-image-resultat.jpg"
         ]
       },
-      "preamble": "Créer une Hiérarchisation sur les éléments de la liste ci-dessous : .",
-      "criteria": [],
+      "preamble": "",
+      "criteria": [
+        "Hiérarchiser un document avec les styles Titre 1 et Titre 2.",
+        "Insérer une table des matières automatique et la mettre à jour.",
+        "Changer le format d'une table des matières."
+      ],
       "originalConsignes": [],
       "originalInstructions": [
         "Créer une Hiérarchisation sur les éléments de la liste ci-dessous : .",
