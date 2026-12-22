@@ -10963,7 +10963,7 @@
       "downloadUrl": null,
       "downloadLabel": "",
       "imageEnonce": "data/assets/excel/avance-08-nommer-une-cellule/excel-ex-007-scrape-extra-1.gif",
-      "imageResultat": "data/assets/excel/avance-08-nommer-une-cellule/excel-ex-007-image-enonce.gif",
+      "imageResultat": "data/assets/excel/avance-08-nommer-une-cellule/excel-ex-007-image-resultat.png",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
       "description": "Donnez un nom à des plages de cellules (article, prix, quantité, transport), puis utilisez ces noms dans les formules d'un bon de commande : =prix*quantité se lit plus facilement que =C4*D4.",
@@ -10975,7 +10975,7 @@
         "Prix : en C4, tapez =RECHERCHEV(A4;article;3;FAUX) et recopiez jusqu'en C7. Si vous ne connaissez pas encore RECHERCHEV, recopiez les prix du tableau I4:K7 à la main.",
         "Total : en E4, tapez =prix*quantité. Excel 365 remplit E4:E7 d'un coup ; avec une version plus ancienne, recopiez la formule jusqu'en E7.",
         "Total avec transport : en F4, tapez =E4*(1+transport) et recopiez jusqu'en F7.",
-        "Sommes : en D8, tapez =SOMME(quantité), et en E8, =SOMME(E4:E7).",
+        "Sommes et format : en D8, tapez =SOMME(quantité), et en E8, =SOMME(E4:E7). Mettez ensuite C4:C7 et E4:F8 au format « Monétaire » (« Accueil » > « Nombre »).",
         "Vérification : cliquez sur E4 : la barre de formule affiche =prix*quantité. Comparez avec le résultat attendu."
       ],
       "levelLabel": "🟠 Avancé ⭐⭐⭐",
@@ -10991,7 +10991,7 @@
           "data/assets/excel/avance-08-nommer-une-cellule/excel-ex-007-scrape-extra-1.gif"
         ],
         "resultImages": [
-          "data/assets/excel/avance-08-nommer-une-cellule/excel-ex-007-image-enonce.gif"
+          "data/assets/excel/avance-08-nommer-une-cellule/excel-ex-007-image-resultat.png"
         ]
       },
       "section": "avance",
@@ -11003,7 +11003,7 @@
         "Prix : en C4, tapez =RECHERCHEV(A4;article;3;FAUX) et recopiez jusqu'en C7. Si vous ne connaissez pas encore RECHERCHEV, recopiez les prix du tableau I4:K7 à la main.",
         "Total : en E4, tapez =prix*quantité. Excel 365 remplit E4:E7 d'un coup ; avec une version plus ancienne, recopiez la formule jusqu'en E7.",
         "Total avec transport : en F4, tapez =E4*(1+transport) et recopiez jusqu'en F7.",
-        "Sommes : en D8, tapez =SOMME(quantité), et en E8, =SOMME(E4:E7).",
+        "Sommes et format : en D8, tapez =SOMME(quantité), et en E8, =SOMME(E4:E7). Mettez ensuite C4:C7 et E4:F8 au format « Monétaire » (« Accueil » > « Nombre »).",
         "Vérification : cliquez sur E4 : la barre de formule affiche =prix*quantité. Comparez avec le résultat attendu."
       ],
       "criteria": [
