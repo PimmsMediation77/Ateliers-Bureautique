@@ -7825,12 +7825,30 @@
       "workFileUrl": "data/assets/word/avance-24-publipostage/word-ex-007.docx",
       "imageEnonce": null,
       "imageResultat": null,
-      "description": "Adaptez la civilité au destinataire avec « Si… Alors… Sinon » et filtrez les destinataires d'un publipostage.",
-      "consignes": [],
+      "description": "But : l'entreprise PIERRARD de Valenciennes envoie ses vœux par courrier à ses clients (5 pour l'exercice). Vous créerez la liste des clients dans Word, adapterez la formule d'appel à chaque client avec une règle « Si… Alors… Sinon », puis n'enverrez la lettre qu'aux clientes grâce à un filtre.",
+      "consignes": [
+        "Fichier de travail : téléchargez la lettre et ouvrez-la dans Word. Les textes entre < > sont à remplacer par des champs.",
+        "Type de document : « Publipostage » > « Démarrer la fusion et le publipostage » > « Lettres ».",
+        "Liste des clients : « Sélection des destinataires » > « Entrer une nouvelle liste ». Remplissez Titre, Prénom, Nom, Adresse 1, Ville et Code postal pour chaque client (« Nouvelle entrée » entre deux clients) :\nMadame · Claire · MARTIN · 12 rue de Paris · Valenciennes · 59300\nMonsieur · Paul · DUBOIS · 5 avenue Foch · Anzin · 59410\nMadame · Sophie · LEROY · 8 place d'Armes · Valenciennes · 59300\nMonsieur · Karim · BENALI · 21 rue Jean Jaurès · Saultain · 59990\nMadame · Julie · PETIT · 3 rue des Lilas · Saint-Saulve · 59880\n« OK », puis enregistrez la liste sous le nom Clients PIERRARD.",
+        "Destinataire : sélectionnez <Destinataire>, puis « Bloc d'adresse » > « OK ».",
+        "Date : sélectionnez <date du jour>, puis « Insertion » > « Date et heure ». Choisissez le format en toutes lettres (ex. : 5 janvier 2027), cochez « Mettre à jour automatiquement », puis « OK ».",
+        "Civilité : sélectionnez <Titre de civilité> sans la virgule, puis « Publipostage » > « Règles » > « Si… Alors… Sinon ». Nom du champ : Titre ; Comparaison : Égal à ; Comparer à : Madame. Insérer ce texte : Madame, chère cliente ; Sinon : Monsieur, cher client. « OK ».",
+        "Aperçu : « Aperçu des résultats », puis parcourez les 5 lettres avec les flèches : Claire MARTIN lit « Madame, chère cliente, », Paul DUBOIS « Monsieur, cher client, ».",
+        "Envoi à tous : « Terminer et fusionner » > « Modifier des documents individuels » > « Tous » > « OK ». Enregistrez les 5 lettres obtenues sous Voeux tous clients, puis fermez ce document.",
+        "Clientes seulement : dans la lettre, « Modifier la liste de destinataires » > « Filtrer ». Champ : Titre ; Comparaison : Égal à ; Comparer à : Madame ; « OK » deux fois. Seules les 3 clientes restent dans la liste.",
+        "Envoi filtré : « Terminer et fusionner » > « Modifier des documents individuels » > « Tous » > « OK ». Enregistrez les 3 lettres obtenues sous Voeux clientes."
+      ],
       "instructions": [
-        "Envoyez la lettre à tous les clients.",
-        "À l'aide du mot clé Si…Alors…Sinon, remplacez le titre de civilité par Madame, chère cliente ou Monsieur, cher client.",
-        "À l'aide d'une requête, n'envoyez les vœux qu'aux femmes."
+        "Fichier de travail : téléchargez la lettre et ouvrez-la dans Word. Les textes entre < > sont à remplacer par des champs.",
+        "Type de document : « Publipostage » > « Démarrer la fusion et le publipostage » > « Lettres ».",
+        "Liste des clients : « Sélection des destinataires » > « Entrer une nouvelle liste ». Remplissez Titre, Prénom, Nom, Adresse 1, Ville et Code postal pour chaque client (« Nouvelle entrée » entre deux clients) :\nMadame · Claire · MARTIN · 12 rue de Paris · Valenciennes · 59300\nMonsieur · Paul · DUBOIS · 5 avenue Foch · Anzin · 59410\nMadame · Sophie · LEROY · 8 place d'Armes · Valenciennes · 59300\nMonsieur · Karim · BENALI · 21 rue Jean Jaurès · Saultain · 59990\nMadame · Julie · PETIT · 3 rue des Lilas · Saint-Saulve · 59880\n« OK », puis enregistrez la liste sous le nom Clients PIERRARD.",
+        "Destinataire : sélectionnez <Destinataire>, puis « Bloc d'adresse » > « OK ».",
+        "Date : sélectionnez <date du jour>, puis « Insertion » > « Date et heure ». Choisissez le format en toutes lettres (ex. : 5 janvier 2027), cochez « Mettre à jour automatiquement », puis « OK ».",
+        "Civilité : sélectionnez <Titre de civilité> sans la virgule, puis « Publipostage » > « Règles » > « Si… Alors… Sinon ». Nom du champ : Titre ; Comparaison : Égal à ; Comparer à : Madame. Insérer ce texte : Madame, chère cliente ; Sinon : Monsieur, cher client. « OK ».",
+        "Aperçu : « Aperçu des résultats », puis parcourez les 5 lettres avec les flèches : Claire MARTIN lit « Madame, chère cliente, », Paul DUBOIS « Monsieur, cher client, ».",
+        "Envoi à tous : « Terminer et fusionner » > « Modifier des documents individuels » > « Tous » > « OK ». Enregistrez les 5 lettres obtenues sous Voeux tous clients, puis fermez ce document.",
+        "Clientes seulement : dans la lettre, « Modifier la liste de destinataires » > « Filtrer ». Champ : Titre ; Comparaison : Égal à ; Comparer à : Madame ; « OK » deux fois. Seules les 3 clientes restent dans la liste.",
+        "Envoi filtré : « Terminer et fusionner » > « Modifier des documents individuels » > « Tous » > « OK ». Enregistrez les 3 lettres obtenues sous Voeux clientes."
       ],
       "scrape": {
         "ok": true,
@@ -7842,7 +7860,12 @@
         "resultImages": []
       },
       "preamble": "",
-      "criteria": [],
+      "criteria": [
+        "Créer une liste de destinataires dans Word",
+        "Insérer un bloc d'adresse",
+        "Adapter un texte avec la règle Si… Alors… Sinon",
+        "Filtrer les destinataires d'un publipostage"
+      ],
       "originalConsignes": [],
       "originalInstructions": [
         "Envoyez la lettre à tous les clients.",
