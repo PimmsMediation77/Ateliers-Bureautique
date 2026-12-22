@@ -14969,8 +14969,7 @@
         "Saisie du tableau : reproduisez l'annexe 1 : titre « Comparatif fournisseur », objet, date, cellule « Négociation » (1 ou 2), les trois produits avec leur quantité et les prix unitaires de base des trois fournisseurs.",
         "Table des remises : saisissez à côté ou sous le tableau la table des taux de remise de l'annexe 2 (négociation 1 et négociation 2 pour chaque fournisseur).",
         "Taux de remise : en ligne 8, faites afficher le taux de chaque fournisseur selon le numéro de négociation, par exemple =SI($C$4=1;taux négociation 1;taux négociation 2) avec des références à la table.",
-        "Total par produit : calculez quantité × prix unitaire pour chaque fournisseur, par exemple =$B9*C9, puis recopiez la formule.",
-        "Totaux HT : calculez le « Total HT avant remise » avec SOMME, puis le « Total HT après remise » = total avant remise × (1 – taux de remise).",
+        "Totaux : calculez le total de chaque produit = quantité × prix unitaire, par exemple =$B9*C9, puis recopiez la formule. Calculez ensuite le « Total HT avant remise » avec SOMME, et le « Total HT après remise » = total avant remise × (1 – taux de remise).",
         "Fournisseur retenu : dans la ligne « Fournisseur local », affichez le nom du fournisseur dont le total après remise est le plus faible, par exemple =SI(F13=MIN($F$13:$H$13);F$7;\"\").",
         "Mise en forme : présentez le tableau comme l'annexe 1, avec ombrage et gras sur les cellules calculées ; mise en page sur une page, en paysage, centrée horizontalement, sans les en-têtes de lignes et de colonnes.",
         "Pied de page : renommez la feuille CHOIX_FOURNISSEUR et ajoutez un pied de page avec, à gauche, le nom de la feuille, au centre votre numéro de candidat et, à droite, « Édité le » et la date.",
@@ -15012,15 +15011,19 @@
         "Saisie du tableau : reproduisez l'annexe 1 : titre « Comparatif fournisseur », objet, date, cellule « Négociation » (1 ou 2), les trois produits avec leur quantité et les prix unitaires de base des trois fournisseurs.",
         "Table des remises : saisissez à côté ou sous le tableau la table des taux de remise de l'annexe 2 (négociation 1 et négociation 2 pour chaque fournisseur).",
         "Taux de remise : en ligne 8, faites afficher le taux de chaque fournisseur selon le numéro de négociation, par exemple =SI($C$4=1;taux négociation 1;taux négociation 2) avec des références à la table.",
-        "Total par produit : calculez quantité × prix unitaire pour chaque fournisseur, par exemple =$B9*C9, puis recopiez la formule.",
-        "Totaux HT : calculez le « Total HT avant remise » avec SOMME, puis le « Total HT après remise » = total avant remise × (1 – taux de remise).",
+        "Totaux : calculez le total de chaque produit = quantité × prix unitaire, par exemple =$B9*C9, puis recopiez la formule. Calculez ensuite le « Total HT avant remise » avec SOMME, et le « Total HT après remise » = total avant remise × (1 – taux de remise).",
         "Fournisseur retenu : dans la ligne « Fournisseur local », affichez le nom du fournisseur dont le total après remise est le plus faible, par exemple =SI(F13=MIN($F$13:$H$13);F$7;\"\").",
         "Mise en forme : présentez le tableau comme l'annexe 1, avec ombrage et gras sur les cellules calculées ; mise en page sur une page, en paysage, centrée horizontalement, sans les en-têtes de lignes et de colonnes.",
         "Pied de page : renommez la feuille CHOIX_FOURNISSEUR et ajoutez un pied de page avec, à gauche, le nom de la feuille, au centre votre numéro de candidat et, à droite, « Édité le » et la date.",
         "Deux éditions : imprimez le tableau avec la négociation 1, puis changez la cellule « Négociation » en 2 et imprimez de nouveau.",
         "Formules : affichez les formules (Ctrl + \") et imprimez-les avec les en-têtes de lignes et de colonnes, en police de taille 10 minimum."
       ],
-      "criteria": [],
+      "criteria": [
+        "Choisir une valeur selon une condition avec SI.",
+        "Utiliser des références absolues et mixtes pour recopier une formule.",
+        "Repérer automatiquement le minimum d'une série avec SI et MIN.",
+        "Préparer l'impression d'un tableau et de ses formules (mise en page, pied de page)."
+      ],
       "originalConsignes": [
         "L'entreprise « LES GENS DANS L'ENVELOPPE » vous demande de comparer trois fournisseurs de boîtes d'archivage en vue de choisir la meilleure offre.",
         "Deux négociations sont en cours avec des remises différentes :.",
