@@ -277,8 +277,7 @@
       "preamble": "Aucun fichier à télécharger : partez d'une présentation vierge. PowerPoint ouvre une petite feuille Excel pour les valeurs du graphique : il suffit de taper du texte et des nombres dans les cases, sans aucune formule. Le logo visible sur le résultat attendu n'est pas à reproduire.",
       "instructions": [
         "Nouvelle présentation : ouvrez PowerPoint et créez une présentation vierge.",
-        "Zones de texte existantes : gardez la zone du titre et supprimez celle du sous-titre, s'il y en a une. Pour cela, placez la souris sur le bord de la zone (le pointeur devient une flèche à quatre pointes), cliquez, puis appuyez sur la touche « Suppr » du clavier (ou clic droit > « Couper »).",
-        "Disposition : « Accueil » > « Disposition » > « Titre seul ».",
+        "Zones de texte existantes : « Accueil » > « Disposition » > « Titre seul » : seule la zone du titre reste. S'il en reste une autre, placez la souris sur son bord (le pointeur devient une flèche à quatre pointes), cliquez, puis appuyez sur la touche « Suppr » du clavier (ou clic droit > « Couper »).",
         "Titre : saisissez « Quels types de déchets sont collectés ? » et mettez-le en gras.",
         "Graphique : « Insertion » > « Graphique » > « Secteurs », puis « OK ». Un graphique d'exemple apparaît, avec une petite feuille Excel au-dessus.",
         "Données : dans la petite feuille, remplacez les exemples. Tapez les noms dans la colonne A et les nombres dans la colonne B, à partir de la ligne 2 :\nPapier carton → 26\nDéchets verts → 11\nTextile → 24\nPlastique → 18\nDéchets ménagers → 16\nDéchets toxiques → 5",
@@ -307,8 +306,7 @@
       "moduleSlug": "diaporamas",
       "consignes": [
         "Nouvelle présentation : ouvrez PowerPoint et créez une présentation vierge.",
-        "Zones de texte existantes : gardez la zone du titre et supprimez celle du sous-titre, s'il y en a une. Pour cela, placez la souris sur le bord de la zone (le pointeur devient une flèche à quatre pointes), cliquez, puis appuyez sur la touche « Suppr » du clavier (ou clic droit > « Couper »).",
-        "Disposition : « Accueil » > « Disposition » > « Titre seul ».",
+        "Zones de texte existantes : « Accueil » > « Disposition » > « Titre seul » : seule la zone du titre reste. S'il en reste une autre, placez la souris sur son bord (le pointeur devient une flèche à quatre pointes), cliquez, puis appuyez sur la touche « Suppr » du clavier (ou clic droit > « Couper »).",
         "Titre : saisissez « Quels types de déchets sont collectés ? » et mettez-le en gras.",
         "Graphique : « Insertion » > « Graphique » > « Secteurs », puis « OK ». Un graphique d'exemple apparaît, avec une petite feuille Excel au-dessus.",
         "Données : dans la petite feuille, remplacez les exemples. Tapez les noms dans la colonne A et les nombres dans la colonne B, à partir de la ligne 2 :\nPapier carton → 26\nDéchets verts → 11\nTextile → 24\nPlastique → 18\nDéchets ménagers → 16\nDéchets toxiques → 5",
@@ -318,7 +316,10 @@
         "Légende : bouton « + » > flèche à droite de « Légende » > « Droite ». Cliquez sur la légende, puis « Format » > « Contour de forme » > noir.",
         "Enregistrement : comparez votre diapositive au résultat attendu, puis enregistrez."
       ],
-      "criteria": [],
+      "criteria": [
+        "Insérer un graphique en secteurs et saisir ses données.",
+        "Afficher les pourcentages et placer la légende."
+      ],
       "originalConsignes": [
         "Diapositive 4 : si vous avez quelques notions Excel, vous pouvez réaliser ce graphique simple, sinon on passe."
       ],
