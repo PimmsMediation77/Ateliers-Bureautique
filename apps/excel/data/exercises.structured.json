@@ -6284,16 +6284,13 @@
       "imageResultat": "data/assets/excel/bases-12-graphiques/excel-ex-006-image-resultat.jpg",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
-      "description": "Graphique Excel",
+      "description": "À partir du tableau, réalisez deux graphiques : la production par atelier et son évolution sur le semestre.",
       "preamble": "",
       "instructions": [
-        "Le tableau : le fichier contient la production des 3 ateliers, de janvier à juin.",
-        "Données du 1er graphique : sélectionnez A1:D4 (les ateliers, de janvier à mars).",
-        "Histogramme 3D : « Insertion » > « Insérer un graphique de colonne ou de barre » > « Histogramme groupé 3D ». Si la légende affiche les ateliers, cliquez sur « Création de graphique » > « Intervertir les lignes/colonnes ».",
-        "Titre et valeurs : cliquez sur le titre et saisissez Production par atelier. Puis « Création de graphique » > « Ajouter un élément de graphique » > « Étiquettes de données » > « Afficher ».",
-        "Données du 2e graphique : cliquez en dehors du graphique, puis sélectionnez A1:G4.",
-        "Courbes : « Insertion » > « Insérer un graphique en courbes ou en aires » > « Courbes avec marqueurs ». Chaque atelier a sa courbe, de janvier à juin.",
-        "Titre et légende : saisissez le titre Évolution de la production pour le semestre 1. Puis « Ajouter un élément de graphique » > « Légende » > « Haut »."
+        "Objectif : à partir du tableau, réalisez les deux graphiques du résultat attendu.",
+        "Graphique 1, production par atelier : sélectionnez A1:D4 (janvier à mars), puis « Insertion » > « Histogramme groupé 3D ». Titre : Production par atelier, avec les valeurs affichées sur les barres.",
+        "Graphique 2, évolution du semestre : sélectionnez A1:G4, puis « Insertion » > « Courbes avec marqueurs ». Titre : Évolution de la production pour le semestre 1.",
+        "Astuce : si la légende ne correspond pas au modèle, « Création de graphique » > « Intervertir les lignes/colonnes »."
       ],
       "levelLabel": "🟢 Débutant ⭐",
       "scrape": {
@@ -6313,13 +6310,10 @@
       "section": "bases",
       "moduleSlug": "graphiques",
       "consignes": [
-        "Le tableau : le fichier contient la production des 3 ateliers, de janvier à juin.",
-        "Données du 1er graphique : sélectionnez A1:D4 (les ateliers, de janvier à mars).",
-        "Histogramme 3D : « Insertion » > « Insérer un graphique de colonne ou de barre » > « Histogramme groupé 3D ». Si la légende affiche les ateliers, cliquez sur « Création de graphique » > « Intervertir les lignes/colonnes ».",
-        "Titre et valeurs : cliquez sur le titre et saisissez Production par atelier. Puis « Création de graphique » > « Ajouter un élément de graphique » > « Étiquettes de données » > « Afficher ».",
-        "Données du 2e graphique : cliquez en dehors du graphique, puis sélectionnez A1:G4.",
-        "Courbes : « Insertion » > « Insérer un graphique en courbes ou en aires » > « Courbes avec marqueurs ». Chaque atelier a sa courbe, de janvier à juin.",
-        "Titre et légende : saisissez le titre Évolution de la production pour le semestre 1. Puis « Ajouter un élément de graphique » > « Légende » > « Haut »."
+        "Objectif : à partir du tableau, réalisez les deux graphiques du résultat attendu.",
+        "Graphique 1, production par atelier : sélectionnez A1:D4 (janvier à mars), puis « Insertion » > « Histogramme groupé 3D ». Titre : Production par atelier, avec les valeurs affichées sur les barres.",
+        "Graphique 2, évolution du semestre : sélectionnez A1:G4, puis « Insertion » > « Courbes avec marqueurs ». Titre : Évolution de la production pour le semestre 1.",
+        "Astuce : si la légende ne correspond pas au modèle, « Création de graphique » > « Intervertir les lignes/colonnes »."
       ],
       "criteria": [
         "Créer un histogramme et une courbe à partir d'un tableau.",
