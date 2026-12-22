@@ -6652,7 +6652,7 @@
       "downloadUrl": null,
       "downloadLabel": "",
       "imageEnonce": null,
-      "imageResultat": "data/assets/excel/bases-13-impression/excel-ex-002-image-resultat.jpg",
+      "imageResultat": "data/assets/excel/bases-13-impression/excel-ex-002-image-resultat-pages.png",
       "imageEnonceCaption": "",
       "imageResultatCaption": "",
       "description": "Définissez une zone d'impression pour imprimer deux semaines en une fois.",
@@ -6671,7 +6671,7 @@
         "extraImages": [],
         "enonceImages": [],
         "resultImages": [
-          "data/assets/excel/bases-13-impression/excel-ex-002-image-resultat.jpg"
+          "data/assets/excel/bases-13-impression/excel-ex-002-image-resultat-pages.png"
         ]
       },
       "section": "bases",
