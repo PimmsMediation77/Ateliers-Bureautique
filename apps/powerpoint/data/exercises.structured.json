@@ -638,8 +638,7 @@
         "Fichiers de travail : téléchargez le fichier PowerPoint et le ZIP des médias. Clic droit sur le ZIP > « Extraire tout » : vous obtenez le dossier « medias ». Ouvrez le fichier PowerPoint.",
         "Diapositive 2 : cliquez sur le premier paragraphe à flèche rouge (« La modernisation… »), puis « Animations » > « Ajouter une animation » et choisissez un effet d'ouverture, par exemple « Balayer ». Faites de même pour les deux paragraphes suivants. Chacun apparaît au clic.",
         "Diapositive 3, icônes : « Insertion » > « Images » > « Cet appareil ». Insérez les quatre images « page3-icone ». Réduisez le zoom en bas à droite de l'écran (environ 50 %), puis placez les icônes dans la zone grise, à gauche de la diapositive.",
-        "Diapositive 3, trajectoires : cliquez sur l'icône « creation », puis « Animations » > « Ajouter une animation » > « Trajectoires » > « Lignes ». Faites glisser le point rouge (l'arrivée) sur la ligne grise, sous le titre « Création / Développement ». Recommencez avec « innovation », « attractivite » et « emploi », chacune sous son titre.",
-        "Diapositive 3, décalage : « Animations » > « Volet Animation ». Sélectionnez la 2e, la 3e et la 4e animation avec Ctrl+clic, puis réglez « Démarrer » sur « Après la précédente » : les icônes arrivent l'une après l'autre.",
+        "Diapositive 3, trajectoires : cliquez sur l'icône « creation », puis « Animations » > « Ajouter une animation » > « Trajectoires » > « Lignes ». Faites glisser le point rouge (l'arrivée) sur la ligne grise, sous le titre « Création / Développement ». Recommencez avec « innovation », « attractivite » et « emploi », chacune sous son titre. Puis « Animations » > « Volet Animation » : sélectionnez la 2e, la 3e et la 4e animation avec Ctrl+clic et réglez « Démarrer » sur « Après la précédente ».",
         "Diapositive 4, roue crantée : insérez les quatre images « page-4-5-roue » et assemblez-les au centre.\nroue3 (bleu) → en haut à gauche\nroue1 (orange) → en haut à droite\nroue4 (rouge) → en bas à gauche\nroue2 (vert) → en bas à droite",
         "Grouper la roue : sélectionnez les quatre morceaux avec Ctrl+clic, puis clic droit > « Grouper » > « Grouper ». Réduisez la roue en tirant sur un coin. Les petits dessins blancs du résultat attendu sont facultatifs.",
         "Diapositive 4, animations : ajoutez un effet d'ouverture à chacun des quatre blocs de texte. Dans le volet Animation, réglez « Démarrer » sur « Après la précédente » pour les quatre.",
@@ -689,8 +688,7 @@
         "Fichiers de travail : téléchargez le fichier PowerPoint et le ZIP des médias. Clic droit sur le ZIP > « Extraire tout » : vous obtenez le dossier « medias ». Ouvrez le fichier PowerPoint.",
         "Diapositive 2 : cliquez sur le premier paragraphe à flèche rouge (« La modernisation… »), puis « Animations » > « Ajouter une animation » et choisissez un effet d'ouverture, par exemple « Balayer ». Faites de même pour les deux paragraphes suivants. Chacun apparaît au clic.",
         "Diapositive 3, icônes : « Insertion » > « Images » > « Cet appareil ». Insérez les quatre images « page3-icone ». Réduisez le zoom en bas à droite de l'écran (environ 50 %), puis placez les icônes dans la zone grise, à gauche de la diapositive.",
-        "Diapositive 3, trajectoires : cliquez sur l'icône « creation », puis « Animations » > « Ajouter une animation » > « Trajectoires » > « Lignes ». Faites glisser le point rouge (l'arrivée) sur la ligne grise, sous le titre « Création / Développement ». Recommencez avec « innovation », « attractivite » et « emploi », chacune sous son titre.",
-        "Diapositive 3, décalage : « Animations » > « Volet Animation ». Sélectionnez la 2e, la 3e et la 4e animation avec Ctrl+clic, puis réglez « Démarrer » sur « Après la précédente » : les icônes arrivent l'une après l'autre.",
+        "Diapositive 3, trajectoires : cliquez sur l'icône « creation », puis « Animations » > « Ajouter une animation » > « Trajectoires » > « Lignes ». Faites glisser le point rouge (l'arrivée) sur la ligne grise, sous le titre « Création / Développement ». Recommencez avec « innovation », « attractivite » et « emploi », chacune sous son titre. Puis « Animations » > « Volet Animation » : sélectionnez la 2e, la 3e et la 4e animation avec Ctrl+clic et réglez « Démarrer » sur « Après la précédente ».",
         "Diapositive 4, roue crantée : insérez les quatre images « page-4-5-roue » et assemblez-les au centre.\nroue3 (bleu) → en haut à gauche\nroue1 (orange) → en haut à droite\nroue4 (rouge) → en bas à gauche\nroue2 (vert) → en bas à droite",
         "Grouper la roue : sélectionnez les quatre morceaux avec Ctrl+clic, puis clic droit > « Grouper » > « Grouper ». Réduisez la roue en tirant sur un coin. Les petits dessins blancs du résultat attendu sont facultatifs.",
         "Diapositive 4, animations : ajoutez un effet d'ouverture à chacun des quatre blocs de texte. Dans le volet Animation, réglez « Démarrer » sur « Après la précédente » pour les quatre.",
@@ -698,7 +696,12 @@
         "Diapositive 6 : cliquez dans la liste, puis « Accueil » > « Convertir en graphique SmartArt » > « Autres graphiques SmartArt » > « Relation ». Choisissez le modèle aux ovales emboîtés les uns dans les autres (« Venn empilé »), puis « OK ». Agrandissez le schéma, puis « Création SmartArt » > « Modifier les couleurs » pour choisir des tons rouges ou orange.",
         "Test : appuyez sur F5 et vérifiez l'ordre des animations. Comparez avec le résultat attendu, puis enregistrez."
       ],
-      "criteria": [],
+      "criteria": [
+        "Faire apparaître des paragraphes l'un après l'autre.",
+        "Animer des images avec des trajectoires et enchaîner les animations.",
+        "Assembler et grouper des images.",
+        "Convertir une liste en graphique SmartArt."
+      ],
       "originalConsignes": [
         "Le fichier PPTX reprend le texte brut dans des zones de texte simples.",
         "Le fichier ZIP reprend les médias à incorporer dans le diaporama.",
