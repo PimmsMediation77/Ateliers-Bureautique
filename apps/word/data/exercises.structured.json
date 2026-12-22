@@ -2724,19 +2724,54 @@
       "workFileUrl": null,
       "imageEnonce": "data/assets/word/bases-08-inserer-une-forme/word-ex-007-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-08-inserer-une-forme/word-ex-007-image-resultat.jpg",
-      "description": "Une série de Symboles (Caractères spéciaux) à insérer et à manipuler. Ils sont disponibles via la police Wingding et Webding.",
-      "consignes": [],
-      "instructions": [],
-      "imageEnonceCaption": "Menu insertion-->Symbole-->Autres symboles-->sélection de la police.",
+      "description": "Insérez des symboles des polices Wingdings et Webdings, puis changez leur taille et leur couleur pour reproduire le modèle.",
+      "consignes": [
+        "Nouveau document : ouvrez Word et créez un document vierge.",
+        "Fenêtre des symboles : « Insertion » > « Symbole » (tout à droite) > « Autres symboles ».",
+        "Wingdings : dans la liste « Police », choisissez « Wingdings ». Cliquez sur le visage triste, puis sur « Insérer ». Insérez de même la flèche coudée et le train dans son cadre.",
+        "Webdings : choisissez la police « Webdings », puis insérez le bus, la Terre, le casque audio et le téléphone portable.",
+        "Autres caractères : choisissez la police « (texte normal) ». En bas, dans « Code du caractère », tapez 21BA pour ↺, 2611 pour ☑ et 00C4 pour Ä, en cliquant sur « Insérer » après chacun. Fermez ensuite la fenêtre.",
+        "Taille : sélectionnez tous les symboles (« Ctrl + A »), puis « Accueil » > « Taille de police » : 28. Mettez le téléphone en taille 72.",
+        "Couleurs : sélectionnez le bus, puis « Accueil » > « Couleur de police » > rouge. Mettez de même la Terre en bleu et le casque en vert.",
+        "Disposition : placez les symboles comme sur le modèle, avec la touche « Tab » pour les décaler et « Entrée » pour passer à la ligne.",
+        "Vérification : comparez avec le résultat attendu, puis enregistrez le document."
+      ],
+      "instructions": [
+        "Nouveau document : ouvrez Word et créez un document vierge.",
+        "Fenêtre des symboles : « Insertion » > « Symbole » (tout à droite) > « Autres symboles ».",
+        "Wingdings : dans la liste « Police », choisissez « Wingdings ». Cliquez sur le visage triste, puis sur « Insérer ». Insérez de même la flèche coudée et le train dans son cadre.",
+        "Webdings : choisissez la police « Webdings », puis insérez le bus, la Terre, le casque audio et le téléphone portable.",
+        "Autres caractères : choisissez la police « (texte normal) ». En bas, dans « Code du caractère », tapez 21BA pour ↺, 2611 pour ☑ et 00C4 pour Ä, en cliquant sur « Insérer » après chacun. Fermez ensuite la fenêtre.",
+        "Taille : sélectionnez tous les symboles (« Ctrl + A »), puis « Accueil » > « Taille de police » : 28. Mettez le téléphone en taille 72.",
+        "Couleurs : sélectionnez le bus, puis « Accueil » > « Couleur de police » > rouge. Mettez de même la Terre en bleu et le casque en vert.",
+        "Disposition : placez les symboles comme sur le modèle, avec la touche « Tab » pour les décaler et « Entrée » pour passer à la ligne.",
+        "Vérification : comparez avec le résultat attendu, puis enregistrez le document."
+      ],
+      "imageEnonceCaption": "« Insertion » > « Symbole » > « Autres symboles », puis choix de la police.",
       "preamble": "",
-      "criteria": [],
+      "criteria": [
+        "Insérer un symbole depuis la fenêtre « Autres symboles ».",
+        "Changer la taille et la couleur d'un symbole comme celles d'un texte."
+      ],
       "originalConsignes": [],
       "originalInstructions": [
         "Une série de Symboles (Caractères spéciaux) à insérer et à manipuler. Ils sont disponibles via la police Wingding et Webding."
       ],
       "downloadUrl": null,
       "downloadLabel": "",
-      "scrape": {}
+      "scrape": {
+        "ok": true,
+        "url": "https://www.clic-formation.net/18-inserer-une-forme/exercice-7.html",
+        "prevUrl": null,
+        "nextUrl": null,
+        "extraImages": [],
+        "enonceImages": [
+          "data/assets/word/bases-08-inserer-une-forme/word-ex-007-image-enonce.jpg"
+        ],
+        "resultImages": [
+          "data/assets/word/bases-08-inserer-une-forme/word-ex-007-image-resultat.jpg"
+        ]
+      }
     },
     {
       "id": "ex-048",
