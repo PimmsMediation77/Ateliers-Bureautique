@@ -9418,17 +9418,24 @@
       "level": 3,
       "pageUrl": "https://www.clic-formation.net/mise-en-forme-conditionnelle/exercice-9.html",
       "workFileUrl": "data/assets/excel/avance-05-mise-en-forme-conditionnelle/excel-ex-009.xlsx",
-      "downloadUrl": "data/assets/excel/avance-05-mise-en-forme-conditionnelle/excel-ex-009-annexe-1.xlsx",
-      "downloadLabel": "Télécharger le 2e fichier",
-      "imageEnonce": null,
-      "imageResultat": null,
+      "downloadUrl": null,
+      "downloadLabel": "",
+      "imageEnonce": "data/assets/excel/avance-05-mise-en-forme-conditionnelle/excel-ex-009-scrape-resultat-1.webp",
+      "imageResultat": "data/assets/excel/avance-05-mise-en-forme-conditionnelle/excel-ex-009-scrape-resultat-2.webp",
       "imageEnonceCaption": null,
       "imageResultatCaption": null,
       "description": "Mise en forme conditionnelle",
       "preamble": "",
       "instructions": [
-        "Consignes :.",
-        "B7 : C15 Avec la mise en forme conditionnelle, faire sortir les valeurs hors fourchette en police blanche et fond de cellule rouge."
+        "Mesures de pH : sélectionnez la plage B7:B15.",
+        "Nouvelle règle : « Accueil » > « Mise en forme conditionnelle » > « Règles de mise en surbrillance des cellules » > « Autres règles ».",
+        "Hors fourchette : laissez « Valeur de la cellule », puis, dans la liste suivante, choisissez « non comprise entre ».",
+        "Bornes du pH : cliquez dans la 1re case, puis sur la cellule B3 (mini). Cliquez dans la 2e case, puis sur la cellule B4 (maxi).",
+        "Police blanche : cliquez sur « Format », onglet « Police », choisissez la couleur Blanc.",
+        "Fond rouge : onglet « Remplissage », choisissez la couleur Rouge, puis cliquez sur OK et encore sur OK. 4,3, 9,8 et 9,2 passent en rouge ; 4,8, égal au mini, reste normal.",
+        "Mesures de chlore : sélectionnez la plage C7:C15.",
+        "Bornes du chlore : refaites les étapes 2 à 6, en cliquant cette fois sur C3 (mini) puis sur C4 (maxi).",
+        "Vérifier le chlore : 3,0, 9,1, 7,9, 8,3 et 4,4 sont en rouge ; 7,4, égal au maxi, reste normal."
       ],
       "levelLabel": "🟠 Avancé ⭐⭐⭐",
       "scrape": {
@@ -9437,17 +9444,25 @@
         "prevUrl": null,
         "nextUrl": null,
         "extraImages": [],
-        "enonceImages": [],
+        "enonceImages": [
+          "data/assets/excel/avance-05-mise-en-forme-conditionnelle/excel-ex-009-scrape-resultat-1.webp"
+        ],
         "resultImages": [
-          "data/assets/excel/avance-05-mise-en-forme-conditionnelle/excel-ex-009-scrape-resultat-1.webp",
           "data/assets/excel/avance-05-mise-en-forme-conditionnelle/excel-ex-009-scrape-resultat-2.webp"
         ]
       },
       "section": "avance",
       "moduleSlug": "mise-en-forme-conditionnelle",
       "consignes": [
-        "Consignes :.",
-        "B7 : C15 Avec la mise en forme conditionnelle, faire sortir les valeurs hors fourchette en police blanche et fond de cellule rouge."
+        "Mesures de pH : sélectionnez la plage B7:B15.",
+        "Nouvelle règle : « Accueil » > « Mise en forme conditionnelle » > « Règles de mise en surbrillance des cellules » > « Autres règles ».",
+        "Hors fourchette : laissez « Valeur de la cellule », puis, dans la liste suivante, choisissez « non comprise entre ».",
+        "Bornes du pH : cliquez dans la 1re case, puis sur la cellule B3 (mini). Cliquez dans la 2e case, puis sur la cellule B4 (maxi).",
+        "Police blanche : cliquez sur « Format », onglet « Police », choisissez la couleur Blanc.",
+        "Fond rouge : onglet « Remplissage », choisissez la couleur Rouge, puis cliquez sur OK et encore sur OK. 4,3, 9,8 et 9,2 passent en rouge ; 4,8, égal au mini, reste normal.",
+        "Mesures de chlore : sélectionnez la plage C7:C15.",
+        "Bornes du chlore : refaites les étapes 2 à 6, en cliquant cette fois sur C3 (mini) puis sur C4 (maxi).",
+        "Vérifier le chlore : 3,0, 9,1, 7,9, 8,3 et 4,4 sont en rouge ; 7,4, égal au maxi, reste normal."
       ],
       "criteria": [],
       "originalConsignes": [
