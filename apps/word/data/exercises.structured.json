@@ -7710,16 +7710,31 @@
       "pageUrl": "https://www.clic-formation.net/24-publipostage/exercice-5.html",
       "level": 3,
       "levelLabel": "🟠 Avancé ⭐⭐⭐",
-      "workFileUrl": null,
+      "workFileUrl": "data/assets/word/avance-24-publipostage/word-ex-005.docx",
       "imageEnonce": "data/assets/word/avance-24-publipostage/word-ex-005-image-enonce.webp",
       "imageResultat": null,
-      "description": "Réalisez un publipostage avec champs conditionnels pour valider votre maîtrise.",
-      "consignes": [],
+      "description": "Réalisez un publipostage à partir d'un carnet d'adresses Excel, avec une formule d'appel qui s'adapte au client (« Cher client » ou « Chère cliente »).",
+      "consignes": [
+        "Fichiers : téléchargez la lettre et le carnet d'adresses Excel, enregistrez-les dans un même dossier, puis ouvrez la lettre dans Word. Les textes rouges indiquent ce qu'il faut insérer.",
+        "Destinataires : « Publipostage » > « Démarrer la fusion et le publipostage » > « Lettres ». Puis « Sélection des destinataires » > « Utiliser une liste existante », choisissez le carnet et la feuille « Feuil1$ », puis « OK ».",
+        "Adresse : effacez le premier texte rouge, puis « Insérer un champ de fusion » : TITRE, NOM, retour à la ligne, ADRESSE1, retour à la ligne, CP et VILLE (avec des espaces entre les champs).",
+        "Code client : après « Vos/réf : », effacez le texte rouge et insérez le champ CODECLI.",
+        "Formule d'appel : effacez le texte rouge du début, puis « Règles » > « Si… Alors… Sinon ». Champ TITRE, « Égal à », « Monsieur » ; texte « Cher client », sinon « Chère cliente ». Tapez ensuite une virgule.",
+        "Formule de politesse : dans la dernière phrase, remplacez le texte rouge par la même règle, pour obtenir « Nous vous prions d'agréer, Cher client, nos sentiments les plus dévoués. »",
+        "Couleur : sélectionnez tout (« Ctrl + A »), puis « Accueil » > « Couleur de police » > « Automatique » pour remettre le texte en noir.",
+        "Aperçu : « Aperçu des résultats », puis parcourez les lettres avec les flèches : Monsieur DUVAL reçoit « Cher client », Madame PEREZ « Chère cliente ».",
+        "Fusion : « Terminer et fusionner » > « Modifier des documents individuels » > « Tous » > « OK », puis enregistrez le document obtenu."
+      ],
       "instructions": [
-        "Ouvrez Word depuis le menu Démarrer ou la barre de recherche Windows : tapez \"Word\", cliquez sur l'application Microsoft Word, puis choisissez \"Document vierge\" pour commencer.",
-        "Créer un dossier sur votre bureau.",
-        "Glissez le carnet d'adresse.",
-        "Faites un copier-coller du texte dans Word et insérer le bloc adresse après une mise en forme sommaire."
+        "Fichiers : téléchargez la lettre et le carnet d'adresses Excel, enregistrez-les dans un même dossier, puis ouvrez la lettre dans Word. Les textes rouges indiquent ce qu'il faut insérer.",
+        "Destinataires : « Publipostage » > « Démarrer la fusion et le publipostage » > « Lettres ». Puis « Sélection des destinataires » > « Utiliser une liste existante », choisissez le carnet et la feuille « Feuil1$ », puis « OK ».",
+        "Adresse : effacez le premier texte rouge, puis « Insérer un champ de fusion » : TITRE, NOM, retour à la ligne, ADRESSE1, retour à la ligne, CP et VILLE (avec des espaces entre les champs).",
+        "Code client : après « Vos/réf : », effacez le texte rouge et insérez le champ CODECLI.",
+        "Formule d'appel : effacez le texte rouge du début, puis « Règles » > « Si… Alors… Sinon ». Champ TITRE, « Égal à », « Monsieur » ; texte « Cher client », sinon « Chère cliente ». Tapez ensuite une virgule.",
+        "Formule de politesse : dans la dernière phrase, remplacez le texte rouge par la même règle, pour obtenir « Nous vous prions d'agréer, Cher client, nos sentiments les plus dévoués. »",
+        "Couleur : sélectionnez tout (« Ctrl + A »), puis « Accueil » > « Couleur de police » > « Automatique » pour remettre le texte en noir.",
+        "Aperçu : « Aperçu des résultats », puis parcourez les lettres avec les flèches : Monsieur DUVAL reçoit « Cher client », Madame PEREZ « Chère cliente ».",
+        "Fusion : « Terminer et fusionner » > « Modifier des documents individuels » > « Tous » > « OK », puis enregistrez le document obtenu."
       ],
       "scrape": {
         "ok": true,
@@ -7733,13 +7748,19 @@
         ]
       },
       "preamble": "",
-      "criteria": [],
+      "criteria": [
+        "Associer une lettre à une liste de destinataires Excel.",
+        "Insérer des champs de fusion.",
+        "Utiliser la règle « Si… Alors… Sinon » pour adapter le texte au destinataire."
+      ],
       "originalConsignes": [],
       "originalInstructions": [
         "Créer un dossier sur votre bureau.",
         "Glissez le carnet d'adresse.",
         "Faites un copier-coller du texte dans Word et insérer le bloc adresse après une mise en forme sommaire."
-      ]
+      ],
+      "downloadUrl": "data/assets/word/avance-24-publipostage/word-ex-005-annexe-1.xlsx",
+      "downloadLabel": "Télécharger le carnet d'adresses"
     },
     {
       "id": "ex-148",
