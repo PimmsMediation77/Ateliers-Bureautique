@@ -11535,8 +11535,7 @@
         "Corrections : appliquez les corrections manuscrites, par exemple « Votre magasin Logique Bio fête ses 10 ans ! » et « chaque semaine ».",
         "Dates de l'offre : dégagez du texte et mettez en valeur, sur une seule ligne, « du 25 juin 2012 au 06 juillet 2012 inclus ».",
         "Conditions de remise : remplacez « Le tableau ci-dessous vous précise » par « Les conditions de cette remise sont les suivantes : » et insérez le texte (2) : de 1 à 50 € : 5 % ; de 50 à 100 € : 7 % ; plus de 100 € : 10 % (tabulations ou tableau).",
-        "Quinzaine : insérez « QUINZAINE ANNIVERSAIRE ! » à l'endroit qui vous semble le mieux adapté, bien mis en valeur.",
-        "Mises en valeur : mettez en valeur les informations soulignées (Logique Bio, Les jardins authentiques, panier de légumes biologiques frais d'une valeur de 20 €), en vert si vous utilisez la couleur.",
+        "Mises en valeur : insérez « QUINZAINE ANNIVERSAIRE ! » à l'endroit qui vous semble le mieux adapté, puis mettez en valeur cette mention et les informations soulignées (Logique Bio, Les jardins authentiques, panier de légumes biologiques frais d'une valeur de 20 €), en vert si vous utilisez la couleur.",
         "Fin du courrier : remplacez la phrase barrée par « veuillez remplir le questionnaire ci-joint », puis terminez par « À très bientôt ! » et la signature (Le Directeur, Claude Laverdure).",
         "Bulletin-réponse : présentez le bandeau « Abonnement pour un panier hebdomadaire de légumes biologiques », puis Mme/M., Nom et prénom sur une seule ligne, N°, Voie, Code postal, Ville, Tél.",
         "Choix de l'abonnement : ajoutez les cases à cocher, le tableau des 12 mois (J F M A M J J A S O N D) centré, et les jours de livraison (mardi, jeudi, samedi) avec leurs créneaux horaires alignés par tabulations.",
@@ -11548,8 +11547,7 @@
         "Corrections : appliquez les corrections manuscrites, par exemple « Votre magasin Logique Bio fête ses 10 ans ! » et « chaque semaine ».",
         "Dates de l'offre : dégagez du texte et mettez en valeur, sur une seule ligne, « du 25 juin 2012 au 06 juillet 2012 inclus ».",
         "Conditions de remise : remplacez « Le tableau ci-dessous vous précise » par « Les conditions de cette remise sont les suivantes : » et insérez le texte (2) : de 1 à 50 € : 5 % ; de 50 à 100 € : 7 % ; plus de 100 € : 10 % (tabulations ou tableau).",
-        "Quinzaine : insérez « QUINZAINE ANNIVERSAIRE ! » à l'endroit qui vous semble le mieux adapté, bien mis en valeur.",
-        "Mises en valeur : mettez en valeur les informations soulignées (Logique Bio, Les jardins authentiques, panier de légumes biologiques frais d'une valeur de 20 €), en vert si vous utilisez la couleur.",
+        "Mises en valeur : insérez « QUINZAINE ANNIVERSAIRE ! » à l'endroit qui vous semble le mieux adapté, puis mettez en valeur cette mention et les informations soulignées (Logique Bio, Les jardins authentiques, panier de légumes biologiques frais d'une valeur de 20 €), en vert si vous utilisez la couleur.",
         "Fin du courrier : remplacez la phrase barrée par « veuillez remplir le questionnaire ci-joint », puis terminez par « À très bientôt ! » et la signature (Le Directeur, Claude Laverdure).",
         "Bulletin-réponse : présentez le bandeau « Abonnement pour un panier hebdomadaire de légumes biologiques », puis Mme/M., Nom et prénom sur une seule ligne, N°, Voie, Code postal, Ville, Tél.",
         "Choix de l'abonnement : ajoutez les cases à cocher, le tableau des 12 mois (J F M A M J J A S O N D) centré, et les jours de livraison (mardi, jeudi, samedi) avec leurs créneaux horaires alignés par tabulations.",
@@ -11574,7 +11572,11 @@
         "extraImages": []
       },
       "preamble": "Le magasin de produits biologiques « Logique Bio » fête ses 10 ans ; le directeur organise une opération de promotion auprès de ses meilleurs clients. Chaque client titulaire de la carte de fidélité recevra un courrier annonçant les remises offertes et un nouveau service : un abonnement à un panier de légumes frais chaque semaine. À partir des annexes 1 et 2, vous réalisez le courrier et le bulletin-réponse (format A4 chacun) ; si vous utilisez la couleur, la charte graphique de Logique Bio impose le vert. Sujet d'examen ASCA prévu pour 1 heure : le sujet PDF complet (situation, travail à faire et annexes) est à télécharger.",
-      "criteria": [],
+      "criteria": [
+        "Mettre en page un courrier promotionnel et un bulletin-réponse sur une page A4 chacun.",
+        "Aligner des informations avec des tabulations ou un tableau.",
+        "Appliquer les corrections d’un brouillon et respecter une charte graphique."
+      ],
       "originalConsignes": [
         "Vous pouvez télécharger au format PDF, l'original du sujet ASCA pour l'imprimer. L'exercice est à faire en 1 heure. Condition complète ici.",
         "Expose de la Situation.",
