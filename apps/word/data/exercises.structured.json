@@ -1138,7 +1138,7 @@
       "level": 1,
       "levelLabel": "🟢 Débutant ⭐",
       "workFileUrl": "data/assets/word/bases-03-saisir-du-texte/word-ex-010.docx",
-      "imageEnonce": "data/assets/word/bases-03-saisir-du-texte/word-ex-010-image-enonce.webp",
+      "imageEnonce": "data/assets/word/bases-03-saisir-du-texte/word-ex-010-image-enonce-texte.png",
       "imageResultat": "data/assets/word/bases-03-saisir-du-texte/word-ex-010-image-resultat.jpg",
       "description": "Mettez en forme un titre, puis appliquez la même mise en forme aux autres titres avec le pinceau de reproduction.",
       "consignes": [],
@@ -1153,7 +1153,7 @@
         "nextUrl": null,
         "extraImages": [],
         "enonceImages": [
-          "data/assets/word/bases-03-saisir-du-texte/word-ex-010-scrape-enonce-1.webp"
+          "data/assets/word/bases-03-saisir-du-texte/word-ex-010-image-enonce-texte.png"
         ],
         "resultImages": [
           "data/assets/word/bases-03-saisir-du-texte/word-ex-010-image-resultat.jpg"
