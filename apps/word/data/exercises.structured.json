@@ -6923,29 +6923,29 @@
       "imageEnonce": "data/assets/word/avance-22-modeles/word-ex-003-image-enonce.jpg",
       "imageResultat": "data/assets/word/avance-22-modeles/word-ex-003-image-enonce.jpg",
       "description": "Créez puis enregistrez un modèle Word personnalisé pour un courrier d'assurance.",
-      "consignes": [],
+      "consignes": [
+        "Nouveau document : ouvrez Word et créez un document vierge.",
+        "Texte du courrier : sélectionnez le texte ci-dessous, « Ctrl + C », puis cliquez dans Word et « Ctrl + V ».\n[Nom et Prénom]\n[Ville, le JJ/MM/AAAA]\n[Adresse]\n[Code Postal Ville]\n[Téléphone]\n[Nom de l'assureur]\n[Adresse de l'assureur]\n[Code Postal Ville]\nObjet : résiliation de la police d'assurance automobile n° [XXX-XXX]\nLettre recommandée avec accusé de réception\nMadame, Monsieur,\nJe vous informe de ma volonté de résilier à compter du [JJ/MM/AAAA] le contrat d'assurance auto n° [XXX-XXX] en application des dispositions de l'article L113-15-1 du Code des Assurances (ou « Loi Châtel »), et suite :\n[une seule mention à choisir ci-dessous]\n- à l'absence d'information relative à la date limite d'exercice du droit à résiliation du contrat sur l'avis d'échéance que vous m'avez adressé.\n- à l'envoi de mon avis d'échéance moins de 15 jours avant l'expiration du délai de résiliation de mon contrat (cachet de la poste faisant foi).\n- à l'absence d'envoi obligatoire de mon avis d'échéance.\nJe vous demande de bien vouloir me restituer les sommes versées par avance.\nJe vous prie d'agréer, Madame, Monsieur, l'expression de mes sentiments les meilleurs.\n[Prénom Nom]\n[Signature]",
+        "Alignement à droite : sélectionnez « [Ville, le JJ/MM/AAAA] », puis, en maintenant « Ctrl », les trois lignes de l'assureur, et cliquez sur « Accueil » > « Aligner à droite ».",
+        "Espacement : ajoutez des lignes vides (« Entrée ») entre les blocs, comme sur le modèle : avant l'assureur, avant l'objet, avant « Madame, Monsieur, » et entre les paragraphes.",
+        "Gras : mettez en gras « [Nom et Prénom] », « [Ville, le JJ/MM/AAAA] », « [Nom de l'assureur] » et « Objet : » (« Accueil » > « Gras »).",
+        "Italique : mettez en italique « Lettre recommandée avec accusé de réception », « Prénom Nom » et « Signature » (« Accueil » > « Italique »).",
+        "Modèle Word : « Fichier » > « Enregistrer sous » > « Parcourir ». Dans la liste « Type », choisissez « Modèle Word (*.dotx) » : Word ouvre le dossier « Modèles Office personnalisés ».",
+        "Dossier assurance : cliquez sur « Nouveau dossier », nommez-le « assurance », puis double-cliquez dessus pour l'ouvrir.",
+        "Enregistrer : nommez le fichier « Résiliation assurance auto », cliquez sur « Enregistrer », puis fermez le document.",
+        "Vérification : « Fichier » > « Nouveau » > « Personnel » > dossier « assurance » > « Résiliation assurance auto » : Word ouvre un nouveau document prêt à compléter."
+      ],
       "instructions": [
-        "Ouvrez Word depuis le menu Démarrer ou la barre de recherche Windows : tapez \"Word\", cliquez sur l'application Microsoft Word, puis choisissez \"Document vierge\" pour commencer.",
-        "[Nom et Prénom].",
-        "[Ville, le JJ/MM/AAAA].",
-        "[Adresse].",
-        "[Code Postal Ville].",
-        "[Téléphone].",
-        "[Nom de l’assureur].",
-        "[Adresse de l’assureur].",
-        "[Code Postal Ville].",
-        "Objet : résiliation de la police d’assurance automobile n° [XXX-XXX].",
-        "Lettre recommandée avec accusé de réception.",
-        "Madame, Monsieur,",
-        "Je vous informe de ma volonté de résilier à compter du [JJ/MM/AAAA] le contrat d’assurance auto n°[XXX-XXX] en application des dispositions de l’article L113-15-1 du Code des Assurances (ou « Loi Châtel »), et suite :",
-        "[une seule mention à choisir ci-dessous]",
-        "à l’absence d’information relative à la date limite d’exercice du droit à résiliation du contrat sur l’avis d’échéance que vous m’avez adressé.",
-        "à l’envoi de mon avis d’échéance moins de 15 jours avant l’expiration du délai de résiliation de mon contrat (cachet de la poste faisant foi).",
-        "à l’absence d’envoi obligatoire de mon avis d’échéance.",
-        "Je vous demande de bien vouloir me restituer les sommes versées par avance.",
-        "Je vous prie d’agréer, Madame, Monsieur, l’expression de mes sentiments les meilleurs.",
-        "[Prénom Nom].",
-        "[Signature]."
+        "Nouveau document : ouvrez Word et créez un document vierge.",
+        "Texte du courrier : sélectionnez le texte ci-dessous, « Ctrl + C », puis cliquez dans Word et « Ctrl + V ».\n[Nom et Prénom]\n[Ville, le JJ/MM/AAAA]\n[Adresse]\n[Code Postal Ville]\n[Téléphone]\n[Nom de l'assureur]\n[Adresse de l'assureur]\n[Code Postal Ville]\nObjet : résiliation de la police d'assurance automobile n° [XXX-XXX]\nLettre recommandée avec accusé de réception\nMadame, Monsieur,\nJe vous informe de ma volonté de résilier à compter du [JJ/MM/AAAA] le contrat d'assurance auto n° [XXX-XXX] en application des dispositions de l'article L113-15-1 du Code des Assurances (ou « Loi Châtel »), et suite :\n[une seule mention à choisir ci-dessous]\n- à l'absence d'information relative à la date limite d'exercice du droit à résiliation du contrat sur l'avis d'échéance que vous m'avez adressé.\n- à l'envoi de mon avis d'échéance moins de 15 jours avant l'expiration du délai de résiliation de mon contrat (cachet de la poste faisant foi).\n- à l'absence d'envoi obligatoire de mon avis d'échéance.\nJe vous demande de bien vouloir me restituer les sommes versées par avance.\nJe vous prie d'agréer, Madame, Monsieur, l'expression de mes sentiments les meilleurs.\n[Prénom Nom]\n[Signature]",
+        "Alignement à droite : sélectionnez « [Ville, le JJ/MM/AAAA] », puis, en maintenant « Ctrl », les trois lignes de l'assureur, et cliquez sur « Accueil » > « Aligner à droite ».",
+        "Espacement : ajoutez des lignes vides (« Entrée ») entre les blocs, comme sur le modèle : avant l'assureur, avant l'objet, avant « Madame, Monsieur, » et entre les paragraphes.",
+        "Gras : mettez en gras « [Nom et Prénom] », « [Ville, le JJ/MM/AAAA] », « [Nom de l'assureur] » et « Objet : » (« Accueil » > « Gras »).",
+        "Italique : mettez en italique « Lettre recommandée avec accusé de réception », « Prénom Nom » et « Signature » (« Accueil » > « Italique »).",
+        "Modèle Word : « Fichier » > « Enregistrer sous » > « Parcourir ». Dans la liste « Type », choisissez « Modèle Word (*.dotx) » : Word ouvre le dossier « Modèles Office personnalisés ».",
+        "Dossier assurance : cliquez sur « Nouveau dossier », nommez-le « assurance », puis double-cliquez dessus pour l'ouvrir.",
+        "Enregistrer : nommez le fichier « Résiliation assurance auto », cliquez sur « Enregistrer », puis fermez le document.",
+        "Vérification : « Fichier » > « Nouveau » > « Personnel » > dossier « assurance » > « Résiliation assurance auto » : Word ouvre un nouveau document prêt à compléter."
       ],
       "scrape": {
         "ok": true,
@@ -6958,10 +6958,11 @@
           "data/assets/word/avance-22-modeles/word-ex-003-image-enonce.jpg"
         ]
       },
-      "preamble": "Après avoir copié-collé ce texte dans Word, mettez en forme votre modèle et enregistrez-le dans un dossier \"assurance\" au sein du dossier \"Modèles Office personnalisés\".",
+      "preamble": "Vous créez un modèle de lettre de résiliation : les textes entre crochets [ ] indiquent ce qu'il faudra compléter à chaque utilisation. Le modèle est rangé dans un dossier « assurance » au sein du dossier « Modèles Office personnalisés ».",
       "criteria": [
         "Enregistrer un document comme modèle Word (.dotx) dans un dossier de modèles personnalisés.",
-        "Préparer des zones à compléter dans un courrier type."
+        "Préparer des zones à compléter dans un courrier type.",
+        "Créer un nouveau document à partir de son propre modèle."
       ],
       "originalConsignes": [],
       "originalInstructions": [
