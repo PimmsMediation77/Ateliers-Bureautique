@@ -6581,12 +6581,24 @@
       "workFileUrl": null,
       "imageEnonce": "data/assets/word/avance-21-smart-art/word-ex-002-image-enonce.jpg",
       "imageResultat": "data/assets/word/avance-21-smart-art/word-ex-002-image-enonce.jpg",
-      "description": "Faire une mise en page conforme au résultat attendu.",
-      "consignes": [],
+      "description": "Insérez un SmartArt en forme d'engrenages, saisissez ses trois textes, puis changez ses couleurs et son style pour reproduire le modèle.",
+      "consignes": [
+        "Nouveau document : ouvrez Word et créez un document vierge.",
+        "SmartArt : « Insertion » > « SmartArt ». Dans la fenêtre, cliquez sur la catégorie « Processus », choisissez « Engrenage », puis « OK ».",
+        "Textes : cliquez dans le grand engrenage et tapez « Galette principale ». Tapez de même « Galette annexe » et « Galette terminale » dans les deux autres.",
+        "Couleurs : cliquez sur le bord du SmartArt, puis « Création SmartArt » > « Modifier les couleurs ». Dans le groupe « Accentuation 2 », choisissez le premier modèle (orange).",
+        "Style : toujours dans « Création SmartArt », ouvrez la galerie « Styles SmartArt » et choisissez « Effet intense » pour donner du relief.",
+        "Taille : tirez un coin du cadre du SmartArt pour l'agrandir, comme sur le modèle.",
+        "Vérification : comparez avec le résultat attendu, puis enregistrez le document."
+      ],
       "instructions": [
-        "Insérez un SmartArt dont la disposition évoque des engrenages ou un processus circulaire.",
-        "Ajustez les blocs, les couleurs et la taille pour obtenir un rendu proche du modèle.",
-        "Si le style exact n'existe pas dans votre version de Word, choisissez la variante la plus proche."
+        "Nouveau document : ouvrez Word et créez un document vierge.",
+        "SmartArt : « Insertion » > « SmartArt ». Dans la fenêtre, cliquez sur la catégorie « Processus », choisissez « Engrenage », puis « OK ».",
+        "Textes : cliquez dans le grand engrenage et tapez « Galette principale ». Tapez de même « Galette annexe » et « Galette terminale » dans les deux autres.",
+        "Couleurs : cliquez sur le bord du SmartArt, puis « Création SmartArt » > « Modifier les couleurs ». Dans le groupe « Accentuation 2 », choisissez le premier modèle (orange).",
+        "Style : toujours dans « Création SmartArt », ouvrez la galerie « Styles SmartArt » et choisissez « Effet intense » pour donner du relief.",
+        "Taille : tirez un coin du cadre du SmartArt pour l'agrandir, comme sur le modèle.",
+        "Vérification : comparez avec le résultat attendu, puis enregistrez le document."
       ],
       "scrape": {
         "ok": true,
@@ -6599,8 +6611,11 @@
           "data/assets/word/avance-21-smart-art/word-ex-002-image-enonce.jpg"
         ]
       },
-      "preamble": "Faire une mise en page conforme au résultat attendu.",
-      "criteria": [],
+      "preamble": "",
+      "criteria": [
+        "Insérer un SmartArt et y saisir du texte.",
+        "Modifier les couleurs et le style d'un SmartArt."
+      ],
       "originalConsignes": [],
       "originalInstructions": [
         "Faire une mise en page conforme au résultat attendu.",
