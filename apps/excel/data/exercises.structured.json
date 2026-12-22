@@ -12943,12 +12943,17 @@
       "imageResultat": null,
       "imageEnonceCaption": null,
       "imageResultatCaption": null,
-      "description": "Comptez les pannes par service, par type et par durée avec des tris et des sous-totaux.",
+      "description": "Comptez les pannes d'une usine par service, par type de panne et par durée, avec un tri puis la commande « Sous-total ».",
       "preamble": "",
       "instructions": [
-        "par service.",
-        "par type de panne.",
-        "par durée."
+        "Fichier de travail : téléchargez le fichier de travail et ouvrez-le dans Excel. La feuille « Tableau » liste 56 pannes (A1:H57). Vous les comptez de trois façons, chacune sur sa propre feuille.",
+        "Trois feuilles : clic droit sur l'onglet « Tableau » > « Déplacer ou copier », cochez « Créer une copie », puis « OK ». Faites-le 3 fois et renommez les copies « par service », « par type de panne » et « par durée » (double-clic sur l'onglet).",
+        "Tri par service : sur la feuille « par service », cliquez dans une cellule de la colonne H, puis « Données » > « Trier de A à Z ». Un sous-total demande toujours un tri sur la colonne à regrouper.",
+        "Sous-total par service : « Données » > « Plan » > « Sous-total ». « À chaque changement de » : Service ; « Utiliser la fonction » : Nombre ; « Ajouter un sous-total à » : cochez seulement Service. Cliquez sur « OK ».",
+        "Plan : cliquez sur le bouton « 2 » en haut à gauche de la feuille. Il ne reste que les sous-totaux : 30 en conditionnement, 3 en expéditions, 23 en fabrication, 56 au total.",
+        "Par type de panne : sur la feuille suivante, triez la colonne B de A à Z, puis faites un sous-total à chaque changement de « TYPE PANNE », fonction Nombre, ajouté à « TYPE PANNE ». Vous obtenez 10 pannes d'automatisme, 35 d'électricité et 11 de mécanique.",
+        "Par durée : sur la dernière feuille, triez la colonne C du plus petit au plus grand, puis faites un sous-total à chaque changement de « DUREE », fonction Nombre, ajouté à « DUREE ». Avec le bouton « 2 », vous lisez par exemple que 15 pannes ont duré 1 heure.",
+        "Vérification : comparez avec les images de résultat. Pour recommencer un sous-total : « Données » > « Sous-total » > « Supprimer tout »."
       ],
       "levelLabel": "🟡 Intermédiaire ⭐⭐",
       "scrape": {
@@ -12957,22 +12962,32 @@
         "prevUrl": null,
         "nextUrl": null,
         "extraImages": [],
-        "enonceImages": [],
+        "enonceImages": [
+          "data/assets/excel/avance-10-sous-totaux/excel-ex-004-scrape-resultat-1.gif"
+        ],
         "resultImages": [
-          "data/assets/excel/avance-10-sous-totaux/excel-ex-004-scrape-resultat-1.gif",
           "data/assets/excel/avance-10-sous-totaux/excel-ex-004-scrape-resultat-2.gif",
-          "data/assets/excel/avance-10-sous-totaux/excel-ex-004-scrape-resultat-3.gif",
-          "data/assets/excel/avance-10-sous-totaux/excel-ex-004-scrape-resultat-4.gif"
+          "data/assets/excel/avance-10-sous-totaux/excel-ex-004-scrape-resultat-4.gif",
+          "data/assets/excel/avance-10-sous-totaux/excel-ex-004-scrape-resultat-3.gif"
         ]
       },
       "section": "avance",
       "moduleSlug": "sous-totaux",
       "consignes": [
-        "par service.",
-        "par type de panne.",
-        "par durée."
+        "Fichier de travail : téléchargez le fichier de travail et ouvrez-le dans Excel. La feuille « Tableau » liste 56 pannes (A1:H57). Vous les comptez de trois façons, chacune sur sa propre feuille.",
+        "Trois feuilles : clic droit sur l'onglet « Tableau » > « Déplacer ou copier », cochez « Créer une copie », puis « OK ». Faites-le 3 fois et renommez les copies « par service », « par type de panne » et « par durée » (double-clic sur l'onglet).",
+        "Tri par service : sur la feuille « par service », cliquez dans une cellule de la colonne H, puis « Données » > « Trier de A à Z ». Un sous-total demande toujours un tri sur la colonne à regrouper.",
+        "Sous-total par service : « Données » > « Plan » > « Sous-total ». « À chaque changement de » : Service ; « Utiliser la fonction » : Nombre ; « Ajouter un sous-total à » : cochez seulement Service. Cliquez sur « OK ».",
+        "Plan : cliquez sur le bouton « 2 » en haut à gauche de la feuille. Il ne reste que les sous-totaux : 30 en conditionnement, 3 en expéditions, 23 en fabrication, 56 au total.",
+        "Par type de panne : sur la feuille suivante, triez la colonne B de A à Z, puis faites un sous-total à chaque changement de « TYPE PANNE », fonction Nombre, ajouté à « TYPE PANNE ». Vous obtenez 10 pannes d'automatisme, 35 d'électricité et 11 de mécanique.",
+        "Par durée : sur la dernière feuille, triez la colonne C du plus petit au plus grand, puis faites un sous-total à chaque changement de « DUREE », fonction Nombre, ajouté à « DUREE ». Avec le bouton « 2 », vous lisez par exemple que 15 pannes ont duré 1 heure.",
+        "Vérification : comparez avec les images de résultat. Pour recommencer un sous-total : « Données » > « Sous-total » > « Supprimer tout »."
       ],
-      "criteria": [],
+      "criteria": [
+        "Trier une liste avant de calculer des sous-totaux.",
+        "Créer des sous-totaux avec la fonction Nombre.",
+        "Utiliser les niveaux du plan pour n'afficher que les totaux."
+      ],
       "originalConsignes": [
         "par service.",
         "par type de panne.",
