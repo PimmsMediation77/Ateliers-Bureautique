@@ -6092,27 +6092,26 @@
       "title": "Graphique Excel (Graphiques 4)",
       "level": 3,
       "pageUrl": "https://www.clic-formation.net/graphiques1/exercice-4-graphique.html",
-      "workFileUrl": "data/assets/excel/bases-12-graphiques/excel-ex-004.xlsx",
-      "downloadUrl": "data/assets/excel/bases-12-graphiques/excel-ex-004-annexe-1.xlsx",
-      "downloadLabel": "Télécharger les ressources",
+      "workFileUrl": "data/assets/excel/bases-12-graphiques/excel-ex-004-annexe-2.xlsx",
+      "downloadUrl": null,
+      "downloadLabel": "",
       "imageEnonce": null,
       "imageResultat": null,
       "imageEnonceCaption": null,
       "imageResultatCaption": null,
-      "description": "Créez un graphique de l'évolution par département et un graphique de répartition en pourcentage, puis personnalisez-les.",
+      "description": "À partir de la population des départements d'Île-de-France en 2007 et 2015, calculez les écarts, puis créez et personnalisez un histogramme, un graphique en secteurs et un compartimentage.",
       "preamble": "",
       "instructions": [
-        "Évolution par département en fonction des années.",
-        "en bleu et 2015 en orange avec valeur de la série affichée en gras.",
-        "Fond de la zone en blanc.",
-        "Filet de séparation entre les villes.",
-        "Nom des séries en bas.",
-        "Répartition en pourcentage par département pour l'année 2015.",
-        "Légende des couleurs à droite.",
-        "Étiquette nom et valeur ainsi qu'un encadré si disponible dans votre version.",
-        "Titre du graphique en haut.",
-        "Pour les utilisateurs d'Excel 2016 et plus, représenter l'écart entre 2007 et 2015.",
-        "Afficher les étiquettes en taille 28 et afficher les valeurs."
+        "Fichier de travail : téléchargez le fichier de travail et ouvrez-le dans Excel. Il contient la population (en milliers d'habitants) des départements d'Île-de-France en 2007 et en 2015.",
+        "Calculs : en E3, tapez =D3-C3 et recopiez jusqu'en E10. En C11, tapez =SOMME(C3:C10) et recopiez vers D11 et E11.",
+        "Histogramme : sélectionnez B2:D10, puis « Insertion » > « Graphiques » > « Histogramme groupé ». Déplacez-le sous le tableau.",
+        "Couleurs : cliquez sur une barre 2007, puis « Format » > « Remplissage de forme » > bleu. Faites de même pour 2015 en orange.",
+        "Valeurs et légende : bouton « + » à droite du graphique : cochez « Étiquettes de données », et « Légende » > « Bas ». Cliquez sur les étiquettes 2015, puis « Accueil » > « Gras ».",
+        "Fond et filets : clic droit sur le fond > « Mettre en forme la zone de graphique » > « Remplissage uni » blanc. Clic droit sur les noms des départements > « Mise en forme de l'axe » > « Graduations » > « Type principal » : « À l'extérieur ».",
+        "Secteurs : sélectionnez B3:B10, puis avec « Ctrl » D3:D10. « Insertion » > « Secteurs ». Remplacez le titre par « Répartition en 2015 » et laissez la légende à droite.",
+        "Étiquettes des secteurs : bouton « + » > flèche de « Étiquettes de données » > « Légende de données » (encadré). Dans « Autres options », cochez « Nom de catégorie » et « Pourcentage », décochez « Valeur ».",
+        "Écart (Excel 2016 et plus) : sélectionnez B3:B10, puis avec « Ctrl » E3:E10. « Insertion » > « Graphique hiérarchique » > « Compartimentage ».",
+        "Étiquettes de l'écart : bouton « + » > « Étiquettes de données » > « Autres options » : cochez « Valeur ». Sélectionnez les étiquettes, puis « Accueil » > taille 28. Comparez avec le résultat attendu."
       ],
       "levelLabel": "🟠 Avancé ⭐⭐⭐",
       "scrape": {
@@ -6121,33 +6120,34 @@
         "prevUrl": null,
         "nextUrl": null,
         "extraImages": [],
-        "enonceImages": [],
+        "enonceImages": [
+          "data/assets/excel/bases-12-graphiques/excel-ex-004-scrape-resultat-4.gif"
+        ],
         "resultImages": [
-          "data/assets/excel/bases-12-graphiques/excel-ex-004-scrape-resultat-1.jpg",
-          "data/assets/excel/bases-12-graphiques/excel-ex-004-scrape-resultat-2.jpg",
-          "data/assets/excel/bases-12-graphiques/excel-ex-004-scrape-resultat-3.jpg",
-          "data/assets/excel/bases-12-graphiques/excel-ex-004-scrape-resultat-4.gif",
-          "data/assets/excel/bases-12-graphiques/excel-ex-004-scrape-resultat-5.gif",
           "data/assets/excel/bases-12-graphiques/excel-ex-004-scrape-resultat-6.gif",
+          "data/assets/excel/bases-12-graphiques/excel-ex-004-scrape-resultat-5.gif",
           "data/assets/excel/bases-12-graphiques/excel-ex-004-scrape-resultat-7.gif"
         ]
       },
       "section": "bases",
       "moduleSlug": "graphiques",
       "consignes": [
-        "Évolution par département en fonction des années.",
-        "en bleu et 2015 en orange avec valeur de la série affichée en gras.",
-        "Fond de la zone en blanc.",
-        "Filet de séparation entre les villes.",
-        "Nom des séries en bas.",
-        "Répartition en pourcentage par département pour l'année 2015.",
-        "Légende des couleurs à droite.",
-        "Étiquette nom et valeur ainsi qu'un encadré si disponible dans votre version.",
-        "Titre du graphique en haut.",
-        "Pour les utilisateurs d'Excel 2016 et plus, représenter l'écart entre 2007 et 2015.",
-        "Afficher les étiquettes en taille 28 et afficher les valeurs."
+        "Fichier de travail : téléchargez le fichier de travail et ouvrez-le dans Excel. Il contient la population (en milliers d'habitants) des départements d'Île-de-France en 2007 et en 2015.",
+        "Calculs : en E3, tapez =D3-C3 et recopiez jusqu'en E10. En C11, tapez =SOMME(C3:C10) et recopiez vers D11 et E11.",
+        "Histogramme : sélectionnez B2:D10, puis « Insertion » > « Graphiques » > « Histogramme groupé ». Déplacez-le sous le tableau.",
+        "Couleurs : cliquez sur une barre 2007, puis « Format » > « Remplissage de forme » > bleu. Faites de même pour 2015 en orange.",
+        "Valeurs et légende : bouton « + » à droite du graphique : cochez « Étiquettes de données », et « Légende » > « Bas ». Cliquez sur les étiquettes 2015, puis « Accueil » > « Gras ».",
+        "Fond et filets : clic droit sur le fond > « Mettre en forme la zone de graphique » > « Remplissage uni » blanc. Clic droit sur les noms des départements > « Mise en forme de l'axe » > « Graduations » > « Type principal » : « À l'extérieur ».",
+        "Secteurs : sélectionnez B3:B10, puis avec « Ctrl » D3:D10. « Insertion » > « Secteurs ». Remplacez le titre par « Répartition en 2015 » et laissez la légende à droite.",
+        "Étiquettes des secteurs : bouton « + » > flèche de « Étiquettes de données » > « Légende de données » (encadré). Dans « Autres options », cochez « Nom de catégorie » et « Pourcentage », décochez « Valeur ».",
+        "Écart (Excel 2016 et plus) : sélectionnez B3:B10, puis avec « Ctrl » E3:E10. « Insertion » > « Graphique hiérarchique » > « Compartimentage ».",
+        "Étiquettes de l'écart : bouton « + » > « Étiquettes de données » > « Autres options » : cochez « Valeur ». Sélectionnez les étiquettes, puis « Accueil » > taille 28. Comparez avec le résultat attendu."
       ],
-      "criteria": [],
+      "criteria": [
+        "Choisir le type de graphique adapté (comparaison, répartition, écart).",
+        "Sélectionner des plages non contiguës pour un graphique.",
+        "Personnaliser les couleurs, étiquettes de données, légende et axes."
+      ],
       "originalConsignes": [
         "Évolution par département en fonction des années.",
         "en bleu et 2015 en orange avec valeur de la série affichée en gras.",
@@ -6175,12 +6175,7 @@
         "Afficher les étiquettes en taille 28 et afficher les valeurs."
       ],
       "paragraphMode": false,
-      "extraDownloadUrls": [
-        {
-          "url": "data/assets/excel/bases-12-graphiques/excel-ex-004-annexe-2.xlsx",
-          "label": "Télécharger le 3e fichier"
-        }
-      ],
+      "extraDownloadUrls": [],
       "extraImages": []
     },
     {
