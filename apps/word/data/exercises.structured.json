@@ -4993,13 +4993,28 @@
       "workFileUrl": "data/assets/word/bases-16-tableau-avance/word-ex-004.docx",
       "imageEnonce": "data/assets/word/bases-16-tableau-avance/word-ex-004-image-enonce.jpg",
       "imageResultat": "data/assets/word/bases-16-tableau-avance/word-ex-004-image-enonce.jpg",
-      "description": "Créez un tableau de 5 × 5 aux cellules colorées et aux larges bordures blanches.",
-      "consignes": [],
+      "description": "Transformez un texte en vrac en tableau coloré de 5 × 5 cellules, avec du texte vertical et de larges bordures blanches.",
+      "consignes": [
+        "Fichier de travail : téléchargez le fichier et ouvrez-le dans Word. Il contient en vrac les textes du tableau à créer (titres, Forces, Faiblesses, Opportunités, Menaces).",
+        "Tableau : placez le curseur à la fin du texte, puis « Insertion » > « Tableau » et sélectionnez une grille de 5 × 5 cases.",
+        "Cases vides : la 2e et la 4e ligne, la 2e et la 4e colonne restent vides. Elles servent d'espaces entre les blocs : réduisez-les en faisant glisser leurs bordures.",
+        "Textes : coupez (« Ctrl + X ») chaque texte et collez-le (« Ctrl + V ») dans sa case, comme sur l'image : POSITIF et NEGATIF en haut, Origine interne et Origine externe à gauche, les quatre blocs au centre. Supprimez ensuite les lignes vides restées au-dessus du tableau.",
+        "Texte vertical : sélectionnez les cases « Origine interne » et « Origine externe », puis « Disposition » > « Orientation du texte » (cliquez jusqu'à obtenir le sens de l'image).",
+        "Couleurs : sélectionnez une case, puis « Création de tableau » > « Trame de fond ». Gris pour POSITIF / NEGATIF, vert et bleu pour les origines, vert clair (Forces), jaune (Faiblesses), bleu clair (Opportunités) et rose (Menaces).",
+        "Police : titres sur fond foncé en blanc et en gras (« Accueil » > « Couleur de police »), textes des blocs clairs en noir. Centrez les titres (« Disposition » > « Alignement »).",
+        "Bordures : sélectionnez tout le tableau (croix en haut à gauche), puis « Création de tableau » > « Bordures » : couleur blanche, épaisseur 6 pt, et cliquez sur « Bordures » > « Toutes les bordures ».",
+        "Vérification : comparez votre tableau avec l'image de résultat, puis enregistrez."
+      ],
       "instructions": [
-        "Tableau : 5 colonnes et 5 lignes.",
-        "Bordures : blanches et larges.",
-        "Police : blanche et noire.",
-        "Cellules : des couleurs vives."
+        "Fichier de travail : téléchargez le fichier et ouvrez-le dans Word. Il contient en vrac les textes du tableau à créer (titres, Forces, Faiblesses, Opportunités, Menaces).",
+        "Tableau : placez le curseur à la fin du texte, puis « Insertion » > « Tableau » et sélectionnez une grille de 5 × 5 cases.",
+        "Cases vides : la 2e et la 4e ligne, la 2e et la 4e colonne restent vides. Elles servent d'espaces entre les blocs : réduisez-les en faisant glisser leurs bordures.",
+        "Textes : coupez (« Ctrl + X ») chaque texte et collez-le (« Ctrl + V ») dans sa case, comme sur l'image : POSITIF et NEGATIF en haut, Origine interne et Origine externe à gauche, les quatre blocs au centre. Supprimez ensuite les lignes vides restées au-dessus du tableau.",
+        "Texte vertical : sélectionnez les cases « Origine interne » et « Origine externe », puis « Disposition » > « Orientation du texte » (cliquez jusqu'à obtenir le sens de l'image).",
+        "Couleurs : sélectionnez une case, puis « Création de tableau » > « Trame de fond ». Gris pour POSITIF / NEGATIF, vert et bleu pour les origines, vert clair (Forces), jaune (Faiblesses), bleu clair (Opportunités) et rose (Menaces).",
+        "Police : titres sur fond foncé en blanc et en gras (« Accueil » > « Couleur de police »), textes des blocs clairs en noir. Centrez les titres (« Disposition » > « Alignement »).",
+        "Bordures : sélectionnez tout le tableau (croix en haut à gauche), puis « Création de tableau » > « Bordures » : couleur blanche, épaisseur 6 pt, et cliquez sur « Bordures » > « Toutes les bordures ».",
+        "Vérification : comparez votre tableau avec l'image de résultat, puis enregistrez."
       ],
       "scrape": {
         "ok": true,
@@ -5012,10 +5027,12 @@
           "data/assets/word/bases-16-tableau-avance/word-ex-004-image-enonce.jpg"
         ]
       },
-      "preamble": "Pour bien travailler, glissez le visuel du résultat sur votre bureau.",
+      "preamble": "",
       "criteria": [
-        "Colorer les cellules d'un tableau.",
-        "Utiliser des bordures blanches et épaisses pour séparer les cellules."
+        "Insérer un tableau et y déplacer des textes.",
+        "Appliquer une trame de fond aux cellules et une couleur de police.",
+        "Orienter le texte d'une cellule verticalement.",
+        "Mettre des bordures blanches et épaisses pour séparer les cellules."
       ],
       "originalConsignes": [],
       "originalInstructions": [
