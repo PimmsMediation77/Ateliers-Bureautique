@@ -5514,15 +5514,25 @@
       "pageUrl": "https://www.clic-formation.net/14-tabulation-simple/exercice-6-tabulation.html",
       "level": 1,
       "levelLabel": "🟢 Débutant ⭐",
-      "workFileUrl": null,
+      "workFileUrl": "data/assets/word/avance-17-regles-et-tabulations/word-ex-006.docx",
       "imageEnonce": "data/assets/word/avance-17-regles-et-tabulations/word-ex-006-image-enonce.jpg",
       "imageResultat": "data/assets/word/avance-17-regles-et-tabulations/word-ex-006-image-enonce.jpg",
-      "description": "Collez le texte fourni, puis réglez les marges selon le modèle.",
-      "consignes": [],
+      "description": "Réglez les quatre marges d'un document à 5 cm et justifiez le texte, comme sur le modèle.",
+      "consignes": [
+        "Fichier de travail : téléchargez le fichier de travail et ouvrez-le dans Word. Il contient l'annonce du stage d'aviron.",
+        "Marges : « Mise en page » > « Marges » > « Marges personnalisées » (tout en bas de la liste).",
+        "5 cm partout : dans l'onglet « Marges », tapez 5 dans « Haut », « Bas », « Gauche » et « Droite », puis cliquez sur « OK ». Le texte se resserre au centre de la page.",
+        "Justifier : sélectionnez tout le texte (« Ctrl + A »), puis « Accueil » > « Justifier » : les lignes s'alignent à gauche et à droite.",
+        "Mot en gras : sélectionnez « Toussaint », puis « Accueil » > « Gras ».",
+        "Vérification : comparez avec le modèle, puis enregistrez le document."
+      ],
       "instructions": [
-        "Ouvrez Word depuis le menu Démarrer ou la barre de recherche Windows : tapez \"Word\", cliquez sur l'application Microsoft Word, puis choisissez \"Document vierge\" pour commencer.",
-        "Texte : faites un copier-coller du texte dans votre traitement de texte.",
-        "Marges : réglez les marges haut, bas, droite et gauche à 5 cm."
+        "Fichier de travail : téléchargez le fichier de travail et ouvrez-le dans Word. Il contient l'annonce du stage d'aviron.",
+        "Marges : « Mise en page » > « Marges » > « Marges personnalisées » (tout en bas de la liste).",
+        "5 cm partout : dans l'onglet « Marges », tapez 5 dans « Haut », « Bas », « Gauche » et « Droite », puis cliquez sur « OK ». Le texte se resserre au centre de la page.",
+        "Justifier : sélectionnez tout le texte (« Ctrl + A »), puis « Accueil » > « Justifier » : les lignes s'alignent à gauche et à droite.",
+        "Mot en gras : sélectionnez « Toussaint », puis « Accueil » > « Gras ».",
+        "Vérification : comparez avec le modèle, puis enregistrez le document."
       ],
       "scrape": {
         "ok": true,
@@ -5537,7 +5547,8 @@
       },
       "preamble": "",
       "criteria": [
-        "Régler des marges personnalisées (Mise en page > Marges > Marges personnalisées)."
+        "Personnaliser les marges d'un document.",
+        "Justifier un texte."
       ],
       "originalConsignes": [],
       "originalInstructions": [
