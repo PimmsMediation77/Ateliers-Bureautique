@@ -11258,9 +11258,8 @@
         "Nouveau document : ouvrez Word, créez un document vierge et saisissez le texte des annexes du sujet PDF.",
         "En-tête : présentez « NOVATIX – Chèques de Table – Chèques Cadeau » dans une police fantaisie mais lisible et, à droite, l'accroche « Les vacances approchent ! Offrez à vos salariés un complément de salaire exonéré de charges sociales ».",
         "Destinataire et date : saisissez « À l'attention des Responsables des Ressources humaines » et « Toulouse, le » suivi de la date du jour ; utilisez un interligne simple.",
-        "Premier paragraphe : dégagez le premier paragraphe du reste du texte et mettez en valeur « Chèques de Table et Chèques Cadeau ».",
+        "Corps de la lettre : dégagez le premier paragraphe du reste du texte et mettez en valeur « Chèques de Table et Chèques Cadeau ». Intervertissez ensuite les paragraphes « Enfin, le programme Nova Club… » et « De plus, Novatix s'engage… », puis justifiez le texte.",
         "Liste des prestations : présentez les prestations (personnalisation des titres, livraison sécurisée sous 48 h, listes d'émargement et étuis, outils de gestion, site internet) en énumération avec des puces.",
-        "Ordre des paragraphes : intervertissez les paragraphes « Enfin, le programme Nova Club… » et « De plus, Novatix s'engage… », puis justifiez le texte.",
         "Signature : ajoutez « Je vous invite à prendre contact avec moi pour tout renseignement complémentaire. », « Cordialement, » et la signature de Sonia Lanoun, Attachée commerciale, Direction des Relations et Services clients.",
         "Bulletin de commande : saisissez « Adhérent n° » (8 chiffres), la rubrique « Option de personnalisation » (message sur 2 lignes, mention « 30 caractères maximum par ligne » en italique et taille réduite) en mettant en valeur les titres de rubrique.",
         "Tableau de commande : créez le tableau Valeur unitaire en € / Quantité / Montant total en € (10, 15, 20, 30, 50, Total), suivi des lignes « Quantité totale de chèques cadeau » et « Montant total net ».",
@@ -11271,9 +11270,8 @@
         "Nouveau document : ouvrez Word, créez un document vierge et saisissez le texte des annexes du sujet PDF.",
         "En-tête : présentez « NOVATIX – Chèques de Table – Chèques Cadeau » dans une police fantaisie mais lisible et, à droite, l'accroche « Les vacances approchent ! Offrez à vos salariés un complément de salaire exonéré de charges sociales ».",
         "Destinataire et date : saisissez « À l'attention des Responsables des Ressources humaines » et « Toulouse, le » suivi de la date du jour ; utilisez un interligne simple.",
-        "Premier paragraphe : dégagez le premier paragraphe du reste du texte et mettez en valeur « Chèques de Table et Chèques Cadeau ».",
+        "Corps de la lettre : dégagez le premier paragraphe du reste du texte et mettez en valeur « Chèques de Table et Chèques Cadeau ». Intervertissez ensuite les paragraphes « Enfin, le programme Nova Club… » et « De plus, Novatix s'engage… », puis justifiez le texte.",
         "Liste des prestations : présentez les prestations (personnalisation des titres, livraison sécurisée sous 48 h, listes d'émargement et étuis, outils de gestion, site internet) en énumération avec des puces.",
-        "Ordre des paragraphes : intervertissez les paragraphes « Enfin, le programme Nova Club… » et « De plus, Novatix s'engage… », puis justifiez le texte.",
         "Signature : ajoutez « Je vous invite à prendre contact avec moi pour tout renseignement complémentaire. », « Cordialement, » et la signature de Sonia Lanoun, Attachée commerciale, Direction des Relations et Services clients.",
         "Bulletin de commande : saisissez « Adhérent n° » (8 chiffres), la rubrique « Option de personnalisation » (message sur 2 lignes, mention « 30 caractères maximum par ligne » en italique et taille réduite) en mettant en valeur les titres de rubrique.",
         "Tableau de commande : créez le tableau Valeur unitaire en € / Quantité / Montant total en € (10, 15, 20, 30, 50, Total), suivi des lignes « Quantité totale de chèques cadeau » et « Montant total net ».",
@@ -11299,7 +11297,11 @@
         "extraImages": []
       },
       "preamble": "Le groupe Novatix gère, pour un réseau d'entreprises adhérentes, la diffusion de chèques de table et de chèques-cadeau. Désormais, chaque entreprise aura un interlocuteur unique pour la gestion de son dossier. Pour en informer les adhérents, une lettre leur sera adressée avec une offre « chèques-cadeau ». À partir des annexes 1 et 2, vous présentez la lettre d'information et le bulletin de commande (format A4 chacun). Sujet d'examen ASCA prévu pour 1 heure : le sujet PDF complet (situation, travail à faire et annexes) est à télécharger.",
-      "criteria": [],
+      "criteria": [
+        "Mettre en page une lettre commerciale et un bulletin de commande sur une page A4 chacun.",
+        "Présenter une énumération avec des puces et des données dans des tableaux.",
+        "Hiérarchiser l’information par des mises en valeur cohérentes."
+      ],
       "originalConsignes": [
         "Vous pouvez télécharger au format PDF, l'original du sujet ASCA pour l'imprimer. L'exercice est à faire en 1 heure. Condition complète ici.",
         "Exposé de la situation.",
