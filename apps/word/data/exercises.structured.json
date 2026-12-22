@@ -8497,20 +8497,30 @@
       "workFileUrl": "data/assets/word/avance-27-champs-et-formulaire/word-ex-001.docx",
       "imageEnonce": null,
       "imageResultat": "data/assets/word/avance-27-champs-et-formulaire/word-ex-001-image-enonce.webp",
-      "description": "Vous réalisez le questionnaire suivant avec l'outil d'insertion des contrôles de l'onglet développeur, vous utilisez les bons contrôles :",
-      "consignes": [],
+      "description": "Créez une fiche de premier contact avec les contrôles de contenu de l'onglet « Développeur », sur un fond de formes décoratives.",
+      "consignes": [
+        "Fichier de travail : téléchargez le fichier de travail et ouvrez-le dans Word.",
+        "Onglet Développeur : s'il n'est pas affiché, « Fichier » > « Options » > « Personnaliser le ruban », cochez « Développeur » dans la liste de droite, puis « OK ».",
+        "Champs texte : après « Nom : », sélectionnez « (champ texte simple) », puis « Développeur » > « Contrôles » > « Contrôle du contenu de texte brut » (Aa). Faites de même pour « Prénom » et « Nationalité ».",
+        "Liste Salarié : remplacez « (liste de choix oui/non) » par un « Contrôle du contenu de liste déroulante ». Cliquez sur « Propriétés » > « Ajouter » et saisissez « Oui », puis de même « Non », et « OK ».",
+        "Tranche d'âge : remplacez l'indication par une liste déroulante et ajoutez les choix « 20-30 ans », « 30-40 ans », « 40-50 ans » et « 50-60 ans ».",
+        "Date de dépôt : remplacez « (sélecteur de date) » par un « Contrôle du contenu sélecteur de date ».",
+        "Motivation : placez « Motiver votre demande » sur sa propre ligne, centrée et en gras, puis remplacez l'indication, à la ligne suivante, par un contrôle de texte brut.",
+        "Titre : sélectionnez « FICHE PREMIER CONTACT », puis « Accueil » > « Centrer » et « Gras ».",
+        "Forme de fond : « Insertion » > « Formes » > « Rectangle : coins arrondis », tracez-le autour des six champs. « Format de forme » > « Remplissage » bleu clair, « Contour » bleu foncé épais (style « Esquisse » sur Microsoft 365), puis « Habillage du texte » > « Derrière le texte ».",
+        "Deuxième forme : copiez la forme (« Ctrl + C », « Ctrl + V ») et placez la copie autour de la zone « Motiver votre demande », en l'agrandissant par ses poignées."
+      ],
       "instructions": [
-        "Vous réalisez le questionnaire suivant avec l'outil d'insertion des contrôles de l'onglet développeur, vous utilisez les bons contrôles : .",
-        "FICHE PREMIER CONTACT.",
-        "Nom : (champ texte simple).",
-        "Prénom : (champ texte simple).",
-        "Salarié : (liste de choix oui/non).",
-        "Tranche d’âge : (liste de choix : 20-30 ans/ 30-40 ans / 40-50 ans / 50-60 ans).",
-        "Nationalité : (champ texte simple).",
-        "Date de dépôt du dossier complet : (sélecteur de date).",
-        "Motiver votre demande : (champ texte simple).",
-        "Résultat attendu : .",
-        "Solution."
+        "Fichier de travail : téléchargez le fichier de travail et ouvrez-le dans Word.",
+        "Onglet Développeur : s'il n'est pas affiché, « Fichier » > « Options » > « Personnaliser le ruban », cochez « Développeur » dans la liste de droite, puis « OK ».",
+        "Champs texte : après « Nom : », sélectionnez « (champ texte simple) », puis « Développeur » > « Contrôles » > « Contrôle du contenu de texte brut » (Aa). Faites de même pour « Prénom » et « Nationalité ».",
+        "Liste Salarié : remplacez « (liste de choix oui/non) » par un « Contrôle du contenu de liste déroulante ». Cliquez sur « Propriétés » > « Ajouter » et saisissez « Oui », puis de même « Non », et « OK ».",
+        "Tranche d'âge : remplacez l'indication par une liste déroulante et ajoutez les choix « 20-30 ans », « 30-40 ans », « 40-50 ans » et « 50-60 ans ».",
+        "Date de dépôt : remplacez « (sélecteur de date) » par un « Contrôle du contenu sélecteur de date ».",
+        "Motivation : placez « Motiver votre demande » sur sa propre ligne, centrée et en gras, puis remplacez l'indication, à la ligne suivante, par un contrôle de texte brut.",
+        "Titre : sélectionnez « FICHE PREMIER CONTACT », puis « Accueil » > « Centrer » et « Gras ».",
+        "Forme de fond : « Insertion » > « Formes » > « Rectangle : coins arrondis », tracez-le autour des six champs. « Format de forme » > « Remplissage » bleu clair, « Contour » bleu foncé épais (style « Esquisse » sur Microsoft 365), puis « Habillage du texte » > « Derrière le texte ».",
+        "Deuxième forme : copiez la forme (« Ctrl + C », « Ctrl + V ») et placez la copie autour de la zone « Motiver votre demande », en l'agrandissant par ses poignées."
       ],
       "scrape": {
         "ok": true,
@@ -8523,8 +8533,12 @@
           "data/assets/word/avance-27-champs-et-formulaire/word-ex-001-image-enonce.webp"
         ]
       },
-      "preamble": "Comme dans le résultat ci-dessous, vous insérez une forme en arrière-plan avec une bordure \"design\".",
-      "criteria": [],
+      "preamble": "Le fichier contient les intitulés de la fiche. Vous remplacez chaque indication entre parenthèses par le bon contrôle, puis vous ajoutez des formes en arrière-plan avec une bordure « design », comme sur le résultat attendu.",
+      "criteria": [
+        "Afficher l'onglet « Développeur ».",
+        "Choisir le contrôle de contenu adapté à chaque réponse (texte, liste déroulante, date).",
+        "Placer une forme derrière le texte pour structurer un formulaire."
+      ],
       "originalConsignes": [],
       "originalInstructions": [
         "Vous réalisez le questionnaire suivant avec l'outil d'insertion des contrôles de l'onglet développeur, vous utilisez les bons contrôles : .",
