@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generatedAt": "2026-12-22T11:26:34.670Z",
-    "checked": 415,
+    "generatedAt": "2026-12-22T15:36:02.555Z",
+    "checked": 424,
     "failures": 0,
     "warnings": 0,
     "allowRemote": false,
@@ -563,6 +563,21 @@
         "packagedExists": true,
         "dataPath": "apps/word/data/assets/word/bases-08-inserer-une-forme/word-ex-003-annexe-1.zip",
         "packagedPath": "apps/word/app/data/assets/word/bases-08-inserer-une-forme/word-ex-003-annexe-1.zip"
+      }
+    },
+    {
+      "app": "word",
+      "exerciseId": "ex-044",
+      "slot": "workFileUrl",
+      "url": "data/assets/word/bases-08-inserer-une-forme/word-ex-004.docx",
+      "kind": "local",
+      "ok": true,
+      "details": {
+        "ok": true,
+        "dataExists": true,
+        "packagedExists": true,
+        "dataPath": "apps/word/data/assets/word/bases-08-inserer-une-forme/word-ex-004.docx",
+        "packagedPath": "apps/word/app/data/assets/word/bases-08-inserer-une-forme/word-ex-004.docx"
       }
     },
     {
@@ -1377,6 +1392,21 @@
     },
     {
       "app": "word",
+      "exerciseId": "ex-104",
+      "slot": "workFileUrl",
+      "url": "data/assets/word/avance-17-regles-et-tabulations/word-ex-006.docx",
+      "kind": "local",
+      "ok": true,
+      "details": {
+        "ok": true,
+        "dataExists": true,
+        "packagedExists": true,
+        "dataPath": "apps/word/data/assets/word/avance-17-regles-et-tabulations/word-ex-006.docx",
+        "packagedPath": "apps/word/app/data/assets/word/avance-17-regles-et-tabulations/word-ex-006.docx"
+      }
+    },
+    {
+      "app": "word",
       "exerciseId": "ex-105",
       "slot": "workFileUrl",
       "url": "data/assets/word/avance-17-regles-et-tabulations/word-ex-007.docx",
@@ -1872,6 +1902,36 @@
     },
     {
       "app": "word",
+      "exerciseId": "ex-147",
+      "slot": "workFileUrl",
+      "url": "data/assets/word/avance-24-publipostage/word-ex-005.docx",
+      "kind": "local",
+      "ok": true,
+      "details": {
+        "ok": true,
+        "dataExists": true,
+        "packagedExists": true,
+        "dataPath": "apps/word/data/assets/word/avance-24-publipostage/word-ex-005.docx",
+        "packagedPath": "apps/word/app/data/assets/word/avance-24-publipostage/word-ex-005.docx"
+      }
+    },
+    {
+      "app": "word",
+      "exerciseId": "ex-147",
+      "slot": "downloadUrl",
+      "url": "data/assets/word/avance-24-publipostage/word-ex-005-annexe-1.xlsx",
+      "kind": "local",
+      "ok": true,
+      "details": {
+        "ok": true,
+        "dataExists": true,
+        "packagedExists": true,
+        "dataPath": "apps/word/data/assets/word/avance-24-publipostage/word-ex-005-annexe-1.xlsx",
+        "packagedPath": "apps/word/app/data/assets/word/avance-24-publipostage/word-ex-005-annexe-1.xlsx"
+      }
+    },
+    {
+      "app": "word",
       "exerciseId": "ex-148",
       "slot": "workFileUrl",
       "url": "data/assets/word/avance-24-publipostage/word-ex-006.docx",
@@ -1928,21 +1988,6 @@
         "packagedExists": true,
         "dataPath": "apps/word/data/assets/word/avance-24-publipostage/word-ex-008-annexe-1.xlsx",
         "packagedPath": "apps/word/app/data/assets/word/avance-24-publipostage/word-ex-008-annexe-1.xlsx"
-      }
-    },
-    {
-      "app": "word",
-      "exerciseId": "ex-151",
-      "slot": "workFileUrl",
-      "url": "data/assets/word/avance-25-document-long/word-ex-001.docx",
-      "kind": "local",
-      "ok": true,
-      "details": {
-        "ok": true,
-        "dataExists": true,
-        "packagedExists": true,
-        "dataPath": "apps/word/data/assets/word/avance-25-document-long/word-ex-001.docx",
-        "packagedPath": "apps/word/app/data/assets/word/avance-25-document-long/word-ex-001.docx"
       }
     },
     {
@@ -2067,6 +2112,21 @@
     },
     {
       "app": "word",
+      "exerciseId": "ex-160",
+      "slot": "downloadUrl",
+      "url": "data/assets/word/avance-26-lier-le-document/word-ex-001-annexe-1.xlsx",
+      "kind": "local",
+      "ok": true,
+      "details": {
+        "ok": true,
+        "dataExists": true,
+        "packagedExists": true,
+        "dataPath": "apps/word/data/assets/word/avance-26-lier-le-document/word-ex-001-annexe-1.xlsx",
+        "packagedPath": "apps/word/app/data/assets/word/avance-26-lier-le-document/word-ex-001-annexe-1.xlsx"
+      }
+    },
+    {
+      "app": "word",
       "exerciseId": "ex-163",
       "slot": "workFileUrl",
       "url": "data/assets/word/avance-26-lier-le-document/word-ex-004.docx",
@@ -2153,6 +2213,21 @@
         "packagedExists": true,
         "dataPath": "apps/word/data/assets/word/avance-27-champs-et-formulaire/word-ex-003.docx",
         "packagedPath": "apps/word/app/data/assets/word/avance-27-champs-et-formulaire/word-ex-003.docx"
+      }
+    },
+    {
+      "app": "word",
+      "exerciseId": "ex-168",
+      "slot": "downloadUrl",
+      "url": "data/assets/word/avance-27-champs-et-formulaire/word-ex-003-annexe-1.jpg",
+      "kind": "local",
+      "ok": true,
+      "details": {
+        "ok": true,
+        "dataExists": true,
+        "packagedExists": true,
+        "dataPath": "apps/word/data/assets/word/avance-27-champs-et-formulaire/word-ex-003-annexe-1.jpg",
+        "packagedPath": "apps/word/app/data/assets/word/avance-27-champs-et-formulaire/word-ex-003-annexe-1.jpg"
       }
     },
     {
@@ -2292,6 +2367,21 @@
     },
     {
       "app": "word",
+      "exerciseId": "ex-178",
+      "slot": "downloadUrl",
+      "url": "data/assets/word/complets-29-niveau-1-debutant/word-ex-007-annexe-1.png",
+      "kind": "local",
+      "ok": true,
+      "details": {
+        "ok": true,
+        "dataExists": true,
+        "packagedExists": true,
+        "dataPath": "apps/word/data/assets/word/complets-29-niveau-1-debutant/word-ex-007-annexe-1.png",
+        "packagedPath": "apps/word/app/data/assets/word/complets-29-niveau-1-debutant/word-ex-007-annexe-1.png"
+      }
+    },
+    {
+      "app": "word",
       "exerciseId": "ex-179",
       "slot": "workFileUrl",
       "url": "data/assets/word/complets-29-niveau-1-debutant/word-ex-008.docx",
@@ -2378,6 +2468,21 @@
         "packagedExists": true,
         "dataPath": "apps/word/data/assets/word/complets-30-niveau-2-moyen/word-ex-001.docx",
         "packagedPath": "apps/word/app/data/assets/word/complets-30-niveau-2-moyen/word-ex-001.docx"
+      }
+    },
+    {
+      "app": "word",
+      "exerciseId": "ex-184",
+      "slot": "downloadUrl",
+      "url": "data/assets/word/complets-30-niveau-2-moyen/word-ex-001-annexe-1.jpg",
+      "kind": "local",
+      "ok": true,
+      "details": {
+        "ok": true,
+        "dataExists": true,
+        "packagedExists": true,
+        "dataPath": "apps/word/data/assets/word/complets-30-niveau-2-moyen/word-ex-001-annexe-1.jpg",
+        "packagedPath": "apps/word/app/data/assets/word/complets-30-niveau-2-moyen/word-ex-001-annexe-1.jpg"
       }
     },
     {
@@ -2607,6 +2712,21 @@
     },
     {
       "app": "word",
+      "exerciseId": "ex-199",
+      "slot": "downloadUrl",
+      "url": "data/assets/word/complets-31-niveau-3-intermediaire/word-ex-003-annexe-1.zip",
+      "kind": "local",
+      "ok": true,
+      "details": {
+        "ok": true,
+        "dataExists": true,
+        "packagedExists": true,
+        "dataPath": "apps/word/data/assets/word/complets-31-niveau-3-intermediaire/word-ex-003-annexe-1.zip",
+        "packagedPath": "apps/word/app/data/assets/word/complets-31-niveau-3-intermediaire/word-ex-003-annexe-1.zip"
+      }
+    },
+    {
+      "app": "word",
       "exerciseId": "ex-200",
       "slot": "workFileUrl",
       "url": "data/assets/word/complets-31-niveau-3-intermediaire/word-ex-004.docx",
@@ -2618,6 +2738,36 @@
         "packagedExists": true,
         "dataPath": "apps/word/data/assets/word/complets-31-niveau-3-intermediaire/word-ex-004.docx",
         "packagedPath": "apps/word/app/data/assets/word/complets-31-niveau-3-intermediaire/word-ex-004.docx"
+      }
+    },
+    {
+      "app": "word",
+      "exerciseId": "ex-201",
+      "slot": "workFileUrl",
+      "url": "data/assets/word/complets-31-niveau-3-intermediaire/word-ex-005.docx",
+      "kind": "local",
+      "ok": true,
+      "details": {
+        "ok": true,
+        "dataExists": true,
+        "packagedExists": true,
+        "dataPath": "apps/word/data/assets/word/complets-31-niveau-3-intermediaire/word-ex-005.docx",
+        "packagedPath": "apps/word/app/data/assets/word/complets-31-niveau-3-intermediaire/word-ex-005.docx"
+      }
+    },
+    {
+      "app": "word",
+      "exerciseId": "ex-201",
+      "slot": "downloadUrl",
+      "url": "data/assets/word/complets-31-niveau-3-intermediaire/word-ex-005-annexe-1.xlsx",
+      "kind": "local",
+      "ok": true,
+      "details": {
+        "ok": true,
+        "dataExists": true,
+        "packagedExists": true,
+        "dataPath": "apps/word/data/assets/word/complets-31-niveau-3-intermediaire/word-ex-005-annexe-1.xlsx",
+        "packagedPath": "apps/word/app/data/assets/word/complets-31-niveau-3-intermediaire/word-ex-005-annexe-1.xlsx"
       }
     },
     {
@@ -2678,6 +2828,21 @@
         "packagedExists": true,
         "dataPath": "apps/word/data/assets/word/complets-31-niveau-3-intermediaire/word-ex-008.docx",
         "packagedPath": "apps/word/app/data/assets/word/complets-31-niveau-3-intermediaire/word-ex-008.docx"
+      }
+    },
+    {
+      "app": "word",
+      "exerciseId": "ex-204",
+      "slot": "downloadUrl",
+      "url": "data/assets/word/complets-31-niveau-3-intermediaire/word-ex-008-annexe-1.zip",
+      "kind": "local",
+      "ok": true,
+      "details": {
+        "ok": true,
+        "dataExists": true,
+        "packagedExists": true,
+        "dataPath": "apps/word/data/assets/word/complets-31-niveau-3-intermediaire/word-ex-008-annexe-1.zip",
+        "packagedPath": "apps/word/app/data/assets/word/complets-31-niveau-3-intermediaire/word-ex-008-annexe-1.zip"
       }
     },
     {
@@ -2858,6 +3023,21 @@
         "packagedExists": true,
         "dataPath": "apps/word/data/assets/word/complets-32-niveau-4-expert/word-ex-003.docx",
         "packagedPath": "apps/word/app/data/assets/word/complets-32-niveau-4-expert/word-ex-003.docx"
+      }
+    },
+    {
+      "app": "word",
+      "exerciseId": "ex-213",
+      "slot": "downloadUrl",
+      "url": "data/assets/word/complets-32-niveau-4-expert/word-ex-003-annexe-1.zip",
+      "kind": "local",
+      "ok": true,
+      "details": {
+        "ok": true,
+        "dataExists": true,
+        "packagedExists": true,
+        "dataPath": "apps/word/data/assets/word/complets-32-niveau-4-expert/word-ex-003-annexe-1.zip",
+        "packagedPath": "apps/word/app/data/assets/word/complets-32-niveau-4-expert/word-ex-003-annexe-1.zip"
       }
     },
     {
@@ -3989,36 +4169,6 @@
       "app": "excel",
       "exerciseId": "excel-ex-084",
       "slot": "workFileUrl",
-      "url": "data/assets/excel/bases-12-graphiques/excel-ex-004.xlsx",
-      "kind": "local",
-      "ok": true,
-      "details": {
-        "ok": true,
-        "dataExists": true,
-        "packagedExists": true,
-        "dataPath": "apps/excel/data/assets/excel/bases-12-graphiques/excel-ex-004.xlsx",
-        "packagedPath": "apps/excel/app/data/assets/excel/bases-12-graphiques/excel-ex-004.xlsx"
-      }
-    },
-    {
-      "app": "excel",
-      "exerciseId": "excel-ex-084",
-      "slot": "downloadUrl",
-      "url": "data/assets/excel/bases-12-graphiques/excel-ex-004-annexe-1.xlsx",
-      "kind": "local",
-      "ok": true,
-      "details": {
-        "ok": true,
-        "dataExists": true,
-        "packagedExists": true,
-        "dataPath": "apps/excel/data/assets/excel/bases-12-graphiques/excel-ex-004-annexe-1.xlsx",
-        "packagedPath": "apps/excel/app/data/assets/excel/bases-12-graphiques/excel-ex-004-annexe-1.xlsx"
-      }
-    },
-    {
-      "app": "excel",
-      "exerciseId": "excel-ex-084",
-      "slot": "extraDownloadUrls",
       "url": "data/assets/excel/bases-12-graphiques/excel-ex-004-annexe-2.xlsx",
       "kind": "local",
       "ok": true,
@@ -5978,21 +6128,6 @@
         "packagedExists": true,
         "dataPath": "apps/excel/data/assets/excel/complets-08-cas-fiche-horticole/excel-ex-001.xlsx",
         "packagedPath": "apps/excel/app/data/assets/excel/complets-08-cas-fiche-horticole/excel-ex-001.xlsx"
-      }
-    },
-    {
-      "app": "excel",
-      "exerciseId": "excel-ex-227",
-      "slot": "downloadUrl",
-      "url": "data/assets/excel/complets-08-cas-fiche-horticole/excel-ex-001-annexe-1.zip",
-      "kind": "local",
-      "ok": true,
-      "details": {
-        "ok": true,
-        "dataExists": true,
-        "packagedExists": true,
-        "dataPath": "apps/excel/data/assets/excel/complets-08-cas-fiche-horticole/excel-ex-001-annexe-1.zip",
-        "packagedPath": "apps/excel/app/data/assets/excel/complets-08-cas-fiche-horticole/excel-ex-001-annexe-1.zip"
       }
     },
     {
